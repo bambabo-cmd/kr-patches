@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 40개 · 배포 40개**
+**작품 41개 · 배포 41개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -43,6 +43,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | SFC | [몬스터메이커 키즈](games/sfc-6c8648f6/README.md) | v0.9.1 | 2026-12-29 |
 | SFC | [무사 청룡전](games/sfc-becc977e/README.md) | v0.8.1 | 2026-12-29 |
 | SFC | [미란드라](games/sfc-9a1d898a/README.md) | v0.8.1 | 2026-12-30 |
+| SFC | [슬랩스틱](games/sfc-3aa02212/README.md) | v0.8.8 | 2026-12-29 |
 | SFC | [썬더버드](games/sfc-516b90a5/README.md) | v1.0F | 2026-12-29 |
 | SFC | [아담스패밀리 밸류](games/sfc-9c634aea/README.md) | v0.8.1 | 2026-12-28 |
 | SFC | [오니2-Bakumatsu Kourinden Oni](games/sfc-bc953f4f/README.md) | v0.8.1A | 2026-12-30 |
