@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 46개 · 배포 46개**
+**작품 47개 · 배포 47개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -26,6 +26,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | MDCD | [VAY](games/mdcd-02655721/README.md) | v0.8.1A | 2026-12-30 |
 | NDS | [7th Dragon](games/nds-8122dcdc/README.md) | v1.0B | 2026-12-30 |
 | NDS | [강마영부전 이즈나1](games/nds-d2ed46d8/README.md) | v0.8.6A | 2026-12-25 |
+| NDS | [강마영부전 이즈나2](games/nds-d5ed4b91/README.md) | v0.8.3B | 2026-12-26 |
 | NDS | [거짓의 윤무곡](games/nds-17613ecb/README.md) | v0.8.1 | 2026-12-28 |
 | NDS | [던전오브윈다리아](games/nds-6ab25839/README.md) | v0.8.1 | 2026-12-30 |
 | NDS | [매지컬 스타사인](games/nds-c7654717/README.md) | v0.8.6 | 2026-12-30 |
