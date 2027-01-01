@@ -2,12 +2,13 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 5개 · 배포 5개**
+**작품 6개 · 배포 6개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
 | 기종 | 작품 | 최신 버전 | 배포일 |
 | --- | --- | --- | --- |
+| MD | [빅센357](games/md-5a5271ac/README.md) | v0.8.2A | 2027-01-01 |
 | MDCD | [VAY](games/mdcd-02655721/README.md) | v0.8.1A | 2026-12-30 |
 | PCECD | [기장 루가2](games/pcecd-46bbb95d/README.md) | v0.8.5A | 2026-12-29 |
 | PCECD | [솔모나주](games/pcecd-0dd30f3d/README.md) | v0.8.1 | 2026-12-29 |
