@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 17개 · 배포 17개**
+**작품 18개 · 배포 18개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -24,6 +24,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | PS1 | [헤라클레스의 모험](games/ps1-a4c2cc92/README.md) | v0.8.6 | 2026-12-29 |
 | SFC | [기동전사Z건담](games/sfc-12d9f8a1/README.md) | v0.8.1B | 2027-01-01 |
 | SFC | [썬더버드](games/sfc-516b90a5/README.md) | v1.0F | 2026-12-29 |
+| SFC | [아담스패밀리 밸류](games/sfc-9c634aea/README.md) | v0.8.1 | 2026-12-28 |
 | SFC | [환수여단](games/sfc-f1982ed8/README.md) | v0.8.9A | 2027-01-01 |
 
 각 작품의 글에서 이전 버전과 파일을 확인할 수 있습니다.
