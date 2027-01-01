@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 45개 · 배포 45개**
+**작품 46개 · 배포 46개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -52,6 +52,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | SFC | [오니1-Kishin Kourinden Oni](games/sfc-be191c55/README.md) | v0.8.6 | 2026-12-29 |
 | SFC | [오니2-Bakumatsu Kourinden Oni](games/sfc-bc953f4f/README.md) | v0.8.1A | 2026-12-30 |
 | SFC | [원더러스 매직](games/sfc-4e5ee59e/README.md) | v0.7.1 | 2026-12-29 |
+| SFC | [취직게임](games/sfc-a07131aa/README.md) | v0.8.6 | 2026-12-29 |
 | SFC | [환수여단](games/sfc-f1982ed8/README.md) | v0.8.9A | 2027-01-01 |
 
 각 작품의 글에서 이전 버전과 파일을 확인할 수 있습니다.
