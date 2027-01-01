@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 37개 · 배포 37개**
+**작품 38개 · 배포 38개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -43,6 +43,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | SFC | [미란드라](games/sfc-9a1d898a/README.md) | v0.8.1 | 2026-12-30 |
 | SFC | [썬더버드](games/sfc-516b90a5/README.md) | v1.0F | 2026-12-29 |
 | SFC | [아담스패밀리 밸류](games/sfc-9c634aea/README.md) | v0.8.1 | 2026-12-28 |
+| SFC | [오니2-Bakumatsu Kourinden Oni](games/sfc-bc953f4f/README.md) | v0.8.1A | 2026-12-30 |
 | SFC | [원더러스 매직](games/sfc-4e5ee59e/README.md) | v0.7.1 | 2026-12-29 |
 | SFC | [환수여단](games/sfc-f1982ed8/README.md) | v0.8.9A | 2027-01-01 |
 
