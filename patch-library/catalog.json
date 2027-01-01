@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "generator": "PatchShelf",
+  "prefix": "patch-library",
+  "settings": {
+    "counterEndpoint": ""
+  },
+  "games": [
+    {
+      "id": "ps1-1d572c63",
+      "title": "메디에빌",
+      "platform": "PS1",
+      "aliases": [],
+      "latestVersion": "0.9B",
+      "updatedAt": "2027-01-01T01:53:27.692Z",
+      "versions": [
+        {
+          "version": "0.9B",
+          "revisionId": "v0.9B",
+          "revision": 1,
+          "date": "2026-12-30",
+          "path": "patch-library/games/ps1-1d572c63/versions/v0.9B",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/메디에빌_KR_v0.9B_12_PS1_261230.xdelta   →   일반판(파일명 기준)\nfiles/메디에빌_KR_v0.9B_12_PS1_261230_패처.html   →   일반판(파일명 기준)\nfiles/메디에빌_KR_v0.9B_12_PS1_261230_패처-2.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \r\n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \r\n\r\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \r\n\r\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \r\n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \r\n\r\n게임명 :  메디에빌 (MediEvil)\r\n제작자 :  동글이아빠\r\n플랫폼 :  PS1\r\n장르 :  액션 어드벤처\r\n패치버전 :  0.9B\r\n\r\n원본롬 정보(영어)\r\n용량   : 528,755,472 바이트 (504.26 MB)\r\nMD5    : 53D908F5BD11D86F3DEDA75C2DA3B750\r\nCRC32  : 846F15A7\r\n\r\n내용 :\r\n1998년 플레이스테이션으로 나온 액션 어드벤처입니다. 백 년 만에 해골로 되살아난 기사 다니엘 포테스큐가 되어 갤로미어를 뒤덮은 마법사 자록의 군대와 싸웁니다. 칼, 활, 망치 등 무기를 바꿔 가며 싸우고, 지역마다 숨은 성배를 모으면 영웅의 전당에서 보상을 받습니다.\r\n\r\n달라진 점\r\n- 편의기능 메뉴 (게임 중 SELECT+START)\r\n  전투 : 공격 배수(20배는 적 체력 1 남김, 30배는 한 번에 처치), 방어 배수(30배는 완전 무적), 처치 후 회복, 즉시 회복\r\n  금화 : 금화 무제한, 금화 획득 배수\r\n  이동 : 이동할 장소, 지역 나가기\r\n- 방어 배수 30배는 완전 무적입니다. 다만 깊은 물과 용암에 빠지거나 낭떠러지로 떨어지는 것, 유령의 폐허에서 성이 무너지기 전에 탈출하는 제한 시간, 마지막 전투에서 아군이 모두 쓰러지는 경우는 원작대로 실패합니다.\r\n- 원본은 미국판이며, 위의 값은 트랙 1(BIN) 기준입니다. 트랙 2는 그대로 씁니다.\r\n\r\n편의기능 [SELECT+START]\r\n즉시 회복 [START+△]\r\n\r\n\r\n__________________________________________________________\r\n\r\nv0.9B_261230\r\n- 스크롤되는 창의 첫 줄 윗부분이 구분선에 가려지던 문제 수정\r\n- 목록이 움직일 때 창 가장자리의 줄이 글자 없이 보이던 문제 수정\r\n- 스태프롤의 가로줄이 # 기호로 나오던 문제 수정\r\n\r\nv0.9A_261230\r\n- 메모리가 모자라 조작법 보기를 고르거나 적이 많을 때 게임이 멈추던 문제 수정\r\n- 방어 30배에서도 옥수수밭에서 바로 쓰러지던 문제 수정\r\n- 버튼 그림과 성배 그림이 글자를 가리던 문제 수정\r\n- \"생명의 병을 사용했다.\" 문구가 겹쳐 보이던 문제 수정\r\n\r\n__________________________________________________________\r\n\r\n아래는 버전 이력\r\nv0.9_261119",
+          "createdAt": "2027-01-01T01:53:27.692Z",
+          "files": [
+            {
+              "name": "메디에빌_KR_v0.9B_12_PS1_261230.xdelta",
+              "path": "patch-library/games/ps1-1d572c63/versions/v0.9B/files/메디에빌_KR_v0.9B_12_PS1_261230.xdelta",
+              "size": 4642001,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "메디에빌_KR_v0.9B_12_PS1_261230_패처.html",
+              "path": "patch-library/games/ps1-1d572c63/versions/v0.9B/files/메디에빌_KR_v0.9B_12_PS1_261230_패처.html",
+              "size": 6341812,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "메디에빌_KR_v0.9B_12_PS1_261230_배포문서.txt",
+              "path": "patch-library/games/ps1-1d572c63/versions/v0.9B/files/메디에빌_KR_v0.9B_12_PS1_261230_배포문서.txt",
+              "size": 2748,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \r\n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \r\n\r\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \r\n\r\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \r\n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \r\n\r\n게임명 :  메디에빌 (MediEvil)\r\n제작자 :  동글이아빠\r\n플랫폼 :  PS1\r\n장르 :  액션 어드벤처\r\n패치버전 :  0.9B\r\n\r\n원본롬 정보(영어)\r\n용량   : 528,755,472 바이트 (504.26 MB)\r\nMD5    : 53D908F5BD11D86F3DEDA75C2DA3B750\r\nCRC32  : 846F15A7\r\n\r\n내용 :\r\n1998년 플레이스테이션으로 나온 액션 어드벤처입니다. 백 년 만에 해골로 되살아난 기사 다니엘 포테스큐가 되어 갤로미어를 뒤덮은 마법사 자록의 군대와 싸웁니다. 칼, 활, 망치 등 무기를 바꿔 가며 싸우고, 지역마다 숨은 성배를 모으면 영웅의 전당에서 보상을 받습니다.\r\n\r\n달라진 점\r\n- 편의기능 메뉴 (게임 중 SELECT+START)\r\n  전투 : 공격 배수(20배는 적 체력 1 남김, 30배는 한 번에 처치), 방어 배수(30배는 완전 무적), 처치 후 회복, 즉시 회복\r\n  금화 : 금화 무제한, 금화 획득 배수\r\n  이동 : 이동할 장소, 지역 나가기\r\n- 방어 배수 30배는 완전 무적입니다. 다만 깊은 물과 용암에 빠지거나 낭떠러지로 떨어지는 것, 유령의 폐허에서 성이 무너지기 전에 탈출하는 제한 시간, 마지막 전투에서 아군이 모두 쓰러지는 경우는 원작대로 실패합니다.\r\n- 원본은 미국판이며, 위의 값은 트랙 1(BIN) 기준입니다. 트랙 2는 그대로 씁니다.\r\n\r\n편의기능 [SELECT+START]\r\n즉시 회복 [START+△]\r\n\r\n\r\n__________________________________________________________\r\n\r\nv0.9B_261230\r\n- 스크롤되는 창의 첫 줄 윗부분이 구분선에 가려지던 문제 수정\r\n- 목록이 움직일 때 창 가장자리의 줄이 글자 없이 보이던 문제 수정\r\n- 스태프롤의 가로줄이 # 기호로 나오던 문제 수정\r\n\r\nv0.9A_261230\r\n- 메모리가 모자라 조작법 보기를 고르거나 적이 많을 때 게임이 멈추던 문제 수정\r\n- 방어 30배에서도 옥수수밭에서 바로 쓰러지던 문제 수정\r\n- 버튼 그림과 성배 그림이 글자를 가리던 문제 수정\r\n- \"생명의 병을 사용했다.\" 문구가 겹쳐 보이던 문제 수정\r\n\r\n__________________________________________________________\r\n\r\n아래는 버전 이력\r\nv0.9_261119\r\n"
+            },
+            {
+              "name": "메디에빌_KR_v0.9B_12_PS1_261230_전후비교.png",
+              "path": "patch-library/games/ps1-1d572c63/versions/v0.9B/files/메디에빌_KR_v0.9B_12_PS1_261230_전후비교.png",
+              "size": 532762,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "메디에빌_KR_v0.9B_12_PS1_261230_스샷_01_000-020.png",
+              "path": "patch-library/games/ps1-1d572c63/versions/v0.9B/files/메디에빌_KR_v0.9B_12_PS1_261230_스샷_01_000-020.png",
+              "size": 1887050,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "메디에빌_KR_v0.9B_12_PS1_261230_스샷_02_020-040.png",
+              "path": "patch-library/games/ps1-1d572c63/versions/v0.9B/files/메디에빌_KR_v0.9B_12_PS1_261230_스샷_02_020-040.png",
+              "size": 3507448,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "메디에빌_KR_v0.9B_12_PS1_261230_스샷_03_040-060.png",
+              "path": "patch-library/games/ps1-1d572c63/versions/v0.9B/files/메디에빌_KR_v0.9B_12_PS1_261230_스샷_03_040-060.png",
+              "size": 3596577,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "메디에빌_KR_v0.9B_12_PS1_261230_스샷_04_060-080.png",
+              "path": "patch-library/games/ps1-1d572c63/versions/v0.9B/files/메디에빌_KR_v0.9B_12_PS1_261230_스샷_04_060-080.png",
+              "size": 3093862,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "메디에빌_KR_v0.9B_12_PS1_261230_스샷_05_080-100.png",
+              "path": "patch-library/games/ps1-1d572c63/versions/v0.9B/files/메디에빌_KR_v0.9B_12_PS1_261230_스샷_05_080-100.png",
+              "size": 2796050,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "메디에빌_KR_v0.9B_12_PS1_261230_패처-2.html",
+              "path": "patch-library/games/ps1-1d572c63/versions/v0.9B/files/메디에빌_KR_v0.9B_12_PS1_261230_패처-2.html",
+              "size": 7171959,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/ps1-1d572c63/versions/v0.9B/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/ps1-1d572c63/versions/v0.9B/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/ps1-1d572c63/versions/v0.9B/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 12,
+          "fingerprint": "0ed8a5319a4875f87fec6b80c50a99525a759facdcfaa6a7bce47af71c80f958"
+        }
+      ],
+      "intro": "1998년 플레이스테이션으로 나온 액션 어드벤처입니다. 백 년 만에 해골로 되살아난 기사 다니엘 포테스큐가 되어 갤로미어를 뒤덮은 마법사 자록의 군대와 싸웁니다. 칼, 활, 망치 등 무기를 바꿔 가며 싸우고, 지역마다 숨은 성배를 모으면 영웅의 전당에서 보상을 받습니다.",
+      "genre": "액션 어드벤처"
+    }
+  ],
+  "updatedAt": "2027-01-01T01:53:27.692Z",
+  "createdAt": "2027-01-01T01:53:27.692Z"
+}
