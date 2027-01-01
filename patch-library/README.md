@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 29개 · 배포 29개**
+**작품 30개 · 배포 30개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -10,6 +10,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | --- | --- | --- | --- |
 | GBA | [컴뱃 초로 Q](games/gba-f8f80a06/README.md) | v0.8.2 | 2026-12-30 |
 | GBA | [크로켓그레이트](games/gba-40fca646/README.md) | v0.8.3 | 2027-01-01 |
+| GBA | [테일즈오브더월드-서머너즈리니지](games/gba-7e6e9a8c/README.md) | v0.8.8 | 2026-12-30 |
 | GBC | [넥타리스](games/gbc-7a1c34f4/README.md) | v0.8.1A | 2026-12-30 |
 | GBC | [HarryPotter 2 - the chamber of secrets](games/gbc-01c9aa2e/README.md) | v0.8.6 | 2026-12-28 |
 | GG | [샤이닝포스외전1](games/gg-3833e958/README.md) | v1.0B | 2026-12-31 |
