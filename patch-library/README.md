@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 6개 · 배포 6개**
+**작품 7개 · 배포 7개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -14,5 +14,6 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | PCECD | [솔모나주](games/pcecd-0dd30f3d/README.md) | v0.8.1 | 2026-12-29 |
 | PS1 | [메디에빌](games/ps1-1d572c63/README.md) | v0.9B | 2026-12-30 |
 | PS1 | [헤라클레스의 모험](games/ps1-a4c2cc92/README.md) | v0.8.6 | 2026-12-29 |
+| SFC | [기동전사Z건담](games/sfc-12d9f8a1/README.md) | v0.8.1B | 2027-01-01 |
 
 각 작품의 글에서 이전 버전과 파일을 확인할 수 있습니다.
