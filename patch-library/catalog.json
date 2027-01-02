@@ -12553,22 +12553,15 @@
       "updatedAt": "2027-01-02T09:53:03.017Z"
     },
     {
+      "intro": "더 슈퍼 시노비는 세가가 1989년에 낸 메가드라이브용 액션 게임입니다. 닌자 조 무사시가 수리검과 인술로 범죄 조직 네오 지드에 맞섭니다.",
+      "genre": "액션",
       "id": "md-5744f2ec",
       "title": "슈퍼시노비 1",
       "platform": "MD",
       "aliases": [],
-      "latestVersion": "1.0D",
-      "updatedAt": "2027-01-02T09:53:34.968Z",
       "versions": [
         {
           "version": "1.0D",
-          "revisionId": "v1.0D",
-          "revision": 1,
-          "date": "2026-11-16",
-          "path": "patch-library/games/md-5744f2ec/versions/v1.0D",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(슈퍼시노비 1 KR v1.0D_05) Super Shinobi, The (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(슈퍼시노비 1 KR v1.0D_05) Super Shinobi, The (Japan)-2.xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  더 슈퍼 시노비\n제작자 :  동글이아빠\n플랫폼 :  MD\n장르 :  액션\n패치버전 :  1.0D\n\n원본롬 정보(일본·북미판)\n용량   : 524,288 바이트 (0.50 MB)\nMD5    : C296021F74AB1192ED7E1865CDEBC972\nCRC32  : 5C7E5EA6\n\n내용 :\n더 슈퍼 시노비는 세가가 1989년에 낸 메가드라이브용 액션 게임입니다. 닌자 조 무사시가 수리검과 인술로 범죄 조직 네오 지드에 맞섭니다.\n\n달라진 점\n- 타이틀, 메뉴, 이야기 문구를 한글로 바꿨습니다.\n- 편의기능에서 11가지 항목을 바꿀 수 있습니다.\n- 타이틀이 한글인 판과 한자인 판이 있습니다. 이 문서는 한글 타이틀 판입니다.\n\n편의기능 B+START, 일시정지 중 A\n즉시 회복 C+START\n\n\n__________________________________________________________\n\nv1.0D_261116\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0D_261116\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
-          "createdAt": "2027-01-02T09:53:34.968Z",
           "files": [
             {
               "name": "(슈퍼시노비 1 KR v1.0D_05) Super Shinobi, The (Japan).xdelta",
@@ -12652,14 +12645,116 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v1.0D",
+          "date": "2026-11-16",
+          "path": "patch-library/games/md-5744f2ec/versions/v1.0D",
+          "description": "",
+          "createdAt": "2027-01-02T09:53:34.968Z",
+          "revision": 1,
           "serial": 5,
+          "notes": "[패치별 적용 대상]\nfiles/(슈퍼시노비 1 KR v1.0D_05) Super Shinobi, The (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(슈퍼시노비 1 KR v1.0D_05) Super Shinobi, The (Japan)-2.xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  더 슈퍼 시노비\n제작자 :  동글이아빠\n플랫폼 :  MD\n장르 :  액션\n패치버전 :  1.0D\n\n원본롬 정보(일본·북미판)\n용량   : 524,288 바이트 (0.50 MB)\nMD5    : C296021F74AB1192ED7E1865CDEBC972\nCRC32  : 5C7E5EA6\n\n내용 :\n더 슈퍼 시노비는 세가가 1989년에 낸 메가드라이브용 액션 게임입니다. 닌자 조 무사시가 수리검과 인술로 범죄 조직 네오 지드에 맞섭니다.\n\n달라진 점\n- 타이틀, 메뉴, 이야기 문구를 한글로 바꿨습니다.\n- 편의기능에서 11가지 항목을 바꿀 수 있습니다.\n- 타이틀이 한글인 판과 한자인 판이 있습니다. 이 문서는 한글 타이틀 판입니다.\n\n편의기능 B+START, 일시정지 중 A\n즉시 회복 C+START\n\n\n__________________________________________________________\n\nv1.0D_261116\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0D_261116\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
           "fingerprint": "6645c8f527290453f5a70c22aa53d8618a40a4ceda22984512b7f15ae93685f0"
         }
       ],
-      "intro": "더 슈퍼 시노비는 세가가 1989년에 낸 메가드라이브용 액션 게임입니다. 닌자 조 무사시가 수리검과 인술로 범죄 조직 네오 지드에 맞섭니다.",
-      "genre": "액션"
+      "latestVersion": "1.0D",
+      "updatedAt": "2027-01-02T09:53:34.968Z"
+    },
+    {
+      "id": "md-47f8475e",
+      "title": "보난자브라더스",
+      "platform": "MD",
+      "aliases": [
+        "보난자 브라더스",
+        "Bonanza Bros.",
+        "ボナンザブラザーズ"
+      ],
+      "latestVersion": "1.0",
+      "updatedAt": "2027-01-02T09:54:05.435Z",
+      "versions": [
+        {
+          "version": "1.0",
+          "revisionId": "v1.0",
+          "revision": 1,
+          "date": "2026-11-12",
+          "path": "patch-library/games/md-47f8475e/versions/v1.0",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/(보난자브라더스 KR v1.0_03) Bonanza Bros. (Japan, Europe) (Rev A).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  보난자 브라더스\n제작자 :  동글이아빠\n플랫폼 :  MD\n장르 :  액션\n패치버전 :  1.0\n\n원본롬 정보(일본·유럽판)\n용량   : 524,288 바이트 (0.50 MB)\nMD5    : ACF4AA6AEA84BE72AFAA1A86954B85CB\nCRC32  : C6AAC589\n\n내용 :\n보난자 브라더스는 세가의 아케이드 게임을 1991년에 메가드라이브로 옮긴 액션 게임입니다. 괴도 형제가 건물에 숨어들어 경비를 따돌리며 보물을 훔쳐 나옵니다.\n\n달라진 점\n- 메뉴와 안내 문구를 한글로 바꿨습니다.\n\n\n\n__________________________________________________________\n\nv1.0_261112\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0_261112\n- 지금까지의 번역을 모은 배포본입니다.",
+          "createdAt": "2027-01-02T09:54:05.435Z",
+          "files": [
+            {
+              "name": "(보난자브라더스 KR v1.0_03) Bonanza Bros. (Japan, Europe) (Rev A).xdelta",
+              "path": "patch-library/games/md-47f8475e/versions/v1.0/files/(보난자브라더스 KR v1.0_03) Bonanza Bros. (Japan, Europe) (Rev A).xdelta",
+              "size": 6636,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(보난자브라더스 KR v1.0_03) Bonanza Bros. (Japan, Europe) (Rev A) 배포문서.txt",
+              "path": "patch-library/games/md-47f8475e/versions/v1.0/files/(보난자브라더스 KR v1.0_03) Bonanza Bros. (Japan, Europe) (Rev A) 배포문서.txt",
+              "size": 1299,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  보난자 브라더스\n제작자 :  동글이아빠\n플랫폼 :  MD\n장르 :  액션\n패치버전 :  1.0\n\n원본롬 정보(일본·유럽판)\n용량   : 524,288 바이트 (0.50 MB)\nMD5    : ACF4AA6AEA84BE72AFAA1A86954B85CB\nCRC32  : C6AAC589\n\n내용 :\n보난자 브라더스는 세가의 아케이드 게임을 1991년에 메가드라이브로 옮긴 액션 게임입니다. 괴도 형제가 건물에 숨어들어 경비를 따돌리며 보물을 훔쳐 나옵니다.\n\n달라진 점\n- 메뉴와 안내 문구를 한글로 바꿨습니다.\n\n\n\n__________________________________________________________\n\nv1.0_261112\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0_261112\n- 지금까지의 번역을 모은 배포본입니다.\n"
+            },
+            {
+              "name": "(보난자브라더스 KR v1.0_03) Bonanza Bros. (Japan, Europe) (Rev A) 스샷_05.png",
+              "path": "patch-library/games/md-47f8475e/versions/v1.0/files/(보난자브라더스 KR v1.0_03) Bonanza Bros. (Japan, Europe) (Rev A) 스샷_05.png",
+              "size": 2171069,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(보난자브라더스 KR v1.0_03) Bonanza Bros. (Japan, Europe) (Rev A) 스샷_04.png",
+              "path": "patch-library/games/md-47f8475e/versions/v1.0/files/(보난자브라더스 KR v1.0_03) Bonanza Bros. (Japan, Europe) (Rev A) 스샷_04.png",
+              "size": 2416698,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(보난자브라더스 KR v1.0_03) Bonanza Bros. (Japan, Europe) (Rev A) 스샷_03.png",
+              "path": "patch-library/games/md-47f8475e/versions/v1.0/files/(보난자브라더스 KR v1.0_03) Bonanza Bros. (Japan, Europe) (Rev A) 스샷_03.png",
+              "size": 1954544,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(보난자브라더스 KR v1.0_03) Bonanza Bros. (Japan, Europe) (Rev A) 스샷_02.png",
+              "path": "patch-library/games/md-47f8475e/versions/v1.0/files/(보난자브라더스 KR v1.0_03) Bonanza Bros. (Japan, Europe) (Rev A) 스샷_02.png",
+              "size": 1782640,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(보난자브라더스 KR v1.0_03) Bonanza Bros. (Japan, Europe) (Rev A) 스샷_01.png",
+              "path": "patch-library/games/md-47f8475e/versions/v1.0/files/(보난자브라더스 KR v1.0_03) Bonanza Bros. (Japan, Europe) (Rev A) 스샷_01.png",
+              "size": 2526539,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/md-47f8475e/versions/v1.0/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/md-47f8475e/versions/v1.0/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/md-47f8475e/versions/v1.0/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 3,
+          "fingerprint": "b9f6873454aa7fae504c7a59675d76cee72ba5837bc2f0c584fcf83ca98d2f73"
+        }
+      ],
+      "intro": "보난자 브라더스는 세가의 아케이드 게임을 1991년에 메가드라이브로 옮긴 액션 게임입니다. 괴도 형제가 건물에 숨어들어 경비를 따돌리며 보물을 훔쳐 나옵니다.",
+      "year": "1990",
+      "maker": "세가, U.S. Gold",
+      "genre": "액션",
+      "infoSource": "https://ko.wikipedia.org/wiki/%EB%B3%B4%EB%82%9C%EC%9E%90_%EB%B8%8C%EB%9D%BC%EB%8D%94%EC%8A%A4"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T09:53:34.968Z"
+  "updatedAt": "2027-01-02T09:54:05.435Z"
 }
