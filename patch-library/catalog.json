@@ -3879,6 +3879,8 @@
       "updatedAt": "2027-01-01T02:03:42.414Z"
     },
     {
+      "intro": "1994년 소프엘이 슈퍼패미컴으로 낸 보드게임입니다. 주사위를 굴려 나라를 돌며 임무를 해결하고 영지를 모아 다음 왕을 가립니다. 네 자리를 사람과 컴퓨터가 나눠 맡고, 전투는 카드와 명령을 골라 치릅니다.",
+      "genre": "보드게임",
       "id": "sfc-6c8648f6",
       "title": "몬스터메이커 키즈",
       "platform": "SFC",
@@ -3886,13 +3888,6 @@
       "versions": [
         {
           "version": "0.9.1A",
-          "revisionId": "v0.9.1A",
-          "revision": 1,
-          "date": "2027-01-02",
-          "path": "patch-library/games/sfc-6c8648f6/versions/v0.9.1A",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(몬스터메이커 키즈 KR v0.9.1A_02) Monster Maker Kids - Ousama ni Naritai (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(몬스터메이커 키즈 KR v0.9.1A_02) Monster Maker Kids - Ousama ni Naritai (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  몬스터메이커 키즈: 왕이 되고 싶어!\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  보드게임\n패치버전 :  0.9.1A\n\n원본롬 정보(일본어)\n용량   : 1,048,576 바이트 (1.00 MB)\nMD5    : CB6724950254429215544D48C12E15E4\nCRC32  : D1B621AC\n\n내용 :\n1994년 소프엘이 슈퍼패미컴으로 낸 보드게임입니다. 주사위를 굴려 나라를 돌며 임무를 해결하고 영지를 모아 다음 왕을 가립니다. 네 자리를 사람과 컴퓨터가 나눠 맡고, 전투는 카드와 명령을 골라 치릅니다.\n\n달라진 점\n- 게임 속 대사와 메뉴를 한글로 옮겼습니다.\n- SELECT+START (플레이어 1의 차례에 필드에서)로 여는 치트 메뉴를 넣었습니다.\n  설정 : 공격 배수, 방어 배수, 돈 배수, 명성 배수, 아이템 확률, 자동 회복, 즉시 회복, 주사위\n  이동 : 성과 던전을 골라 이동\n- 방어 30배에서는 피해를 받지 않고 독과 마비에도 걸리지 않습니다.\n- 이전 판의 게임 안 저장(SRM)은 그대로 이어서 쓸 수 있습니다. 세이브스테이트는 새로 만들어 주세요.\n\n편의기능 SELECT+START (플레이어 1의 차례에 필드에서)\n즉시 회복 START+Y (필드와 전투, 플레이어 1 패드)\n\n\n__________________________________________________________\n\nv0.9.1A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.1A_270102\n- 필드에서 즉시 회복(START+Y)을 누를 때 Y가 조금 먼저 눌리면 세계 지도가 열리던 문제를 고쳤습니다.\n- 대사 끝의 마침표나 마지막 글자만 다음 줄로 떨어지던 곳과, 빈 줄이 하나 더 나오던 곳을 고쳤습니다.\n- 이름이 긴 카드나 몬스터가 나올 때 문구 끝이 잘리던 곳을 고쳤습니다.\n\nv0.9.1_261229\n- 오프닝 로고에 남아 있던 일본어를 한글로 바꿨습니다.\n- 전투 문구가 잘리거나 넘치던 것과 대사 줄바꿈을 고쳤습니다.\n- 상점과 길드의 가격을 원본처럼 줄을 맞추고, 가격 앞에 보이던 이상한 글자를 없앴습니다.\n- 방어 30배에서도 독과 마비에 걸리던 문제를 고쳤습니다.",
-          "createdAt": "2027-01-02T13:16:46.085Z",
           "files": [
             {
               "name": "(몬스터메이커 키즈 KR v0.9.1A_02) Monster Maker Kids - Ousama ni Naritai (Japan).xdelta",
@@ -3984,7 +3979,14 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.9.1A",
+          "date": "2027-01-02",
+          "path": "patch-library/games/sfc-6c8648f6/versions/v0.9.1A",
+          "description": "",
+          "createdAt": "2027-01-02T13:16:46.085Z",
+          "revision": 1,
           "serial": 2,
+          "notes": "[패치별 적용 대상]\nfiles/(몬스터메이커 키즈 KR v0.9.1A_02) Monster Maker Kids - Ousama ni Naritai (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(몬스터메이커 키즈 KR v0.9.1A_02) Monster Maker Kids - Ousama ni Naritai (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  몬스터메이커 키즈: 왕이 되고 싶어!\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  보드게임\n패치버전 :  0.9.1A\n\n원본롬 정보(일본어)\n용량   : 1,048,576 바이트 (1.00 MB)\nMD5    : CB6724950254429215544D48C12E15E4\nCRC32  : D1B621AC\n\n내용 :\n1994년 소프엘이 슈퍼패미컴으로 낸 보드게임입니다. 주사위를 굴려 나라를 돌며 임무를 해결하고 영지를 모아 다음 왕을 가립니다. 네 자리를 사람과 컴퓨터가 나눠 맡고, 전투는 카드와 명령을 골라 치릅니다.\n\n달라진 점\n- 게임 속 대사와 메뉴를 한글로 옮겼습니다.\n- SELECT+START (플레이어 1의 차례에 필드에서)로 여는 치트 메뉴를 넣었습니다.\n  설정 : 공격 배수, 방어 배수, 돈 배수, 명성 배수, 아이템 확률, 자동 회복, 즉시 회복, 주사위\n  이동 : 성과 던전을 골라 이동\n- 방어 30배에서는 피해를 받지 않고 독과 마비에도 걸리지 않습니다.\n- 이전 판의 게임 안 저장(SRM)은 그대로 이어서 쓸 수 있습니다. 세이브스테이트는 새로 만들어 주세요.\n\n편의기능 SELECT+START (플레이어 1의 차례에 필드에서)\n즉시 회복 START+Y (필드와 전투, 플레이어 1 패드)\n\n\n__________________________________________________________\n\nv0.9.1A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.1A_270102\n- 필드에서 즉시 회복(START+Y)을 누를 때 Y가 조금 먼저 눌리면 세계 지도가 열리던 문제를 고쳤습니다.\n- 대사 끝의 마침표나 마지막 글자만 다음 줄로 떨어지던 곳과, 빈 줄이 하나 더 나오던 곳을 고쳤습니다.\n- 이름이 긴 카드나 몬스터가 나올 때 문구 끝이 잘리던 곳을 고쳤습니다.\n\nv0.9.1_261229\n- 오프닝 로고에 남아 있던 일본어를 한글로 바꿨습니다.\n- 전투 문구가 잘리거나 넘치던 것과 대사 줄바꿈을 고쳤습니다.\n- 상점과 길드의 가격을 원본처럼 줄을 맞추고, 가격 앞에 보이던 이상한 글자를 없앴습니다.\n- 방어 30배에서도 독과 마비에 걸리던 문제를 고쳤습니다.",
           "fingerprint": "4cfd615108b6133cabecd0eece1d8eed53d4b8c5e06983018e81252120114506"
         },
         {
@@ -4084,9 +4086,7 @@
         }
       ],
       "latestVersion": "0.9.1A",
-      "updatedAt": "2027-01-02T13:16:46.085Z",
-      "intro": "1994년 소프엘이 슈퍼패미컴으로 낸 보드게임입니다. 주사위를 굴려 나라를 돌며 임무를 해결하고 영지를 모아 다음 왕을 가립니다. 네 자리를 사람과 컴퓨터가 나눠 맡고, 전투는 카드와 명령을 골라 치릅니다.",
-      "genre": "보드게임"
+      "updatedAt": "2027-01-02T13:16:46.085Z"
     },
     {
       "intro": "바렌누 제국의 황제가 되어 세대를 거쳐 칠영웅에 맞서는 RPG입니다. 후계자에게 능력을 물려주고, 각 지역의 사건을 어떤 순서로 해결할지 직접 선택합니다.",
@@ -16169,6 +16169,144 @@
       ],
       "versions": [
         {
+          "version": "0.8.6A",
+          "revisionId": "v0.8.6A",
+          "revision": 1,
+          "date": "2027-01-02",
+          "path": "patch-library/games/sfc-bef04db2/versions/v0.8.6A",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  카오스시드 풍수회랑기\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  시뮬레이션 액션 RPG\n패치버전 :  0.8.6A\n\n원본롬 정보(일본어)\n용량   : 2,621,440 바이트 (2.50 MB)\nMD5    : AB6CBBE55068A36718E223EE98090946\nCRC32  : 76E01CCB\n\n내용 :\n1996년 타이토가 슈퍼패미컴으로 낸 게임입니다. 땅속에 선굴을 파고 방을 이어 대지의 기운을 되살리는 한편, 쳐들어오는 적을 직접 싸워 물리칩니다. 여러 시나리오로 나뉘어 있고 선택에 따라 결말이 달라집니다.\n\n달라진 점\n- 치트 메뉴 (선굴 안이나 전투 중에 SELECT+START)\n  배수 : 공격력, 방어력, 경험치, 자원배수 (1·3·5·10·20·30배)\n  켜고 끄기 : 무적, 전투후회복\n  단축키 : 전체회복, 적 체력 1\n- 방어력 30배는 피해와 기절을 모두 막습니다. 이야기에서 반드시 져야 하는 전투에서는 공격력·방어력 배수와 무적이 듣지 않습니다.\n- 이름을 한글로 입력할 수 있습니다.\n- 이전 판의 게임 안 저장(SRM)은 이어서 쓸 수 있고, 세이브스테이트는 새로 만들어야 합니다.\n\n편의기능 SELECT+START\n즉시 회복 START+A\n적 체력 1 START+X\n(START만 누르면 손을 떼는 순간, 또는 약 0.3초 뒤에 일시정지됩니다)\n\n\n__________________________________________________________\n\nv0.8.6A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.6A_270102\n- START를 조금 먼저 누른 채 SELECT+START, START+A, START+X를 쓰면 게임이 일시정지된 채로 남고 치트 메뉴가 열리지 않던 문제를 고쳤습니다.\n- 일시정지 중에 START+A를 누르면 동료의 모습이 사라지던 문제를 고쳤습니다.\n- bsnes, higan 계열 에뮬레이터에서 타이틀 다음에 START를 누르면 검은 화면으로 멈추던 문제를 고쳤습니다.\n- 오른쪽 위 상태 표시가 바뀌는 순간에 치트 메뉴를 열면 표시 일부가 남던 문제를 고쳤습니다.\n- 이름 입력 화면에서 L, R 버튼을 누르면 이름 없는 칸이 열리고 글자가 뒤섞인 표가 나오던 문제를 고쳤습니다.\n\nv0.8.6_261229\n- 최종 보스전 두 곳에서 방어력 30배와 공격력 20·30배가 듣지 않던 문제를 고쳤습니다.\n- 방어력 30배와 무적에서 피해를 받거나 기절하던 문제를 고쳤습니다.\n- 안내 창이 떠 있을 때 치트 메뉴를 열면 글자가 겹치던 문제와, 전투 중에 열어도 전투가 멈추지 않던 문제를 고쳤습니다.\n- 엔딩 제작진 화면에서 \"디자인\", \"캐릭터\"의 글자 일부가 빠지고 날아가는 새 그림이 깨지던 문제를 고쳤습니다.\n- 뜻이 틀린 대사 한 곳과, 번역되지 않아 엉뚱한 글자로 나오던 짧은 대사 21곳을 바로잡았습니다.\n- 메뉴의 오행 이름, 저장 화면의 \"분\", 크기 \"중·대\", 설정의 \"음성\" 표기를 바로잡았습니다.\n\nv0.8.5A_261203\n- 일본어판 저장 파일을 쓸 때 애칭 화면의 \"결정\"이 듣지 않던 문제를 고쳤습니다.\n- 자모나 일부 기호가 든 이름이 확정되지 않던 문제를 고쳤습니다.",
+          "createdAt": "2027-01-02T13:17:19.582Z",
+          "files": [
+            {
+              "name": "(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 스샷_05_080-100.png",
+              "path": "patch-library/games/sfc-bef04db2/versions/v0.8.6A/files/(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 스샷_05_080-100.png",
+              "size": 5885609,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan).xdelta",
+              "path": "patch-library/games/sfc-bef04db2/versions/v0.8.6A/files/(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan).xdelta",
+              "size": 336545,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 패처.html",
+              "path": "patch-library/games/sfc-bef04db2/versions/v0.8.6A/files/(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 패처.html",
+              "size": 2748866,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 배포문서.txt",
+              "path": "patch-library/games/sfc-bef04db2/versions/v0.8.6A/files/(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 배포문서.txt",
+              "size": 3736,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  카오스시드 풍수회랑기\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  시뮬레이션 액션 RPG\n패치버전 :  0.8.6A\n\n원본롬 정보(일본어)\n용량   : 2,621,440 바이트 (2.50 MB)\nMD5    : AB6CBBE55068A36718E223EE98090946\nCRC32  : 76E01CCB\n\n내용 :\n1996년 타이토가 슈퍼패미컴으로 낸 게임입니다. 땅속에 선굴을 파고 방을 이어 대지의 기운을 되살리는 한편, 쳐들어오는 적을 직접 싸워 물리칩니다. 여러 시나리오로 나뉘어 있고 선택에 따라 결말이 달라집니다.\n\n달라진 점\n- 치트 메뉴 (선굴 안이나 전투 중에 SELECT+START)\n  배수 : 공격력, 방어력, 경험치, 자원배수 (1·3·5·10·20·30배)\n  켜고 끄기 : 무적, 전투후회복\n  단축키 : 전체회복, 적 체력 1\n- 방어력 30배는 피해와 기절을 모두 막습니다. 이야기에서 반드시 져야 하는 전투에서는 공격력·방어력 배수와 무적이 듣지 않습니다.\n- 이름을 한글로 입력할 수 있습니다.\n- 이전 판의 게임 안 저장(SRM)은 이어서 쓸 수 있고, 세이브스테이트는 새로 만들어야 합니다.\n\n편의기능 SELECT+START\n즉시 회복 START+A\n적 체력 1 START+X\n(START만 누르면 손을 떼는 순간, 또는 약 0.3초 뒤에 일시정지됩니다)\n\n\n__________________________________________________________\n\nv0.8.6A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.6A_270102\n- START를 조금 먼저 누른 채 SELECT+START, START+A, START+X를 쓰면 게임이 일시정지된 채로 남고 치트 메뉴가 열리지 않던 문제를 고쳤습니다.\n- 일시정지 중에 START+A를 누르면 동료의 모습이 사라지던 문제를 고쳤습니다.\n- bsnes, higan 계열 에뮬레이터에서 타이틀 다음에 START를 누르면 검은 화면으로 멈추던 문제를 고쳤습니다.\n- 오른쪽 위 상태 표시가 바뀌는 순간에 치트 메뉴를 열면 표시 일부가 남던 문제를 고쳤습니다.\n- 이름 입력 화면에서 L, R 버튼을 누르면 이름 없는 칸이 열리고 글자가 뒤섞인 표가 나오던 문제를 고쳤습니다.\n\nv0.8.6_261229\n- 최종 보스전 두 곳에서 방어력 30배와 공격력 20·30배가 듣지 않던 문제를 고쳤습니다.\n- 방어력 30배와 무적에서 피해를 받거나 기절하던 문제를 고쳤습니다.\n- 안내 창이 떠 있을 때 치트 메뉴를 열면 글자가 겹치던 문제와, 전투 중에 열어도 전투가 멈추지 않던 문제를 고쳤습니다.\n- 엔딩 제작진 화면에서 \"디자인\", \"캐릭터\"의 글자 일부가 빠지고 날아가는 새 그림이 깨지던 문제를 고쳤습니다.\n- 뜻이 틀린 대사 한 곳과, 번역되지 않아 엉뚱한 글자로 나오던 짧은 대사 21곳을 바로잡았습니다.\n- 메뉴의 오행 이름, 저장 화면의 \"분\", 크기 \"중·대\", 설정의 \"음성\" 표기를 바로잡았습니다.\n\nv0.8.5A_261203\n- 일본어판 저장 파일을 쓸 때 애칭 화면의 \"결정\"이 듣지 않던 문제를 고쳤습니다.\n- 자모나 일부 기호가 든 이름이 확정되지 않던 문제를 고쳤습니다.\n"
+            },
+            {
+              "name": "(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 스샷_04_060-080.png",
+              "path": "patch-library/games/sfc-bef04db2/versions/v0.8.6A/files/(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 스샷_04_060-080.png",
+              "size": 3721827,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 스샷_03_040-060.png",
+              "path": "patch-library/games/sfc-bef04db2/versions/v0.8.6A/files/(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 스샷_03_040-060.png",
+              "size": 4030700,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 스샷_02_020-040.png",
+              "path": "patch-library/games/sfc-bef04db2/versions/v0.8.6A/files/(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 스샷_02_020-040.png",
+              "size": 3825414,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 스샷_01_000-020.png",
+              "path": "patch-library/games/sfc-bef04db2/versions/v0.8.6A/files/(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 스샷_01_000-020.png",
+              "size": 4412978,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 전후비교.gif",
+              "path": "patch-library/games/sfc-bef04db2/versions/v0.8.6A/files/(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 전후비교.gif",
+              "size": 895611,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 전후비교-2.gif",
+              "path": "patch-library/games/sfc-bef04db2/versions/v0.8.6A/files/(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 전후비교-2.gif",
+              "size": 190090,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 전후비교-3.gif",
+              "path": "patch-library/games/sfc-bef04db2/versions/v0.8.6A/files/(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 전후비교-3.gif",
+              "size": 1037088,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 전후비교-4.gif",
+              "path": "patch-library/games/sfc-bef04db2/versions/v0.8.6A/files/(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 전후비교-4.gif",
+              "size": 328272,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 전후비교-5.gif",
+              "path": "patch-library/games/sfc-bef04db2/versions/v0.8.6A/files/(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 전후비교-5.gif",
+              "size": 184483,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 스샷_바뀐화면.png",
+              "path": "patch-library/games/sfc-bef04db2/versions/v0.8.6A/files/(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 스샷_바뀐화면.png",
+              "size": 880045,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 전후비교.png",
+              "path": "patch-library/games/sfc-bef04db2/versions/v0.8.6A/files/(카오스시드 KR v0.8.6A_02) Chaos Seed - Fuusui Kairouki (Japan) 전후비교.png",
+              "size": 364830,
+              "category": "comparison",
+              "screenshotGroup": null
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/sfc-bef04db2/versions/v0.8.6A/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/sfc-bef04db2/versions/v0.8.6A/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/sfc-bef04db2/versions/v0.8.6A/preview/contact-sheet-4x10.png",
+            "width": 384,
+            "height": 288
+          },
+          "serial": 2,
+          "fingerprint": "e971bbdda37e04d92e49b85865c9ae53941d6728b627b43fd9267982797c8ad4"
+        },
+        {
           "version": "0.8.6",
           "files": [
             {
@@ -16265,8 +16403,8 @@
           "fingerprint": "36acbe4011230370eaeca1775ce4847b03657f61fb7e076f161015efeb9cfa75"
         }
       ],
-      "latestVersion": "0.8.6",
-      "updatedAt": "2027-01-02T10:07:23.814Z"
+      "latestVersion": "0.8.6A",
+      "updatedAt": "2027-01-02T13:17:19.582Z"
     },
     {
       "intro": "1994년에 아이맥스가 내놓은 슈퍼 패미컴용 롤플레잉 게임입니다. 칼레이도의 사제가 맡아 키운 아레스가 왕자 라그나스와 함께, 고대의 힘 \"오브\"를 둘러싼 암흑 제국 칼도사와의 싸움에 나섭니다. 전투에서는 자동·공격·마법·도구·방어 명령을 고르고, 자동 전투가 쓸 수단을 미리 정해 둘 수 있습니다.",
@@ -24211,5 +24349,5 @@
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T13:16:46.085Z"
+  "updatedAt": "2027-01-02T13:17:19.582Z"
 }
