@@ -11534,18 +11534,9 @@
       "title": "하가네",
       "platform": "SFC",
       "aliases": [],
-      "latestVersion": "1.0",
-      "updatedAt": "2027-01-02T09:48:50.226Z",
       "versions": [
         {
           "version": "1.0",
-          "revisionId": "v1.0",
-          "revision": 1,
-          "date": "2026-11-28",
-          "path": "patch-library/games/sfc-6ea8edb2/versions/v1.0",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(하가네 KR v1.0_01) Hagane (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(하가네 KR v1.0_01) Hagane (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n하가네 한글 수정판 20261126_09\n작업: 261126_하가네수정_01\n\n1. 적용 기준\n\nHagane (Japan), 헤더 없는 일본판 원본 2,097,152바이트.\nCRC32: 63245CAC\nMD5: e589bc57614b0f70e833a89c15c2bb09\nSHA1: f353f9f39c29411b35d6cdaef2c0e50033af3059\nSHA256: 83a9d5c7732677838fd4812071aacf04e513e43b3a52e68bd7242db23b2ecc95\n\nxdelta와 BPS는 모두 위 원본에 적용합니다. 첨부되어 있던 08 한글판이나 미국판용 패치가 아닙니다.\n수정된 .sfc를 바로 사용하는 경우에는 패치를 다시 적용하지 않습니다.\n\n2. 주요 수정\n\n- 일본판 원본에서 새로 빌드했습니다. 기존 08 한글 롬은 화면 비교용으로만 사용했습니다.\n  기존 한글 롬에서 번역, 글리프, 문자 테이블을 추출해 재사용하지 않았습니다.\n- 앞쪽 HAGANE 로고를 원본의 거친 금속 질감·황금 외곽선에 맞춘 '하가네'로 다시 제작했습니다.\n  원본 타이틀용 8,192바이트 안에서 스프라이트 배치를 다시 구성해 한글 획의 잘림을 막았습니다.\n- 사용자의 추가 지시대로 뒤 금속문에 새겨진 한자 鋼는 원본 그대로입니다.\n  리소스 174/175의 주소·길이·압축 데이터가 원본과 일치하는지 검사했습니다.\n- 오프닝 문구, 게임 오버, 보스 이름 여섯 개, 스테이지 부제 다섯 개와 스테이지 표기를 새로 그렸습니다.\n  imagegen 후보를 비교한 후 선택한 원화를 게임의 픽셀·팔레트·타일 규격에 맞게 정규화했습니다.\n- 타이틀의 시작/이어하기/설정, 환경 설정, 음악·효과음 시험, 스테레오/모노, 스태프롤을 한글화했습니다.\n- 실플레이 HUD의 청룡·주작·백호·현무·목숨과 오프닝 HUD의 2배·목숨·분노·최대·무기를 수정했습니다.\n  오프닝의 満은 게이지가 가득 찼다는 문맥을 확인해 '최대'로 표기했습니다.\n- 8px 표시는 공식 갈무리7, 16px 표시는 공식 네오둥근모를 새로 받아 사용했습니다.\n  글꼴은 롬 안에 포함되어 있습니다. 게임 실행 때 외부 폰트 파일은 필요하지 않습니다.\n- 8px 문구의 공백은 4px, 16px 문구의 공백은 8px입니다. 무기 수량 숫자도 네오둥근모16으로 맞췄습니다.\n- 회사 CI·회사명, 작은 원본 표식, 무기 도형과 부적·범자 장식은 보존했습니다.\n\n원본에서 확인한 번역 대상: 일반 텍스트 65건, 이미지·타이틀 메뉴 문구 18건.\n새로 추가한 치트메뉴의 안내와 옵션은 위 원문 번역 건수에 합산하지 않았습니다.\n\n3. 치트메뉴 사용법\n\n캐릭터를 움직일 수 있는 플레이 상태에서 SELECT+START를 함께 누르면 열립니다.\n스테이지 등장 연출처럼 원작이 조작을 막는 동안에는 열리지 않습니다.\n\nSELECT+START : 치트메뉴 열기\nSTART+Y      : 체력을 현재 최대치로, 주작·백호 탄약을 각각 99개로, 인술을 9회로 회복\n위/아래      : 항목 이동, 맨 위와 맨 아래 순환\n왼쪽/오른쪽  : 값 변경, 최솟값과 최댓값 순환\nL/R          : 페이지 전환\nA            : 실행 / 확인\nB            : 확인 취소 / 메뉴 닫기\nSTART        : 확인 취소 / 메뉴 닫기\n\n회복이나 메뉴 종료에 사용한 키만 손을 뗄 때까지 차단해 원래 공격·점프·일시정지와\n중복되지 않도록 했습니다. 함께 누른 방향키와 새로 누른 다른 버튼은 정상 작동합니다.\n\n페이지 1\n공격력: 1배, 2배, 3배, 4배, 5배, 10배, 체력 1, 일격필살.\n  '체력 1'은 요청한 20 단계입니다. 첫 유효타격으로 적의 실제 HP를 1로 만들고,\n  다음 유효타격으로 처치합니다. 이미 HP가 1이면 해당 타격으로 처치됩니다.\n  '일격필살'은 요청한 30 단계입니다. 공격이 통하는 대상을 원래 처치 경로로 보냅니다.\n  보스의 비노출 부위를 강제로 공격 가능한 상태로 바꾸는 기능은 아닙니다.\n방어력: 1배, 2배, 3배, 4배, 5배, 10배, 20배, 무적.\n  원작은 HP가 정수 칸 단위이므로 2~20 단계는 피격을 누적해 해당 횟수마다 한 칸을 깎습니다.\n  무적은 확인한 적·바닥 피해, 직접 HP 0 사망, 낙하, 시간 초과 경로에 보호를 적용합니다.\n  낙하 시에는 화면 안으로 올려 보내며, 지형을 통과하거나 보스의 진행 단계를 생략하지 않습니다.\n목숨 무제한 / 탄약 무제한 / 인술 무제한 / 시간 무제한: 각각 켬·끔.\n  목숨은 9, 주작·백호 탄약은 각각 99, 인술은 9를 유지합니다.\n  시간 무제한에서도 숫자는 원래대로 줄어듭니다. 0초의 사망만 차단합니다.\n  강제 스크롤 등 시간과 연결된 원작 진행을 유지하기 위한 동작입니다.\n\n페이지 2\n이동할 지역 / 세부 구역: 보스방을 포함한 25개 유효 구역을 선택합니다.\n  1장: 1-1, 1-2, 1-3, 1-4, 보스\n  2장: 2-1, 2-2, 2-3, 보스\n  3장: 3-1, 3-2, 3-3, 3-4, 보스\n  4장: 4-1, 4-2, 4-3, 보스\n  5장: 5-1, 5-2, 5-3, 5-4, 5-5, 보스, 최종보스\n지역 이동: 선택 후 확인창에서 A를 다시 눌러야 이동합니다. B로 취소할 수 있습니다.\n현재 주차는 바꾸지 않습니다.\n방문한 장과 구역은 노란색, 방문하지 않은 곳은 흰색으로 표시합니다.\n모두 회복: START+Y와 같은 체력·탄약·인술 회복.\n설정 초기화: 확인 후 치트 옵션 6개를 기본값으로 되돌립니다. 방문 기록은 유지됩니다.\n돌아가기: 게임으로 복귀.\n\n기본값은 공격·방어 1배, 나머지 치트 끔입니다.\n옵션과 방문 기록은 32 KiB 배터리 SRAM에 저장됩니다. 에뮬레이터의 저장 메모리 파일\n(.srm 등)을 보존해야 다음 실행에도 설정이 남습니다. 에뮬레이터 강제 종료 직전의\n디스크 기록 시점은 사용하는 에뮬레이터의 동작에 따릅니다.\n\n이 저장 기능은 치트 설정과 방문 기록용입니다. 원작에는 진행 저장 슬롯·저장 메뉴가 없으며,\n이번 수정에서도 게임 진행 전체의 어디서나 저장이나 세이브스테이트는 구현하지 않았습니다.\n본작에는 전투 후 경험치·돈 정산, MP, 상점, 랜덤 인카운터, 전략 지도상의 이동·공격 범위가\n없으므로 해당 항목은 없습니다. 지역 이동은 마을·던전 대신 위 스테이지 구역을 대상으로 합니다.\n아이템 드롭은 존재하며 일부는 종류를 무작위로 정합니다. 확인한 공통 생성 경로는\n적·오브젝트에 지정된 드롭 코드로 생성 여부를 정하고, 랜덤 코드는 종류만 뽑는 구조입니다.\n일괄 곱할 전투 후 획득 확률 값은 확인되지 않았으며, 09판에는 드롭 배수나 종류 조정 항목을\n제공하지 않습니다. 별도 대화·조사 메뉴도 없어 자동 조사 버튼을 추가하지 않았습니다.\nB는 원래 점프이며 L/R 이동기술이 있으므로 B 대시를 중복 배치하지 않았습니다.\n\n4. 패치 적용\n\n간편한 오프라인 방식:\nHagane_KR_20261126_09_patcher.html을 브라우저로 열고 원본 .sfc/.smc를 선택합니다.\nZIP 원본은 먼저 압축을 풉니다. 512바이트 복사기 헤더는 기준 CRC32 확인 후 자동 제외합니다.\n파일은 외부로 전송되지 않으며 올바른 원본·패치·결과 CRC32가 모두 맞아야 결과가 나옵니다.\n\nxdelta3 방식:\nxdelta3 -d -s \"Hagane (Japan).sfc\" Hagane_KR_20261126_09.xdelta Hagane_KR_20261126_09.sfc\n\nBPS 방식:\n일반 BPS 적용기에 원본 일본판과 .bps 파일을 지정합니다.\n\n5. 빌드 도구\n\n도구 ZIP을 풀면 90_tools/build.py, 90_tools/build_text.py, 90_tools/build_art.py,\n90_tools/cheat_build.py와 필요한 폰트·선택된 이미지 원화·검증 자료가 들어 있습니다.\n재현 검사는 Python 3.12에서 수행했습니다. requirements.txt는 확인에 사용한 numpy,\nPillow, fonttools 버전을 고정합니다. ROM 빌드와 텍스트 검사는 numpy/Pillow를 사용하고,\n글꼴 문자 목록 검사에는 fonttools도 사용합니다. 에뮬레이터 코어는 빌드에 필요하지 않습니다.\n아래 명령은 도구 ZIP을 푼 최상위 폴더에서 실행합니다. 원본 경로는 실제 위치로 바꾸면 됩니다.\n\npython -m pip install -r 90_tools/requirements.txt\npython 90_tools/build.py \"Hagane (Japan).sfc\" \"Hagane_KR_20261126_09.sfc\"\npython 90_tools/text_validate.py \"Hagane_KR_20261126_09.sfc\" --source \"Hagane (Japan).sfc\"\npython 90_tools/text_font_report.py \"Hagane_KR_20261126_09.sfc\"\n\n빌더는 일본판 원본 해시를 검사하고, 텍스트→이미지→치트를 직렬 반영합니다.\n수정 리소스는 64 KiB 은행 경계를 넘지 않게 배치합니다. ROM 크기는 원본과 같은 2 MiB입니다.\n치트용 SRAM은 32 KiB이며 요청한 64 KiB 이하 조건 안에 있습니다.\n\n원본 파일만 별도 제공하고 도구를 새 폴더에 풀어 재빌드한 결과가 최종 ROM과 바이트 단위로\n일치하는 것을 확인했습니다. 경로·의존 파일·해시·73개 텍스트 검사·120개 글꼴 문자 조합\n검사의 근거는 REPRODUCIBILITY.json에 있습니다.\n\n패치를 다시 생성하려는 경우에만 다음 명령을 추가로 사용합니다.\nxdelta3 명령이 PATH에 있으면 추가 Python 패키지가 필요하지 않습니다. xdelta3가 없으면\n먼저 현재 운영체제와 Python에 맞는 pyxdelta를 설치합니다.\n\npython -m pip install -r 90_tools/requirements_xdelta.txt\npython 90_tools/package_patch.py \"Hagane (Japan).sfc\" \"Hagane_KR_20261126_09.sfc\" \"40_build/local_patches\"\n\npackage_patch.py는 xdelta와 BPS를 생성하고 원본에 다시 적용한 결과가 빌드 ROM과 같은지\n검사하며, 오프라인 HTML 패처도 만듭니다. 제공된 완성 패치를 적용하기만 할 때는 이 빌드\n환경이나 패치 생성용 Python 패키지를 설치하지 않아도 됩니다.\n\n6. 검수 범위와 자료 읽기\n\n4x10 1920px 시트의 40장은 실제 에뮬레이터 화면입니다. 맵 검수는 원본 엔진에 유효한\n장/구역 상태를 주입해 각 구역을 초기화하는 방식도 사용했습니다. 엔딩 문구 검수에는\n원본 엔딩 루틴으로 진입시키는 진단용 사본을 사용했습니다. 이 진입 변경은 배포 롬에 없습니다.\n수집 원장에 자연 부팅·패드 입력·맵 상태 주입·엔딩 진입 진단을 구분했습니다.\n\n두 주차를 처음부터 끝까지 조작해 완주했다는 뜻은 아닙니다. 최종 보스 전체 단계의\n자연 클리어와 실기 구동까지 검증했다고 주장하지 않습니다.\n\n7. 참고 자료와 권리 고지\n\n원작 조작 및 설정의 기준: Nintendo Gateway/Hudson 공식 게임 요약 문서.\nhttps://snescentral.com/1/0/1/1019/pdf/hagane.pdf\n원문 표기·스테이지 구조 교차 확인:\nhttps://eienken.eek.jp/game-tips/hagane-sfc/hagane-sfc.html\n원작 평가의 장점(다양한 기술·빠른 조작)과 부담(초반 학습·반복 도전)을 검토하고,\n기본 동작 속도는 유지하면서 조작 설명 한글화·회복·확인 후 구역 이동으로 보완했습니다.\n\n네오둥근모 v1.601: https://github.com/neodgm/neodgm/releases/tag/v1.601\n갈무리 v2.40.4: https://github.com/quiple/galmuri/releases/tag/v2.40.4\n두 폰트의 라이선스는 도구 ZIP의 90_tools/fonts에 포함했습니다.\n원작 게임과 원본 그래픽의 권리는 각 권리자에게 있습니다.",
-          "createdAt": "2027-01-02T09:48:50.226Z",
           "files": [
             {
               "name": "(하가네 KR v1.0_01) Hagane (Japan) 전후비교.png",
@@ -11609,12 +11600,142 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v1.0",
+          "date": "2026-11-28",
+          "path": "patch-library/games/sfc-6ea8edb2/versions/v1.0",
+          "description": "",
+          "createdAt": "2027-01-02T09:48:50.226Z",
+          "revision": 1,
           "serial": 1,
+          "notes": "[패치별 적용 대상]\nfiles/(하가네 KR v1.0_01) Hagane (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(하가네 KR v1.0_01) Hagane (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n하가네 한글 수정판 20261126_09\n작업: 261126_하가네수정_01\n\n1. 적용 기준\n\nHagane (Japan), 헤더 없는 일본판 원본 2,097,152바이트.\nCRC32: 63245CAC\nMD5: e589bc57614b0f70e833a89c15c2bb09\nSHA1: f353f9f39c29411b35d6cdaef2c0e50033af3059\nSHA256: 83a9d5c7732677838fd4812071aacf04e513e43b3a52e68bd7242db23b2ecc95\n\nxdelta와 BPS는 모두 위 원본에 적용합니다. 첨부되어 있던 08 한글판이나 미국판용 패치가 아닙니다.\n수정된 .sfc를 바로 사용하는 경우에는 패치를 다시 적용하지 않습니다.\n\n2. 주요 수정\n\n- 일본판 원본에서 새로 빌드했습니다. 기존 08 한글 롬은 화면 비교용으로만 사용했습니다.\n  기존 한글 롬에서 번역, 글리프, 문자 테이블을 추출해 재사용하지 않았습니다.\n- 앞쪽 HAGANE 로고를 원본의 거친 금속 질감·황금 외곽선에 맞춘 '하가네'로 다시 제작했습니다.\n  원본 타이틀용 8,192바이트 안에서 스프라이트 배치를 다시 구성해 한글 획의 잘림을 막았습니다.\n- 사용자의 추가 지시대로 뒤 금속문에 새겨진 한자 鋼는 원본 그대로입니다.\n  리소스 174/175의 주소·길이·압축 데이터가 원본과 일치하는지 검사했습니다.\n- 오프닝 문구, 게임 오버, 보스 이름 여섯 개, 스테이지 부제 다섯 개와 스테이지 표기를 새로 그렸습니다.\n  imagegen 후보를 비교한 후 선택한 원화를 게임의 픽셀·팔레트·타일 규격에 맞게 정규화했습니다.\n- 타이틀의 시작/이어하기/설정, 환경 설정, 음악·효과음 시험, 스테레오/모노, 스태프롤을 한글화했습니다.\n- 실플레이 HUD의 청룡·주작·백호·현무·목숨과 오프닝 HUD의 2배·목숨·분노·최대·무기를 수정했습니다.\n  오프닝의 満은 게이지가 가득 찼다는 문맥을 확인해 '최대'로 표기했습니다.\n- 8px 표시는 공식 갈무리7, 16px 표시는 공식 네오둥근모를 새로 받아 사용했습니다.\n  글꼴은 롬 안에 포함되어 있습니다. 게임 실행 때 외부 폰트 파일은 필요하지 않습니다.\n- 8px 문구의 공백은 4px, 16px 문구의 공백은 8px입니다. 무기 수량 숫자도 네오둥근모16으로 맞췄습니다.\n- 회사 CI·회사명, 작은 원본 표식, 무기 도형과 부적·범자 장식은 보존했습니다.\n\n원본에서 확인한 번역 대상: 일반 텍스트 65건, 이미지·타이틀 메뉴 문구 18건.\n새로 추가한 치트메뉴의 안내와 옵션은 위 원문 번역 건수에 합산하지 않았습니다.\n\n3. 치트메뉴 사용법\n\n캐릭터를 움직일 수 있는 플레이 상태에서 SELECT+START를 함께 누르면 열립니다.\n스테이지 등장 연출처럼 원작이 조작을 막는 동안에는 열리지 않습니다.\n\nSELECT+START : 치트메뉴 열기\nSTART+Y      : 체력을 현재 최대치로, 주작·백호 탄약을 각각 99개로, 인술을 9회로 회복\n위/아래      : 항목 이동, 맨 위와 맨 아래 순환\n왼쪽/오른쪽  : 값 변경, 최솟값과 최댓값 순환\nL/R          : 페이지 전환\nA            : 실행 / 확인\nB            : 확인 취소 / 메뉴 닫기\nSTART        : 확인 취소 / 메뉴 닫기\n\n회복이나 메뉴 종료에 사용한 키만 손을 뗄 때까지 차단해 원래 공격·점프·일시정지와\n중복되지 않도록 했습니다. 함께 누른 방향키와 새로 누른 다른 버튼은 정상 작동합니다.\n\n페이지 1\n공격력: 1배, 2배, 3배, 4배, 5배, 10배, 체력 1, 일격필살.\n  '체력 1'은 요청한 20 단계입니다. 첫 유효타격으로 적의 실제 HP를 1로 만들고,\n  다음 유효타격으로 처치합니다. 이미 HP가 1이면 해당 타격으로 처치됩니다.\n  '일격필살'은 요청한 30 단계입니다. 공격이 통하는 대상을 원래 처치 경로로 보냅니다.\n  보스의 비노출 부위를 강제로 공격 가능한 상태로 바꾸는 기능은 아닙니다.\n방어력: 1배, 2배, 3배, 4배, 5배, 10배, 20배, 무적.\n  원작은 HP가 정수 칸 단위이므로 2~20 단계는 피격을 누적해 해당 횟수마다 한 칸을 깎습니다.\n  무적은 확인한 적·바닥 피해, 직접 HP 0 사망, 낙하, 시간 초과 경로에 보호를 적용합니다.\n  낙하 시에는 화면 안으로 올려 보내며, 지형을 통과하거나 보스의 진행 단계를 생략하지 않습니다.\n목숨 무제한 / 탄약 무제한 / 인술 무제한 / 시간 무제한: 각각 켬·끔.\n  목숨은 9, 주작·백호 탄약은 각각 99, 인술은 9를 유지합니다.\n  시간 무제한에서도 숫자는 원래대로 줄어듭니다. 0초의 사망만 차단합니다.\n  강제 스크롤 등 시간과 연결된 원작 진행을 유지하기 위한 동작입니다.\n\n페이지 2\n이동할 지역 / 세부 구역: 보스방을 포함한 25개 유효 구역을 선택합니다.\n  1장: 1-1, 1-2, 1-3, 1-4, 보스\n  2장: 2-1, 2-2, 2-3, 보스\n  3장: 3-1, 3-2, 3-3, 3-4, 보스\n  4장: 4-1, 4-2, 4-3, 보스\n  5장: 5-1, 5-2, 5-3, 5-4, 5-5, 보스, 최종보스\n지역 이동: 선택 후 확인창에서 A를 다시 눌러야 이동합니다. B로 취소할 수 있습니다.\n현재 주차는 바꾸지 않습니다.\n방문한 장과 구역은 노란색, 방문하지 않은 곳은 흰색으로 표시합니다.\n모두 회복: START+Y와 같은 체력·탄약·인술 회복.\n설정 초기화: 확인 후 치트 옵션 6개를 기본값으로 되돌립니다. 방문 기록은 유지됩니다.\n돌아가기: 게임으로 복귀.\n\n기본값은 공격·방어 1배, 나머지 치트 끔입니다.\n옵션과 방문 기록은 32 KiB 배터리 SRAM에 저장됩니다. 에뮬레이터의 저장 메모리 파일\n(.srm 등)을 보존해야 다음 실행에도 설정이 남습니다. 에뮬레이터 강제 종료 직전의\n디스크 기록 시점은 사용하는 에뮬레이터의 동작에 따릅니다.\n\n이 저장 기능은 치트 설정과 방문 기록용입니다. 원작에는 진행 저장 슬롯·저장 메뉴가 없으며,\n이번 수정에서도 게임 진행 전체의 어디서나 저장이나 세이브스테이트는 구현하지 않았습니다.\n본작에는 전투 후 경험치·돈 정산, MP, 상점, 랜덤 인카운터, 전략 지도상의 이동·공격 범위가\n없으므로 해당 항목은 없습니다. 지역 이동은 마을·던전 대신 위 스테이지 구역을 대상으로 합니다.\n아이템 드롭은 존재하며 일부는 종류를 무작위로 정합니다. 확인한 공통 생성 경로는\n적·오브젝트에 지정된 드롭 코드로 생성 여부를 정하고, 랜덤 코드는 종류만 뽑는 구조입니다.\n일괄 곱할 전투 후 획득 확률 값은 확인되지 않았으며, 09판에는 드롭 배수나 종류 조정 항목을\n제공하지 않습니다. 별도 대화·조사 메뉴도 없어 자동 조사 버튼을 추가하지 않았습니다.\nB는 원래 점프이며 L/R 이동기술이 있으므로 B 대시를 중복 배치하지 않았습니다.\n\n4. 패치 적용\n\n간편한 오프라인 방식:\nHagane_KR_20261126_09_patcher.html을 브라우저로 열고 원본 .sfc/.smc를 선택합니다.\nZIP 원본은 먼저 압축을 풉니다. 512바이트 복사기 헤더는 기준 CRC32 확인 후 자동 제외합니다.\n파일은 외부로 전송되지 않으며 올바른 원본·패치·결과 CRC32가 모두 맞아야 결과가 나옵니다.\n\nxdelta3 방식:\nxdelta3 -d -s \"Hagane (Japan).sfc\" Hagane_KR_20261126_09.xdelta Hagane_KR_20261126_09.sfc\n\nBPS 방식:\n일반 BPS 적용기에 원본 일본판과 .bps 파일을 지정합니다.\n\n5. 빌드 도구\n\n도구 ZIP을 풀면 90_tools/build.py, 90_tools/build_text.py, 90_tools/build_art.py,\n90_tools/cheat_build.py와 필요한 폰트·선택된 이미지 원화·검증 자료가 들어 있습니다.\n재현 검사는 Python 3.12에서 수행했습니다. requirements.txt는 확인에 사용한 numpy,\nPillow, fonttools 버전을 고정합니다. ROM 빌드와 텍스트 검사는 numpy/Pillow를 사용하고,\n글꼴 문자 목록 검사에는 fonttools도 사용합니다. 에뮬레이터 코어는 빌드에 필요하지 않습니다.\n아래 명령은 도구 ZIP을 푼 최상위 폴더에서 실행합니다. 원본 경로는 실제 위치로 바꾸면 됩니다.\n\npython -m pip install -r 90_tools/requirements.txt\npython 90_tools/build.py \"Hagane (Japan).sfc\" \"Hagane_KR_20261126_09.sfc\"\npython 90_tools/text_validate.py \"Hagane_KR_20261126_09.sfc\" --source \"Hagane (Japan).sfc\"\npython 90_tools/text_font_report.py \"Hagane_KR_20261126_09.sfc\"\n\n빌더는 일본판 원본 해시를 검사하고, 텍스트→이미지→치트를 직렬 반영합니다.\n수정 리소스는 64 KiB 은행 경계를 넘지 않게 배치합니다. ROM 크기는 원본과 같은 2 MiB입니다.\n치트용 SRAM은 32 KiB이며 요청한 64 KiB 이하 조건 안에 있습니다.\n\n원본 파일만 별도 제공하고 도구를 새 폴더에 풀어 재빌드한 결과가 최종 ROM과 바이트 단위로\n일치하는 것을 확인했습니다. 경로·의존 파일·해시·73개 텍스트 검사·120개 글꼴 문자 조합\n검사의 근거는 REPRODUCIBILITY.json에 있습니다.\n\n패치를 다시 생성하려는 경우에만 다음 명령을 추가로 사용합니다.\nxdelta3 명령이 PATH에 있으면 추가 Python 패키지가 필요하지 않습니다. xdelta3가 없으면\n먼저 현재 운영체제와 Python에 맞는 pyxdelta를 설치합니다.\n\npython -m pip install -r 90_tools/requirements_xdelta.txt\npython 90_tools/package_patch.py \"Hagane (Japan).sfc\" \"Hagane_KR_20261126_09.sfc\" \"40_build/local_patches\"\n\npackage_patch.py는 xdelta와 BPS를 생성하고 원본에 다시 적용한 결과가 빌드 ROM과 같은지\n검사하며, 오프라인 HTML 패처도 만듭니다. 제공된 완성 패치를 적용하기만 할 때는 이 빌드\n환경이나 패치 생성용 Python 패키지를 설치하지 않아도 됩니다.\n\n6. 검수 범위와 자료 읽기\n\n4x10 1920px 시트의 40장은 실제 에뮬레이터 화면입니다. 맵 검수는 원본 엔진에 유효한\n장/구역 상태를 주입해 각 구역을 초기화하는 방식도 사용했습니다. 엔딩 문구 검수에는\n원본 엔딩 루틴으로 진입시키는 진단용 사본을 사용했습니다. 이 진입 변경은 배포 롬에 없습니다.\n수집 원장에 자연 부팅·패드 입력·맵 상태 주입·엔딩 진입 진단을 구분했습니다.\n\n두 주차를 처음부터 끝까지 조작해 완주했다는 뜻은 아닙니다. 최종 보스 전체 단계의\n자연 클리어와 실기 구동까지 검증했다고 주장하지 않습니다.\n\n7. 참고 자료와 권리 고지\n\n원작 조작 및 설정의 기준: Nintendo Gateway/Hudson 공식 게임 요약 문서.\nhttps://snescentral.com/1/0/1/1019/pdf/hagane.pdf\n원문 표기·스테이지 구조 교차 확인:\nhttps://eienken.eek.jp/game-tips/hagane-sfc/hagane-sfc.html\n원작 평가의 장점(다양한 기술·빠른 조작)과 부담(초반 학습·반복 도전)을 검토하고,\n기본 동작 속도는 유지하면서 조작 설명 한글화·회복·확인 후 구역 이동으로 보완했습니다.\n\n네오둥근모 v1.601: https://github.com/neodgm/neodgm/releases/tag/v1.601\n갈무리 v2.40.4: https://github.com/quiple/galmuri/releases/tag/v2.40.4\n두 폰트의 라이선스는 도구 ZIP의 90_tools/fonts에 포함했습니다.\n원작 게임과 원본 그래픽의 권리는 각 권리자에게 있습니다.",
           "fingerprint": "f4ab75fa561ded5a94482b0579cb22b4965255a18f0f9b889010d676c3a7e747"
         }
-      ]
+      ],
+      "latestVersion": "1.0",
+      "updatedAt": "2027-01-02T09:48:50.226Z"
+    },
+    {
+      "id": "sfc-8b4db37b",
+      "title": "에메랄드드래곤",
+      "platform": "SFC",
+      "aliases": [
+        "Emerald Dragon",
+        "エメラルドドラゴン"
+      ],
+      "latestVersion": "0.8.2A",
+      "updatedAt": "2027-01-02T09:49:09.928Z",
+      "versions": [
+        {
+          "version": "0.8.2A",
+          "revisionId": "v0.8.2A",
+          "revision": 1,
+          "date": "2026-11-29",
+          "path": "patch-library/games/sfc-8b4db37b/versions/v0.8.2A",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n에메랄드 드래곤 한글판 v0114 · 2026년 11월 29일\n\n실행\nZIP 파일을 풉니다. 포함된 .sfc를 에뮬레이터에서 여세요.\n기존 게임 내 세이브를 쓰려면 .srm을 백업하고 새 ROM과 같은 이름으로 복사하세요. 게임을 새로 부팅한 뒤 이어하기로 불러오세요.\n\n직접 패치\n.html을 브라우저에서 열고 일본어 원본 .sfc 또는 .smc 파일을 끌어 놓거나 파일 선택 버튼으로 엽니다. 패치 적용하기를 눌러 결과를 저장하세요. HTML 적용기는 512바이트 복사기 헤더를 자동으로 제거합니다.\nxdelta3 사용 시 헤더 없는 원본으로 다음 명령을 실행하세요.\nxdelta3 -d -s \"Emerald Dragon (Japan).sfc\" \"SFC_에메랄드드래곤_19_261129_v0114.xdelta\" \"에메랄드드래곤_v0114.sfc\"\n\n수정 및 확인 내용\n· 전투 명령창의 두 줄과 연출 켬·끔을 한 번에 표시하고 이동 범위가 사라질 때 바닥이 잠시 회색으로 보이던 현상을 수정했습니다.\n· 검증내용.txt와 스크린샷 폴더에서 재현 조건과 버전별 프레임 비교를 확인할 수 있습니다.\n\n지원 원본\n크기 2,097,152바이트\nCRC32 9D0F5F98\nMD5 79fd387b6210c4f4796e01c412083596\nSHA-256 a6eec3329d956e1ddc4acfe3c738387622c10fc95fb9ab63dd5f45be8bec0b16\n\n결과 ROM\n크기 3,145,728바이트\nCRC32 3E676905\nSHA-256 0e6dca44478e801d73515b3e860fa9b2db09ba8d636998a645eb7d79097e0f44",
+          "createdAt": "2027-01-02T09:49:09.928Z",
+          "files": [
+            {
+              "name": "(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan).xdelta",
+              "path": "patch-library/games/sfc-8b4db37b/versions/v0.8.2A/files/(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan).xdelta",
+              "size": 216633,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan) 패처.html",
+              "path": "patch-library/games/sfc-8b4db37b/versions/v0.8.2A/files/(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan) 패처.html",
+              "size": 306235,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan) 배포문서.txt",
+              "path": "patch-library/games/sfc-8b4db37b/versions/v0.8.2A/files/(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan) 배포문서.txt",
+              "size": 1438,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "에메랄드 드래곤 한글판 v0114 · 2026년 11월 29일\n\n실행\nZIP 파일을 풉니다. 포함된 .sfc를 에뮬레이터에서 여세요.\n기존 게임 내 세이브를 쓰려면 .srm을 백업하고 새 ROM과 같은 이름으로 복사하세요. 게임을 새로 부팅한 뒤 이어하기로 불러오세요.\n\n직접 패치\n.html을 브라우저에서 열고 일본어 원본 .sfc 또는 .smc 파일을 끌어 놓거나 파일 선택 버튼으로 엽니다. 패치 적용하기를 눌러 결과를 저장하세요. HTML 적용기는 512바이트 복사기 헤더를 자동으로 제거합니다.\nxdelta3 사용 시 헤더 없는 원본으로 다음 명령을 실행하세요.\nxdelta3 -d -s \"Emerald Dragon (Japan).sfc\" \"SFC_에메랄드드래곤_19_261129_v0114.xdelta\" \"에메랄드드래곤_v0114.sfc\"\n\n수정 및 확인 내용\n· 전투 명령창의 두 줄과 연출 켬·끔을 한 번에 표시하고 이동 범위가 사라질 때 바닥이 잠시 회색으로 보이던 현상을 수정했습니다.\n· 검증내용.txt와 스크린샷 폴더에서 재현 조건과 버전별 프레임 비교를 확인할 수 있습니다.\n\n지원 원본\n크기 2,097,152바이트\nCRC32 9D0F5F98\nMD5 79fd387b6210c4f4796e01c412083596\nSHA-256 a6eec3329d956e1ddc4acfe3c738387622c10fc95fb9ab63dd5f45be8bec0b16\n\n결과 ROM\n크기 3,145,728바이트\nCRC32 3E676905\nSHA-256 0e6dca44478e801d73515b3e860fa9b2db09ba8d636998a645eb7d79097e0f44\n"
+            },
+            {
+              "name": "(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan) 전후비교.png",
+              "path": "patch-library/games/sfc-8b4db37b/versions/v0.8.2A/files/(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan) 전후비교.png",
+              "size": 50972,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan) 스샷_05.png",
+              "path": "patch-library/games/sfc-8b4db37b/versions/v0.8.2A/files/(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan) 스샷_05.png",
+              "size": 1260937,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan) 스샷_04.png",
+              "path": "patch-library/games/sfc-8b4db37b/versions/v0.8.2A/files/(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan) 스샷_04.png",
+              "size": 1533000,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan) 스샷_03.png",
+              "path": "patch-library/games/sfc-8b4db37b/versions/v0.8.2A/files/(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan) 스샷_03.png",
+              "size": 1241390,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan) 스샷_02.png",
+              "path": "patch-library/games/sfc-8b4db37b/versions/v0.8.2A/files/(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan) 스샷_02.png",
+              "size": 6137218,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan) 스샷_01.png",
+              "path": "patch-library/games/sfc-8b4db37b/versions/v0.8.2A/files/(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan) 스샷_01.png",
+              "size": 6002856,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan) 전후비교-2.png",
+              "path": "patch-library/games/sfc-8b4db37b/versions/v0.8.2A/files/(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan) 전후비교-2.png",
+              "size": 50972,
+              "category": "comparison",
+              "screenshotGroup": null
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/sfc-8b4db37b/versions/v0.8.2A/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/sfc-8b4db37b/versions/v0.8.2A/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/sfc-8b4db37b/versions/v0.8.2A/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 1,
+          "fingerprint": "e54de6f19a99a787c6927591f1ae67cfe35d935af8d138cbd922a73ef4babdcf"
+        }
+      ],
+      "intro": "『エメラルドドラゴン』 (EMERALD DRAGON) は、バショウハウスとグローディアが開発したコンピュータRPG。 まず、パソコン用として1989年にPC-8801mkIISR (PC88) 版とPC-9801VM/UV以降 (PC98) 版が、後年にはX68000 (X68k) 版やMSX2版、そしてFM TOWNS (TOWNS) 版が発売された。",
+      "year": "1995",
+      "maker": "알파 시스템",
+      "genre": "롤플레잉 게임 (RPG)",
+      "infoSource": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%A1%E3%83%A9%E3%83%AB%E3%83%89%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T09:48:50.226Z"
+  "updatedAt": "2027-01-02T09:49:09.928Z"
 }

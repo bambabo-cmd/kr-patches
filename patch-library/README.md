@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 91개 · 배포 104개**
+**작품 92개 · 배포 105개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -78,6 +78,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | SFC | [썬더버드](games/sfc-516b90a5/README.md) | v1.0F | 2026-12-29 |
 | SFC | [아담스패밀리 밸류](games/sfc-9c634aea/README.md) | v0.8.1 | 2026-12-28 |
 | SFC | [아라비안나이트-사막의정령왕](games/sfc-940940a7/README.md) | v0.9.5 | 2026-11-07 |
+| SFC | [에메랄드드래곤](games/sfc-8b4db37b/README.md) | v0.8.2A | 2026-11-29 |
 | SFC | [에스트폴리스 전기2](games/sfc-e49bc856/README.md) | v0.9.9A | 2027-01-02 |
 | SFC | [에스팍스](games/sfc-24195708/README.md) | v0.8.4A | 2027-01-02 |
 | SFC | [영원의 피레나](games/sfc-3e0448cb/README.md) | v0.9.1 | 2026-12-27 |
