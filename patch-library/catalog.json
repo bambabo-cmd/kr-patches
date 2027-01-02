@@ -2662,13 +2662,6 @@
       "versions": [
         {
           "version": "0.9.1C",
-          "revisionId": "v0.9.1C",
-          "revision": 1,
-          "date": "2027-01-02",
-          "path": "patch-library/games/sfc-ffcadfe1/versions/v0.9.1C",
-          "description": "",
-          "notes": "이전 버전 스크린샷 · 1번 v0.9.1B, 2번 v0.9.1B, 3번 v0.9.1B, 4번 v0.9.1B, 5번 v0.9.1B\n\n[패치별 적용 대상]\nfiles/(로맨싱사가 2 KR v0.9.1C_02) Romancing Sa-Ga 2 (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(로맨싱사가 2 KR v0.9.1C_02) Romancing Sa-Ga 2 (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  로맨싱 사가 2\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  0.9.1C\n\n원본롬 정보(일본어)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : 15D446F6C85C200D22DFC490E2C3ECD6\nCRC32  : 54A585BC\n\n내용 :\n1993년 스퀘어가 슈퍼 패미컴으로 출시한 RPG입니다. 바렌느 제국의 황제가 되어 힘과 기술을 다음 세대에 물려주며 칠영웅에 맞섭니다. 지역을 공략하는 순서와 동료를 자유롭게 정할 수 있습니다.\n\n달라진 점\n- 편의기능 메뉴(필드에서 SELECT+START, L/R로 이동 메뉴)\n  공격력, 방어력, 기술점, 아이템 획득률, 전투 후 회복, 제국 수입, 전투불능 LP 보존, 기술 번뜩임 확률, B 대시, 전투 속도, 전투 표시, 힌트 등\n- 방어력을 30배로 두면 피해와 상태 이상을 모두 막습니다.\n- 힌트는 처음에 꺼져 있습니다.\n- 이전 판에서 게임 안에 저장한 기록은 그대로 이어서 쓸 수 있습니다. 에뮬레이터의 상태 저장은 이전 판 것을 쓰지 마세요.\n\n편의기능 SELECT+START\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.9.1C_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.1C_270102\n- 필드에서 START를 조금 먼저 누르고 Y를 누르면 회복 대신 일시 정지가 걸리던 문제를 고쳤습니다.\n- 필드에서 SELECT나 START를 조금 먼저 누르면 편의기능 메뉴 대신 기본 메뉴나 일시 정지가 열리던 문제를 고쳤습니다.\n- 필드에서 걷는 중에 START나 SELECT를 짧게 누르면 자주 무시되던 것을 고쳤습니다.\n- 전투에서 X로 일행의 HP와 LP를 볼 때 아래 설명 칸이 다섯 번째 동료의 LP를 가리던 문제를 고쳤습니다. X나 Y를 누르고 있는 동안 설명 칸이 사라집니다.\n\nv0.9.1B_261229\n- 방어력 30배에서 상태 이상에 걸리던 문제와, 사막 등 일부 전투가 HP 절반으로 시작하던 문제를 고쳤습니다.\n- 레온과 크진시의 첫 전투에서 치트가 모두 꺼져 전멸할 수 있던 문제를 고쳤습니다.\n- 편의기능 2쪽의 \"갯수\"를 \"개수\"로 바로잡았습니다.",
-          "createdAt": "2027-01-02T08:57:04.635Z",
           "files": [
             {
               "name": "(로맨싱사가 2 KR v0.9.1C_02) Romancing Sa-Ga 2 (Japan).xdelta",
@@ -2767,7 +2760,14 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.9.1C",
+          "date": "2027-01-02",
+          "path": "patch-library/games/sfc-ffcadfe1/versions/v0.9.1C",
+          "description": "",
+          "createdAt": "2027-01-02T08:57:04.635Z",
+          "revision": 1,
           "serial": 2,
+          "notes": "이전 버전 스크린샷 · 1번 v0.9.1B, 2번 v0.9.1B, 3번 v0.9.1B, 4번 v0.9.1B, 5번 v0.9.1B\n\n[패치별 적용 대상]\nfiles/(로맨싱사가 2 KR v0.9.1C_02) Romancing Sa-Ga 2 (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(로맨싱사가 2 KR v0.9.1C_02) Romancing Sa-Ga 2 (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  로맨싱 사가 2\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  0.9.1C\n\n원본롬 정보(일본어)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : 15D446F6C85C200D22DFC490E2C3ECD6\nCRC32  : 54A585BC\n\n내용 :\n1993년 스퀘어가 슈퍼 패미컴으로 출시한 RPG입니다. 바렌느 제국의 황제가 되어 힘과 기술을 다음 세대에 물려주며 칠영웅에 맞섭니다. 지역을 공략하는 순서와 동료를 자유롭게 정할 수 있습니다.\n\n달라진 점\n- 편의기능 메뉴(필드에서 SELECT+START, L/R로 이동 메뉴)\n  공격력, 방어력, 기술점, 아이템 획득률, 전투 후 회복, 제국 수입, 전투불능 LP 보존, 기술 번뜩임 확률, B 대시, 전투 속도, 전투 표시, 힌트 등\n- 방어력을 30배로 두면 피해와 상태 이상을 모두 막습니다.\n- 힌트는 처음에 꺼져 있습니다.\n- 이전 판에서 게임 안에 저장한 기록은 그대로 이어서 쓸 수 있습니다. 에뮬레이터의 상태 저장은 이전 판 것을 쓰지 마세요.\n\n편의기능 SELECT+START\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.9.1C_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.1C_270102\n- 필드에서 START를 조금 먼저 누르고 Y를 누르면 회복 대신 일시 정지가 걸리던 문제를 고쳤습니다.\n- 필드에서 SELECT나 START를 조금 먼저 누르면 편의기능 메뉴 대신 기본 메뉴나 일시 정지가 열리던 문제를 고쳤습니다.\n- 필드에서 걷는 중에 START나 SELECT를 짧게 누르면 자주 무시되던 것을 고쳤습니다.\n- 전투에서 X로 일행의 HP와 LP를 볼 때 아래 설명 칸이 다섯 번째 동료의 LP를 가리던 문제를 고쳤습니다. X나 Y를 누르고 있는 동안 설명 칸이 사라집니다.\n\nv0.9.1B_261229\n- 방어력 30배에서 상태 이상에 걸리던 문제와, 사막 등 일부 전투가 HP 절반으로 시작하던 문제를 고쳤습니다.\n- 레온과 크진시의 첫 전투에서 치트가 모두 꺼져 전멸할 수 있던 문제를 고쳤습니다.\n- 편의기능 2쪽의 \"갯수\"를 \"개수\"로 바로잡았습니다.",
           "fingerprint": "7ebd5431420dca337420685b75bf7794fa4caf845bfcc9da69968844dfb6216c"
         },
         {
@@ -5550,8 +5550,123 @@
       ],
       "latestVersion": "0.8.3B",
       "updatedAt": "2027-01-01T11:31:45.682Z"
+    },
+    {
+      "id": "sfc-8718cc68",
+      "title": "지금 용사모집중 한그릇 더",
+      "platform": "SFC",
+      "aliases": [],
+      "latestVersion": "0.8.1B",
+      "updatedAt": "2027-01-02T08:57:21.925Z",
+      "versions": [
+        {
+          "version": "0.8.1B",
+          "revisionId": "v0.8.1B",
+          "revision": 1,
+          "date": "2027-01-02",
+          "path": "patch-library/games/sfc-8718cc68/versions/v0.8.1B",
+          "description": "",
+          "notes": "이전 버전 스크린샷 · 1번 v0.8.1A, 2번 v0.8.1A, 3번 v0.8.1A, 4번 v0.8.1A, 5번 v0.8.1A\n\n[패치별 적용 대상]\nfiles/(지금 용사모집중 한그릇 더 KR v0.8.1B_06) Tadaima Yuusha Boshuuchuu Okawari (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(지금 용사모집중 한그릇 더 KR v0.8.1B_06) Tadaima Yuusha Boshuuchuu Okawari (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  지금 용사모집중 한그릇 더\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  보드게임풍 RPG\n패치버전 :  0.8.1B\n\n원본롬 정보(일본어)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : 960349F543175DF08DDA607101F2C46D\nCRC32  : 1BDEB829\n\n내용 :\n1994년에 휴먼이 내놓은 슈퍼 패미컴용 보드게임풍 롤플레잉 게임입니다. 용사 네 명이 주사위로 지도를 돌며 동료를 모으고, 마왕 자간을 쓰러뜨려 누가 으뜸 용사인지 겨룹니다.\n\n달라진 점\n- SELECT+START 치트 메뉴\n  전투 배율 : 공격, 방어, 경험치, 돈, 대전물품(결투에서 이겼을 때 물품 얻기)\n  회복 : 전투 후 자동회복, 즉시 회복\n  이동 : 장소 이동, 랜덤전투 켬/끔\n- 방어를 30으로 하면 피해와 상태이상, 능력 하락을 받지 않습니다.\n- v0.8과 v0.8.1의 게임 안 저장은 그대로 이어집니다. 강제저장(세이브스테이트)은 새로 만들어 쓰세요.\n\n편의기능 SELECT+START\n즉시 회복 START+Y (지도와 전투 중)\n\n\n__________________________________________________________\n\nv0.8.1B_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.1B_270102\n- 용사 선택 화면 등에서 화면 맨 위가 순간 검게 번쩍이던 것을 고쳤습니다.\n\nv0.8.1A_261229\n- 엔딩 맺음말이 원작보다 왼쪽으로 치우쳐 나오던 것을 맞췄습니다.\n\nv0.8.1_261229\n- 일본어로 남아 있던 소문과 네잎클로버 대사 9곳을 번역했습니다.\n- 방어 30에서 새던 상태이상과 능력 하락을 막았습니다.\n- 이름 입력 자판의 위치, 상점 아이콘, 지도 제목과 제작진 정렬을 고쳤습니다.\n- 여관에서 동료와 헤어질 때 화면 왼쪽에 남던 자국을 없앴습니다.\n- 뜻이 달랐던 단추를 패스, 퀘스트, 시설로 바꿨습니다.\n- 도구점의 \"구매하셨습니다\"와 \"여관 여관의\"처럼 겹치던 말, 이름 띄어쓰기를 바로잡았습니다.",
+          "createdAt": "2027-01-02T08:57:21.925Z",
+          "files": [
+            {
+              "name": "(지금 용사모집중 한그릇 더 KR v0.8.1B_06) Tadaima Yuusha Boshuuchuu Okawari (Japan).xdelta",
+              "path": "patch-library/games/sfc-8718cc68/versions/v0.8.1B/files/(지금 용사모집중 한그릇 더 KR v0.8.1B_06) Tadaima Yuusha Boshuuchuu Okawari (Japan).xdelta",
+              "size": 398303,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(지금 용사모집중 한그릇 더 KR v0.8.1B_06) Tadaima Yuusha Boshuuchuu Okawari (Japan) 패처.html",
+              "path": "patch-library/games/sfc-8718cc68/versions/v0.8.1B/files/(지금 용사모집중 한그릇 더 KR v0.8.1B_06) Tadaima Yuusha Boshuuchuu Okawari (Japan) 패처.html",
+              "size": 2831321,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(지금 용사모집중 한그릇 더 KR v0.8.1B_06) Tadaima Yuusha Boshuuchuu Okawari (Japan)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(지금 용사모집중 한그릇 더 KR v0.8.1B_06) Tadaima Yuusha Boshuuchuu Okawari (Japan) 배포문서.txt",
+              "path": "patch-library/games/sfc-8718cc68/versions/v0.8.1B/files/(지금 용사모집중 한그릇 더 KR v0.8.1B_06) Tadaima Yuusha Boshuuchuu Okawari (Japan) 배포문서.txt",
+              "size": 2556,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  지금 용사모집중 한그릇 더\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  보드게임풍 RPG\n패치버전 :  0.8.1B\n\n원본롬 정보(일본어)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : 960349F543175DF08DDA607101F2C46D\nCRC32  : 1BDEB829\n\n내용 :\n1994년에 휴먼이 내놓은 슈퍼 패미컴용 보드게임풍 롤플레잉 게임입니다. 용사 네 명이 주사위로 지도를 돌며 동료를 모으고, 마왕 자간을 쓰러뜨려 누가 으뜸 용사인지 겨룹니다.\n\n달라진 점\n- SELECT+START 치트 메뉴\n  전투 배율 : 공격, 방어, 경험치, 돈, 대전물품(결투에서 이겼을 때 물품 얻기)\n  회복 : 전투 후 자동회복, 즉시 회복\n  이동 : 장소 이동, 랜덤전투 켬/끔\n- 방어를 30으로 하면 피해와 상태이상, 능력 하락을 받지 않습니다.\n- v0.8과 v0.8.1의 게임 안 저장은 그대로 이어집니다. 강제저장(세이브스테이트)은 새로 만들어 쓰세요.\n\n편의기능 SELECT+START\n즉시 회복 START+Y (지도와 전투 중)\n\n\n__________________________________________________________\n\nv0.8.1B_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.1B_270102\n- 용사 선택 화면 등에서 화면 맨 위가 순간 검게 번쩍이던 것을 고쳤습니다.\n\nv0.8.1A_261229\n- 엔딩 맺음말이 원작보다 왼쪽으로 치우쳐 나오던 것을 맞췄습니다.\n\nv0.8.1_261229\n- 일본어로 남아 있던 소문과 네잎클로버 대사 9곳을 번역했습니다.\n- 방어 30에서 새던 상태이상과 능력 하락을 막았습니다.\n- 이름 입력 자판의 위치, 상점 아이콘, 지도 제목과 제작진 정렬을 고쳤습니다.\n- 여관에서 동료와 헤어질 때 화면 왼쪽에 남던 자국을 없앴습니다.\n- 뜻이 달랐던 단추를 패스, 퀘스트, 시설로 바꿨습니다.\n- 도구점의 \"구매하셨습니다\"와 \"여관 여관의\"처럼 겹치던 말, 이름 띄어쓰기를 바로잡았습니다.\n"
+            },
+            {
+              "name": "(지금 용사모집중 한그릇 더 KR v0.8.1B_06) Tadaima Yuusha Boshuuchuu Okawari (Japan) 전후비교.png",
+              "path": "patch-library/games/sfc-8718cc68/versions/v0.8.1B/files/(지금 용사모집중 한그릇 더 KR v0.8.1B_06) Tadaima Yuusha Boshuuchuu Okawari (Japan) 전후비교.png",
+              "size": 72224,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(지금 용사모집중 한그릇 더 KR v0.8.1B_06) Tadaima Yuusha Boshuuchuu Okawari (Japan) 전후비교.gif",
+              "path": "patch-library/games/sfc-8718cc68/versions/v0.8.1B/files/(지금 용사모집중 한그릇 더 KR v0.8.1B_06) Tadaima Yuusha Boshuuchuu Okawari (Japan) 전후비교.gif",
+              "size": 143931,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(지금 용사모집중 한그릇 더 KR v0.8.1B_06) Tadaima Yuusha Boshuuchuu Okawari (Japan) 스샷_01_000-020_출처v0.8.1A.png",
+              "path": "patch-library/games/sfc-8718cc68/versions/v0.8.1B/files/(지금 용사모집중 한그릇 더 KR v0.8.1B_06) Tadaima Yuusha Boshuuchuu Okawari (Japan) 스샷_01_000-020_출처v0.8.1A.png",
+              "size": 591035,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "(지금 용사모집중 한그릇 더 KR v0.8.1B_06) Tadaima Yuusha Boshuuchuu Okawari (Japan) 스샷_02_020-040_출처v0.8.1A.png",
+              "path": "patch-library/games/sfc-8718cc68/versions/v0.8.1B/files/(지금 용사모집중 한그릇 더 KR v0.8.1B_06) Tadaima Yuusha Boshuuchuu Okawari (Japan) 스샷_02_020-040_출처v0.8.1A.png",
+              "size": 727645,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(지금 용사모집중 한그릇 더 KR v0.8.1B_06) Tadaima Yuusha Boshuuchuu Okawari (Japan) 스샷_03_040-060_출처v0.8.1A.png",
+              "path": "patch-library/games/sfc-8718cc68/versions/v0.8.1B/files/(지금 용사모집중 한그릇 더 KR v0.8.1B_06) Tadaima Yuusha Boshuuchuu Okawari (Japan) 스샷_03_040-060_출처v0.8.1A.png",
+              "size": 652701,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(지금 용사모집중 한그릇 더 KR v0.8.1B_06) Tadaima Yuusha Boshuuchuu Okawari (Japan) 스샷_04_060-080_출처v0.8.1A.png",
+              "path": "patch-library/games/sfc-8718cc68/versions/v0.8.1B/files/(지금 용사모집중 한그릇 더 KR v0.8.1B_06) Tadaima Yuusha Boshuuchuu Okawari (Japan) 스샷_04_060-080_출처v0.8.1A.png",
+              "size": 829461,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(지금 용사모집중 한그릇 더 KR v0.8.1B_06) Tadaima Yuusha Boshuuchuu Okawari (Japan) 스샷_05_080-100_출처v0.8.1A.png",
+              "path": "patch-library/games/sfc-8718cc68/versions/v0.8.1B/files/(지금 용사모집중 한그릇 더 KR v0.8.1B_06) Tadaima Yuusha Boshuuchuu Okawari (Japan) 스샷_05_080-100_출처v0.8.1A.png",
+              "size": 831938,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/sfc-8718cc68/versions/v0.8.1B/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/sfc-8718cc68/versions/v0.8.1B/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/sfc-8718cc68/versions/v0.8.1B/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 6,
+          "fingerprint": "05494f0ccfcb9e1114f3012ca7a496a016c7b3e634216ef3a5c2dc411c7dba04"
+        }
+      ],
+      "intro": "1994년에 휴먼이 내놓은 슈퍼 패미컴용 보드게임풍 롤플레잉 게임입니다. 용사 네 명이 주사위로 지도를 돌며 동료를 모으고, 마왕 자간을 쓰러뜨려 누가 으뜸 용사인지 겨룹니다.",
+      "genre": "보드게임풍 RPG"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T08:57:04.635Z"
+  "updatedAt": "2027-01-02T08:57:21.925Z"
 }
