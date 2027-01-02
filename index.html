@@ -27,7 +27,7 @@ h1,h2,h3,p,dl,dd,ol,ul{margin:0}@font-face{font-family:G11;font-weight:700;src:u
 .card{display:flex;flex-direction:column;text-decoration:none;color:inherit}
 .card .pic{height:216px;display:flex;align-items:flex-end;justify-content:center;padding-inline:12px;border-bottom:6px solid var(--line)}
 .card img{display:block;max-height:208px;max-width:100%;border-radius:2px;box-shadow:0 0 0 1px #0002,5px 0 12px #0003;transition:transform .18s}.card:hover img{transform:translateY(-6px)}
-.card b{padding:12px 12px 0;line-height:1.4}.card:hover b{text-decoration:underline}.card i{font-style:normal;font-size:14px;color:var(--sub);padding:3px 12px 0}.card i+i{padding-top:0;font-variant-numeric:tabular-nums}
+.card b{padding:12px 12px 0;line-height:1.4}.card:hover b{text-decoration:underline}.card i{font-style:normal;font-size:14px;color:var(--sub);padding:3px 12px 0}.card i+i{padding-top:0;line-height:1.55;font-variant-numeric:tabular-nums}
 .none{padding:40px 0 90px;color:var(--sub)}
 .nocov{display:flex;align-items:center;justify-content:center;text-align:center;width:130px;height:180px;padding:12px;background:var(--red);color:#fff;border-radius:2px;line-height:1.4}
 /* 작품 */
@@ -88,8 +88,8 @@ function names(x,v){let ko='',en='';
   const region=/\(.*(Japan)/.test(en)?'일본판':/\((USA)/.test(en)?'미국판':/\((Europe)/.test(en)?'유럽판':/\((World)/.test(en)?'전 세계 공통판':'';
   const enShow=en.replace(/\s*\([^)]*\)/g,'').replace(/^(.+?), (The|Der|A)\b(.*)$/,'$2 $1$3').trim();
   return{title,en,enShow,region}}
-function prep(x){const vs=list(x.versions),v=vs.find(v=>v.version===x.latestVersion)||vs[0]||{files:[]};
-  return{...x,v,...names(x,v),when:String(v.date||x.updatedAt||'').slice(0,10).replaceAll('-','.')}}
+function prep(x){const vs=list(x.versions),v=vs.find(v=>v.version===x.latestVersion)||vs[0]||{files:[]},up=Date.parse(v.createdAt||x.updatedAt)||0;
+  return{...x,v,...names(x,v),made:/^\d{4}-\d\d-\d\d/.test(v.date)?v.date.slice(0,10).replaceAll('-','.'):'',upAt:up,up:up?new Date(up+324e5).toISOString().slice(0,10).replaceAll('-','.'):''}}
 
 // 표지: 직접 넣은 것 → 만들어 둔 것 → 이름으로 찾기 → 스크린샷 → 글자
 function covers(x){const c=COV[x.id],a=[];
@@ -120,18 +120,19 @@ const bar=h=>`<div class="top"><div class="w">${h?'':'<a class="home px" href="#
 const foot=`<footer class="w">비영리 팬 번역입니다. 원본 게임 파일은 제공하지 않습니다. 게임과 표지 그림의 권리는 원 권리자에게 있습니다. 표지 출처는 libretro-thumbnails입니다.</footer>`;
 const qa=`<div class="qa"><div class="w"><p>글자가 깨지거나 게임이 멈추면 스크린샷을 올려 주세요. 게임 이름과 버전은 자동으로 채워집니다.</p><a class="btn" href="${QA}">한글패치 검수자료 작성도구</a></div></div>`;
 
-// 최신 판의 날짜가 늦은 순, 같으면 나중에 올린 순
-const late=(a,b)=>b.when.localeCompare(a.when)||String(b.updatedAt).localeCompare(String(a.updatedAt));
+// 제작일은 최신 판의 패치를 만든 날, 모르면 올린 날로 줄을 세운다. 올린 날은 한국 시각
+const late=(a,b)=>(b.made||b.up).localeCompare(a.made||a.up)||b.upAt-a.upAt,upped=(a,b)=>b.upAt-a.upAt||late(a,b);
+const dates=x=>[['제작',x.made],['올림',x.up]].filter(d=>d[1]);
 const norm=s=>String(s).toLowerCase().replace(/[\s\-_:~·.!'’]/g,'');
 function shelf(){const n=norm(q);let a=G.filter(x=>(!pl||x.platform===pl)&&(!n||norm([x.title,x.enShow,...list(x.aliases),x.platform,pf(x)[0],x.genre||''].join('|')).includes(n)));
-  a=[...a].sort(sort==='name'?(a,b)=>a.title.localeCompare(b.title,'ko'):late);
-  $('#shelf').innerHTML=a.map(x=>`<a class="card" href="#/${esc(x.id)}"><span class="pic">${pic(x,1)}</span><b>${esc(x.title)}</b><i>${esc(pf(x)[0])} · v${esc(x.latestVersion)}</i>${x.when?`<i><time>${esc(x.when)}</time> 갱신</i>`:''}</a>`).join('');
+  a=[...a].sort(sort==='name'?(a,b)=>a.title.localeCompare(b.title,'ko'):sort==='up'?upped:late);
+  $('#shelf').innerHTML=a.map(x=>`<a class="card" href="#/${esc(x.id)}"><span class="pic">${pic(x,1)}</span><b>${esc(x.title)}</b><i>${esc(pf(x)[0])} · v${esc(x.latestVersion)}</i>${dates(x).map(d=>`<i>${d[0]} <time>${d[1]}</time></i>`).join('')}</a>`).join('');
   $('#none').hidden=!!a.length}
 function home(){document.title='한글패치 보관소';tone('#9f1b30');
   const c={};G.forEach(x=>c[x.platform]=(c[x.platform]||0)+1);const ps=Object.keys(c).sort((a,b)=>c[b]-c[a]);
   const top=[...G].sort(late).slice(0,5);
-  app.innerHTML=bar(1)+`<header class="hh"><div class="w"><div class="t"><h1 class="px">한글패치 보관소</h1><p>고전 게임 ${G.length}편의 한글패치를 모았습니다. 게임을 고르면 소개와 화면, 패치를 볼 수 있습니다.</p><input class="find" id="find" type="search" placeholder="게임 이름으로 찾기" aria-label="게임 이름으로 찾기" value="${esc(q)}"></div><div class="stand" aria-label="최근 갱신한 게임">${top.map(x=>`<a href="#/${esc(x.id)}">${pic(x)}</a>`).join('')}</div></div></header>
-  <div class="w"><div class="chips"><button data-p="" aria-pressed="${!pl}">전체<span>${G.length}</span></button>${ps.map(p=>`<button data-p="${esc(p)}" aria-pressed="${pl===p}">${esc(pf({platform:p})[0])}<span>${c[p]}</span></button>`).join('')}<select id="sort" aria-label="정렬"><option value="new">최근 갱신 순</option><option value="name"${sort==='name'?' selected':''}>이름순</option></select></div><div class="shelf" id="shelf"></div><p class="none" id="none" hidden>찾는 게임이 없습니다. 다른 이름이나 기종으로 찾아보세요.</p></div>${qa}${foot}`;
+  app.innerHTML=bar(1)+`<header class="hh"><div class="w"><div class="t"><h1 class="px">한글패치 보관소</h1><p>고전 게임 ${G.length}편의 한글패치를 모았습니다. 게임을 고르면 소개와 화면, 패치를 볼 수 있습니다.</p><input class="find" id="find" type="search" placeholder="게임 이름으로 찾기" aria-label="게임 이름으로 찾기" value="${esc(q)}"></div><div class="stand" aria-label="최근 제작한 패치">${top.map(x=>`<a href="#/${esc(x.id)}">${pic(x)}</a>`).join('')}</div></div></header>
+  <div class="w"><div class="chips"><button data-p="" aria-pressed="${!pl}">전체<span>${G.length}</span></button>${ps.map(p=>`<button data-p="${esc(p)}" aria-pressed="${pl===p}">${esc(pf({platform:p})[0])}<span>${c[p]}</span></button>`).join('')}<select id="sort" aria-label="정렬"><option value="new">최근 제작 순</option><option value="up"${sort==='up'?' selected':''}>최근 올린 순</option><option value="name"${sort==='name'?' selected':''}>이름순</option></select></div><div class="shelf" id="shelf"></div><p class="none" id="none" hidden>찾는 게임이 없습니다. 다른 이름이나 기종으로 찾아보세요.</p></div>${qa}${foot}`;
   shelf();$('#find').oninput=e=>{q=e.target.value;shelf()};$('#sort').onchange=e=>{sort=e.target.value;shelf()};
   $('.chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;pl=b.dataset.p;document.querySelectorAll('.chips button').forEach(o=>o.setAttribute('aria-pressed',o===b));shelf()};
   scrollTo(0,pos)}
@@ -140,12 +141,12 @@ const tone=c=>document.documentElement.style.setProperty('--tone',/^#[0-9a-f]{6}
 function page(x){const f=list(x.v.files),by=c=>f.filter(y=>y.category===c&&y.path),t=by('document').find(d=>d.plainText)?.plainText||x.v.notes||'',d=doc(t),pt=by('patcher'),xd=by('patch'),main=pt[0]||xd[0],second=pt[0]&&xd[0];
   const kr=s=>(String(s||'').match(/[가-힣]/g)||[]).length>String(s||'').length*.3,intro=kr(x.intro)?String(x.intro):d.intro.join(' ');const lead=intro.length>150?(intro.match(/^.{20,150}\.\s/)||[''])[0].trim():intro;
   const rest=intro.slice(lead.length).trim();tone(COV[x.id]?.c||pf(x)[1]);document.title=x.title+' 한글패치 v'+x.latestVersion;
-  const facts=[['기종',pf(x)[0]],['장르',x.genre||d.genre],['개발·발매',[x.maker,x.year].filter(Boolean).join(' · ')],['적용 대상',x.region],['패치 버전','v'+x.latestVersion],['갱신한 날짜',x.when]].filter(a=>a[1]);
+  const facts=[['기종',pf(x)[0]],['장르',x.genre||d.genre],['개발·발매',[x.maker,x.year].filter(Boolean).join(' · ')],['적용 대상',x.region],['패치 버전','v'+x.latestVersion],['패치 제작일',x.made],['올린 날',x.up]].filter(a=>a[1]);
   const kind=y=>y.category==='patcher'?'HTML 패처':'xdelta 패치',dl=(y,cls,txt)=>`<a class="btn ${cls}" href="${esc(raw(y.path))}" data-dl="${esc(y.name)}">${txt}</a>`;
   const src=u=>/^https:\/\//.test(u||'')?` <a href="${esc(u)}" rel="noopener" target="_blank">출처</a>`:'';
   const same=G.filter(y=>y.platform===x.platform&&y.id!==x.id),i=G.indexOf(x),rel=[...same.filter(y=>G.indexOf(y)>i),...same].slice(0,6).filter((y,k,a)=>a.indexOf(y)===k);
   const li=a=>a.map(s=>`<li>${esc(s)}</li>`).join(''),sheet=x.v.preview?.contactSheetPath,ss=by('screenshot'),cm=by('comparison'),hist=d.hist.filter(h=>h.l.length);
-  app.innerHTML=bar(0)+`<header class="hero${x.title.length>14?' long':''}"><div class="w"><div class="l"><p>${esc(pf(x)[0])} 한글패치</p><h1 class="px">${esc(x.title)}</h1><p class="en">${esc(x.enShow)}</p><p class="v"><b>v${esc(x.latestVersion)}</b><span>${esc(x.when)}</span>${x.genre||d.genre?`<span>${esc(x.genre||d.genre)}</span>`:''}</p>${lead?`<p class="in">${esc(lead)}</p>`:''}<div class="go">${main?dl(main,'',kind(main)+` 받기 <small>${mb(main.size)}</small>`):''}${second?dl(second,'alt',`xdelta 받기 <small>${mb(second.size)}</small>`):''}</div></div>
+  app.innerHTML=bar(0)+`<header class="hero${x.title.length>14?' long':''}"><div class="w"><div class="l"><p>${esc(pf(x)[0])} 한글패치</p><h1 class="px">${esc(x.title)}</h1><p class="en">${esc(x.enShow)}</p><p class="v"><b>v${esc(x.latestVersion)}</b>${dates(x).map(d=>`<span>${d[0]} ${d[1]}</span>`).join('')}${x.genre||d.genre?`<span>${esc(x.genre||d.genre)}</span>`:''}</p>${lead?`<p class="in">${esc(lead)}</p>`:''}<div class="go">${main?dl(main,'',kind(main)+` 받기 <small>${mb(main.size)}</small>`):''}${second?dl(second,'alt',`xdelta 받기 <small>${mb(second.size)}</small>`):''}</div></div>
   <div class="boxw"><div class="box" style="--spine:${esc(pf(x)[1])}"><div class="sp px"><span>${esc(x.title)}</span><em>${esc(x.platform)}</em></div>${pic(x)}</div></div></div></header>
   <main class="w"><section><h2 class="px">게임 정보</h2><dl class="facts">${facts.map(a=>`<div><dt>${a[0]}</dt><dd>${esc(a[1])}</dd></div>`).join('')}</dl></section>
   ${rest||x.review||x.pros||x.cons?`<section class="txt"><h2 class="px">게임 소개</h2><p>${esc(rest||intro)}${x.infoSource?`<small>${src(x.infoSource)}</small>`:''}</p>${[x.review,x.pros,x.cons].filter(Boolean).map(s=>`<p>${esc(s)}</p>`).join('')}${x.reviewSource?`<small>${src(x.reviewSource)}</small>`:''}</section>`:''}
