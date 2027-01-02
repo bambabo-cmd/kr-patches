@@ -2080,6 +2080,109 @@
       ],
       "versions": [
         {
+          "version": "0.8.6A",
+          "revisionId": "v0.8.6A",
+          "revision": 1,
+          "date": "2027-01-02",
+          "path": "patch-library/games/gbc-01c9aa2e/versions/v0.8.6A",
+          "description": "",
+          "notes": "이전 버전 스크린샷 · 1번 v0.8.6, 2번 v0.8.6, 3번 v0.8.6, 4번 v0.8.6, 5번 v0.8.6\n\n[패치별 적용 대상]\nfiles/(해리포터와 비밀의 방 KR v0.8.6A_08) Harry Potter and the Chamber of Secrets (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Da).xdelta   →   일반판(파일명 기준)\nfiles/(해리포터와 비밀의 방 KR v0.8.6A_08) Harry Potter and the Chamber of Secrets (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Da) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  해리 포터와 비밀의 방\n제작자 :  동글이아빠\n플랫폼 :  GBC\n장르 :  RPG\n패치버전 :  0.8.6A\n\n원본롬 정보(영어, 미국·유럽판)\n용량   : 4,194,304 바이트 (4.00 MB)\nMD5    : BC60280596BCE42D050B764B647DC39B\nCRC32  : 136E9D0C\n\n내용 :\n해리 포터가 되어 호그와트 2학년을 보내는 게임보이 컬러용 RPG입니다.\n\n달라진 점\n- SELECT+START로 여는 편의기능 메뉴를 넣었습니다.\n- 영어(미국) 자리에 한국어를 넣었습니다. 처음 언어 선택에서 '한국어'를 고르세요.\n- 미니게임 8종의 영어 로고 그림은 그대로 두고, 바로 아래에 한글 이름을 표시합니다.\n- 게임 안에서 저장한 파일은 이어서 쓸 수 있습니다. 이전 판에서 만든 스테이트 세이브는 쓰지 마세요.\n\n편의기능 SELECT+START\n즉시 회복 START+A (전투 중)\n\n\n__________________________________________________________\n\nv0.8.6A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.6A_270102\n- 대사를 넘길 때 말하는 사람의 얼굴 그림이 한순간 깨지던 것을 고쳤습니다.\nv0.8.6_261228\n- 새 게임을 저장된 칸에 시작할 때 '덮어쓸까요?'가 잘려 보이지 않던 문제를 고쳤습니다.\n- 체력이나 마력이 세 자리가 되면 전투 아래쪽 그림과 주문 이름이 깨지던 문제를 고쳤습니다.\n- 방어 '무적'이 이야기 전투에서도 피해를 막고, 독과 기절도 걸리지 않게 했습니다.\n- 전투 중 START+A로 회복하면 숫자가 바로 바뀝니다.\n- 마법사 카드 3장의 연도 사이에 ⓒ 기호가 나오던 문제를 고쳤습니다.\n- 편의기능 메뉴의 화살표가 고른 줄을 따라 움직입니다.\n- 언어 선택 단추에 남아 있던 영어 글자 조각을 지우고, 파일 선택 제목을 밝게 했습니다.\n- 타이틀의 '해'가 '애'처럼 보이던 모양을 다듬었습니다.\n- 상점 대사 말투와 미니게임 도움말 제목을 바로잡고, 작은 글자가 상자 위쪽 선에 붙던 위치를 내렸습니다.",
+          "createdAt": "2027-01-02T09:05:12.729Z",
+          "files": [
+            {
+              "name": "(해리포터와 비밀의 방 KR v0.8.6A_08) Harry Potter and the Chamber of Secrets (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Da).xdelta",
+              "path": "patch-library/games/gbc-01c9aa2e/versions/v0.8.6A/files/(해리포터와 비밀의 방 KR v0.8.6A_08) Harry Potter and the Chamber of Secrets (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Da).xdelta",
+              "size": 102292,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(해리포터와 비밀의 방 KR v0.8.6A_08) Harry Potter and the Chamber of Secrets (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Da) 패처.html",
+              "path": "patch-library/games/gbc-01c9aa2e/versions/v0.8.6A/files/(해리포터와 비밀의 방 KR v0.8.6A_08) Harry Potter and the Chamber of Secrets (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Da) 패처.html",
+              "size": 2436649,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(해리포터와 비밀의 방 KR v0.8.6A_08) Harry Potter and the Chamber of Secrets (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Da)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(해리포터와 비밀의 방 KR v0.8.6A_08) Harry Potter and the Chamber of Secrets (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Da) 배포문서.txt",
+              "path": "patch-library/games/gbc-01c9aa2e/versions/v0.8.6A/files/(해리포터와 비밀의 방 KR v0.8.6A_08) Harry Potter and the Chamber of Secrets (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Da) 배포문서.txt",
+              "size": 2644,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  해리 포터와 비밀의 방\n제작자 :  동글이아빠\n플랫폼 :  GBC\n장르 :  RPG\n패치버전 :  0.8.6A\n\n원본롬 정보(영어, 미국·유럽판)\n용량   : 4,194,304 바이트 (4.00 MB)\nMD5    : BC60280596BCE42D050B764B647DC39B\nCRC32  : 136E9D0C\n\n내용 :\n해리 포터가 되어 호그와트 2학년을 보내는 게임보이 컬러용 RPG입니다.\n\n달라진 점\n- SELECT+START로 여는 편의기능 메뉴를 넣었습니다.\n- 영어(미국) 자리에 한국어를 넣었습니다. 처음 언어 선택에서 '한국어'를 고르세요.\n- 미니게임 8종의 영어 로고 그림은 그대로 두고, 바로 아래에 한글 이름을 표시합니다.\n- 게임 안에서 저장한 파일은 이어서 쓸 수 있습니다. 이전 판에서 만든 스테이트 세이브는 쓰지 마세요.\n\n편의기능 SELECT+START\n즉시 회복 START+A (전투 중)\n\n\n__________________________________________________________\n\nv0.8.6A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.6A_270102\n- 대사를 넘길 때 말하는 사람의 얼굴 그림이 한순간 깨지던 것을 고쳤습니다.\nv0.8.6_261228\n- 새 게임을 저장된 칸에 시작할 때 '덮어쓸까요?'가 잘려 보이지 않던 문제를 고쳤습니다.\n- 체력이나 마력이 세 자리가 되면 전투 아래쪽 그림과 주문 이름이 깨지던 문제를 고쳤습니다.\n- 방어 '무적'이 이야기 전투에서도 피해를 막고, 독과 기절도 걸리지 않게 했습니다.\n- 전투 중 START+A로 회복하면 숫자가 바로 바뀝니다.\n- 마법사 카드 3장의 연도 사이에 ⓒ 기호가 나오던 문제를 고쳤습니다.\n- 편의기능 메뉴의 화살표가 고른 줄을 따라 움직입니다.\n- 언어 선택 단추에 남아 있던 영어 글자 조각을 지우고, 파일 선택 제목을 밝게 했습니다.\n- 타이틀의 '해'가 '애'처럼 보이던 모양을 다듬었습니다.\n- 상점 대사 말투와 미니게임 도움말 제목을 바로잡고, 작은 글자가 상자 위쪽 선에 붙던 위치를 내렸습니다.\n"
+            },
+            {
+              "name": "(해리포터와 비밀의 방 KR v0.8.6A_08) Harry Potter and the Chamber of Secrets (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Da) 전후비교.png",
+              "path": "patch-library/games/gbc-01c9aa2e/versions/v0.8.6A/files/(해리포터와 비밀의 방 KR v0.8.6A_08) Harry Potter and the Chamber of Secrets (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Da) 전후비교.png",
+              "size": 12877,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(해리포터와 비밀의 방 KR v0.8.6A_08) Harry Potter and the Chamber of Secrets (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Da) 전후비교.gif",
+              "path": "patch-library/games/gbc-01c9aa2e/versions/v0.8.6A/files/(해리포터와 비밀의 방 KR v0.8.6A_08) Harry Potter and the Chamber of Secrets (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Da) 전후비교.gif",
+              "size": 36928,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(해리포터와 비밀의 방 KR v0.8.6A_08) Harry Potter and the Chamber of Secrets (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Da) 스샷_01_000-020_출처v0.8.6.png",
+              "path": "patch-library/games/gbc-01c9aa2e/versions/v0.8.6A/files/(해리포터와 비밀의 방 KR v0.8.6A_08) Harry Potter and the Chamber of Secrets (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Da) 스샷_01_000-020_출처v0.8.6.png",
+              "size": 216714,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "(해리포터와 비밀의 방 KR v0.8.6A_08) Harry Potter and the Chamber of Secrets (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Da) 스샷_02_020-040_출처v0.8.6.png",
+              "path": "patch-library/games/gbc-01c9aa2e/versions/v0.8.6A/files/(해리포터와 비밀의 방 KR v0.8.6A_08) Harry Potter and the Chamber of Secrets (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Da) 스샷_02_020-040_출처v0.8.6.png",
+              "size": 384653,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(해리포터와 비밀의 방 KR v0.8.6A_08) Harry Potter and the Chamber of Secrets (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Da) 스샷_03_040-060_출처v0.8.6.png",
+              "path": "patch-library/games/gbc-01c9aa2e/versions/v0.8.6A/files/(해리포터와 비밀의 방 KR v0.8.6A_08) Harry Potter and the Chamber of Secrets (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Da) 스샷_03_040-060_출처v0.8.6.png",
+              "size": 347188,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(해리포터와 비밀의 방 KR v0.8.6A_08) Harry Potter and the Chamber of Secrets (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Da) 스샷_04_060-080_출처v0.8.6.png",
+              "path": "patch-library/games/gbc-01c9aa2e/versions/v0.8.6A/files/(해리포터와 비밀의 방 KR v0.8.6A_08) Harry Potter and the Chamber of Secrets (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Da) 스샷_04_060-080_출처v0.8.6.png",
+              "size": 491998,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(해리포터와 비밀의 방 KR v0.8.6A_08) Harry Potter and the Chamber of Secrets (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Da) 스샷_05_080-100_출처v0.8.6.png",
+              "path": "patch-library/games/gbc-01c9aa2e/versions/v0.8.6A/files/(해리포터와 비밀의 방 KR v0.8.6A_08) Harry Potter and the Chamber of Secrets (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Da) 스샷_05_080-100_출처v0.8.6.png",
+              "size": 340813,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/gbc-01c9aa2e/versions/v0.8.6A/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/gbc-01c9aa2e/versions/v0.8.6A/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/gbc-01c9aa2e/versions/v0.8.6A/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 8,
+          "fingerprint": "89c2818541bb9b1534c1365791202c040fdf3059b9757f11989e4badaa412777"
+        },
+        {
           "version": "0.8.6",
           "files": [
             {
@@ -2175,8 +2278,8 @@
           "fingerprint": "a0aa44fe91218118f3a4eb985bcaf1c2073a69e52d10607d3fb124bd42589168"
         }
       ],
-      "latestVersion": "0.8.6",
-      "updatedAt": "2027-01-01T02:01:49.682Z"
+      "latestVersion": "0.8.6A",
+      "updatedAt": "2027-01-02T09:05:12.729Z"
     },
     {
       "id": "sfc-9c634aea",
@@ -7252,22 +7355,15 @@
       "updatedAt": "2027-01-02T09:04:11.723Z"
     },
     {
+      "intro": "1995년에 반다이가 내놓고 플렉스가 만든 슈퍼패미컴용 액션 RPG입니다. 황금 검을 이어받은 주인공이 끌려간 동생을 찾아, 동료들과 함께 고대 병기 발도아를 되살리려는 라이드로이드 제국에 맞서는 이야기입니다.",
+      "genre": "액션 RPG",
       "id": "sfc-a943d8c3",
       "title": "루인암",
       "platform": "SFC",
       "aliases": [],
-      "latestVersion": "0.8.1A",
-      "updatedAt": "2027-01-02T09:04:42.908Z",
       "versions": [
         {
           "version": "0.8.1A",
-          "revisionId": "v0.8.1A",
-          "revision": 1,
-          "date": "2027-01-02",
-          "path": "patch-library/games/sfc-a943d8c3/versions/v0.8.1A",
-          "description": "",
-          "notes": "이전 버전 스크린샷 · 1번 v0.8.1, 2번 v0.8.1, 3번 v0.8.1, 4번 v0.8.1, 5번 v0.8.1\n\n[패치별 적용 대상]\nfiles/(루인암 KR v0.8.1A_16) Ruin Arm (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(루인암 KR v0.8.1A_16) Ruin Arm (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  루인 암\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  액션 RPG\n패치버전 :  0.8.1A\n\n원본롬 정보(일본어)\n용량   : 2,621,440 바이트 (2.50 MB)\nMD5    : 4B59DAABE19B0FDBA98B9683C7147ACB\nCRC32  : C2ACD40D\n\n내용 :\n1995년에 반다이가 내놓고 플렉스가 만든 슈퍼패미컴용 액션 RPG입니다. 황금 검을 이어받은 주인공이 끌려간 동생을 찾아, 동료들과 함께 고대 병기 발도아를 되살리려는 라이드로이드 제국에 맞서는 이야기입니다.\n\n달라진 점\n- 치트 메뉴 필드에서 START+SELECT (공격력, 방어력, 금화, 성장★, 보물 확률, 전투 후 회복, 동료 보호, 대시 속도, 마을과 던전 이동 45곳, 던전 탈출, 방 입구로)\n- START+Y 체력, 마법력, 상태이상 회복. 전투 중에도 됩니다.\n- L+방향 대시. 속도는 치트 메뉴에서 바꿉니다.\n- 방어력을 30으로 두면 모든 피해를 받지 않고 상태이상에도 걸리지 않습니다. 이야기에서 져야 넘어가는 첫 네일전(아프 절벽)만 예외입니다.\n- 이름은 한글 자모로 직접 입력할 수 있습니다.\n- 게임 안에서 저장한 이전 판의 저장 파일은 이어서 쓸 수 있습니다. 순간저장(스테이트)은 이어서 쓰지 마세요.\n\n치트 메뉴 START+SELECT (필드)\n즉시 회복 START+Y (전투 중에도 가능)\n대시 L+방향키\n\n\n__________________________________________________________\n\nv0.8.1A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.1A_270102\n- SELECT로 아래 상태창을 바꾼 뒤 치트 메뉴를 열고 닫으면 상태창이 깨진 채 남던 것을 고쳤습니다.\nv0.8.1_261229\n- 타이틀에서 START를 누르면 한글 부제가 깨진 일본어로 바뀌던 것을 고쳤습니다.\n- 방어력 30에서도 독, 마비 등 상태이상에 걸리던 것을 막았습니다.\n- 치트 이동 \"마리아 근처 굴\"로 가면 벽에 끼어 움직이지 못하던 것을 고쳤습니다.\n- 자동 이름, 무기 주문 화면, 인물 화면 성별 등에 남아 있던 일본어와 한자를 한글로 바꿨습니다.\n- 이름 입력에서 \"끝\"을 눌러도 넘어가지 않던 것과, 직접 그린 글자를 이름에 쓸 수 없던 것을 고쳤습니다.\n- 사운드를 모노럴로 바꾸면 앞 글자가 남던 것을 고쳤습니다.\n- 중간에 끊기던 대사와 줄바꿈을 정리하고 맞춤법을 고쳤습니다.",
-          "createdAt": "2027-01-02T09:04:42.908Z",
           "files": [
             {
               "name": "(루인암 KR v0.8.1A_16) Ruin Arm (Japan).xdelta",
@@ -7359,14 +7455,21 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.8.1A",
+          "date": "2027-01-02",
+          "path": "patch-library/games/sfc-a943d8c3/versions/v0.8.1A",
+          "description": "",
+          "createdAt": "2027-01-02T09:04:42.908Z",
+          "revision": 1,
           "serial": 16,
+          "notes": "이전 버전 스크린샷 · 1번 v0.8.1, 2번 v0.8.1, 3번 v0.8.1, 4번 v0.8.1, 5번 v0.8.1\n\n[패치별 적용 대상]\nfiles/(루인암 KR v0.8.1A_16) Ruin Arm (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(루인암 KR v0.8.1A_16) Ruin Arm (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  루인 암\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  액션 RPG\n패치버전 :  0.8.1A\n\n원본롬 정보(일본어)\n용량   : 2,621,440 바이트 (2.50 MB)\nMD5    : 4B59DAABE19B0FDBA98B9683C7147ACB\nCRC32  : C2ACD40D\n\n내용 :\n1995년에 반다이가 내놓고 플렉스가 만든 슈퍼패미컴용 액션 RPG입니다. 황금 검을 이어받은 주인공이 끌려간 동생을 찾아, 동료들과 함께 고대 병기 발도아를 되살리려는 라이드로이드 제국에 맞서는 이야기입니다.\n\n달라진 점\n- 치트 메뉴 필드에서 START+SELECT (공격력, 방어력, 금화, 성장★, 보물 확률, 전투 후 회복, 동료 보호, 대시 속도, 마을과 던전 이동 45곳, 던전 탈출, 방 입구로)\n- START+Y 체력, 마법력, 상태이상 회복. 전투 중에도 됩니다.\n- L+방향 대시. 속도는 치트 메뉴에서 바꿉니다.\n- 방어력을 30으로 두면 모든 피해를 받지 않고 상태이상에도 걸리지 않습니다. 이야기에서 져야 넘어가는 첫 네일전(아프 절벽)만 예외입니다.\n- 이름은 한글 자모로 직접 입력할 수 있습니다.\n- 게임 안에서 저장한 이전 판의 저장 파일은 이어서 쓸 수 있습니다. 순간저장(스테이트)은 이어서 쓰지 마세요.\n\n치트 메뉴 START+SELECT (필드)\n즉시 회복 START+Y (전투 중에도 가능)\n대시 L+방향키\n\n\n__________________________________________________________\n\nv0.8.1A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.1A_270102\n- SELECT로 아래 상태창을 바꾼 뒤 치트 메뉴를 열고 닫으면 상태창이 깨진 채 남던 것을 고쳤습니다.\nv0.8.1_261229\n- 타이틀에서 START를 누르면 한글 부제가 깨진 일본어로 바뀌던 것을 고쳤습니다.\n- 방어력 30에서도 독, 마비 등 상태이상에 걸리던 것을 막았습니다.\n- 치트 이동 \"마리아 근처 굴\"로 가면 벽에 끼어 움직이지 못하던 것을 고쳤습니다.\n- 자동 이름, 무기 주문 화면, 인물 화면 성별 등에 남아 있던 일본어와 한자를 한글로 바꿨습니다.\n- 이름 입력에서 \"끝\"을 눌러도 넘어가지 않던 것과, 직접 그린 글자를 이름에 쓸 수 없던 것을 고쳤습니다.\n- 사운드를 모노럴로 바꾸면 앞 글자가 남던 것을 고쳤습니다.\n- 중간에 끊기던 대사와 줄바꿈을 정리하고 맞춤법을 고쳤습니다.",
           "fingerprint": "d363e1144b23fef222708ff317f5837c10d3da7ae7af7676a84f4e0af09ba07c"
         }
       ],
-      "intro": "1995년에 반다이가 내놓고 플렉스가 만든 슈퍼패미컴용 액션 RPG입니다. 황금 검을 이어받은 주인공이 끌려간 동생을 찾아, 동료들과 함께 고대 병기 발도아를 되살리려는 라이드로이드 제국에 맞서는 이야기입니다.",
-      "genre": "액션 RPG"
+      "latestVersion": "0.8.1A",
+      "updatedAt": "2027-01-02T09:04:42.908Z"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T09:04:42.908Z"
+  "updatedAt": "2027-01-02T09:05:12.729Z"
 }
