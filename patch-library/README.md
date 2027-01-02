@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 90개 · 배포 103개**
+**작품 91개 · 배포 104개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -92,6 +92,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | SFC | [초마법대륙 WOZZ](games/sfc-b1a70597/README.md) | v0.9.3 | 2026-09-15 |
 | SFC | [취직게임](games/sfc-a07131aa/README.md) | v0.8.6 | 2026-12-29 |
 | SFC | [트레져 컨플릭스](games/sfc-9fc21471/README.md) | v0.8.1A | 2027-01-02 |
+| SFC | [하가네](games/sfc-6ea8edb2/README.md) | v1.0 | 2026-11-28 |
 | SFC | [환수여단](games/sfc-f1982ed8/README.md) | v0.8.9A | 2027-01-01 |
 | SFC | [Daikaiju Monogatari 2](games/sfc-84c3f3a2/README.md) | v0.9.8A | 2027-01-02 |
 | SFC | [G.O.D](games/sfc-c827311d/README.md) | v0.9.6F | 2026-12-04 |
