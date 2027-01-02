@@ -126,6 +126,8 @@
       "updatedAt": "2027-01-01T01:53:27.692Z"
     },
     {
+      "intro": "1997년에 나온 액션 어드벤처 게임의 일본판입니다. 헤라클레스, 이아손, 아탈란테 가운데 한 명을 골라 하데스에게 잡혀간 페르세포네를 구하러 고대 그리스를 여행합니다. 두 사람이 함께 할 수 있습니다.",
+      "genre": "액션 어드벤처",
       "id": "ps1-a4c2cc92",
       "title": "헤라클레스의 모험",
       "platform": "PS1",
@@ -133,13 +135,6 @@
       "versions": [
         {
           "version": "0.8.6C",
-          "revisionId": "v0.8.6C",
-          "revision": 1,
-          "date": "2027-01-02",
-          "path": "patch-library/games/ps1-a4c2cc92/versions/v0.8.6C",
-          "description": "",
-          "notes": "이전 버전 스크린샷 · 1번 v0.8.6, 2번 v0.8.6, 3번 v0.8.6, 4번 v0.8.6, 5번 v0.8.6\n\n[패치별 적용 대상]\nfiles/(헤라클레스의 모험 KR v0.8.6C_15) Herc's Adventures (USA).xdelta   →   일반판(파일명 기준)\nfiles/(헤라클레스의 모험 KR v0.8.6C_15) Herc's Adventures (USA) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  헤라클레스의 모험\n제작자 :  동글이아빠\n플랫폼 :  PS1\n장르 :  액션 어드벤처\n패치버전 :  0.8.6C\n\n원본롬 정보(일본어)\nHerc's Adventures - Hercules no Daibouken (Japan).bin (SLPS-01061)\n용량   : 356,713,728 바이트 (340.19 MB)\nMD5    : 88AE9F9D589A1F37BEE1E4172EE832C4\nCRC32  : 620A93D2\n\n내용 :\n1997년에 나온 액션 어드벤처 게임의 일본판입니다. 헤라클레스, 이아손, 아탈란테 가운데 한 명을 골라 하데스에게 잡혀간 페르세포네를 구하러 고대 그리스를 여행합니다. 두 사람이 함께 할 수 있습니다.\n\n달라진 점\n- SELECT+START 치트·편의 메뉴\n  자막 방향, 기력·금화·소모품 무한, 체력·기력 회복, 지역 이동, 공격·방어·금화 배수, 대사·전투·이동 속도\n- 메뉴와 대사, 영상 자막, 지도, 간판까지 한글로 나옵니다.\n- 이전 한글판에서 저장한 메모리 카드는 그대로 쓸 수 있습니다. 강제 저장(세이브스테이트)은 이어 쓰지 말고 게임 안의 저장으로 불러오세요.\n\n치트·편의 메뉴 SELECT+START (L1/R1로 쪽 전환)\n즉시 회복 START+□\n\n\n__________________________________________________________\n\nv0.8.6C_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.6C_270102\n- START를 누른 채 □를 눌러 회복하면 그림이 많은 넓은 구역에서 게임이 멈추던 문제를 고쳤습니다.\n\nv0.8.6B_270102\n- 메두사로 가는 물길을 헤엄칠 때 게임이 멈추던 문제를 막았습니다.\n- 물체가 많이 나와 메모리가 꽉 차면 게임이 멈출 수 있던 문제를 고쳤습니다.\n\nv0.8.6A_270101\n- 그림 조각이 깨져 읽히면 화면이 어두워지고 오프닝으로 돌아가던 문제를 막았습니다.\n\nv0.8.6_261229\n- 영어로 남아 있던 간판과 그림 글자(저승, 갈림길 표지판, 가게 간판, 제작진 방 등)를 한글로 바꾸고 글자 모양을 다듬었습니다.\n- 일부 구역에서 오래 돌아다니면 게임이 멈추던 문제를 고쳤습니다.\n- 방어 30배에서 피해와 상태 이상을 받지 않게 고쳤습니다.\n- 회복 조합키로 전투 중에도 상태 이상까지 풀리게 고쳤습니다.\n- 말풍선 위치가 어긋나던 문제를 고쳤습니다.",
-          "createdAt": "2027-01-02T09:03:07.333Z",
           "files": [
             {
               "name": "(헤라클레스의 모험 KR v0.8.6C_15) Herc's Adventures (USA).xdelta",
@@ -231,7 +226,14 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.8.6C",
+          "date": "2027-01-02",
+          "path": "patch-library/games/ps1-a4c2cc92/versions/v0.8.6C",
+          "description": "",
+          "createdAt": "2027-01-02T09:03:07.333Z",
+          "revision": 1,
           "serial": 15,
+          "notes": "이전 버전 스크린샷 · 1번 v0.8.6, 2번 v0.8.6, 3번 v0.8.6, 4번 v0.8.6, 5번 v0.8.6\n\n[패치별 적용 대상]\nfiles/(헤라클레스의 모험 KR v0.8.6C_15) Herc's Adventures (USA).xdelta   →   일반판(파일명 기준)\nfiles/(헤라클레스의 모험 KR v0.8.6C_15) Herc's Adventures (USA) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  헤라클레스의 모험\n제작자 :  동글이아빠\n플랫폼 :  PS1\n장르 :  액션 어드벤처\n패치버전 :  0.8.6C\n\n원본롬 정보(일본어)\nHerc's Adventures - Hercules no Daibouken (Japan).bin (SLPS-01061)\n용량   : 356,713,728 바이트 (340.19 MB)\nMD5    : 88AE9F9D589A1F37BEE1E4172EE832C4\nCRC32  : 620A93D2\n\n내용 :\n1997년에 나온 액션 어드벤처 게임의 일본판입니다. 헤라클레스, 이아손, 아탈란테 가운데 한 명을 골라 하데스에게 잡혀간 페르세포네를 구하러 고대 그리스를 여행합니다. 두 사람이 함께 할 수 있습니다.\n\n달라진 점\n- SELECT+START 치트·편의 메뉴\n  자막 방향, 기력·금화·소모품 무한, 체력·기력 회복, 지역 이동, 공격·방어·금화 배수, 대사·전투·이동 속도\n- 메뉴와 대사, 영상 자막, 지도, 간판까지 한글로 나옵니다.\n- 이전 한글판에서 저장한 메모리 카드는 그대로 쓸 수 있습니다. 강제 저장(세이브스테이트)은 이어 쓰지 말고 게임 안의 저장으로 불러오세요.\n\n치트·편의 메뉴 SELECT+START (L1/R1로 쪽 전환)\n즉시 회복 START+□\n\n\n__________________________________________________________\n\nv0.8.6C_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.6C_270102\n- START를 누른 채 □를 눌러 회복하면 그림이 많은 넓은 구역에서 게임이 멈추던 문제를 고쳤습니다.\n\nv0.8.6B_270102\n- 메두사로 가는 물길을 헤엄칠 때 게임이 멈추던 문제를 막았습니다.\n- 물체가 많이 나와 메모리가 꽉 차면 게임이 멈출 수 있던 문제를 고쳤습니다.\n\nv0.8.6A_270101\n- 그림 조각이 깨져 읽히면 화면이 어두워지고 오프닝으로 돌아가던 문제를 막았습니다.\n\nv0.8.6_261229\n- 영어로 남아 있던 간판과 그림 글자(저승, 갈림길 표지판, 가게 간판, 제작진 방 등)를 한글로 바꾸고 글자 모양을 다듬었습니다.\n- 일부 구역에서 오래 돌아다니면 게임이 멈추던 문제를 고쳤습니다.\n- 방어 30배에서 피해와 상태 이상을 받지 않게 고쳤습니다.\n- 회복 조합키로 전투 중에도 상태 이상까지 풀리게 고쳤습니다.\n- 말풍선 위치가 어긋나던 문제를 고쳤습니다.",
           "fingerprint": "3847cec8ebb4068e09a5770a9c0201a368a96c096ca3e4120176a5ff907945e8"
         },
         {
@@ -343,9 +345,7 @@
         }
       ],
       "latestVersion": "0.8.6C",
-      "updatedAt": "2027-01-02T09:03:07.333Z",
-      "intro": "1997년에 나온 액션 어드벤처 게임의 일본판입니다. 헤라클레스, 이아손, 아탈란테 가운데 한 명을 골라 하데스에게 잡혀간 페르세포네를 구하러 고대 그리스를 여행합니다. 두 사람이 함께 할 수 있습니다.",
-      "genre": "액션 어드벤처"
+      "updatedAt": "2027-01-02T09:03:07.333Z"
     },
     {
       "id": "pcecd-0dd30f3d",
@@ -7020,8 +7020,123 @@
       ],
       "latestVersion": "0.9.1A",
       "updatedAt": "2027-01-02T09:01:28.886Z"
+    },
+    {
+      "id": "sfc-9fc21471",
+      "title": "트레져 컨플릭스",
+      "platform": "SFC",
+      "aliases": [],
+      "latestVersion": "0.8.1A",
+      "updatedAt": "2027-01-02T09:03:43.835Z",
+      "versions": [
+        {
+          "version": "0.8.1A",
+          "revisionId": "v0.8.1A",
+          "revision": 1,
+          "date": "2027-01-02",
+          "path": "patch-library/games/sfc-9fc21471/versions/v0.8.1A",
+          "description": "",
+          "notes": "이전 버전 스크린샷 · 1번 v0.8.1, 2번 v0.8.1, 3번 v0.8.1, 4번 v0.8.1, 5번 v0.8.1\n\n[패치별 적용 대상]\nfiles/(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  트레져 컨플릭스\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  슈팅 어드벤처\n패치버전 :  0.8.1A\n\n원본롬 정보(일본어)\n용량   : 1,048,576 바이트 (1.00 MB)\nMD5    : B98F45ED397C09FF4D6E51DAEB11C1BE\nCRC32  : 57A070E2\n\n내용 :\n1996년 위성방송(사테라뷰)으로 나온 비행 슈팅 어드벤처입니다. 트레저 헌터 보이스가 되어 비공정을 타고 보물을 찾아다니며, 구름의 문을 둘러싼 사건을 쫓습니다.\n\n달라진 점\n- 게임 속 대사와 메뉴를 한글로 옮겼습니다.\n- 편의기능 SELECT+START (공격력, 방어력, 전투 보상금, 전투 후 수리, 소지금 무제한)\n- 위성방송 장치 없이 일반 슈퍼패미컴 게임처럼 실행하고 게임 안에서 네 곳에 저장할 수 있습니다.\n- v0.8에서 게임 안에 저장한 파일은 그대로 쓸 수 있습니다. 순간저장(스테이트)은 새로 만들어 쓰세요.\n\n편의기능 SELECT+START\n내구도 회복 START+Y (전투 중)\n마을 이동 L, 보물 이동 R (비행 중 메뉴)\n\n\n__________________________________________________________\n\nv0.8.1A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.1A_270102\n- 오프닝 이야기 화면에서 SELECT+START를 누르면 편의 메뉴가 열리면서 흰 줄무늬가 화면을 덮던 것을 고쳤습니다.\nv0.8.1_261229\n- 컴퓨터 화면과 가게에서 편의 메뉴를 열면 글자가 겹치거나 색이 흐려지던 것을 고쳤습니다.\n- 전투 중 방향키나 B를 누른 채 START+Y를 누르면 회복되지 않던 것을 고쳤습니다.\n- 전투 정산 화면의 뭉개진 글자를 크고 또렷하게 바꿨습니다.\n- 장소 이름, 안내 문구, 조작법, 저장, 현재 장비 화면의 글자 위치를 원작처럼 맞췄습니다.\n- 가게 설명에 \"가격\"을 넣고, 헌터 사무소와 경매 대사의 빠진 따옴표를 채웠습니다.",
+          "createdAt": "2027-01-02T09:03:43.835Z",
+          "files": [
+            {
+              "name": "(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan).xdelta",
+              "path": "patch-library/games/sfc-9fc21471/versions/v0.8.1A/files/(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan).xdelta",
+              "size": 199450,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan) 패처.html",
+              "path": "patch-library/games/sfc-9fc21471/versions/v0.8.1A/files/(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan) 패처.html",
+              "size": 2566130,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan) 배포문서.txt",
+              "path": "patch-library/games/sfc-9fc21471/versions/v0.8.1A/files/(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan) 배포문서.txt",
+              "size": 2480,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  트레져 컨플릭스\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  슈팅 어드벤처\n패치버전 :  0.8.1A\n\n원본롬 정보(일본어)\n용량   : 1,048,576 바이트 (1.00 MB)\nMD5    : B98F45ED397C09FF4D6E51DAEB11C1BE\nCRC32  : 57A070E2\n\n내용 :\n1996년 위성방송(사테라뷰)으로 나온 비행 슈팅 어드벤처입니다. 트레저 헌터 보이스가 되어 비공정을 타고 보물을 찾아다니며, 구름의 문을 둘러싼 사건을 쫓습니다.\n\n달라진 점\n- 게임 속 대사와 메뉴를 한글로 옮겼습니다.\n- 편의기능 SELECT+START (공격력, 방어력, 전투 보상금, 전투 후 수리, 소지금 무제한)\n- 위성방송 장치 없이 일반 슈퍼패미컴 게임처럼 실행하고 게임 안에서 네 곳에 저장할 수 있습니다.\n- v0.8에서 게임 안에 저장한 파일은 그대로 쓸 수 있습니다. 순간저장(스테이트)은 새로 만들어 쓰세요.\n\n편의기능 SELECT+START\n내구도 회복 START+Y (전투 중)\n마을 이동 L, 보물 이동 R (비행 중 메뉴)\n\n\n__________________________________________________________\n\nv0.8.1A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.1A_270102\n- 오프닝 이야기 화면에서 SELECT+START를 누르면 편의 메뉴가 열리면서 흰 줄무늬가 화면을 덮던 것을 고쳤습니다.\nv0.8.1_261229\n- 컴퓨터 화면과 가게에서 편의 메뉴를 열면 글자가 겹치거나 색이 흐려지던 것을 고쳤습니다.\n- 전투 중 방향키나 B를 누른 채 START+Y를 누르면 회복되지 않던 것을 고쳤습니다.\n- 전투 정산 화면의 뭉개진 글자를 크고 또렷하게 바꿨습니다.\n- 장소 이름, 안내 문구, 조작법, 저장, 현재 장비 화면의 글자 위치를 원작처럼 맞췄습니다.\n- 가게 설명에 \"가격\"을 넣고, 헌터 사무소와 경매 대사의 빠진 따옴표를 채웠습니다.\n"
+            },
+            {
+              "name": "(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan) 전후비교.png",
+              "path": "patch-library/games/sfc-9fc21471/versions/v0.8.1A/files/(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan) 전후비교.png",
+              "size": 30580,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan) 전후비교.gif",
+              "path": "patch-library/games/sfc-9fc21471/versions/v0.8.1A/files/(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan) 전후비교.gif",
+              "size": 496979,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan) 스샷_01_000-020_출처v0.8.1.png",
+              "path": "patch-library/games/sfc-9fc21471/versions/v0.8.1A/files/(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan) 스샷_01_000-020_출처v0.8.1.png",
+              "size": 449907,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan) 스샷_02_020-040_출처v0.8.1.png",
+              "path": "patch-library/games/sfc-9fc21471/versions/v0.8.1A/files/(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan) 스샷_02_020-040_출처v0.8.1.png",
+              "size": 369779,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan) 스샷_03_040-060_출처v0.8.1.png",
+              "path": "patch-library/games/sfc-9fc21471/versions/v0.8.1A/files/(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan) 스샷_03_040-060_출처v0.8.1.png",
+              "size": 390408,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan) 스샷_04_060-080_출처v0.8.1.png",
+              "path": "patch-library/games/sfc-9fc21471/versions/v0.8.1A/files/(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan) 스샷_04_060-080_출처v0.8.1.png",
+              "size": 446364,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan) 스샷_05_080-100_출처v0.8.1.png",
+              "path": "patch-library/games/sfc-9fc21471/versions/v0.8.1A/files/(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan) 스샷_05_080-100_출처v0.8.1.png",
+              "size": 380057,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/sfc-9fc21471/versions/v0.8.1A/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/sfc-9fc21471/versions/v0.8.1A/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/sfc-9fc21471/versions/v0.8.1A/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 13,
+          "fingerprint": "535f00d75a7f8419782facad4ea5d54ff160d72ca168dfb0c2b6009649ba3528"
+        }
+      ],
+      "intro": "1996년 위성방송(사테라뷰)으로 나온 비행 슈팅 어드벤처입니다. 트레저 헌터 보이스가 되어 비공정을 타고 보물을 찾아다니며, 구름의 문을 둘러싼 사건을 쫓습니다.",
+      "genre": "슈팅 어드벤처"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T09:03:07.333Z"
+  "updatedAt": "2027-01-02T09:03:43.835Z"
 }
