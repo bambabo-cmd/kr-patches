@@ -9945,6 +9945,11 @@
       "updatedAt": "2027-01-02T09:29:59.385Z"
     },
     {
+      "intro": "메탈맥스 리턴즈는 크레아텍이 만들고 데이터이스트가 1995년에 낸 슈퍼패미컴용 RPG입니다. 문명이 무너진 세계에서 전차를 몰고 현상범을 쫓는 첫 작품을 다시 만들었습니다.",
+      "year": "1995",
+      "maker": "크레아테크 (Crea-Tech)",
+      "genre": "RPG",
+      "infoSource": "https://www.nintendo.co.jp/wii/vc/vc_mmr/vc_mmr_01.html",
       "id": "sfc-8c0f3b64",
       "title": "메탈맥스 리턴즈",
       "platform": "SFC",
@@ -9953,18 +9958,9 @@
         "Metal Max Returns",
         "メタルマックス リターンズ"
       ],
-      "latestVersion": "0.8.5D",
-      "updatedAt": "2027-01-02T09:31:13.955Z",
       "versions": [
         {
           "version": "0.8.5D",
-          "revisionId": "v0.8.5D",
-          "revision": 1,
-          "date": "2026-12-26",
-          "path": "patch-library/games/sfc-8c0f3b64/versions/v0.8.5D",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(메탈맥스 리턴즈 KR v0.8.5D_01) Metal Max Returns (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(메탈맥스 리턴즈 KR v0.8.5D_01) Metal Max Returns (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  메탈맥스 리턴즈\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  0.8.5D\n\n원본롬 정보(일본어)\n용량   : 4,194,304 바이트 (4.00 MB)\nMD5    : 5C6821CB81C5B8F2B25F27B4030B21D7\nCRC32  : 4396A35B\n\n내용 :\n메탈맥스 리턴즈는 크레아텍이 만들고 데이터이스트가 1995년에 낸 슈퍼패미컴용 RPG입니다. 문명이 무너진 세계에서 전차를 몰고 현상범을 쫓는 첫 작품을 다시 만들었습니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 편의기능은 L/R로 쪽을 넘기고 좌우 또는 A로 값을 바꿉니다.\n\n편의기능 SELECT+START 약 0.5초\n\n\n__________________________________________________________\n\nv0.8.5D_261226\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.5D_261226\n- 산에 부식됐을 때 상태가 일본어로 나오던 것을 고쳤습니다.\n- 이동 속도와 B 대시를 2배로 했을 때 화면에 줄무늬가 생기던 문제를 고쳤습니다.\n- 대사·전투 속도를 2배로 했을 때 무기 그림이 깨지던 문제를 고쳤습니다.\n- 이동 속도를 높이면 주인공이 화면 중앙에서 밀려나고 월드맵의 나무와 건물이 사라지던 문제를 고쳤습니다.",
-          "createdAt": "2027-01-02T09:31:13.955Z",
           "files": [
             {
               "name": "(메탈맥스 리턴즈 KR v0.8.5D_01) Metal Max Returns (Japan).xdelta",
@@ -10049,17 +10045,119 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.8.5D",
+          "date": "2026-12-26",
+          "path": "patch-library/games/sfc-8c0f3b64/versions/v0.8.5D",
+          "description": "",
+          "createdAt": "2027-01-02T09:31:13.955Z",
+          "revision": 1,
           "serial": 1,
+          "notes": "[패치별 적용 대상]\nfiles/(메탈맥스 리턴즈 KR v0.8.5D_01) Metal Max Returns (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(메탈맥스 리턴즈 KR v0.8.5D_01) Metal Max Returns (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  메탈맥스 리턴즈\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  0.8.5D\n\n원본롬 정보(일본어)\n용량   : 4,194,304 바이트 (4.00 MB)\nMD5    : 5C6821CB81C5B8F2B25F27B4030B21D7\nCRC32  : 4396A35B\n\n내용 :\n메탈맥스 리턴즈는 크레아텍이 만들고 데이터이스트가 1995년에 낸 슈퍼패미컴용 RPG입니다. 문명이 무너진 세계에서 전차를 몰고 현상범을 쫓는 첫 작품을 다시 만들었습니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 편의기능은 L/R로 쪽을 넘기고 좌우 또는 A로 값을 바꿉니다.\n\n편의기능 SELECT+START 약 0.5초\n\n\n__________________________________________________________\n\nv0.8.5D_261226\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.5D_261226\n- 산에 부식됐을 때 상태가 일본어로 나오던 것을 고쳤습니다.\n- 이동 속도와 B 대시를 2배로 했을 때 화면에 줄무늬가 생기던 문제를 고쳤습니다.\n- 대사·전투 속도를 2배로 했을 때 무기 그림이 깨지던 문제를 고쳤습니다.\n- 이동 속도를 높이면 주인공이 화면 중앙에서 밀려나고 월드맵의 나무와 건물이 사라지던 문제를 고쳤습니다.",
           "fingerprint": "c174c3a396e8c962818de6e81887ecd7597ba00a4db455c11cda7aefff7fca96"
         }
       ],
-      "intro": "메탈맥스 리턴즈는 크레아텍이 만들고 데이터이스트가 1995년에 낸 슈퍼패미컴용 RPG입니다. 문명이 무너진 세계에서 전차를 몰고 현상범을 쫓는 첫 작품을 다시 만들었습니다.",
-      "year": "1995",
-      "maker": "크레아테크 (Crea-Tech)",
+      "latestVersion": "0.8.5D",
+      "updatedAt": "2027-01-02T09:31:13.955Z"
+    },
+    {
+      "id": "sfc-c827311d",
+      "title": "G.O.D",
+      "platform": "SFC",
+      "aliases": [],
+      "latestVersion": "0.9.6F",
+      "updatedAt": "2027-01-02T09:32:02.654Z",
+      "versions": [
+        {
+          "version": "0.9.6F",
+          "revisionId": "v0.9.6F",
+          "revision": 1,
+          "date": "2026-12-04",
+          "path": "patch-library/games/sfc-c827311d/versions/v0.9.6F",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/(G.O.D KR v0.9.6F_01) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\nSFC G.O.D 한글판 수정본 wip051\n작업명: SFC_갓_06_261204 / 2026-12-04\n\n이번 수정\n마지막 엔딩 화면의 일본어 あなたは神になりました。를\n당신은 신이 되었습니다.\n로 교체했습니다. 대사 문자열이 아니라 엔딩 전용 타일 그래픽에 남아 있던 문구입니다.\n\n기존처럼 작은 흰색·회색 한 줄 문구로 반영했습니다. 아래 GAME OVER와 다른 엔딩 화면,\n타일 배치, 팔레트 및 기존 wip050까지의 교정은 보존했습니다.\n\n사용\n포함된 SFC_GOD_KO_v0.9.6_wip051_261204_06.sfc을 실행하면 됩니다. 이 롬에는 패치가 이미 적용돼 있습니다.\n기존 일반 저장파일(.srm)을 사용하려면 롬과 저장파일의 기본 이름 및 저장 경로를 맞추십시오.\n엔딩 화면에서 만든 이전 강제 저장 상태는 예전 그래픽을 담고 있을 수 있습니다.\n문구 확인은 해당 화면이 새로 로드되도록 엔딩 화면 이전부터 진행하십시오.\n\n별도 패치를 적용할 경우\n*_from_JP.xdelta: 헤더 없는 일본판 3,145,728바이트에 적용합니다.\n일본판 SHA256: 0f44297a33081c24dcc41f8ce0b6a06a71843408667e066d0936acfdb5aa4344\n*_wip050_to_wip051_*.xdelta: 이전 wip050 4,194,304바이트에 적용합니다.\nwip050 SHA256: ec8e3a2711b5a48387ced3860ae67b7228de6469c2a92eb0abd2ea439be1f017\n두 패치는 각각 최종본을 만듭니다. 두 개를 연속 적용하지 않습니다.\n\n검수\n완성 롬에서 엔딩 그래픽을 다시 추출해 문구, 글자 잘림, 영문과 다른 두 화면의 보존을\n스크린샷 방식으로 퀵검수했습니다. 동봉 비교 이미지는 실제 롬의 그래픽을 복원한 것이며\n게임을 진행해서 찍은 실행 화면이라고 주장하지 않습니다. 별도 플레이·성능 검수는 하지 않았습니다.\n두 xdelta는 각각 재적용하여 완성 롬과 바이트 단위 일치를 확인했습니다.\n\n재현·검수 자료\nverification 폴더에 최종 롬 재추출, 변경 범위, 이미지 원본과 픽셀 변환,\n패치 재적용 검증 기록을 포함했습니다. 일반 이미지 검증과 실제 SFC 픽셀 변환 검증의\n범위 차이는 NATIVE_IMAGE_PROVENANCE.json에 기록했습니다.\n\n재현 빌드(Python3 표준 라이브러리)\npython rebuild/build_ending_fix.py --source 이전_wip050.sfc --manifest rebuild/ending_patch_manifest.json --output 수정본.sfc --report 빌드결과.json\n\n최종 롬 SHA256: 51de11fdd8a63e92a3b93011ec567b6a5bc860038a881fbd0c62b74f37ec206a",
+          "createdAt": "2027-01-02T09:32:02.654Z",
+          "files": [
+            {
+              "name": "(G.O.D KR v0.9.6F_01) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan).xdelta",
+              "path": "patch-library/games/sfc-c827311d/versions/v0.9.6F/files/(G.O.D KR v0.9.6F_01) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan).xdelta",
+              "size": 459333,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(G.O.D KR v0.9.6F_01) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 전후비교.png",
+              "path": "patch-library/games/sfc-c827311d/versions/v0.9.6F/files/(G.O.D KR v0.9.6F_01) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 전후비교.png",
+              "size": 17574,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(G.O.D KR v0.9.6F_01) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 배포문서.txt",
+              "path": "patch-library/games/sfc-c827311d/versions/v0.9.6F/files/(G.O.D KR v0.9.6F_01) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 배포문서.txt",
+              "size": 2535,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "SFC G.O.D 한글판 수정본 wip051\n작업명: SFC_갓_06_261204 / 2026-12-04\n\n이번 수정\n마지막 엔딩 화면의 일본어 あなたは神になりました。를\n당신은 신이 되었습니다.\n로 교체했습니다. 대사 문자열이 아니라 엔딩 전용 타일 그래픽에 남아 있던 문구입니다.\n\n기존처럼 작은 흰색·회색 한 줄 문구로 반영했습니다. 아래 GAME OVER와 다른 엔딩 화면,\n타일 배치, 팔레트 및 기존 wip050까지의 교정은 보존했습니다.\n\n사용\n포함된 SFC_GOD_KO_v0.9.6_wip051_261204_06.sfc을 실행하면 됩니다. 이 롬에는 패치가 이미 적용돼 있습니다.\n기존 일반 저장파일(.srm)을 사용하려면 롬과 저장파일의 기본 이름 및 저장 경로를 맞추십시오.\n엔딩 화면에서 만든 이전 강제 저장 상태는 예전 그래픽을 담고 있을 수 있습니다.\n문구 확인은 해당 화면이 새로 로드되도록 엔딩 화면 이전부터 진행하십시오.\n\n별도 패치를 적용할 경우\n*_from_JP.xdelta: 헤더 없는 일본판 3,145,728바이트에 적용합니다.\n일본판 SHA256: 0f44297a33081c24dcc41f8ce0b6a06a71843408667e066d0936acfdb5aa4344\n*_wip050_to_wip051_*.xdelta: 이전 wip050 4,194,304바이트에 적용합니다.\nwip050 SHA256: ec8e3a2711b5a48387ced3860ae67b7228de6469c2a92eb0abd2ea439be1f017\n두 패치는 각각 최종본을 만듭니다. 두 개를 연속 적용하지 않습니다.\n\n검수\n완성 롬에서 엔딩 그래픽을 다시 추출해 문구, 글자 잘림, 영문과 다른 두 화면의 보존을\n스크린샷 방식으로 퀵검수했습니다. 동봉 비교 이미지는 실제 롬의 그래픽을 복원한 것이며\n게임을 진행해서 찍은 실행 화면이라고 주장하지 않습니다. 별도 플레이·성능 검수는 하지 않았습니다.\n두 xdelta는 각각 재적용하여 완성 롬과 바이트 단위 일치를 확인했습니다.\n\n재현·검수 자료\nverification 폴더에 최종 롬 재추출, 변경 범위, 이미지 원본과 픽셀 변환,\n패치 재적용 검증 기록을 포함했습니다. 일반 이미지 검증과 실제 SFC 픽셀 변환 검증의\n범위 차이는 NATIVE_IMAGE_PROVENANCE.json에 기록했습니다.\n\n재현 빌드(Python3 표준 라이브러리)\npython rebuild/build_ending_fix.py --source 이전_wip050.sfc --manifest rebuild/ending_patch_manifest.json --output 수정본.sfc --report 빌드결과.json\n\n최종 롬 SHA256: 51de11fdd8a63e92a3b93011ec567b6a5bc860038a881fbd0c62b74f37ec206a\n"
+            },
+            {
+              "name": "(G.O.D KR v0.9.6F_01) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 스샷_05.png",
+              "path": "patch-library/games/sfc-c827311d/versions/v0.9.6F/files/(G.O.D KR v0.9.6F_01) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 스샷_05.png",
+              "size": 1525245,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(G.O.D KR v0.9.6F_01) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 스샷_04.png",
+              "path": "patch-library/games/sfc-c827311d/versions/v0.9.6F/files/(G.O.D KR v0.9.6F_01) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 스샷_04.png",
+              "size": 1543015,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(G.O.D KR v0.9.6F_01) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 스샷_03.png",
+              "path": "patch-library/games/sfc-c827311d/versions/v0.9.6F/files/(G.O.D KR v0.9.6F_01) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 스샷_03.png",
+              "size": 4464140,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(G.O.D KR v0.9.6F_01) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 스샷_02.png",
+              "path": "patch-library/games/sfc-c827311d/versions/v0.9.6F/files/(G.O.D KR v0.9.6F_01) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 스샷_02.png",
+              "size": 1472353,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(G.O.D KR v0.9.6F_01) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 스샷_01.png",
+              "path": "patch-library/games/sfc-c827311d/versions/v0.9.6F/files/(G.O.D KR v0.9.6F_01) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 스샷_01.png",
+              "size": 3886164,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/sfc-c827311d/versions/v0.9.6F/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/sfc-c827311d/versions/v0.9.6F/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/sfc-c827311d/versions/v0.9.6F/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 1,
+          "fingerprint": "4859bbf37d8e2d0529708048c7a3bdbe1ed270453a7f3a77192522e41a63d8bb"
+        }
+      ],
+      "intro": "『G.O.D 目覚めよと呼ぶ声が聴こえ』（ジー・オー・ディー めざめよとよぶこえがきこえ）は、インフィニティーおよびサードステージが開発しイマジニアが1996年12月20日に発売したスーパーファミコン用ロールプレイングゲーム。 物語は日本が舞台で、ゲームシステムはオーソドックスながら鬱展開やギャグ、パロディなどが織り交ぜられた世界観が特徴となっている。",
+      "year": "1996",
+      "maker": "インフィニティー, サードステージ, ダイス",
       "genre": "RPG",
-      "infoSource": "https://www.nintendo.co.jp/wii/vc/vc_mmr/vc_mmr_01.html"
+      "infoSource": "https://ja.wikipedia.org/wiki/G.O.D_%E7%9B%AE%E8%A6%9A%E3%82%81%E3%82%88%E3%81%A8%E5%91%BC%E3%81%B6%E5%A3%B0%E3%81%8C%E8%81%B4%E3%81%93%E3%81%88"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T09:31:13.955Z"
+  "updatedAt": "2027-01-02T09:32:02.654Z"
 }
