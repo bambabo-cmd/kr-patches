@@ -3,11 +3,19 @@
 > **검수 제보 안내**  
 > 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
-**기종:** MD · **최신:** v0.8.2A
+**기종:** MD · **최신:** v0.8.2B
 
-![플레이 화면 미리보기](versions/v0.8.2A/preview/scroll-preview.gif)
+![플레이 화면 미리보기](versions/v0.8.2B/preview/scroll-preview.gif)
 
-[40장 모아보기 · 4×10](versions/v0.8.2A/preview/contact-sheet-4x10.png)
+[40장 모아보기 · 4×10](versions/v0.8.2B/preview/contact-sheet-4x10.png)
+
+## 게임 소개
+
+작은 마법사 플링크가 재료를 모아 주문을 만들고, 붙잡힌 지도자들을 구하는 횡스크롤 액션 게임입니다. 숨은 길을 포함해 스테이지 52개가 있습니다.
+
+| 항목 | 내용 |
+| --- | --- |
+| 장르 | 액션 |
 
 [전체 작품 목록](../../README.md)
 
@@ -15,11 +23,122 @@
 
 | 버전 | 배포일 | 파일 수 | 전후 비교 |
 | --- | --- | --- | --- |
+| v0.8.2B | 2027-01-02 | 11 | [비교 1](versions/v0.8.2B/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2B_03%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png) · [비교 2](versions/v0.8.2B/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2B_03%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29%20%EC%8A%A4%EC%83%B7_%EB%B0%94%EB%80%90%ED%99%94%EB%A9%B4.png) · [비교 3](versions/v0.8.2B/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2B_03%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29%20%EC%8A%A4%EC%83%B7_%EB%B0%94%EB%80%90%ED%99%94%EB%A9%B4-2.png) |
 | v0.8.2A | 2026-12-29 | 10 | [비교 1](versions/v0.8.2A/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2A_02%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png) · [비교 2](versions/v0.8.2A/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2A_02%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29%20%EC%8A%A4%EC%83%B7_%EB%B0%94%EB%80%90%ED%99%94%EB%A9%B4.png) |
+
+## v0.8.2B
+
+**배포일:** 2027-01-02
+
+### 배포 내용
+
+    [패치별 적용 대상]
+    files/(플링크 KR v0.8.2B_03) Flink (Europe) (En,Fr,De).xdelta   →   일반판(파일명 기준)
+    files/(플링크 KR v0.8.2B_03) Flink (Europe) (En,Fr,De) 패처.html   →   일반판(파일명 기준)
+    [/적용 대상]
+    
+    *출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. 
+    *패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. 
+    
+    아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. 
+    
+    1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] 
+    2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] 
+    
+    게임명 :  플링크
+    제작자 :  동글이아빠
+    플랫폼 :  MD
+    장르 :  액션
+    패치버전 :  0.8.2B
+    
+    원본롬 정보(영어·프랑스어·독일어)
+    용량   : 1,048,576 바이트 (1.00 MB)
+    MD5    : 4B6DA602B30589B18BE136F60B8000B2
+    CRC32  : BEF9A4F4
+    
+    내용 :
+    작은 마법사 플링크가 재료를 모아 주문을 만들고, 붙잡힌 지도자들을 구하는 횡스크롤 액션 게임입니다. 숨은 길을 포함해 스테이지 52개가 있습니다.
+    
+    달라진 점
+    - 타이틀, 메뉴, 두루마리, 주문과 재료 이름, 대사, 엔딩, 제작진까지 한글로 나옵니다.
+    - 치트 메뉴는 5쪽 23항목입니다. 공격·방어 배수, 마력·잔기·재료·열쇠·컨티뉴 무한과 보충, 모든 주문, 이동 속도, 본문 넘김 속도, 레벨 이동, 구간 저장·불러오기를 고를 수 있습니다.
+    - 방어 30배에서도 화면 아래로 떨어지거나, 움직이는 화면에 끼이거나, 레벨 나가기를 고르면 원작대로 목숨이 줄고 되돌아갑니다. 갇히지 않게 남겨 둔 동작이며, 잔기 무한을 켜면 목숨은 줄지 않습니다.
+    - 2MB 롬과 SRAM 저장을 지원하는 에뮬레이터나 카트리지가 필요합니다. 지역은 일본 NTSC(60Hz)입니다.
+    - 이전 한글판의 게임 내 저장 파일(.srm)은 새 롬 이름에 맞춰 복사하면 이어 쓸 수 있습니다. 이전 판의 강제 저장(세이브스테이트)은 이어 쓰지 마세요.
+    
+    치트 메뉴 START+C (필드)
+    마력 즉시 회복 START+A (보스전 포함)
+    
+    
+    __________________________________________________________
+    
+    v0.8.2B_270102
+    
+    __________________________________________________________
+    
+    아래는 버전 이력
+    
+    v0.8.2B_270102
+    - 치트 메뉴의 "전투 표시"를 켜 두면 적이 몰리거나 보스와 싸울 때 게임이 멈추거나 검은 화면이 되던 문제를 고쳤습니다. 최종 보스전도 표시를 켠 채 할 수 있습니다.
+    
+    v0.8.2A_261229
+    - 일시정지 메뉴에서 주문이나 치트 화면을 둘러본 뒤 "두루마리 읽기" 글자가 깨지던 문제를 고쳤습니다.
+    - 타이틀에서 옵션에 들어갔다 나오면 "시작/옵션" 글자가 깨지던 문제를 고쳤습니다.
+    - 마력이 찼을 때 마력 병에 영어 글자 자국과 초록 점이 비치던 문제를 고쳤습니다.
+    - 치트 메뉴 아래 줄의 "치트"가 "트"로 잘리던 문제를 고쳤습니다.
+    - 방어 30배인데도 용암이나 빠지는 땅에서 바로 죽던 문제를 고쳤습니다. 이제 다치지 않고 뛰어서 나올 수 있습니다.
+
+### 전후 비교
+
+<p>
+<a href="versions/v0.8.2B/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2B_03%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png"><img src="versions/v0.8.2B/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2B_03%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png" width="320" alt="v0.8.2B 전후 비교 1" title="(플링크 KR v0.8.2B_03) Flink (Europe) (En,Fr,De) 전후비교.png"></a>
+<a href="versions/v0.8.2B/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2B_03%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29%20%EC%8A%A4%EC%83%B7_%EB%B0%94%EB%80%90%ED%99%94%EB%A9%B4.png"><img src="versions/v0.8.2B/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2B_03%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29%20%EC%8A%A4%EC%83%B7_%EB%B0%94%EB%80%90%ED%99%94%EB%A9%B4.png" width="320" alt="v0.8.2B 전후 비교 2" title="(플링크 KR v0.8.2B_03) Flink (Europe) (En,Fr,De) 스샷_바뀐화면.png"></a>
+<a href="versions/v0.8.2B/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2B_03%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29%20%EC%8A%A4%EC%83%B7_%EB%B0%94%EB%80%90%ED%99%94%EB%A9%B4-2.png"><img src="versions/v0.8.2B/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2B_03%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29%20%EC%8A%A4%EC%83%B7_%EB%B0%94%EB%80%90%ED%99%94%EB%A9%B4-2.png" width="320" alt="v0.8.2B 전후 비교 3" title="(플링크 KR v0.8.2B_03) Flink (Europe) (En,Fr,De) 스샷_바뀐화면-2.png"></a>
+</p>
+
+### 다운로드
+
+| 종류 | 파일 | 크기 |
+| --- | --- | --- |
+| 패치 | [(플링크 KR v0.8.2B\_03) Flink (Europe) (En,Fr,De).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-0ef1d6b0/versions/v0.8.2B/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2B_03%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29.xdelta) | 67.4 KiB |
+| HTML 패처 | [(플링크 KR v0.8.2B\_03) Flink (Europe) (En,Fr,De) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-0ef1d6b0/versions/v0.8.2B/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2B_03%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29%20%ED%8C%A8%EC%B2%98.html) | 2.3 MiB |
+| 배포문서 | [(플링크 KR v0.8.2B\_03) Flink (Europe) (En,Fr,De) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-0ef1d6b0/versions/v0.8.2B/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2B_03%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 3.0 KiB |
+| 스크린샷 | [(플링크 KR v0.8.2B\_03) Flink (Europe) (En,Fr,De) 스샷\_01\_000-020.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-0ef1d6b0/versions/v0.8.2B/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2B_03%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29%20%EC%8A%A4%EC%83%B7_01_000-020.png) | 1.2 MiB |
+| 스크린샷 | [(플링크 KR v0.8.2B\_03) Flink (Europe) (En,Fr,De) 스샷\_02\_020-040.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-0ef1d6b0/versions/v0.8.2B/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2B_03%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29%20%EC%8A%A4%EC%83%B7_02_020-040.png) | 1.1 MiB |
+| 스크린샷 | [(플링크 KR v0.8.2B\_03) Flink (Europe) (En,Fr,De) 스샷\_03\_040-060.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-0ef1d6b0/versions/v0.8.2B/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2B_03%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29%20%EC%8A%A4%EC%83%B7_03_040-060.png) | 1.1 MiB |
+| 스크린샷 | [(플링크 KR v0.8.2B\_03) Flink (Europe) (En,Fr,De) 스샷\_04\_060-080.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-0ef1d6b0/versions/v0.8.2B/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2B_03%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29%20%EC%8A%A4%EC%83%B7_04_060-080.png) | 1.1 MiB |
+| 스크린샷 | [(플링크 KR v0.8.2B\_03) Flink (Europe) (En,Fr,De) 스샷\_05\_080-100.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-0ef1d6b0/versions/v0.8.2B/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2B_03%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29%20%EC%8A%A4%EC%83%B7_05_080-100.png) | 1.3 MiB |
+
+### 스크린샷
+
+#### 스크린샷 1
+
+![스크린샷 1](versions/v0.8.2B/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2B_03%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29%20%EC%8A%A4%EC%83%B7_01_000-020.png)
+
+#### 스크린샷 2
+
+![스크린샷 2](versions/v0.8.2B/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2B_03%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29%20%EC%8A%A4%EC%83%B7_02_020-040.png)
+
+#### 스크린샷 3
+
+![스크린샷 3](versions/v0.8.2B/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2B_03%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29%20%EC%8A%A4%EC%83%B7_03_040-060.png)
+
+#### 스크린샷 4
+
+![스크린샷 4](versions/v0.8.2B/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2B_03%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29%20%EC%8A%A4%EC%83%B7_04_060-080.png)
+
+#### 스크린샷 5
+
+![스크린샷 5](versions/v0.8.2B/files/%28%ED%94%8C%EB%A7%81%ED%81%AC%20KR%20v0.8.2B_03%29%20Flink%20%28Europe%29%20%28En%2CFr%2CDe%29%20%EC%8A%A4%EC%83%B7_05_080-100.png)
+
 
 ## v0.8.2A
 
 **배포일:** 2026-12-29
+
+![플레이 화면 미리보기](versions/v0.8.2A/preview/scroll-preview.gif)
+
+[40장 모아보기 · 4×10](versions/v0.8.2A/preview/contact-sheet-4x10.png)
 
 ### 배포 내용
 

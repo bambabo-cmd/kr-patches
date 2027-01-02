@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 195개 · 배포 212개**
+**작품 195개 · 배포 213개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -58,7 +58,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | MD | [슈퍼시노비 1](games/md-5744f2ec/README.md) | v1.0D | 2026-11-16 |
 | MD | [슈퍼시노비 2](games/md-5a44f7a5/README.md) | v1.0C | 2026-11-15 |
 | MD | [언데드라인](games/md-eb7bc0f3/README.md) | v0.8.5 | 2026-12-29 |
-| MD | [플링크](games/md-0ef1d6b0/README.md) | v0.8.2A | 2026-12-29 |
+| MD | [플링크](games/md-0ef1d6b0/README.md) | v0.8.2B | 2027-01-02 |
 | MD | [피어솔라](games/md-7c1913eb/README.md) | v0.8.6A | 2026-12-30 |
 | MD | [GODs](games/md-29a23615/README.md) | v1.0 | 2026-11-12 |
 | MDCD | [바리암](games/mdcd-bc1cc520/README.md) | v1.0.3 | 2026-11-22 |
