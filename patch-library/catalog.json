@@ -13663,22 +13663,15 @@
       "updatedAt": "2027-01-02T09:58:28.935Z"
     },
     {
+      "intro": "에스트폴리스 전기 되살아나는 전설은 네버랜드 컴퍼니가 만들고 타이토가 2001년에 낸 게임보이 컬러용 RPG입니다. 퍼즐이 가득한 던전과 여러 동료가 함께 싸우는 전투가 특징입니다.",
+      "genre": "RPG",
       "id": "gbc-f7a93848",
       "title": "에스트폴리스 전기 되살아나는 전설",
       "platform": "GBC",
       "aliases": [],
-      "latestVersion": "0.9.5",
-      "updatedAt": "2027-01-02T09:58:55.968Z",
       "versions": [
         {
           "version": "0.9.5",
-          "revisionId": "v0.9.5",
-          "revision": 1,
-          "date": "2026-10-11",
-          "path": "patch-library/games/gbc-f7a93848/versions/v0.9.5",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(에스트폴리스 전기 되살아나는 전설 KR v0.9.5_WIP52) Estpolis Denki - Yomigaeru Densetsu (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  에스트폴리스 전기 되살아나는 전설\n제작자 :  동글이아빠\n플랫폼 :  GBC\n장르 :  RPG\n패치버전 :  0.9.5\n\n원본롬 정보(일본어)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : 222AA591B387A4B897B61961EBEB9FDB\nCRC32  : 54617416\n\n내용 :\n에스트폴리스 전기 되살아나는 전설은 네버랜드 컴퍼니가 만들고 타이토가 2001년에 낸 게임보이 컬러용 RPG입니다. 퍼즐이 가득한 던전과 여러 동료가 함께 싸우는 전투가 특징입니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 편의기능에서 일격필살, 방어 30배, 경험치·골드 배율, 전투 후 회복, 던전 탈출, 적 출현을 정합니다.\n- SELECT+B를 쓸 수 있습니다.\n- 고대의 동굴에서는 데이터 보호를 위해 편의기능이 열리지 않습니다.\n\n편의기능 필드에서 SELECT를 누른 채 START\n\n\n__________________________________________________________\n\nv0.9.5_261011\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.5_261011\n- 일부 저장 파일에서 편의기능 메뉴가 열리지 않던 문제를 고쳤습니다.\n- 던전 즉시 탈출이 메뉴만 닫고 이동하지 않던 문제를 고쳤습니다.\n- 스라니의 「정의의 피」, 「바보의 피」에서 ‘피’ 글자가 잘 보이도록 고쳤습니다.",
-          "createdAt": "2027-01-02T09:58:55.968Z",
           "files": [
             {
               "name": "(에스트폴리스 전기 되살아나는 전설 KR v0.9.5_WIP52) Estpolis Denki - Yomigaeru Densetsu (Japan).xdelta",
@@ -13743,14 +13736,135 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.9.5",
+          "date": "2026-10-11",
+          "path": "patch-library/games/gbc-f7a93848/versions/v0.9.5",
+          "description": "",
+          "createdAt": "2027-01-02T09:58:55.968Z",
+          "revision": 1,
           "serial": 1,
+          "notes": "[패치별 적용 대상]\nfiles/(에스트폴리스 전기 되살아나는 전설 KR v0.9.5_WIP52) Estpolis Denki - Yomigaeru Densetsu (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  에스트폴리스 전기 되살아나는 전설\n제작자 :  동글이아빠\n플랫폼 :  GBC\n장르 :  RPG\n패치버전 :  0.9.5\n\n원본롬 정보(일본어)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : 222AA591B387A4B897B61961EBEB9FDB\nCRC32  : 54617416\n\n내용 :\n에스트폴리스 전기 되살아나는 전설은 네버랜드 컴퍼니가 만들고 타이토가 2001년에 낸 게임보이 컬러용 RPG입니다. 퍼즐이 가득한 던전과 여러 동료가 함께 싸우는 전투가 특징입니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 편의기능에서 일격필살, 방어 30배, 경험치·골드 배율, 전투 후 회복, 던전 탈출, 적 출현을 정합니다.\n- SELECT+B를 쓸 수 있습니다.\n- 고대의 동굴에서는 데이터 보호를 위해 편의기능이 열리지 않습니다.\n\n편의기능 필드에서 SELECT를 누른 채 START\n\n\n__________________________________________________________\n\nv0.9.5_261011\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.5_261011\n- 일부 저장 파일에서 편의기능 메뉴가 열리지 않던 문제를 고쳤습니다.\n- 던전 즉시 탈출이 메뉴만 닫고 이동하지 않던 문제를 고쳤습니다.\n- 스라니의 「정의의 피」, 「바보의 피」에서 ‘피’ 글자가 잘 보이도록 고쳤습니다.",
           "fingerprint": "fed14b82822d3b6a774fb445570f63426eb71265d9150de873db9ee303784b9e"
         }
       ],
-      "intro": "에스트폴리스 전기 되살아나는 전설은 네버랜드 컴퍼니가 만들고 타이토가 2001년에 낸 게임보이 컬러용 RPG입니다. 퍼즐이 가득한 던전과 여러 동료가 함께 싸우는 전투가 특징입니다.",
-      "genre": "RPG"
+      "latestVersion": "0.9.5",
+      "updatedAt": "2027-01-02T09:58:55.968Z"
+    },
+    {
+      "id": "gbc-2452ae66",
+      "title": "개구리는 누굴 위해 종을 울리나",
+      "platform": "GBC",
+      "aliases": [],
+      "latestVersion": "1.1",
+      "updatedAt": "2027-01-02T09:59:30.521Z",
+      "versions": [
+        {
+          "version": "1.1",
+          "revisionId": "v1.1",
+          "revision": 1,
+          "date": "2026-11-12",
+          "path": "patch-library/games/gbc-2452ae66/versions/v1.1",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/(개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan).xdelta   →   원본용\n[/적용 대상]\n\n개구리를 위하여 종은 울린다 · 한글 DX 메뉴 수정본\n2026.11.12 · 24판\n\n20판 E6542FB9를 기준으로 메뉴 오류를 수정했습니다.\n\n새 게임 소지품 12칸의 초기 데이터와 지형 렌더링 코드가 같은 ROM 영역을 사용하던 문제를 수정했습니다.\n지형 코드를 옮기고 소지품 초기값을 원본처럼 복원했습니다.\n구판에서 저장한 소지품은 확인된 잘못된 초기값만 복구하며, 실제로 획득한 아이템을 유지합니다.\n\n사용 방법\n1. 수정 ROM으로 실행한 뒤 기존 일기 저장을 불러옵니다.\n2. 이미 메뉴가 열린 상태의 옛 순간저장을 불러왔다면 START로 닫고 다시 엽니다.\n3. 복구 후 게임 내 저장을 하면 정상 소지품 값으로 기록됩니다.\n\n완성 ROM   kaeru_kr_dx_20261107_16_opening_continuous.gbc\nCRC32      67DB61E7\nSHA-256    295145a0208f3a32a75d570dfba41ec5503fb6661cae70bbacd02a3ea642d672\n\n패치 선택\n20판 E6542FB9      kaeru_dx24_menu_from20.xdelta\n일본 원본 C18CD57A  (개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan).xdelta\n\n빌드 방법과 변경 소스는 source 폴더에 있습니다.\n실행 검수 환경과 결과는 검증결과.txt와 verification 폴더에 있습니다.",
+          "createdAt": "2027-01-02T09:59:30.521Z",
+          "files": [
+            {
+              "name": "(개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan).xdelta",
+              "path": "patch-library/games/gbc-2452ae66/versions/v1.1/files/(개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan).xdelta",
+              "size": 159357,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "original",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan) 배포문서.txt",
+              "path": "patch-library/games/gbc-2452ae66/versions/v1.1/files/(개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan) 배포문서.txt",
+              "size": 1298,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "개구리를 위하여 종은 울린다 · 한글 DX 메뉴 수정본\n2026.11.12 · 24판\n\n20판 E6542FB9를 기준으로 메뉴 오류를 수정했습니다.\n\n새 게임 소지품 12칸의 초기 데이터와 지형 렌더링 코드가 같은 ROM 영역을 사용하던 문제를 수정했습니다.\n지형 코드를 옮기고 소지품 초기값을 원본처럼 복원했습니다.\n구판에서 저장한 소지품은 확인된 잘못된 초기값만 복구하며, 실제로 획득한 아이템을 유지합니다.\n\n사용 방법\n1. 수정 ROM으로 실행한 뒤 기존 일기 저장을 불러옵니다.\n2. 이미 메뉴가 열린 상태의 옛 순간저장을 불러왔다면 START로 닫고 다시 엽니다.\n3. 복구 후 게임 내 저장을 하면 정상 소지품 값으로 기록됩니다.\n\n완성 ROM   kaeru_kr_dx_20261107_16_opening_continuous.gbc\nCRC32      67DB61E7\nSHA-256    295145a0208f3a32a75d570dfba41ec5503fb6661cae70bbacd02a3ea642d672\n\n패치 선택\n20판 E6542FB9      kaeru_dx24_menu_from20.xdelta\n일본 원본 C18CD57A  (개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan).xdelta\n\n빌드 방법과 변경 소스는 source 폴더에 있습니다.\n실행 검수 환경과 결과는 검증결과.txt와 verification 폴더에 있습니다.\n"
+            },
+            {
+              "name": "(개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan) 전후비교.png",
+              "path": "patch-library/games/gbc-2452ae66/versions/v1.1/files/(개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan) 전후비교.png",
+              "size": 42659,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan) 스샷_05.png",
+              "path": "patch-library/games/gbc-2452ae66/versions/v1.1/files/(개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan) 스샷_05.png",
+              "size": 2302627,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan) 스샷_04.png",
+              "path": "patch-library/games/gbc-2452ae66/versions/v1.1/files/(개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan) 스샷_04.png",
+              "size": 2083048,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan) 스샷_03.png",
+              "path": "patch-library/games/gbc-2452ae66/versions/v1.1/files/(개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan) 스샷_03.png",
+              "size": 1947842,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan) 스샷_02.png",
+              "path": "patch-library/games/gbc-2452ae66/versions/v1.1/files/(개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan) 스샷_02.png",
+              "size": 1370328,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan) 스샷_01.png",
+              "path": "patch-library/games/gbc-2452ae66/versions/v1.1/files/(개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan) 스샷_01.png",
+              "size": 1980921,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "(개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan) 전후비교-2.png",
+              "path": "patch-library/games/gbc-2452ae66/versions/v1.1/files/(개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan) 전후비교-2.png",
+              "size": 42659,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan) 전후비교-3.png",
+              "path": "patch-library/games/gbc-2452ae66/versions/v1.1/files/(개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan) 전후비교-3.png",
+              "size": 39624,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan) 전후비교-4.png",
+              "path": "patch-library/games/gbc-2452ae66/versions/v1.1/files/(개구리를 위해 종은 울린다 KR v1.1_01) Kaeru no Tame ni Kane wa Naru (Japan) 전후비교-4.png",
+              "size": 95053,
+              "category": "comparison",
+              "screenshotGroup": null
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/gbc-2452ae66/versions/v1.1/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/gbc-2452ae66/versions/v1.1/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/gbc-2452ae66/versions/v1.1/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 1,
+          "fingerprint": "4a6b005c79c2875ba7b02912f039b9946042c6c59b39cfe42a6f0b52a855d583"
+        }
+      ]
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T09:58:55.968Z"
+  "updatedAt": "2027-01-02T09:59:30.521Z"
 }
