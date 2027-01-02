@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 187개 · 배포 204개**
+**작품 188개 · 배포 205개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -75,6 +75,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | NDS | [무한항로](games/nds-a6f7356c/README.md) | v0.9.3E | 2026-12-30 |
 | NDS | [블러드 오브 바하무트](games/nds-b7eb135d/README.md) | v0.8.1 | 2026-12-29 |
 | NDS | [세계수의미궁](games/nds-c3c7fecb/README.md) | v0.8.7B | 2026-12-24 |
+| NDS | [세계수의미궁2](games/nds-2cd661fb/README.md) | v0.8.2G | 2026-12-24 |
 | NDS | [세계수의미궁3](games/nds-2bd66068/README.md) | v0.8.2G | 2026-12-25 |
 | NDS | [스커지 하이브](games/nds-46624772/README.md) | v0.9.14 | 2026-10-11 |
 | NDS | [어웨이 - 셔플던전](games/nds-c93fc42c/README.md) | v0.8.9B | 2026-12-29 |
