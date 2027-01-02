@@ -1,5 +1,8 @@
 # 아르고스의 전사
 
+> **검수 제보 안내**  
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+
 **기종:** ARC · **최신:** v1.1
 
 ![플레이 화면 미리보기](versions/v1.1/preview/scroll-preview.gif)

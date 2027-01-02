@@ -1,5 +1,8 @@
 # 베이스볼스타즈 컬러
 
+> **검수 제보 안내**  
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+
 **기종:** NGP · **최신:** v1.0D
 
 ![플레이 화면 미리보기](versions/v1.0D/preview/scroll-preview.gif)

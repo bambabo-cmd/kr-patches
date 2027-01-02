@@ -1,5 +1,8 @@
 # 신성기 오딧세이야2
 
+> **검수 제보 안내**  
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+
 **기종:** SFC · **최신:** v0.8.2
 
 ![플레이 화면 미리보기](versions/v0.8.2/preview/scroll-preview.gif)
