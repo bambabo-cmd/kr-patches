@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 60개 · 배포 73개**
+**작품 61개 · 배포 74개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -11,6 +11,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | GBA | [오리엔탈 블루 - 청의 천외](games/gba-95ad8c51/README.md) | v0.9.1A | 2027-01-02 |
 | GBA | [요괴도](games/gba-037aeef7/README.md) | v0.8A | 2026-12-30 |
 | GBA | [우주대작전 초코베이더](games/gba-867222c7/README.md) | v0.8.2 | 2026-12-30 |
+| GBA | [제로투어즈](games/gba-d5feffea/README.md) | v0.8.1 | 2026-12-27 |
 | GBA | [컴뱃 초로 Q](games/gba-f8f80a06/README.md) | v0.8.2 | 2026-12-30 |
 | GBA | [크로켓그레이트](games/gba-40fca646/README.md) | v0.8.3 | 2027-01-01 |
 | GBA | [테일즈오브더월드-서머너즈리니지](games/gba-7e6e9a8c/README.md) | v0.8.8A | 2027-01-02 |
