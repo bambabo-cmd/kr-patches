@@ -1,13 +1,10 @@
 # 로맨싱사가1
 
-> **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+**기종:** SFC · **최신:** v0.9.2A
 
-**기종:** SFC · **최신:** v0.9.2
+![플레이 화면 미리보기](versions/v0.9.2A/preview/scroll-preview.gif)
 
-![플레이 화면 미리보기](versions/v0.9.2/preview/scroll-preview.gif)
-
-[40장 모아보기 · 4×10](versions/v0.9.2/preview/contact-sheet-4x10.png)
+[40장 모아보기 · 4×10](versions/v0.9.2A/preview/contact-sheet-4x10.png)
 
 ## 게임 소개
 
@@ -26,11 +23,134 @@
 
 | 버전 | 배포일 | 파일 수 | 전후 비교 |
 | --- | --- | --- | --- |
+| v0.9.2A | 2027-01-02 | 11 | [비교 1](versions/v0.9.2A/files/%28%EB%A1%9C%EB%A7%A8%EC%8B%B1%EC%82%AC%EA%B0%80%201%20KR%20v0.9.2A_06%29%20Romancing%20Sa-Ga%20%28Japan%29%20%EC%8A%A4%EC%83%B7_%EB%B0%94%EB%80%90%ED%99%94%EB%A9%B4.png) · [비교 2](versions/v0.9.2A/files/%28%EB%A1%9C%EB%A7%A8%EC%8B%B1%EC%82%AC%EA%B0%80%201%20KR%20v0.9.2A_06%29%20Romancing%20Sa-Ga%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.gif) · [비교 3](versions/v0.9.2A/files/%28%EB%A1%9C%EB%A7%A8%EC%8B%B1%EC%82%AC%EA%B0%80%201%20KR%20v0.9.2A_06%29%20Romancing%20Sa-Ga%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png) |
 | v0.9.2 | 2026-12-29 | 9 | [비교 1](versions/v0.9.2/files/%EB%A1%9C%EB%A7%A8%EC%8B%B1%EC%82%AC%EA%B0%801_KR_v0.9.2_05_SFC_261229_%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png) |
+
+## v0.9.2A
+
+**배포일:** 2027-01-02
+
+### 배포 내용
+
+    이전 버전 스크린샷 · 4번 v0.9.2, 5번 v0.9.2, 1번 v0.9.2, 2번 v0.9.2, 3번 v0.9.2
+    
+    [패치별 적용 대상]
+    files/(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan).xdelta   →   일반판(파일명 기준)
+    files/(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 패처.html   →   일반판(파일명 기준)
+    [/적용 대상]
+    
+    *출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. 
+    *패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. 
+    
+    아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. 
+    
+    1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] 
+    2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] 
+    
+    게임명 :  로맨싱 사가
+    제작자 :  동글이아빠
+    플랫폼 :  SFC
+    장르 :  RPG
+    패치버전 :  0.9.2A
+    
+    원본롬 정보(일본어)
+    용량   : 1,048,576 바이트 (1.00 MB)
+    MD5    : 91D84CBB88F28C50F14C8302CFA1DCD1
+    CRC32  : 9684526D
+    
+    내용 :
+    1992년 스퀘어가 슈퍼 패미컴으로 출시한 RPG입니다. 여덟 주인공 중 한 명을 고르고 마르디아스 각지를 여행하며 사신 사루인에 맞섭니다. 고른 주인공과 여행 순서에 따라 만나는 사건이 달라집니다.
+    
+    달라진 점
+    - 편의기능 메뉴(필드에서 SELECT+START, L/R로 쪽 이동)
+      배율 : 공격 배수, 방어 배수, 전투 보상금, 성장 확률
+      전투 : 전투 후 회복, 전투 시간 경과, 적 이동 속도
+      이동·저장 : B 대시, 지역 이동, 던전 탈출, 어디서나 저장
+      자원 : 소지금 최대·감소 없음, 법력 감소 없음
+      표시 : 전투 표시(피격 외침·피해량), 진행 힌트
+    - 방어 배수를 무적으로 두면 피해와 상태 이상, 능력치 감소를 모두 막습니다.
+    - 소지품과 기술, 술법에 커서를 놓으면 설명이 나옵니다.
+    - 전투 표시는 처음부터 켜져 있고, 진행 힌트는 꺼져 있습니다.
+    - 이전 판에서 게임 안에 저장한 기록은 그대로 이어서 쓸 수 있습니다. 에뮬레이터의 상태 저장은 이전 판 것을 쓰지 마세요.
+    
+    편의기능 SELECT+START
+    즉시 회복 START+Y
+    
+    
+    __________________________________________________________
+    
+    v0.9.2A_270102
+    
+    __________________________________________________________
+    
+    아래는 버전 이력
+    
+    v0.9.2A_270102
+    - 소지품 종류가 많을 때 사용, 버리기, 팔기 목록 아래쪽의 이름이 다른 글자로 깨지던 문제를 고쳤습니다.
+    - 소지품 목록을 내릴 때 화면 왼쪽 끝에 설명 상자 조각이 비치던 문제를 고쳤습니다.
+    - 대형 화면에서 방어력이 '칸'으로 잘못 나오고 인물에 가려지던 것을 고쳤습니다.
+    - 필드에서 START+Y로 회복한 뒤 한쪽 단추를 먼저 떼면 메뉴나 일시 정지가 열리던 문제를 고쳤습니다.
+    - 빈 기록을 불러올 때 안내 문장이 상자 밖으로 나가던 것을 고쳤습니다.
+    - 이름을 입력할 때 한글과 영문을 바꾸면 위쪽 메뉴 글자가 잠깐 다른 글자로 바뀌던 것을 고쳤습니다.
+    
+    v0.9.2_261229
+    - 방어 배수를 무적으로 두면 피해뿐 아니라 상태 이상과 능력치 감소도 막습니다.
+    - START+Y 회복이 전투 중에도 됩니다.
+    - 지역 이동으로 최후의 던전에 갔을 때 움직이지 못하던 문제를 고쳤습니다.
+    - 장비, 저장, 지역 이동 화면과 마지막 던전의 연속 전투에서 글자가 안 보이던 문제를 고쳤습니다.
+    - 엔딩의 잘못된 대사와 말투, 마지막 전투 앞 선택지의 줄바꿈을 바로잡았습니다.
+
+### 전후 비교
+
+<p>
+<a href="versions/v0.9.2A/files/%28%EB%A1%9C%EB%A7%A8%EC%8B%B1%EC%82%AC%EA%B0%80%201%20KR%20v0.9.2A_06%29%20Romancing%20Sa-Ga%20%28Japan%29%20%EC%8A%A4%EC%83%B7_%EB%B0%94%EB%80%90%ED%99%94%EB%A9%B4.png"><img src="versions/v0.9.2A/files/%28%EB%A1%9C%EB%A7%A8%EC%8B%B1%EC%82%AC%EA%B0%80%201%20KR%20v0.9.2A_06%29%20Romancing%20Sa-Ga%20%28Japan%29%20%EC%8A%A4%EC%83%B7_%EB%B0%94%EB%80%90%ED%99%94%EB%A9%B4.png" width="320" alt="v0.9.2A 전후 비교 1" title="(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 스샷_바뀐화면.png"></a>
+<a href="versions/v0.9.2A/files/%28%EB%A1%9C%EB%A7%A8%EC%8B%B1%EC%82%AC%EA%B0%80%201%20KR%20v0.9.2A_06%29%20Romancing%20Sa-Ga%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.gif"><img src="versions/v0.9.2A/files/%28%EB%A1%9C%EB%A7%A8%EC%8B%B1%EC%82%AC%EA%B0%80%201%20KR%20v0.9.2A_06%29%20Romancing%20Sa-Ga%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.gif" width="320" alt="v0.9.2A 전후 비교 2" title="(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 전후비교.gif"></a>
+<a href="versions/v0.9.2A/files/%28%EB%A1%9C%EB%A7%A8%EC%8B%B1%EC%82%AC%EA%B0%80%201%20KR%20v0.9.2A_06%29%20Romancing%20Sa-Ga%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png"><img src="versions/v0.9.2A/files/%28%EB%A1%9C%EB%A7%A8%EC%8B%B1%EC%82%AC%EA%B0%80%201%20KR%20v0.9.2A_06%29%20Romancing%20Sa-Ga%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png" width="320" alt="v0.9.2A 전후 비교 3" title="(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 전후비교.png"></a>
+</p>
+
+### 다운로드
+
+| 종류 | 파일 | 크기 |
+| --- | --- | --- |
+| 패치 | [(로맨싱사가 1 KR v0.9.2A\_06) Romancing Sa-Ga (Japan).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-fccadb28/versions/v0.9.2A/files/%28%EB%A1%9C%EB%A7%A8%EC%8B%B1%EC%82%AC%EA%B0%80%201%20KR%20v0.9.2A_06%29%20Romancing%20Sa-Ga%20%28Japan%29.xdelta) | 738.3 KiB |
+| HTML 패처 | [(로맨싱사가 1 KR v0.9.2A\_06) Romancing Sa-Ga (Japan) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-fccadb28/versions/v0.9.2A/files/%28%EB%A1%9C%EB%A7%A8%EC%8B%B1%EC%82%AC%EA%B0%80%201%20KR%20v0.9.2A_06%29%20Romancing%20Sa-Ga%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 3.4 MiB |
+| 배포문서 | [(로맨싱사가 1 KR v0.9.2A\_06) Romancing Sa-Ga (Japan) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-fccadb28/versions/v0.9.2A/files/%28%EB%A1%9C%EB%A7%A8%EC%8B%B1%EC%82%AC%EA%B0%80%201%20KR%20v0.9.2A_06%29%20Romancing%20Sa-Ga%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 3.3 KiB |
+| 스크린샷 | [(로맨싱사가 1 KR v0.9.2A\_06) Romancing Sa-Ga (Japan) 스샷\_04\_060-080\_출처v0.9.2.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-fccadb28/versions/v0.9.2A/files/%28%EB%A1%9C%EB%A7%A8%EC%8B%B1%EC%82%AC%EA%B0%80%201%20KR%20v0.9.2A_06%29%20Romancing%20Sa-Ga%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04_060-080_%EC%B6%9C%EC%B2%98v0.9.2.png) | 1.3 MiB |
+| 스크린샷 | [(로맨싱사가 1 KR v0.9.2A\_06) Romancing Sa-Ga (Japan) 스샷\_05\_080-100\_출처v0.9.2.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-fccadb28/versions/v0.9.2A/files/%28%EB%A1%9C%EB%A7%A8%EC%8B%B1%EC%82%AC%EA%B0%80%201%20KR%20v0.9.2A_06%29%20Romancing%20Sa-Ga%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05_080-100_%EC%B6%9C%EC%B2%98v0.9.2.png) | 1.0 MiB |
+| 스크린샷 | [(로맨싱사가 1 KR v0.9.2A\_06) Romancing Sa-Ga (Japan) 스샷\_01\_000-020\_출처v0.9.2.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-fccadb28/versions/v0.9.2A/files/%28%EB%A1%9C%EB%A7%A8%EC%8B%B1%EC%82%AC%EA%B0%80%201%20KR%20v0.9.2A_06%29%20Romancing%20Sa-Ga%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01_000-020_%EC%B6%9C%EC%B2%98v0.9.2.png) | 783.3 KiB |
+| 스크린샷 | [(로맨싱사가 1 KR v0.9.2A\_06) Romancing Sa-Ga (Japan) 스샷\_02\_020-040\_출처v0.9.2.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-fccadb28/versions/v0.9.2A/files/%28%EB%A1%9C%EB%A7%A8%EC%8B%B1%EC%82%AC%EA%B0%80%201%20KR%20v0.9.2A_06%29%20Romancing%20Sa-Ga%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02_020-040_%EC%B6%9C%EC%B2%98v0.9.2.png) | 1.5 MiB |
+| 스크린샷 | [(로맨싱사가 1 KR v0.9.2A\_06) Romancing Sa-Ga (Japan) 스샷\_03\_040-060\_출처v0.9.2.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-fccadb28/versions/v0.9.2A/files/%28%EB%A1%9C%EB%A7%A8%EC%8B%B1%EC%82%AC%EA%B0%80%201%20KR%20v0.9.2A_06%29%20Romancing%20Sa-Ga%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03_040-060_%EC%B6%9C%EC%B2%98v0.9.2.png) | 1.5 MiB |
+
+### 스크린샷
+
+#### 스크린샷 1
+
+![스크린샷 1](versions/v0.9.2A/files/%28%EB%A1%9C%EB%A7%A8%EC%8B%B1%EC%82%AC%EA%B0%80%201%20KR%20v0.9.2A_06%29%20Romancing%20Sa-Ga%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01_000-020_%EC%B6%9C%EC%B2%98v0.9.2.png)
+
+#### 스크린샷 2
+
+![스크린샷 2](versions/v0.9.2A/files/%28%EB%A1%9C%EB%A7%A8%EC%8B%B1%EC%82%AC%EA%B0%80%201%20KR%20v0.9.2A_06%29%20Romancing%20Sa-Ga%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02_020-040_%EC%B6%9C%EC%B2%98v0.9.2.png)
+
+#### 스크린샷 3
+
+![스크린샷 3](versions/v0.9.2A/files/%28%EB%A1%9C%EB%A7%A8%EC%8B%B1%EC%82%AC%EA%B0%80%201%20KR%20v0.9.2A_06%29%20Romancing%20Sa-Ga%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03_040-060_%EC%B6%9C%EC%B2%98v0.9.2.png)
+
+#### 스크린샷 4
+
+![스크린샷 4](versions/v0.9.2A/files/%28%EB%A1%9C%EB%A7%A8%EC%8B%B1%EC%82%AC%EA%B0%80%201%20KR%20v0.9.2A_06%29%20Romancing%20Sa-Ga%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04_060-080_%EC%B6%9C%EC%B2%98v0.9.2.png)
+
+#### 스크린샷 5
+
+![스크린샷 5](versions/v0.9.2A/files/%28%EB%A1%9C%EB%A7%A8%EC%8B%B1%EC%82%AC%EA%B0%80%201%20KR%20v0.9.2A_06%29%20Romancing%20Sa-Ga%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05_080-100_%EC%B6%9C%EC%B2%98v0.9.2.png)
+
 
 ## v0.9.2
 
 **배포일:** 2026-12-29
+
+![플레이 화면 미리보기](versions/v0.9.2/preview/scroll-preview.gif)
+
+[40장 모아보기 · 4×10](versions/v0.9.2/preview/contact-sheet-4x10.png)
 
 ### 배포 내용
 

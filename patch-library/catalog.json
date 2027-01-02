@@ -2995,6 +2995,116 @@
       ],
       "versions": [
         {
+          "version": "0.9.2A",
+          "revisionId": "v0.9.2A",
+          "revision": 1,
+          "date": "2027-01-02",
+          "path": "patch-library/games/sfc-fccadb28/versions/v0.9.2A",
+          "description": "",
+          "notes": "이전 버전 스크린샷 · 4번 v0.9.2, 5번 v0.9.2, 1번 v0.9.2, 2번 v0.9.2, 3번 v0.9.2\n\n[패치별 적용 대상]\nfiles/(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  로맨싱 사가\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  0.9.2A\n\n원본롬 정보(일본어)\n용량   : 1,048,576 바이트 (1.00 MB)\nMD5    : 91D84CBB88F28C50F14C8302CFA1DCD1\nCRC32  : 9684526D\n\n내용 :\n1992년 스퀘어가 슈퍼 패미컴으로 출시한 RPG입니다. 여덟 주인공 중 한 명을 고르고 마르디아스 각지를 여행하며 사신 사루인에 맞섭니다. 고른 주인공과 여행 순서에 따라 만나는 사건이 달라집니다.\n\n달라진 점\n- 편의기능 메뉴(필드에서 SELECT+START, L/R로 쪽 이동)\n  배율 : 공격 배수, 방어 배수, 전투 보상금, 성장 확률\n  전투 : 전투 후 회복, 전투 시간 경과, 적 이동 속도\n  이동·저장 : B 대시, 지역 이동, 던전 탈출, 어디서나 저장\n  자원 : 소지금 최대·감소 없음, 법력 감소 없음\n  표시 : 전투 표시(피격 외침·피해량), 진행 힌트\n- 방어 배수를 무적으로 두면 피해와 상태 이상, 능력치 감소를 모두 막습니다.\n- 소지품과 기술, 술법에 커서를 놓으면 설명이 나옵니다.\n- 전투 표시는 처음부터 켜져 있고, 진행 힌트는 꺼져 있습니다.\n- 이전 판에서 게임 안에 저장한 기록은 그대로 이어서 쓸 수 있습니다. 에뮬레이터의 상태 저장은 이전 판 것을 쓰지 마세요.\n\n편의기능 SELECT+START\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.9.2A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.2A_270102\n- 소지품 종류가 많을 때 사용, 버리기, 팔기 목록 아래쪽의 이름이 다른 글자로 깨지던 문제를 고쳤습니다.\n- 소지품 목록을 내릴 때 화면 왼쪽 끝에 설명 상자 조각이 비치던 문제를 고쳤습니다.\n- 대형 화면에서 방어력이 '칸'으로 잘못 나오고 인물에 가려지던 것을 고쳤습니다.\n- 필드에서 START+Y로 회복한 뒤 한쪽 단추를 먼저 떼면 메뉴나 일시 정지가 열리던 문제를 고쳤습니다.\n- 빈 기록을 불러올 때 안내 문장이 상자 밖으로 나가던 것을 고쳤습니다.\n- 이름을 입력할 때 한글과 영문을 바꾸면 위쪽 메뉴 글자가 잠깐 다른 글자로 바뀌던 것을 고쳤습니다.\n\nv0.9.2_261229\n- 방어 배수를 무적으로 두면 피해뿐 아니라 상태 이상과 능력치 감소도 막습니다.\n- START+Y 회복이 전투 중에도 됩니다.\n- 지역 이동으로 최후의 던전에 갔을 때 움직이지 못하던 문제를 고쳤습니다.\n- 장비, 저장, 지역 이동 화면과 마지막 던전의 연속 전투에서 글자가 안 보이던 문제를 고쳤습니다.\n- 엔딩의 잘못된 대사와 말투, 마지막 전투 앞 선택지의 줄바꿈을 바로잡았습니다.",
+          "createdAt": "2027-01-02T09:02:39.422Z",
+          "files": [
+            {
+              "name": "(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan).xdelta",
+              "path": "patch-library/games/sfc-fccadb28/versions/v0.9.2A/files/(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan).xdelta",
+              "size": 756037,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 패처.html",
+              "path": "patch-library/games/sfc-fccadb28/versions/v0.9.2A/files/(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 패처.html",
+              "size": 3559982,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 배포문서.txt",
+              "path": "patch-library/games/sfc-fccadb28/versions/v0.9.2A/files/(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 배포문서.txt",
+              "size": 3393,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  로맨싱 사가\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  0.9.2A\n\n원본롬 정보(일본어)\n용량   : 1,048,576 바이트 (1.00 MB)\nMD5    : 91D84CBB88F28C50F14C8302CFA1DCD1\nCRC32  : 9684526D\n\n내용 :\n1992년 스퀘어가 슈퍼 패미컴으로 출시한 RPG입니다. 여덟 주인공 중 한 명을 고르고 마르디아스 각지를 여행하며 사신 사루인에 맞섭니다. 고른 주인공과 여행 순서에 따라 만나는 사건이 달라집니다.\n\n달라진 점\n- 편의기능 메뉴(필드에서 SELECT+START, L/R로 쪽 이동)\n  배율 : 공격 배수, 방어 배수, 전투 보상금, 성장 확률\n  전투 : 전투 후 회복, 전투 시간 경과, 적 이동 속도\n  이동·저장 : B 대시, 지역 이동, 던전 탈출, 어디서나 저장\n  자원 : 소지금 최대·감소 없음, 법력 감소 없음\n  표시 : 전투 표시(피격 외침·피해량), 진행 힌트\n- 방어 배수를 무적으로 두면 피해와 상태 이상, 능력치 감소를 모두 막습니다.\n- 소지품과 기술, 술법에 커서를 놓으면 설명이 나옵니다.\n- 전투 표시는 처음부터 켜져 있고, 진행 힌트는 꺼져 있습니다.\n- 이전 판에서 게임 안에 저장한 기록은 그대로 이어서 쓸 수 있습니다. 에뮬레이터의 상태 저장은 이전 판 것을 쓰지 마세요.\n\n편의기능 SELECT+START\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.9.2A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.2A_270102\n- 소지품 종류가 많을 때 사용, 버리기, 팔기 목록 아래쪽의 이름이 다른 글자로 깨지던 문제를 고쳤습니다.\n- 소지품 목록을 내릴 때 화면 왼쪽 끝에 설명 상자 조각이 비치던 문제를 고쳤습니다.\n- 대형 화면에서 방어력이 '칸'으로 잘못 나오고 인물에 가려지던 것을 고쳤습니다.\n- 필드에서 START+Y로 회복한 뒤 한쪽 단추를 먼저 떼면 메뉴나 일시 정지가 열리던 문제를 고쳤습니다.\n- 빈 기록을 불러올 때 안내 문장이 상자 밖으로 나가던 것을 고쳤습니다.\n- 이름을 입력할 때 한글과 영문을 바꾸면 위쪽 메뉴 글자가 잠깐 다른 글자로 바뀌던 것을 고쳤습니다.\n\nv0.9.2_261229\n- 방어 배수를 무적으로 두면 피해뿐 아니라 상태 이상과 능력치 감소도 막습니다.\n- START+Y 회복이 전투 중에도 됩니다.\n- 지역 이동으로 최후의 던전에 갔을 때 움직이지 못하던 문제를 고쳤습니다.\n- 장비, 저장, 지역 이동 화면과 마지막 던전의 연속 전투에서 글자가 안 보이던 문제를 고쳤습니다.\n- 엔딩의 잘못된 대사와 말투, 마지막 전투 앞 선택지의 줄바꿈을 바로잡았습니다.\n"
+            },
+            {
+              "name": "(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 스샷_바뀐화면.png",
+              "path": "patch-library/games/sfc-fccadb28/versions/v0.9.2A/files/(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 스샷_바뀐화면.png",
+              "size": 79989,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 전후비교.gif",
+              "path": "patch-library/games/sfc-fccadb28/versions/v0.9.2A/files/(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 전후비교.gif",
+              "size": 776131,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 전후비교.png",
+              "path": "patch-library/games/sfc-fccadb28/versions/v0.9.2A/files/(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 전후비교.png",
+              "size": 135090,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 스샷_04_060-080_출처v0.9.2.png",
+              "path": "patch-library/games/sfc-fccadb28/versions/v0.9.2A/files/(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 스샷_04_060-080_출처v0.9.2.png",
+              "size": 1347805,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 스샷_05_080-100_출처v0.9.2.png",
+              "path": "patch-library/games/sfc-fccadb28/versions/v0.9.2A/files/(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 스샷_05_080-100_출처v0.9.2.png",
+              "size": 1099584,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 스샷_01_000-020_출처v0.9.2.png",
+              "path": "patch-library/games/sfc-fccadb28/versions/v0.9.2A/files/(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 스샷_01_000-020_출처v0.9.2.png",
+              "size": 802069,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 스샷_02_020-040_출처v0.9.2.png",
+              "path": "patch-library/games/sfc-fccadb28/versions/v0.9.2A/files/(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 스샷_02_020-040_출처v0.9.2.png",
+              "size": 1579879,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 스샷_03_040-060_출처v0.9.2.png",
+              "path": "patch-library/games/sfc-fccadb28/versions/v0.9.2A/files/(로맨싱사가 1 KR v0.9.2A_06) Romancing Sa-Ga (Japan) 스샷_03_040-060_출처v0.9.2.png",
+              "size": 1601408,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/sfc-fccadb28/versions/v0.9.2A/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/sfc-fccadb28/versions/v0.9.2A/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/sfc-fccadb28/versions/v0.9.2A/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 6,
+          "fingerprint": "754cb77b1fa741aef403e5e799c3d4e5fd1d3e183b97c8cac66ce8d68d700938"
+        },
+        {
           "version": "0.9.2",
           "files": [
             {
@@ -3090,8 +3200,8 @@
           "fingerprint": "44663005ee1accf87f3464973ead1aef5cdeddb5fd873adc591816c1ba982572"
         }
       ],
-      "latestVersion": "0.9.2",
-      "updatedAt": "2027-01-01T02:05:10.982Z"
+      "latestVersion": "0.9.2A",
+      "updatedAt": "2027-01-02T09:02:39.422Z"
     },
     {
       "intro": "1998년에 게임보이로 나온 턴제 전략 게임입니다. 달을 장악한 가이치 제국에 맞서 연합군을 지휘합니다. 지형을 이용하고 적을 포위해 전력을 깎는 것이 핵심이며, 직접 맵을 만들어 즐길 수도 있습니다.",
@@ -3788,13 +3898,6 @@
       "versions": [
         {
           "version": "0.8.8A",
-          "revisionId": "v0.8.8A",
-          "revision": 1,
-          "date": "2027-01-02",
-          "path": "patch-library/games/gba-7e6e9a8c/versions/v0.8.8A",
-          "description": "",
-          "notes": "이전 버전 스크린샷 · 1번 v0.8.5, 2번 v0.8.5, 3번 v0.8.5, 4번 v0.8.5, 5번 v0.8.5\n\n[패치별 적용 대상]\nfiles/(테일즈 오브 더 월드 서머너즈 리니지 KR v0.8.8A_10) Tales of the World - Summoner's Lineage (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(테일즈 오브 더 월드 서머너즈 리니지 KR v0.8.8A_10) Tales of the World - Summoner's Lineage (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  테일즈 오브 더 월드 서머너즈 리니지\n제작자 :  동글이아빠\n플랫폼 :  GBA\n장르 :  시뮬레이션 RPG\n패치버전 :  0.8.8A\n\n원본롬 정보(일본어)\n용량   : 8,388,608 바이트 (8.00 MB)\nMD5    : 7BBD6798ACFBE798D1E458938AFC7A1A\nCRC32  : 9C534023\n\n내용 :\n2003년 게임보이 어드밴스로 나온 전략 RPG입니다. 소환사 클라스의 후손 프레인이 계약의 반지를 찾아 여행합니다. 거점을 점령해 마나를 모으고 동료와 몬스터를 불러 마왕군과 싸웁니다.\n\n달라진 점\n- 편의기능 메뉴 (게임 중 SELECT+START를 약 0.4초 누르면 열림)\n  배율 : 공격, 방어, 경험치, 마나, 드롭률 1~30배\n  전투·이동 : 전투 뒤 HP 회복, 상태 이상 회복, 아군 이동 범위 1.0~3.0배, 자동 진행\n  속도 : 대사, 이동, 전투 연출 1.0~2.0배\n  표시 : 전투 표시, 진행 힌트, 부대 수 표시, 전투 음악 변화\n- 공격 30배는 적을 한 번에 쓰러뜨리고, 방어 30배는 피해와 상태 이상, 즉사를 모두 막음\n- 장비를 고를 때 능력치 증감과 장착 가능 여부 표시\n- 이름을 한글과 영문으로 입력 가능\n- 월드맵에서 '공략하시겠습니까?'를 여러 번 취소하면 게임이 처음으로 되돌아가던 원작 오류 수정\n- 저장은 SRAM 32KB. 이전 버전의 게임 안 저장은 이어서 쓸 수 있고, 에뮬레이터 상태 저장은 이어 쓰지 말 것\n\n편의기능 SELECT+START\n즉시 회복 SELECT+L\n소프트 리셋 A+B+SELECT+START\n\n\n__________________________________________________________\n\nv0.8.8A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.8A_270102\n- SELECT+START 편의 메뉴를 닫은 뒤 화면에 검은 가로줄이 남던 것을 고쳤습니다.\n\nv0.8.8_261230\n방어 30배에서도 독, 석화 등 상태 이상과 즉사 공격에 당하던 문제를 고쳤습니다. 이제 피해, 상태 이상, 즉사를 모두 막습니다.\n원래 피해가 0인 적에게 공격 20배와 30배가 듣지 않던 문제를 고쳤습니다.\nSELECT+L 회복이 지도에서만 되던 것을 메뉴를 연 상태, 적 턴, 전투 중에도 되게 했습니다. 상태 이상도 함께 풀립니다.\n도감의 계통순 화면에 일본어로 남아 있던 계통 이름 15개를 번역했습니다.\n어색하거나 띄어쓰기가 틀린 대사 두 줄을 고쳤습니다.\n장비, 스킬, 특성 표시 글자의 받침이 테두리에 붙어 보이던 것을 고쳤습니다.\n\nv0.8.7_261226\n월드맵에서 '공략하시겠습니까?'를 여러 번 취소하면 게임이 처음으로 되돌아가던 일본어판의 오류를 고쳤습니다.\n가고일이 공격받을 때 게임이 처음으로 되돌아가던 문제를 고쳤습니다.\n월드맵에서 번역되지 않았던 지명 한 곳을 '항구'로 고쳤습니다.\n무기, 방어구, 반지 등을 얻을 때 아이콘이 첫 글자를 가리던 문제를 고쳤습니다.",
-          "createdAt": "2027-01-02T09:02:23.147Z",
           "files": [
             {
               "name": "(테일즈 오브 더 월드 서머너즈 리니지 KR v0.8.8A_10) Tales of the World - Summoner's Lineage (Japan).xdelta",
@@ -3886,7 +3989,14 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.8.8A",
+          "date": "2027-01-02",
+          "path": "patch-library/games/gba-7e6e9a8c/versions/v0.8.8A",
+          "description": "",
+          "createdAt": "2027-01-02T09:02:23.147Z",
+          "revision": 1,
           "serial": 10,
+          "notes": "이전 버전 스크린샷 · 1번 v0.8.5, 2번 v0.8.5, 3번 v0.8.5, 4번 v0.8.5, 5번 v0.8.5\n\n[패치별 적용 대상]\nfiles/(테일즈 오브 더 월드 서머너즈 리니지 KR v0.8.8A_10) Tales of the World - Summoner's Lineage (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(테일즈 오브 더 월드 서머너즈 리니지 KR v0.8.8A_10) Tales of the World - Summoner's Lineage (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  테일즈 오브 더 월드 서머너즈 리니지\n제작자 :  동글이아빠\n플랫폼 :  GBA\n장르 :  시뮬레이션 RPG\n패치버전 :  0.8.8A\n\n원본롬 정보(일본어)\n용량   : 8,388,608 바이트 (8.00 MB)\nMD5    : 7BBD6798ACFBE798D1E458938AFC7A1A\nCRC32  : 9C534023\n\n내용 :\n2003년 게임보이 어드밴스로 나온 전략 RPG입니다. 소환사 클라스의 후손 프레인이 계약의 반지를 찾아 여행합니다. 거점을 점령해 마나를 모으고 동료와 몬스터를 불러 마왕군과 싸웁니다.\n\n달라진 점\n- 편의기능 메뉴 (게임 중 SELECT+START를 약 0.4초 누르면 열림)\n  배율 : 공격, 방어, 경험치, 마나, 드롭률 1~30배\n  전투·이동 : 전투 뒤 HP 회복, 상태 이상 회복, 아군 이동 범위 1.0~3.0배, 자동 진행\n  속도 : 대사, 이동, 전투 연출 1.0~2.0배\n  표시 : 전투 표시, 진행 힌트, 부대 수 표시, 전투 음악 변화\n- 공격 30배는 적을 한 번에 쓰러뜨리고, 방어 30배는 피해와 상태 이상, 즉사를 모두 막음\n- 장비를 고를 때 능력치 증감과 장착 가능 여부 표시\n- 이름을 한글과 영문으로 입력 가능\n- 월드맵에서 '공략하시겠습니까?'를 여러 번 취소하면 게임이 처음으로 되돌아가던 원작 오류 수정\n- 저장은 SRAM 32KB. 이전 버전의 게임 안 저장은 이어서 쓸 수 있고, 에뮬레이터 상태 저장은 이어 쓰지 말 것\n\n편의기능 SELECT+START\n즉시 회복 SELECT+L\n소프트 리셋 A+B+SELECT+START\n\n\n__________________________________________________________\n\nv0.8.8A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.8A_270102\n- SELECT+START 편의 메뉴를 닫은 뒤 화면에 검은 가로줄이 남던 것을 고쳤습니다.\n\nv0.8.8_261230\n방어 30배에서도 독, 석화 등 상태 이상과 즉사 공격에 당하던 문제를 고쳤습니다. 이제 피해, 상태 이상, 즉사를 모두 막습니다.\n원래 피해가 0인 적에게 공격 20배와 30배가 듣지 않던 문제를 고쳤습니다.\nSELECT+L 회복이 지도에서만 되던 것을 메뉴를 연 상태, 적 턴, 전투 중에도 되게 했습니다. 상태 이상도 함께 풀립니다.\n도감의 계통순 화면에 일본어로 남아 있던 계통 이름 15개를 번역했습니다.\n어색하거나 띄어쓰기가 틀린 대사 두 줄을 고쳤습니다.\n장비, 스킬, 특성 표시 글자의 받침이 테두리에 붙어 보이던 것을 고쳤습니다.\n\nv0.8.7_261226\n월드맵에서 '공략하시겠습니까?'를 여러 번 취소하면 게임이 처음으로 되돌아가던 일본어판의 오류를 고쳤습니다.\n가고일이 공격받을 때 게임이 처음으로 되돌아가던 문제를 고쳤습니다.\n월드맵에서 번역되지 않았던 지명 한 곳을 '항구'로 고쳤습니다.\n무기, 방어구, 반지 등을 얻을 때 아이콘이 첫 글자를 가리던 문제를 고쳤습니다.",
           "fingerprint": "942de18baa4f7991f4ab0feff33183a41c3cd4378b434b5315ebd6e25dbfe7a9"
         },
         {
@@ -6808,5 +6918,5 @@
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T09:02:23.147Z"
+  "updatedAt": "2027-01-02T09:02:39.422Z"
 }
