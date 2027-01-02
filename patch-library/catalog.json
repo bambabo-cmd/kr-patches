@@ -12925,6 +12925,116 @@
       ],
       "versions": [
         {
+          "version": "0.9.14A",
+          "revisionId": "v0.9.14A",
+          "revision": 1,
+          "date": "2027-01-02",
+          "path": "patch-library/games/nds-46624772/versions/v0.9.14A",
+          "description": "",
+          "notes": "이전 버전 스크린샷 · 1번 v0.9.14, 2번 v0.9.14, 3번 v0.9.14, 4번 v0.9.14, 5번 v0.9.14\n\n[패치별 적용 대상]\nfiles/(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es).xdelta   →   일반판(파일명 기준)\nfiles/(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  스커지 하이브\n제작자 :  동글이아빠\n플랫폼 :  NDS\n장르 :  액션\n패치버전 :  0.9.14A\n\n원본롬 정보(북미판)\n용량   : 16,777,216 바이트 (16.00 MB)\nMD5    : 1715A66B342D03315E0904B22756BCA3\nCRC32  : F677306F\n\n내용 :\n스커지 하이브는 오비털 미디어가 2006년에 낸 액션 게임입니다. 현상금 사냥꾼 젠오사 아르마가 외계 생명체에 점령된 연구소를 탐험합니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 치트 메뉴에서 데미지 감소, 공격력 강화, 경험치 배수, 회복 횟수 제한 없음, 다중 사격을 정합니다.\n\n편의기능 SELECT+START\n\n\n__________________________________________________________\n\nv0.9.14A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.14A_270102\n- 치트 메뉴를 열 때 아래 화면에 깨진 그림이, 닫을 때 하얀 화면이 잠깐 비치던 것을 고쳤습니다.\n- 일시정지가 열리는 도중 START를 다시 누르면 게임이 멈추던 것을 고쳤습니다.\n\nv0.9.14_261011\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
+          "createdAt": "2027-01-02T12:53:23.605Z",
+          "files": [
+            {
+              "name": "(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es).xdelta",
+              "path": "patch-library/games/nds-46624772/versions/v0.9.14A/files/(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es).xdelta",
+              "size": 179728,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 패처.html",
+              "path": "patch-library/games/nds-46624772/versions/v0.9.14A/files/(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 패처.html",
+              "size": 2539802,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 배포문서.txt",
+              "path": "patch-library/games/nds-46624772/versions/v0.9.14A/files/(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 배포문서.txt",
+              "size": 1705,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  스커지 하이브\n제작자 :  동글이아빠\n플랫폼 :  NDS\n장르 :  액션\n패치버전 :  0.9.14A\n\n원본롬 정보(북미판)\n용량   : 16,777,216 바이트 (16.00 MB)\nMD5    : 1715A66B342D03315E0904B22756BCA3\nCRC32  : F677306F\n\n내용 :\n스커지 하이브는 오비털 미디어가 2006년에 낸 액션 게임입니다. 현상금 사냥꾼 젠오사 아르마가 외계 생명체에 점령된 연구소를 탐험합니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 치트 메뉴에서 데미지 감소, 공격력 강화, 경험치 배수, 회복 횟수 제한 없음, 다중 사격을 정합니다.\n\n편의기능 SELECT+START\n\n\n__________________________________________________________\n\nv0.9.14A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.14A_270102\n- 치트 메뉴를 열 때 아래 화면에 깨진 그림이, 닫을 때 하얀 화면이 잠깐 비치던 것을 고쳤습니다.\n- 일시정지가 열리는 도중 START를 다시 누르면 게임이 멈추던 것을 고쳤습니다.\n\nv0.9.14_261011\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.\n"
+            },
+            {
+              "name": "(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 전후비교.png",
+              "path": "patch-library/games/nds-46624772/versions/v0.9.14A/files/(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 전후비교.png",
+              "size": 97661,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 전후비교-2.png",
+              "path": "patch-library/games/nds-46624772/versions/v0.9.14A/files/(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 전후비교-2.png",
+              "size": 219460,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 전후비교.gif",
+              "path": "patch-library/games/nds-46624772/versions/v0.9.14A/files/(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 전후비교.gif",
+              "size": 326894,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 스샷_01_출처v0.9.14.png",
+              "path": "patch-library/games/nds-46624772/versions/v0.9.14A/files/(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 스샷_01_출처v0.9.14.png",
+              "size": 1334953,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 스샷_02_출처v0.9.14.png",
+              "path": "patch-library/games/nds-46624772/versions/v0.9.14A/files/(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 스샷_02_출처v0.9.14.png",
+              "size": 2318070,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 스샷_03_출처v0.9.14.png",
+              "path": "patch-library/games/nds-46624772/versions/v0.9.14A/files/(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 스샷_03_출처v0.9.14.png",
+              "size": 2100462,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 스샷_04_출처v0.9.14.png",
+              "path": "patch-library/games/nds-46624772/versions/v0.9.14A/files/(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 스샷_04_출처v0.9.14.png",
+              "size": 1956893,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 스샷_05_출처v0.9.14.png",
+              "path": "patch-library/games/nds-46624772/versions/v0.9.14A/files/(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 스샷_05_출처v0.9.14.png",
+              "size": 2197174,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/nds-46624772/versions/v0.9.14A/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/nds-46624772/versions/v0.9.14A/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/nds-46624772/versions/v0.9.14A/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 26,
+          "fingerprint": "ac5568005929ad3d7e1171f91ad0280ee73d7716471cac5f1098f5c6fecbd53f"
+        },
+        {
           "version": "0.9.14",
           "files": [
             {
@@ -13001,8 +13111,8 @@
           "fingerprint": "006fe26e9a3a801d8dbb7b0b8b1d724b159e8a2be42c4b86eec538fa3127ea25"
         }
       ],
-      "latestVersion": "0.9.14",
-      "updatedAt": "2027-01-02T09:52:35.109Z"
+      "latestVersion": "0.9.14A",
+      "updatedAt": "2027-01-02T12:53:23.605Z"
     },
     {
       "intro": "미스틱 아크는 프로듀스가 만들고 에닉스가 1995년에 낸 슈퍼패미컴용 RPG입니다. 신비한 신전에서 깨어난 주인공이 여러 세계를 돌며 아크를 모읍니다.",
@@ -23657,22 +23767,18 @@
       "updatedAt": "2027-01-02T12:13:52.498Z"
     },
     {
+      "intro": "아르고스의 전사 패미컴판은 테크모가 1987년에 낸 패미컴용 액션 게임입니다. 원반 방패를 휘두르며 아르골 땅을 돌아다니고, 선인과 인드라를 만나 도구를 얻으며 길을 넓혀 갑니다.",
+      "year": "1986",
+      "maker": "테크모",
+      "genre": "액션 RPG",
+      "infoSource": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98_%EC%A0%84%EC%82%AC",
       "id": "fc-cca10de9",
       "title": "아르고스의 전사",
       "platform": "FC",
       "aliases": [],
-      "latestVersion": "1.0A",
-      "updatedAt": "2027-01-02T12:41:35.529Z",
       "versions": [
         {
           "version": "1.0A",
-          "revisionId": "v1.0A",
-          "revision": 1,
-          "date": "2027-01-02",
-          "path": "patch-library/games/fc-cca10de9/versions/v1.0A",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(아르고스의 전사 패미컴 KR v1.0A_04) Argos no Senshi (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(아르고스의 전사 패미컴 KR v1.0A_04) Argos no Senshi (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  아르고스의 전사 (패미컴판)\n제작자 :  동글이아빠\n플랫폼 :  FC\n장르 :  액션 RPG\n패치버전 :  1.0A\n\n원본롬 정보(일본어)\n용량   : 131,088 바이트 (0.13 MB)\nMD5    : B7631EB5AC42543E3CDDF6816AAE1BF8\nCRC32  : D2BBB3EE\n\n내용 :\n아르고스의 전사 패미컴판은 테크모가 1987년에 낸 패미컴용 액션 게임입니다. 원반 방패를 휘두르며 아르골 땅을 돌아다니고, 선인과 인드라를 만나 도구를 얻으며 길을 넓혀 갑니다.\n\n달라진 점\n- 타이틀 로고, 선인의 대사, 능력 화면을 한글로 바꿨습니다.\n- 편의 설정에서 공격력, 방어력, 성장치, 아이템 획득률 배수와 처치 후 회복, 정신력 무제한, B 대시 속도를 정합니다.\n- 편의 설정에서 지역과 신전으로 바로 이동하거나 던전을 탈출할 수 있습니다.\n- 편의 설정에서 진행을 저장하고 불러올 수 있습니다.\n- v1.0의 배터리 저장(.sav)은 그대로 이어집니다. 순간 저장(스테이트)은 이어지지 않으니 게임 안에서 저장한 뒤 바꿔 주세요.\n\n편의기능 START+SELECT\n즉시 회복 START+A\n\n\n__________________________________________________________\n\nv1.0A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0A_270102\n- FCEUmm 계열 에뮬레이터에서 검은 화면만 나오던 문제를 고쳤습니다.\n- 게임 오버 뒤 타이틀 로고가 깨지던 문제를 고쳤습니다.\n- 화면이 밝아질 때 맨 위에 잠깐 줄무늬가 보이던 문제를 고쳤습니다.\n\nv1.0_261117\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
-          "createdAt": "2027-01-02T12:41:35.529Z",
           "files": [
             {
               "name": "(아르고스의 전사 패미컴 KR v1.0A_04) Argos no Senshi (Japan).xdelta",
@@ -23764,17 +23870,21 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v1.0A",
+          "date": "2027-01-02",
+          "path": "patch-library/games/fc-cca10de9/versions/v1.0A",
+          "description": "",
+          "createdAt": "2027-01-02T12:41:35.529Z",
+          "revision": 1,
           "serial": 4,
+          "notes": "[패치별 적용 대상]\nfiles/(아르고스의 전사 패미컴 KR v1.0A_04) Argos no Senshi (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(아르고스의 전사 패미컴 KR v1.0A_04) Argos no Senshi (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  아르고스의 전사 (패미컴판)\n제작자 :  동글이아빠\n플랫폼 :  FC\n장르 :  액션 RPG\n패치버전 :  1.0A\n\n원본롬 정보(일본어)\n용량   : 131,088 바이트 (0.13 MB)\nMD5    : B7631EB5AC42543E3CDDF6816AAE1BF8\nCRC32  : D2BBB3EE\n\n내용 :\n아르고스의 전사 패미컴판은 테크모가 1987년에 낸 패미컴용 액션 게임입니다. 원반 방패를 휘두르며 아르골 땅을 돌아다니고, 선인과 인드라를 만나 도구를 얻으며 길을 넓혀 갑니다.\n\n달라진 점\n- 타이틀 로고, 선인의 대사, 능력 화면을 한글로 바꿨습니다.\n- 편의 설정에서 공격력, 방어력, 성장치, 아이템 획득률 배수와 처치 후 회복, 정신력 무제한, B 대시 속도를 정합니다.\n- 편의 설정에서 지역과 신전으로 바로 이동하거나 던전을 탈출할 수 있습니다.\n- 편의 설정에서 진행을 저장하고 불러올 수 있습니다.\n- v1.0의 배터리 저장(.sav)은 그대로 이어집니다. 순간 저장(스테이트)은 이어지지 않으니 게임 안에서 저장한 뒤 바꿔 주세요.\n\n편의기능 START+SELECT\n즉시 회복 START+A\n\n\n__________________________________________________________\n\nv1.0A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0A_270102\n- FCEUmm 계열 에뮬레이터에서 검은 화면만 나오던 문제를 고쳤습니다.\n- 게임 오버 뒤 타이틀 로고가 깨지던 문제를 고쳤습니다.\n- 화면이 밝아질 때 맨 위에 잠깐 줄무늬가 보이던 문제를 고쳤습니다.\n\nv1.0_261117\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
           "fingerprint": "aec09ae4bb610e52d7f3d8c0acbe568496376dbf43b6d9599c850fa4292e5b3f"
         }
       ],
-      "intro": "아르고스의 전사 패미컴판은 테크모가 1987년에 낸 패미컴용 액션 게임입니다. 원반 방패를 휘두르며 아르골 땅을 돌아다니고, 선인과 인드라를 만나 도구를 얻으며 길을 넓혀 갑니다.",
-      "year": "1986",
-      "maker": "테크모",
-      "genre": "액션 RPG",
-      "infoSource": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98_%EC%A0%84%EC%82%AC"
+      "latestVersion": "1.0A",
+      "updatedAt": "2027-01-02T12:41:35.529Z"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T12:41:35.529Z"
+  "updatedAt": "2027-01-02T12:53:23.605Z"
 }

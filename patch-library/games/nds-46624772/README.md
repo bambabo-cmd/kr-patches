@@ -3,11 +3,11 @@
 > **검수 제보 안내**  
 > 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
-**기종:** NDS · **최신:** v0.9.14
+**기종:** NDS · **최신:** v0.9.14A
 
-![플레이 화면 미리보기](versions/v0.9.14/preview/scroll-preview.gif)
+![플레이 화면 미리보기](versions/v0.9.14A/preview/scroll-preview.gif)
 
-[40장 모아보기 · 4×10](versions/v0.9.14/preview/contact-sheet-4x10.png)
+[40장 모아보기 · 4×10](versions/v0.9.14A/preview/contact-sheet-4x10.png)
 
 ## 게임 소개
 
@@ -26,11 +26,117 @@ Scurge: Hive is an action-adventure video game by Orbital Media released for the
 
 | 버전 | 배포일 | 파일 수 | 전후 비교 |
 | --- | --- | --- | --- |
+| v0.9.14A | 2027-01-02 | 11 | [비교 1](versions/v0.9.14A/files/%28%EC%8A%A4%EC%BB%A4%EC%A7%80%20%ED%95%98%EC%9D%B4%EB%B8%8C%20KR%20v0.9.14A_26%29%20Scurge%20-%20Hive%20%28USA%29%20%28En%2CFr%2CEs%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png) · [비교 2](versions/v0.9.14A/files/%28%EC%8A%A4%EC%BB%A4%EC%A7%80%20%ED%95%98%EC%9D%B4%EB%B8%8C%20KR%20v0.9.14A_26%29%20Scurge%20-%20Hive%20%28USA%29%20%28En%2CFr%2CEs%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90-2.png) · [비교 3](versions/v0.9.14A/files/%28%EC%8A%A4%EC%BB%A4%EC%A7%80%20%ED%95%98%EC%9D%B4%EB%B8%8C%20KR%20v0.9.14A_26%29%20Scurge%20-%20Hive%20%28USA%29%20%28En%2CFr%2CEs%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.gif) |
 | v0.9.14 | 2026-10-11 | 7 | — |
+
+## v0.9.14A
+
+**배포일:** 2027-01-02
+
+### 배포 내용
+
+    이전 버전 스크린샷 · 1번 v0.9.14, 2번 v0.9.14, 3번 v0.9.14, 4번 v0.9.14, 5번 v0.9.14
+    
+    [패치별 적용 대상]
+    files/(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es).xdelta   →   일반판(파일명 기준)
+    files/(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 패처.html   →   일반판(파일명 기준)
+    [/적용 대상]
+    
+    *출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. 
+    *패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. 
+    
+    아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. 
+    
+    1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] 
+    2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]
+    
+    게임명 :  스커지 하이브
+    제작자 :  동글이아빠
+    플랫폼 :  NDS
+    장르 :  액션
+    패치버전 :  0.9.14A
+    
+    원본롬 정보(북미판)
+    용량   : 16,777,216 바이트 (16.00 MB)
+    MD5    : 1715A66B342D03315E0904B22756BCA3
+    CRC32  : F677306F
+    
+    내용 :
+    스커지 하이브는 오비털 미디어가 2006년에 낸 액션 게임입니다. 현상금 사냥꾼 젠오사 아르마가 외계 생명체에 점령된 연구소를 탐험합니다.
+    
+    달라진 점
+    - 대사, 메뉴, 이름을 한글로 바꿨습니다.
+    - 치트 메뉴에서 데미지 감소, 공격력 강화, 경험치 배수, 회복 횟수 제한 없음, 다중 사격을 정합니다.
+    
+    편의기능 SELECT+START
+    
+    
+    __________________________________________________________
+    
+    v0.9.14A_270102
+    
+    __________________________________________________________
+    
+    아래는 버전 이력
+    
+    v0.9.14A_270102
+    - 치트 메뉴를 열 때 아래 화면에 깨진 그림이, 닫을 때 하얀 화면이 잠깐 비치던 것을 고쳤습니다.
+    - 일시정지가 열리는 도중 START를 다시 누르면 게임이 멈추던 것을 고쳤습니다.
+    
+    v0.9.14_261011
+    - 지금까지의 번역과 편의기능을 모은 배포본입니다.
+
+### 전후 비교
+
+<p>
+<a href="versions/v0.9.14A/files/%28%EC%8A%A4%EC%BB%A4%EC%A7%80%20%ED%95%98%EC%9D%B4%EB%B8%8C%20KR%20v0.9.14A_26%29%20Scurge%20-%20Hive%20%28USA%29%20%28En%2CFr%2CEs%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png"><img src="versions/v0.9.14A/files/%28%EC%8A%A4%EC%BB%A4%EC%A7%80%20%ED%95%98%EC%9D%B4%EB%B8%8C%20KR%20v0.9.14A_26%29%20Scurge%20-%20Hive%20%28USA%29%20%28En%2CFr%2CEs%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png" width="320" alt="v0.9.14A 전후 비교 1" title="(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 전후비교.png"></a>
+<a href="versions/v0.9.14A/files/%28%EC%8A%A4%EC%BB%A4%EC%A7%80%20%ED%95%98%EC%9D%B4%EB%B8%8C%20KR%20v0.9.14A_26%29%20Scurge%20-%20Hive%20%28USA%29%20%28En%2CFr%2CEs%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90-2.png"><img src="versions/v0.9.14A/files/%28%EC%8A%A4%EC%BB%A4%EC%A7%80%20%ED%95%98%EC%9D%B4%EB%B8%8C%20KR%20v0.9.14A_26%29%20Scurge%20-%20Hive%20%28USA%29%20%28En%2CFr%2CEs%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90-2.png" width="320" alt="v0.9.14A 전후 비교 2" title="(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 전후비교-2.png"></a>
+<a href="versions/v0.9.14A/files/%28%EC%8A%A4%EC%BB%A4%EC%A7%80%20%ED%95%98%EC%9D%B4%EB%B8%8C%20KR%20v0.9.14A_26%29%20Scurge%20-%20Hive%20%28USA%29%20%28En%2CFr%2CEs%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.gif"><img src="versions/v0.9.14A/files/%28%EC%8A%A4%EC%BB%A4%EC%A7%80%20%ED%95%98%EC%9D%B4%EB%B8%8C%20KR%20v0.9.14A_26%29%20Scurge%20-%20Hive%20%28USA%29%20%28En%2CFr%2CEs%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.gif" width="320" alt="v0.9.14A 전후 비교 3" title="(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 전후비교.gif"></a>
+</p>
+
+### 다운로드
+
+| 종류 | 파일 | 크기 |
+| --- | --- | --- |
+| 패치 | [(스커지 하이브 KR v0.9.14A\_26) Scurge - Hive (USA) (En,Fr,Es).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-46624772/versions/v0.9.14A/files/%28%EC%8A%A4%EC%BB%A4%EC%A7%80%20%ED%95%98%EC%9D%B4%EB%B8%8C%20KR%20v0.9.14A_26%29%20Scurge%20-%20Hive%20%28USA%29%20%28En%2CFr%2CEs%29.xdelta) | 175.5 KiB |
+| HTML 패처 | [(스커지 하이브 KR v0.9.14A\_26) Scurge - Hive (USA) (En,Fr,Es) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-46624772/versions/v0.9.14A/files/%28%EC%8A%A4%EC%BB%A4%EC%A7%80%20%ED%95%98%EC%9D%B4%EB%B8%8C%20KR%20v0.9.14A_26%29%20Scurge%20-%20Hive%20%28USA%29%20%28En%2CFr%2CEs%29%20%ED%8C%A8%EC%B2%98.html) | 2.4 MiB |
+| 배포문서 | [(스커지 하이브 KR v0.9.14A\_26) Scurge - Hive (USA) (En,Fr,Es) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-46624772/versions/v0.9.14A/files/%28%EC%8A%A4%EC%BB%A4%EC%A7%80%20%ED%95%98%EC%9D%B4%EB%B8%8C%20KR%20v0.9.14A_26%29%20Scurge%20-%20Hive%20%28USA%29%20%28En%2CFr%2CEs%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 1.7 KiB |
+| 스크린샷 | [(스커지 하이브 KR v0.9.14A\_26) Scurge - Hive (USA) (En,Fr,Es) 스샷\_01\_출처v0.9.14.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-46624772/versions/v0.9.14A/files/%28%EC%8A%A4%EC%BB%A4%EC%A7%80%20%ED%95%98%EC%9D%B4%EB%B8%8C%20KR%20v0.9.14A_26%29%20Scurge%20-%20Hive%20%28USA%29%20%28En%2CFr%2CEs%29%20%EC%8A%A4%EC%83%B7_01_%EC%B6%9C%EC%B2%98v0.9.14.png) | 1.3 MiB |
+| 스크린샷 | [(스커지 하이브 KR v0.9.14A\_26) Scurge - Hive (USA) (En,Fr,Es) 스샷\_02\_출처v0.9.14.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-46624772/versions/v0.9.14A/files/%28%EC%8A%A4%EC%BB%A4%EC%A7%80%20%ED%95%98%EC%9D%B4%EB%B8%8C%20KR%20v0.9.14A_26%29%20Scurge%20-%20Hive%20%28USA%29%20%28En%2CFr%2CEs%29%20%EC%8A%A4%EC%83%B7_02_%EC%B6%9C%EC%B2%98v0.9.14.png) | 2.2 MiB |
+| 스크린샷 | [(스커지 하이브 KR v0.9.14A\_26) Scurge - Hive (USA) (En,Fr,Es) 스샷\_03\_출처v0.9.14.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-46624772/versions/v0.9.14A/files/%28%EC%8A%A4%EC%BB%A4%EC%A7%80%20%ED%95%98%EC%9D%B4%EB%B8%8C%20KR%20v0.9.14A_26%29%20Scurge%20-%20Hive%20%28USA%29%20%28En%2CFr%2CEs%29%20%EC%8A%A4%EC%83%B7_03_%EC%B6%9C%EC%B2%98v0.9.14.png) | 2.0 MiB |
+| 스크린샷 | [(스커지 하이브 KR v0.9.14A\_26) Scurge - Hive (USA) (En,Fr,Es) 스샷\_04\_출처v0.9.14.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-46624772/versions/v0.9.14A/files/%28%EC%8A%A4%EC%BB%A4%EC%A7%80%20%ED%95%98%EC%9D%B4%EB%B8%8C%20KR%20v0.9.14A_26%29%20Scurge%20-%20Hive%20%28USA%29%20%28En%2CFr%2CEs%29%20%EC%8A%A4%EC%83%B7_04_%EC%B6%9C%EC%B2%98v0.9.14.png) | 1.9 MiB |
+| 스크린샷 | [(스커지 하이브 KR v0.9.14A\_26) Scurge - Hive (USA) (En,Fr,Es) 스샷\_05\_출처v0.9.14.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-46624772/versions/v0.9.14A/files/%28%EC%8A%A4%EC%BB%A4%EC%A7%80%20%ED%95%98%EC%9D%B4%EB%B8%8C%20KR%20v0.9.14A_26%29%20Scurge%20-%20Hive%20%28USA%29%20%28En%2CFr%2CEs%29%20%EC%8A%A4%EC%83%B7_05_%EC%B6%9C%EC%B2%98v0.9.14.png) | 2.1 MiB |
+
+### 스크린샷
+
+#### 스크린샷 1
+
+![스크린샷 1](versions/v0.9.14A/files/%28%EC%8A%A4%EC%BB%A4%EC%A7%80%20%ED%95%98%EC%9D%B4%EB%B8%8C%20KR%20v0.9.14A_26%29%20Scurge%20-%20Hive%20%28USA%29%20%28En%2CFr%2CEs%29%20%EC%8A%A4%EC%83%B7_01_%EC%B6%9C%EC%B2%98v0.9.14.png)
+
+#### 스크린샷 2
+
+![스크린샷 2](versions/v0.9.14A/files/%28%EC%8A%A4%EC%BB%A4%EC%A7%80%20%ED%95%98%EC%9D%B4%EB%B8%8C%20KR%20v0.9.14A_26%29%20Scurge%20-%20Hive%20%28USA%29%20%28En%2CFr%2CEs%29%20%EC%8A%A4%EC%83%B7_02_%EC%B6%9C%EC%B2%98v0.9.14.png)
+
+#### 스크린샷 3
+
+![스크린샷 3](versions/v0.9.14A/files/%28%EC%8A%A4%EC%BB%A4%EC%A7%80%20%ED%95%98%EC%9D%B4%EB%B8%8C%20KR%20v0.9.14A_26%29%20Scurge%20-%20Hive%20%28USA%29%20%28En%2CFr%2CEs%29%20%EC%8A%A4%EC%83%B7_03_%EC%B6%9C%EC%B2%98v0.9.14.png)
+
+#### 스크린샷 4
+
+![스크린샷 4](versions/v0.9.14A/files/%28%EC%8A%A4%EC%BB%A4%EC%A7%80%20%ED%95%98%EC%9D%B4%EB%B8%8C%20KR%20v0.9.14A_26%29%20Scurge%20-%20Hive%20%28USA%29%20%28En%2CFr%2CEs%29%20%EC%8A%A4%EC%83%B7_04_%EC%B6%9C%EC%B2%98v0.9.14.png)
+
+#### 스크린샷 5
+
+![스크린샷 5](versions/v0.9.14A/files/%28%EC%8A%A4%EC%BB%A4%EC%A7%80%20%ED%95%98%EC%9D%B4%EB%B8%8C%20KR%20v0.9.14A_26%29%20Scurge%20-%20Hive%20%28USA%29%20%28En%2CFr%2CEs%29%20%EC%8A%A4%EC%83%B7_05_%EC%B6%9C%EC%B2%98v0.9.14.png)
+
 
 ## v0.9.14
 
 **배포일:** 2026-10-11
+
+![플레이 화면 미리보기](versions/v0.9.14/preview/scroll-preview.gif)
+
+[40장 모아보기 · 4×10](versions/v0.9.14/preview/contact-sheet-4x10.png)
 
 ### 배포 내용
 
