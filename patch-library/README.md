@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 196개 · 배포 215개**
+**작품 196개 · 배포 216개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -61,7 +61,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | MD | [플링크](games/md-0ef1d6b0/README.md) | v0.8.2B | 2027-01-02 |
 | MD | [피어솔라](games/md-7c1913eb/README.md) | v0.8.6A | 2026-12-30 |
 | MD | [GODs](games/md-29a23615/README.md) | v1.0 | 2026-11-12 |
-| MDCD | [바리암](games/mdcd-bc1cc520/README.md) | v1.0.3 | 2026-11-22 |
+| MDCD | [바리암](games/mdcd-bc1cc520/README.md) | v1.0G | 2027-01-02 |
 | MDCD | [샤이닝포스CD](games/mdcd-07d34da5/README.md) | v1.0C | 2027-01-02 |
 | MDCD | [쉐도우런 CD - ShadowRun-CD](games/mdcd-b0610191/README.md) | v0.9.5 | 2026-11-22 |
 | MDCD | [VAY](games/mdcd-02655721/README.md) | v0.8.1B | 2027-01-01 |

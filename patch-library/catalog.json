@@ -14896,6 +14896,81 @@
       ],
       "versions": [
         {
+          "version": "1.0G",
+          "revisionId": "v1.0G",
+          "revision": 1,
+          "date": "2027-01-02",
+          "path": "patch-library/games/mdcd-bc1cc520/versions/v1.0G",
+          "description": "",
+          "notes": "이전 버전 스크린샷 · 1번 v1.0A\n\n[패치별 적용 대상]\nfiles/(바리암 KR v1.0G_08) Bari-Arm (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(바리암 KR v1.0G_08) Bari-Arm (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  바리암\n제작자 :  동글이아빠\n플랫폼 :  MDCD\n장르 :  슈팅\n패치버전 :  1.0G\n\n원본롬 정보(일본어, Track 01)\n용량   : 16,849,728 바이트 (16.07 MB)\nMD5    : B085A96A1F51FD4F29900AF0BD1F86FD\nCRC32  : AF764474\n\n내용 :\n바리암은 휴먼이 1993년에 낸 메가CD용 가로 슈팅 게임입니다. 전투기와 로봇으로 변신하며 네 가지 무기로 싸웁니다.\n\n달라진 점\n- 메뉴와 이야기를 한글로 바꾸고 음성에는 한글 자막을 넣었습니다.\n- 자막은 가로, 세로, 끔 중에서 고릅니다.\n- 편의기능에서 무제한 컨티뉴, 특수무기 즉시 충전, 무적, 공격력, 스테이지 선택을 쓸 수 있습니다.\n- 한글 이름을 입력할 수 있습니다.\n\n편의기능 A+C+START 약 0.5초 (6버튼 패드는 MODE+START)\n\n\n__________________________________________________________\n\nv1.0G_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0G_270102\n- 편의기능 창을 여닫을 때 화면 전체가 잠깐 깨져 보이던 것을 고쳤습니다.\n\nv1.0F_261122\n- 오프닝에서 자막이 바뀔 때 이전 글자가 섞이던 것을 고치고, 게임 중 ‘기체 추가’를 ‘잔기 +1’로 바꿨습니다.\n\nv1.0.3_261122\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
+          "createdAt": "2027-01-02T12:35:23.566Z",
+          "files": [
+            {
+              "name": "(바리암 KR v1.0G_08) Bari-Arm (Japan).xdelta",
+              "path": "patch-library/games/mdcd-bc1cc520/versions/v1.0G/files/(바리암 KR v1.0G_08) Bari-Arm (Japan).xdelta",
+              "size": 384789,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(바리암 KR v1.0G_08) Bari-Arm (Japan) 패처.html",
+              "path": "patch-library/games/mdcd-bc1cc520/versions/v1.0G/files/(바리암 KR v1.0G_08) Bari-Arm (Japan) 패처.html",
+              "size": 3753858,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(바리암 KR v1.0G_08) Bari-Arm (Japan)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(바리암 KR v1.0G_08) Bari-Arm (Japan) 배포문서.txt",
+              "path": "patch-library/games/mdcd-bc1cc520/versions/v1.0G/files/(바리암 KR v1.0G_08) Bari-Arm (Japan) 배포문서.txt",
+              "size": 1873,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  바리암\n제작자 :  동글이아빠\n플랫폼 :  MDCD\n장르 :  슈팅\n패치버전 :  1.0G\n\n원본롬 정보(일본어, Track 01)\n용량   : 16,849,728 바이트 (16.07 MB)\nMD5    : B085A96A1F51FD4F29900AF0BD1F86FD\nCRC32  : AF764474\n\n내용 :\n바리암은 휴먼이 1993년에 낸 메가CD용 가로 슈팅 게임입니다. 전투기와 로봇으로 변신하며 네 가지 무기로 싸웁니다.\n\n달라진 점\n- 메뉴와 이야기를 한글로 바꾸고 음성에는 한글 자막을 넣었습니다.\n- 자막은 가로, 세로, 끔 중에서 고릅니다.\n- 편의기능에서 무제한 컨티뉴, 특수무기 즉시 충전, 무적, 공격력, 스테이지 선택을 쓸 수 있습니다.\n- 한글 이름을 입력할 수 있습니다.\n\n편의기능 A+C+START 약 0.5초 (6버튼 패드는 MODE+START)\n\n\n__________________________________________________________\n\nv1.0G_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0G_270102\n- 편의기능 창을 여닫을 때 화면 전체가 잠깐 깨져 보이던 것을 고쳤습니다.\n\nv1.0F_261122\n- 오프닝에서 자막이 바뀔 때 이전 글자가 섞이던 것을 고치고, 게임 중 ‘기체 추가’를 ‘잔기 +1’로 바꿨습니다.\n\nv1.0.3_261122\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.\n"
+            },
+            {
+              "name": "(바리암 KR v1.0G_08) Bari-Arm (Japan) 전후비교.png",
+              "path": "patch-library/games/mdcd-bc1cc520/versions/v1.0G/files/(바리암 KR v1.0G_08) Bari-Arm (Japan) 전후비교.png",
+              "size": 70587,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(바리암 KR v1.0G_08) Bari-Arm (Japan) 전후비교.gif",
+              "path": "patch-library/games/mdcd-bc1cc520/versions/v1.0G/files/(바리암 KR v1.0G_08) Bari-Arm (Japan) 전후비교.gif",
+              "size": 155600,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(바리암 KR v1.0G_08) Bari-Arm (Japan) 스샷_전체합본_4x10_출처v1.0A.png",
+              "path": "patch-library/games/mdcd-bc1cc520/versions/v1.0G/files/(바리암 KR v1.0G_08) Bari-Arm (Japan) 스샷_전체합본_4x10_출처v1.0A.png",
+              "size": 643663,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/mdcd-bc1cc520/versions/v1.0G/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/mdcd-bc1cc520/versions/v1.0G/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/mdcd-bc1cc520/versions/v1.0G/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 8,
+          "fingerprint": "7bbf619d75aba6dd07d4c5c96882bd309c4f689322246c1867eb816b8ddbf135"
+        },
+        {
           "version": "1.0.3",
           "files": [
             {
@@ -14972,8 +15047,8 @@
           "fingerprint": "06cebbaaf4a1013ccb9618e2cf747f241198498cbddf7a7eed682f1ddbf58abb"
         }
       ],
-      "latestVersion": "1.0.3",
-      "updatedAt": "2027-01-02T10:02:26.795Z"
+      "latestVersion": "1.0G",
+      "updatedAt": "2027-01-02T12:35:23.566Z"
     },
     {
       "intro": "도카폰 시리즈의 1인용 외전입니다. 던전을 탐험하며 상대의 다음 수를 읽고 가위바위보처럼 상성이 있는 행동을 골라 턴제 전투를 펼칩니다.",
@@ -23481,22 +23556,15 @@
       "updatedAt": "2027-01-02T11:19:02.016Z"
     },
     {
+      "intro": "아르고스의 십자검은 테크모의 허락을 받아 살리오가 1988년에 낸 세가 마크 III·마스터시스템용 액션 게임입니다. 아르고스의 전사를 옮긴 작품으로, 원반 방패를 휘두르며 5개 구역을 돌파합니다.",
+      "genre": "액션",
       "id": "sms-d483efdb",
       "title": "아르고스의 십자검",
       "platform": "SMS",
       "aliases": [],
-      "latestVersion": "1.0",
-      "updatedAt": "2027-01-02T12:13:52.498Z",
       "versions": [
         {
           "version": "1.0",
-          "revisionId": "v1.0",
-          "revision": 1,
-          "date": "2026-11-17",
-          "path": "patch-library/games/sms-d483efdb/versions/v1.0",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(아르고스의 십자검 마스터시스템 KR v1.0_02) Argos no Juujiken (Japan) (En).xdelta   →   일반판(파일명 기준)\nfiles/(아르고스의 십자검 마스터시스템 KR v1.0_02) Argos no Juujiken (Japan) (En) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  아르고스의 십자검 (마스터시스템판)\n제작자 :  동글이아빠\n플랫폼 :  SMS\n장르 :  액션\n패치버전 :  1.0\n\n원본롬 정보(일본어)\n용량   : 131,072 바이트 (0.12 MB)\nMD5    : 8E8B04B5A9FE7B6CDB25B6550E7A831E\nCRC32  : BAE75805\n\n내용 :\n아르고스의 십자검은 테크모의 허락을 받아 살리오가 1988년에 낸 세가 마크 III·마스터시스템용 액션 게임입니다. 아르고스의 전사를 옮긴 작품으로, 원반 방패를 휘두르며 5개 구역을 돌파합니다.\n\n달라진 점\n- 타이틀 로고와 화면의 문구를 한글로 바꿨습니다.\n- 편의 설정에서 공격력, 방어력, 전리품 빈도 배수와 공격 중 이동 속도, 처치 후 회복을 정합니다.\n- 편의 설정에서 제1구역부터 제5구역까지 바로 이동할 수 있습니다.\n- 편의 설정에서 진행을 저장할 수 있습니다.\n\n편의기능 PAUSE(일시정지)+1버튼\n\n\n__________________________________________________________\n\nv1.0_261117\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0_261117\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
-          "createdAt": "2027-01-02T12:13:52.498Z",
           "files": [
             {
               "name": "(아르고스의 십자검 마스터시스템 KR v1.0_02) Argos no Juujiken (Japan) (En).xdelta",
@@ -23574,14 +23642,21 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v1.0",
+          "date": "2026-11-17",
+          "path": "patch-library/games/sms-d483efdb/versions/v1.0",
+          "description": "",
+          "createdAt": "2027-01-02T12:13:52.498Z",
+          "revision": 1,
           "serial": 2,
+          "notes": "[패치별 적용 대상]\nfiles/(아르고스의 십자검 마스터시스템 KR v1.0_02) Argos no Juujiken (Japan) (En).xdelta   →   일반판(파일명 기준)\nfiles/(아르고스의 십자검 마스터시스템 KR v1.0_02) Argos no Juujiken (Japan) (En) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  아르고스의 십자검 (마스터시스템판)\n제작자 :  동글이아빠\n플랫폼 :  SMS\n장르 :  액션\n패치버전 :  1.0\n\n원본롬 정보(일본어)\n용량   : 131,072 바이트 (0.12 MB)\nMD5    : 8E8B04B5A9FE7B6CDB25B6550E7A831E\nCRC32  : BAE75805\n\n내용 :\n아르고스의 십자검은 테크모의 허락을 받아 살리오가 1988년에 낸 세가 마크 III·마스터시스템용 액션 게임입니다. 아르고스의 전사를 옮긴 작품으로, 원반 방패를 휘두르며 5개 구역을 돌파합니다.\n\n달라진 점\n- 타이틀 로고와 화면의 문구를 한글로 바꿨습니다.\n- 편의 설정에서 공격력, 방어력, 전리품 빈도 배수와 공격 중 이동 속도, 처치 후 회복을 정합니다.\n- 편의 설정에서 제1구역부터 제5구역까지 바로 이동할 수 있습니다.\n- 편의 설정에서 진행을 저장할 수 있습니다.\n\n편의기능 PAUSE(일시정지)+1버튼\n\n\n__________________________________________________________\n\nv1.0_261117\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0_261117\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
           "fingerprint": "cc758e9374ada30335d37324869dc6dae20f2d77019c3fc9367dbba088b8572e"
         }
       ],
-      "intro": "아르고스의 십자검은 테크모의 허락을 받아 살리오가 1988년에 낸 세가 마크 III·마스터시스템용 액션 게임입니다. 아르고스의 전사를 옮긴 작품으로, 원반 방패를 휘두르며 5개 구역을 돌파합니다.",
-      "genre": "액션"
+      "latestVersion": "1.0",
+      "updatedAt": "2027-01-02T12:13:52.498Z"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T12:13:52.498Z"
+  "updatedAt": "2027-01-02T12:35:23.566Z"
 }
