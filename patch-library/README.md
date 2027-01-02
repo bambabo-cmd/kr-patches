@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 197개 · 배포 219개**
+**작품 197개 · 배포 220개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -11,7 +11,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | 3DS | [진여신전생 스트레인지 저니](games/3ds-e7b2a092/README.md) | v0.8.9A | 2026-12-29 |
 | ARC | [아르고스의 전사](games/arc-82fed928/README.md) | v1.1 | 2026-11-17 |
 | FC | [아르고스의 전사](games/fc-cca10de9/README.md) | v1.0A | 2027-01-02 |
-| GB | [천지를먹다](games/gb-865d313d/README.md) | v0.9.4 | 2026-09-27 |
+| GB | [천지를먹다](games/gb-865d313d/README.md) | v0.9.5 | 2027-01-02 |
 | GB | [MonsterMaker1](games/gb-b224f50f/README.md) | v0.9.2 | 2026-10-17 |
 | GB | [MonsterMaker2](games/gb-b324f6a2/README.md) | v0.9.2 | 2026-10-17 |
 | GBA | [매지컬베케이션](games/gba-b06b313a/README.md) | v0.8.2 | 2026-12-29 |

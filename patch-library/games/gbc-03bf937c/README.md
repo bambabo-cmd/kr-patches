@@ -23,7 +23,7 @@
 
 | 버전 | 배포일 | 파일 수 | 전후 비교 |
 | --- | --- | --- | --- |
-| v0.9.5 | 2027-01-02 | 16 | [비교 1](versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png) · [비교 2](versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.gif) · [비교 3](versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_%EB%B0%94%EB%80%90%ED%99%94%EB%A9%B4.png) · [비교 4](versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90-2.gif) · [비교 5](versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90-2.png) · [비교 6](versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_%EB%B0%94%EB%80%90%ED%99%94%EB%A9%B4-2.png) |
+| v0.9.5 | 2027-01-02 | 11 | [비교 1](versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png) · [비교 2](versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.gif) · [비교 3](versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_%EB%B0%94%EB%80%90%ED%99%94%EB%A9%B4.png) |
 | v0.9.4 | 2026-11-09 | 7 | — |
 
 ## v0.9.5
@@ -32,11 +32,11 @@
 
 ### 배포 내용
 
+    이전 버전 스크린샷 · 1번 v0.9.4, 2번 v0.9.4, 3번 v0.9.4, 4번 v0.9.4, 5번 v0.9.4
+    
     [패치별 적용 대상]
     files/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan).xdelta   →   일반판(파일명 기준)
     files/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 패처.html   →   일반판(파일명 기준)
-    files/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan)-2.xdelta   →   일반판(파일명 기준)
-    files/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 패처-2.html   →   일반판(파일명 기준)
     [/적용 대상]
     
     *출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. 
@@ -94,9 +94,6 @@
 <a href="versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png"><img src="versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png" width="320" alt="v0.9.5 전후 비교 1" title="(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 전후비교.png"></a>
 <a href="versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.gif"><img src="versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.gif" width="320" alt="v0.9.5 전후 비교 2" title="(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 전후비교.gif"></a>
 <a href="versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_%EB%B0%94%EB%80%90%ED%99%94%EB%A9%B4.png"><img src="versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_%EB%B0%94%EB%80%90%ED%99%94%EB%A9%B4.png" width="320" alt="v0.9.5 전후 비교 3" title="(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 스샷_바뀐화면.png"></a>
-<a href="versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90-2.gif"><img src="versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90-2.gif" width="320" alt="v0.9.5 전후 비교 4" title="(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 전후비교-2.gif"></a>
-<a href="versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90-2.png"><img src="versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90-2.png" width="320" alt="v0.9.5 전후 비교 5" title="(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 전후비교-2.png"></a>
-<a href="versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_%EB%B0%94%EB%80%90%ED%99%94%EB%A9%B4-2.png"><img src="versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_%EB%B0%94%EB%80%90%ED%99%94%EB%A9%B4-2.png" width="320" alt="v0.9.5 전후 비교 6" title="(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 스샷_바뀐화면-2.png"></a>
 </p>
 
 ### 다운로드
@@ -106,35 +103,33 @@
 | 패치 | [(천지를 먹다 KR v0.9.5\_01) Tenchi o Kurau (Japan).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gbc-03bf937c/versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29.xdelta) | 207.9 KiB |
 | HTML 패처 | [(천지를 먹다 KR v0.9.5\_01) Tenchi o Kurau (Japan) 패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gbc-03bf937c/versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 2.5 MiB |
 | 배포문서 | [(천지를 먹다 KR v0.9.5\_01) Tenchi o Kurau (Japan) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gbc-03bf937c/versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 2.1 KiB |
-| 패치 | [(천지를 먹다 KR v0.9.5\_01) Tenchi o Kurau (Japan)-2.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gbc-03bf937c/versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29-2.xdelta) | 54.4 KiB |
-| HTML 패처 | [(천지를 먹다 KR v0.9.5\_01) Tenchi o Kurau (Japan) 패처-2.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gbc-03bf937c/versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%ED%8C%A8%EC%B2%98-2.html) | 2.3 MiB |
-| 스크린샷 | [(천지를 먹다 KR v0.9.5\_01) Tenchi o Kurau (Japan) 스샷\_01.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gbc-03bf937c/versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01.png) | 1.9 MiB |
-| 스크린샷 | [(천지를 먹다 KR v0.9.5\_01) Tenchi o Kurau (Japan) 스샷\_02.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gbc-03bf937c/versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02.png) | 2.1 MiB |
-| 스크린샷 | [(천지를 먹다 KR v0.9.5\_01) Tenchi o Kurau (Japan) 스샷\_03.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gbc-03bf937c/versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03.png) | 2.1 MiB |
-| 스크린샷 | [(천지를 먹다 KR v0.9.5\_01) Tenchi o Kurau (Japan) 스샷\_04.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gbc-03bf937c/versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04.png) | 2.0 MiB |
-| 스크린샷 | [(천지를 먹다 KR v0.9.5\_01) Tenchi o Kurau (Japan) 스샷\_05.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gbc-03bf937c/versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05.png) | 1.9 MiB |
+| 스크린샷 | [(천지를 먹다 KR v0.9.5\_01) Tenchi o Kurau (Japan) 스샷\_01\_출처v0.9.4.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gbc-03bf937c/versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01_%EC%B6%9C%EC%B2%98v0.9.4.png) | 2.4 MiB |
+| 스크린샷 | [(천지를 먹다 KR v0.9.5\_01) Tenchi o Kurau (Japan) 스샷\_02\_출처v0.9.4.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gbc-03bf937c/versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02_%EC%B6%9C%EC%B2%98v0.9.4.png) | 2.6 MiB |
+| 스크린샷 | [(천지를 먹다 KR v0.9.5\_01) Tenchi o Kurau (Japan) 스샷\_03\_출처v0.9.4.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gbc-03bf937c/versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03_%EC%B6%9C%EC%B2%98v0.9.4.png) | 2.6 MiB |
+| 스크린샷 | [(천지를 먹다 KR v0.9.5\_01) Tenchi o Kurau (Japan) 스샷\_04\_출처v0.9.4.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gbc-03bf937c/versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04_%EC%B6%9C%EC%B2%98v0.9.4.png) | 2.5 MiB |
+| 스크린샷 | [(천지를 먹다 KR v0.9.5\_01) Tenchi o Kurau (Japan) 스샷\_05\_출처v0.9.4.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gbc-03bf937c/versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05_%EC%B6%9C%EC%B2%98v0.9.4.png) | 2.1 MiB |
 
 ### 스크린샷
 
 #### 스크린샷 1
 
-![스크린샷 1](versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01.png)
+![스크린샷 1](versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01_%EC%B6%9C%EC%B2%98v0.9.4.png)
 
 #### 스크린샷 2
 
-![스크린샷 2](versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02.png)
+![스크린샷 2](versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02_%EC%B6%9C%EC%B2%98v0.9.4.png)
 
 #### 스크린샷 3
 
-![스크린샷 3](versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03.png)
+![스크린샷 3](versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03_%EC%B6%9C%EC%B2%98v0.9.4.png)
 
 #### 스크린샷 4
 
-![스크린샷 4](versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04.png)
+![스크린샷 4](versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04_%EC%B6%9C%EC%B2%98v0.9.4.png)
 
 #### 스크린샷 5
 
-![스크린샷 5](versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05.png)
+![스크린샷 5](versions/v0.9.5/files/%28%EC%B2%9C%EC%A7%80%EB%A5%BC%20%EB%A8%B9%EB%8B%A4%20KR%20v0.9.5_01%29%20Tenchi%20o%20Kurau%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05_%EC%B6%9C%EC%B2%98v0.9.4.png)
 
 
 ## v0.9.4
