@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 135개 · 배포 152개**
+**작품 136개 · 배포 153개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -66,6 +66,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | NDS | [에그몬스터 히어로-반숙영웅 외전](games/nds-7822ed95/README.md) | v0.8.3 | 2026-12-28 |
 | NDS | [엠블렘오브건담](games/nds-721011d9/README.md) | v0.8.2 | 2026-12-27 |
 | NDS | [카게의전설2](games/nds-92f58a9c/README.md) | v0.8.2 | 2026-12-30 |
+| NDS | [크로켓DS](games/nds-53eb5fe8/README.md) | v0.8.3 | 2026-12-29 |
 | NDS | [FrontMission 1st](games/nds-8fd7b2a7/README.md) | v0.9 | 2026-10-03 |
 | NDS | [SD건담 G제네레이션DS](games/nds-7ed4764c/README.md) | v0.8.3 | 2026-12-19 |
 | NG | [네오터프마스터](games/ng-9a77fc08/README.md) | v1.0 | 2026-11-17 |
