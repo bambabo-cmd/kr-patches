@@ -11989,22 +11989,15 @@
       "updatedAt": "2027-01-02T09:50:10.966Z"
     },
     {
+      "intro": "네오 터프 마스터즈 포켓은 SNK가 1999년에 낸 네오지오 포켓 컬러용 골프 게임입니다. 같은 이름의 네오지오 게임을 휴대용으로 옮겼습니다.",
+      "genre": "골프",
       "id": "ngp-7349a839",
       "title": "네오터프마스터 포켓",
       "platform": "NGP",
       "aliases": [],
-      "latestVersion": "1.0A",
-      "updatedAt": "2027-01-02T09:50:45.809Z",
       "versions": [
         {
           "version": "1.0A",
-          "revisionId": "v1.0A",
-          "revision": 1,
-          "date": "2026-11-17",
-          "path": "patch-library/games/ngp-7349a839/versions/v1.0A",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/Neo Turf Masters - Pocket Sports Series (World) (En,Ja) (네오터프마스터 포켓 KR v1.0A_05.xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  네오 터프 마스터즈 포켓\n제작자 :  동글이아빠\n플랫폼 :  NGPC\n장르 :  골프\n패치버전 :  1.0A\n\n원본롬 정보(일본·북미·유럽 공통)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : E055837BB0E227C1DDC3E68B0AA89AE9\nCRC32  : 317A66D2\n\n내용 :\n네오 터프 마스터즈 포켓은 SNK가 1999년에 낸 네오지오 포켓 컬러용 골프 게임입니다. 같은 이름의 네오지오 게임을 휴대용으로 옮겼습니다.\n\n달라진 점\n- 메뉴, 코스 안내, 경기 화면의 문구를 한글로 바꿨습니다.\n- 치트 메뉴에서 다시 치기, 벌타 없음, 바람 없음, 게이지 속도를 정합니다.\n\n편의기능 OPTION을 누른 채 B\n\n\n__________________________________________________________\n\nv1.0A_261117\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0A_261117\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
-          "createdAt": "2027-01-02T09:50:45.809Z",
           "files": [
             {
               "name": "Neo Turf Masters - Pocket Sports Series (World) (En,Ja) (네오터프마스터 포켓 KR v1.0A_05.xdelta",
@@ -12069,14 +12062,109 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v1.0A",
+          "date": "2026-11-17",
+          "path": "patch-library/games/ngp-7349a839/versions/v1.0A",
+          "description": "",
+          "createdAt": "2027-01-02T09:50:45.809Z",
+          "revision": 1,
           "serial": 5,
+          "notes": "[패치별 적용 대상]\nfiles/Neo Turf Masters - Pocket Sports Series (World) (En,Ja) (네오터프마스터 포켓 KR v1.0A_05.xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  네오 터프 마스터즈 포켓\n제작자 :  동글이아빠\n플랫폼 :  NGPC\n장르 :  골프\n패치버전 :  1.0A\n\n원본롬 정보(일본·북미·유럽 공통)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : E055837BB0E227C1DDC3E68B0AA89AE9\nCRC32  : 317A66D2\n\n내용 :\n네오 터프 마스터즈 포켓은 SNK가 1999년에 낸 네오지오 포켓 컬러용 골프 게임입니다. 같은 이름의 네오지오 게임을 휴대용으로 옮겼습니다.\n\n달라진 점\n- 메뉴, 코스 안내, 경기 화면의 문구를 한글로 바꿨습니다.\n- 치트 메뉴에서 다시 치기, 벌타 없음, 바람 없음, 게이지 속도를 정합니다.\n\n편의기능 OPTION을 누른 채 B\n\n\n__________________________________________________________\n\nv1.0A_261117\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0A_261117\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
           "fingerprint": "a6a8f881e6c2da1e6424466b27f139d10b4e13bd3cbe85dc73c4866c1156a1d3"
         }
       ],
-      "intro": "네오 터프 마스터즈 포켓은 SNK가 1999년에 낸 네오지오 포켓 컬러용 골프 게임입니다. 같은 이름의 네오지오 게임을 휴대용으로 옮겼습니다.",
-      "genre": "골프"
+      "latestVersion": "1.0A",
+      "updatedAt": "2027-01-02T09:50:45.809Z"
+    },
+    {
+      "id": "ngp-92b780ef",
+      "title": "베이스볼스타즈 컬러",
+      "platform": "NGP",
+      "aliases": [],
+      "latestVersion": "1.0D",
+      "updatedAt": "2027-01-02T09:51:13.583Z",
+      "versions": [
+        {
+          "version": "1.0D",
+          "revisionId": "v1.0D",
+          "revision": 1,
+          "date": "2026-11-17",
+          "path": "patch-library/games/ngp-92b780ef/versions/v1.0D",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/Baseball Stars Color - Pocket Sports Series (World) (En,Ja) (베이스볼스타즈 컬러 KR v1.0D_07.xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  베이스볼 스타즈 컬러\n제작자 :  동글이아빠\n플랫폼 :  NGPC\n장르 :  야구\n패치버전 :  1.0D\n\n원본롬 정보(일본·북미·유럽 공통)\n용량   : 1,048,576 바이트 (1.00 MB)\nMD5    : F2F296F4BE215E826FAC519FBA96609B\nCRC32  : FFA7E88D\n\n내용 :\n베이스볼 스타즈 컬러는 SNK가 1999년에 낸 네오지오 포켓 컬러용 야구 게임입니다. 조작이 쉽고 경기 진행이 빠릅니다.\n\n달라진 점\n- 메뉴와 경기 화면의 문구를 한글로 바꿨습니다.\n- 치트 메뉴에서 스트라이크, 볼, 아웃 수를 지울 수 있습니다.\n\n편의기능 타석·투구 화면에서 OPTION을 누른 채 B\n\n\n__________________________________________________________\n\nv1.0D_261117\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0D_261117\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
+          "createdAt": "2027-01-02T09:51:13.583Z",
+          "files": [
+            {
+              "name": "Baseball Stars Color - Pocket Sports Series (World) (En,Ja) (베이스볼스타즈 컬러 KR v1.0D_07.xdelta",
+              "path": "patch-library/games/ngp-92b780ef/versions/v1.0D/files/Baseball Stars Color - Pocket Sports Series (World) (En,Ja) (베이스볼스타즈 컬러 KR v1.0D_07.xdelta",
+              "size": 35104,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "Baseball Stars Color - Pocket Sports Series (World) (En,Ja) (베이스볼스타즈 컬러 KR v1.0D_07 배포문서.txt",
+              "path": "patch-library/games/ngp-92b780ef/versions/v1.0D/files/Baseball Stars Color - Pocket Sports Series (World) (En,Ja) (베이스볼스타즈 컬러 KR v1.0D_07 배포문서.txt",
+              "size": 1438,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  베이스볼 스타즈 컬러\n제작자 :  동글이아빠\n플랫폼 :  NGPC\n장르 :  야구\n패치버전 :  1.0D\n\n원본롬 정보(일본·북미·유럽 공통)\n용량   : 1,048,576 바이트 (1.00 MB)\nMD5    : F2F296F4BE215E826FAC519FBA96609B\nCRC32  : FFA7E88D\n\n내용 :\n베이스볼 스타즈 컬러는 SNK가 1999년에 낸 네오지오 포켓 컬러용 야구 게임입니다. 조작이 쉽고 경기 진행이 빠릅니다.\n\n달라진 점\n- 메뉴와 경기 화면의 문구를 한글로 바꿨습니다.\n- 치트 메뉴에서 스트라이크, 볼, 아웃 수를 지울 수 있습니다.\n\n편의기능 타석·투구 화면에서 OPTION을 누른 채 B\n\n\n__________________________________________________________\n\nv1.0D_261117\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0D_261117\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.\n"
+            },
+            {
+              "name": "Baseball Stars Color - Pocket Sports Series (World) (En,Ja) (베이스볼스타즈 컬러 KR v1.0D_07 스샷_05.png",
+              "path": "patch-library/games/ngp-92b780ef/versions/v1.0D/files/Baseball Stars Color - Pocket Sports Series (World) (En,Ja) (베이스볼스타즈 컬러 KR v1.0D_07 스샷_05.png",
+              "size": 1641213,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "Baseball Stars Color - Pocket Sports Series (World) (En,Ja) (베이스볼스타즈 컬러 KR v1.0D_07 스샷_04.png",
+              "path": "patch-library/games/ngp-92b780ef/versions/v1.0D/files/Baseball Stars Color - Pocket Sports Series (World) (En,Ja) (베이스볼스타즈 컬러 KR v1.0D_07 스샷_04.png",
+              "size": 2193569,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "Baseball Stars Color - Pocket Sports Series (World) (En,Ja) (베이스볼스타즈 컬러 KR v1.0D_07 스샷_03.png",
+              "path": "patch-library/games/ngp-92b780ef/versions/v1.0D/files/Baseball Stars Color - Pocket Sports Series (World) (En,Ja) (베이스볼스타즈 컬러 KR v1.0D_07 스샷_03.png",
+              "size": 2797158,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "Baseball Stars Color - Pocket Sports Series (World) (En,Ja) (베이스볼스타즈 컬러 KR v1.0D_07 스샷_02.png",
+              "path": "patch-library/games/ngp-92b780ef/versions/v1.0D/files/Baseball Stars Color - Pocket Sports Series (World) (En,Ja) (베이스볼스타즈 컬러 KR v1.0D_07 스샷_02.png",
+              "size": 2020713,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "Baseball Stars Color - Pocket Sports Series (World) (En,Ja) (베이스볼스타즈 컬러 KR v1.0D_07 스샷_01.png",
+              "path": "patch-library/games/ngp-92b780ef/versions/v1.0D/files/Baseball Stars Color - Pocket Sports Series (World) (En,Ja) (베이스볼스타즈 컬러 KR v1.0D_07 스샷_01.png",
+              "size": 2287403,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/ngp-92b780ef/versions/v1.0D/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/ngp-92b780ef/versions/v1.0D/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/ngp-92b780ef/versions/v1.0D/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 7,
+          "fingerprint": "328058b9337c242226136a91d0ad4dcc741f33cad1fe64a69684e12cab6ac86a"
+        }
+      ],
+      "intro": "베이스볼 스타즈 컬러는 SNK가 1999년에 낸 네오지오 포켓 컬러용 야구 게임입니다. 조작이 쉽고 경기 진행이 빠릅니다.",
+      "genre": "야구"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T09:50:45.809Z"
+  "updatedAt": "2027-01-02T09:51:13.583Z"
 }
