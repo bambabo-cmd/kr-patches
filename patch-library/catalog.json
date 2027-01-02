@@ -12169,18 +12169,9 @@
       "title": "네오터프마스터",
       "platform": "NG",
       "aliases": [],
-      "latestVersion": "1.0",
-      "updatedAt": "2027-01-02T09:51:43.639Z",
       "versions": [
         {
           "version": "1.0",
-          "revisionId": "v1.0",
-          "revision": 1,
-          "date": "2026-11-17",
-          "path": "patch-library/games/ng-9a77fc08/versions/v1.0",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/네오터프마스터_KR_v1.0_11_NG_261117_200-c1.xdelta   →   일반판(파일명 기준)\nfiles/네오터프마스터_KR_v1.0_11_NG_261117_200-c2.xdelta   →   일반판(파일명 기준)\nfiles/네오터프마스터_KR_v1.0_11_NG_261117_200-p1.xdelta   →   일반판(파일명 기준)\nfiles/네오터프마스터_KR_v1.0_11_NG_261117_200-s1.xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n네오 터프 마스터즈 (Neo Geo, NGH-200 / MAME 세트 turfmast) 한글 패치 turfmast_kr_20261117_11\r\n\r\n각 .xdelta 를 같은 이름의 원본 롬 파일에 적용하세요 (xdelta3 -d -s 원본 패치 결과).\r\n\r\n파일            원본 CRC32   패치 후 CRC32\r\n200-c1.bin      8E7BF41A     A253560E\r\n200-c2.bin      5A65A8CE     D3D1D204\r\n200-p1.bin      28C83048     1E4D3BC8\r\n200-s1.bin      9A5402B2     9C683E31\r\n\r\n바뀌지 않은 파일: 200-m1.bin, 200-v1.bin, 200-v2.bin, 200-v3.bin, 200-v4.bin",
-          "createdAt": "2027-01-02T09:51:43.639Z",
           "files": [
             {
               "name": "네오터프마스터_KR_v1.0_11_NG_261117_200-c1.xdelta",
@@ -12253,12 +12244,129 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v1.0",
+          "date": "2026-11-17",
+          "path": "patch-library/games/ng-9a77fc08/versions/v1.0",
+          "description": "",
+          "createdAt": "2027-01-02T09:51:43.639Z",
+          "revision": 1,
           "serial": 11,
+          "notes": "[패치별 적용 대상]\nfiles/네오터프마스터_KR_v1.0_11_NG_261117_200-c1.xdelta   →   일반판(파일명 기준)\nfiles/네오터프마스터_KR_v1.0_11_NG_261117_200-c2.xdelta   →   일반판(파일명 기준)\nfiles/네오터프마스터_KR_v1.0_11_NG_261117_200-p1.xdelta   →   일반판(파일명 기준)\nfiles/네오터프마스터_KR_v1.0_11_NG_261117_200-s1.xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n네오 터프 마스터즈 (Neo Geo, NGH-200 / MAME 세트 turfmast) 한글 패치 turfmast_kr_20261117_11\r\n\r\n각 .xdelta 를 같은 이름의 원본 롬 파일에 적용하세요 (xdelta3 -d -s 원본 패치 결과).\r\n\r\n파일            원본 CRC32   패치 후 CRC32\r\n200-c1.bin      8E7BF41A     A253560E\r\n200-c2.bin      5A65A8CE     D3D1D204\r\n200-p1.bin      28C83048     1E4D3BC8\r\n200-s1.bin      9A5402B2     9C683E31\r\n\r\n바뀌지 않은 파일: 200-m1.bin, 200-v1.bin, 200-v2.bin, 200-v3.bin, 200-v4.bin",
           "fingerprint": "67bc29850ba249f7888183501c5b30266a1e690b084244c18e37815412158cd6"
         }
-      ]
+      ],
+      "latestVersion": "1.0",
+      "updatedAt": "2027-01-02T09:51:43.639Z"
+    },
+    {
+      "id": "nds-c3c7fecb",
+      "title": "세계수의미궁",
+      "platform": "NDS",
+      "aliases": [
+        "세계수의 미궁",
+        "Etrian Odyssey",
+        "世界樹の迷宮"
+      ],
+      "latestVersion": "0.8.7B",
+      "updatedAt": "2027-01-02T09:52:06.288Z",
+      "versions": [
+        {
+          "version": "0.8.7B",
+          "revisionId": "v0.8.7B",
+          "revision": 1,
+          "date": "2026-12-24",
+          "path": "patch-library/games/nds-c3c7fecb/versions/v0.8.7B",
+          "description": "",
+          "notes": "이전 버전 스크린샷 · 1번 v0.8.7, 2번 v0.8.7, 3번 v0.8.7, 4번 v0.8.7\n\n[패치별 적용 대상]\nfiles/(세계수의 미궁 1 KR v0.8.7B_01) Sekaiju no Meikyuu (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(세계수의 미궁 1 KR v0.8.7B_01) Sekaiju no Meikyuu (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  세계수의 미궁\n제작자 :  동글이아빠\n플랫폼 :  NDS\n장르 :  던전 탐색 RPG\n패치버전 :  0.8.7B\n\n원본롬 정보(일본어)\n용량   : 16,777,216 바이트 (16.00 MB)\nMD5    : 9D560E45DDAD7057FD3192E2B88112A4\nCRC32  : EB27DA6E\n\n내용 :\n세계수의 미궁은 직접 꾸린 모험가 일행으로 거대한 수해를 내려가는 닌텐도 DS용 던전 RPG입니다. 직업 조합을 짜고 강적을 피해 길을 찾는 재미가 큽니다.\n\n달라진 점\n- 직업 조합과 강적을 피해 길을 찾는 재미가 큽니다. 지도를 손으로 그리거나 같은 길에서 전투를 반복하는 일이 부담스럽다면 탐험 치트를 이용하세요.\n- 마을 광장이나 던전에서 SELECT+START를 약 0.4초간 누릅니다. L/R로 쪽을 넘기고 상하로 항목, 좌우로 값을 바꿉니다. A로 적용하고 B로 취소합니다. 여관이나 중간 저장으로 설정도 저장됩니다.\n- 치트 2쪽의 힌트 개수, 힌트 내용, 지도에 ? 표시를 따로 켜고 끌 수 있습니다. 처음에는 모두 꺼져 있습니다. 지도에는 현재 층에서 위치를 확인한 목표만 표시됩니다.\n- 던전에서 멈춘 뒤 치트 첫 쪽에서 위 한 번, A로 중간 저장을 엽니다. 왼쪽으로 예를 선택하고 A로 저장합니다. 여관과 저장 칸을 공유합니다. 이어서 시작으로 현재 층과 위치에서 다시 시작합니다.\n- 직접 지도를 그리기 어렵다면 오토맵을 기본에서 왼쪽으로 한 번 옮겨 숨김 포함을 고르세요. 일반은 벽·문·계단·상자·채집과 피해 지형을, 숨김 포함은 숨은 길·함정·워프와 F.O.E. 출현 지점도 표시합니다.\n- 지하 1·11·12층에서는 지도 점수와 기준을 확인할 수 있습니다.\n- 11·12층의 지도 임무에서 점수가 통과해도 보고할 수 없던 문제를 수정했습니다. 일반 또는 숨김 포함을 A로 적용하고 미완료인 층에서 한 칸 이동한 뒤 대화를 끝까지 진행하세요. 기본 또는 자동 지도 OFF에서는 답사율도 61% 이상이어야 합니다.\n- 치트 1쪽에서 해당 임무의 층별 완료 상태나 답사율을 확인할 수 있습니다. 이동 속도는 1.0~2.0배입니다. B를 누른 채 빠르게 걸을 수 있습니다.\n- 일반 전투 빈도를 7단계로 조정합니다. SELECT를 누른 채 걸으면 일반 전투를 잠시 피합니다. 고정 전투와 이벤트 전투는 유지됩니다.\n- 공격·방어·경험치·획득금·드롭률을 조절하고 전투 후 회복, TP와 소지금 무제한을 선택할 수 있습니다. START+Y는 즉시 회복입니다.\n- 상태창과 장비창에 근력, 체력, 민첩, 행운, 기술을 한글로 표기했습니다. 설명에 쓰인 약어도 바꿨습니다.\n- 전투에 직업과 초상별 말투, 몬스터 종류 및 타격 속성에 따른 짧은 반응을 넣었습니다. 아군의 말투는 초상과 직업에서 착안한 창작 설정입니다.\n- 전투 표시는 피격, 데미지, 둘다, 없음 중 고릅니다. 숫자가 겹치면 한 번만 표시하고, 외침 뒤의 검은 네모를 없앴습니다.\n- 자음과 모음을 조합해 한글 이름을 만들고 지도에 메모를 남길 수 있습니다. 자세한 설명은 동봉한 사용 안내를 확인하세요.\n- 음악 감상은 처음부터 26곡 모두 열립니다. 좌우로 선택하고 A로 재생하거나 Y로 멈춥니다. 2편 인계 암호는 지하 25층을 클리어한 기록을 불러와 Y, SELECT 순서로 누른 뒤 확인합니다.\n- 일본판 원본에만 적용하세요. 이전 한글 패치와 겹쳐 적용하지 마세요. 기존 세이브는 먼저 백업해 주세요.\n\n편의기능 SELECT+START 약 0.4초 (마을 광장, 던전)\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.8.7B_261224\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.7B_261224\n- 첫 화면의 세 버튼과 마을 시설 목록, 치트 글씨를 키웠습니다. 마을에서 선택한 글자가 잠시 사라지던 문제와 아래 화면에 치트가 안 보이던 문제를 수정했습니다.\n- 대사와 모험가 등록 화면에 물마루Thin을 적용하고 글자가 좌우로 찌그러지던 문제를 고쳤습니다. 오프닝과 설정 제목을 16픽셀로 다시 만들고 전투, 캠프, 직업, 장비, 확인 버튼과 자판 글씨를 다듬었습니다.\n- 한글 자판의 ㄱ과 ㄳ을 구분하고 키 옆에 남던 점을 제거했습니다. 긴 전투 문구 47개의 줄바꿈을 조정했습니다.",
+          "createdAt": "2027-01-02T09:52:06.288Z",
+          "files": [
+            {
+              "name": "(세계수의 미궁 1 KR v0.8.7B_01) Sekaiju no Meikyuu (Japan).xdelta",
+              "path": "patch-library/games/nds-c3c7fecb/versions/v0.8.7B/files/(세계수의 미궁 1 KR v0.8.7B_01) Sekaiju no Meikyuu (Japan).xdelta",
+              "size": 672335,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(세계수의 미궁 1 KR v0.8.7B_01) Sekaiju no Meikyuu (Japan) 패처.html",
+              "path": "patch-library/games/nds-c3c7fecb/versions/v0.8.7B/files/(세계수의 미궁 1 KR v0.8.7B_01) Sekaiju no Meikyuu (Japan) 패처.html",
+              "size": 1916960,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(세계수의 미궁 1 KR v0.8.7B_01) Sekaiju no Meikyuu (Japan)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(세계수의 미궁 1 KR v0.8.7B_01) Sekaiju no Meikyuu (Japan) 배포문서.txt",
+              "path": "patch-library/games/nds-c3c7fecb/versions/v0.8.7B/files/(세계수의 미궁 1 KR v0.8.7B_01) Sekaiju no Meikyuu (Japan) 배포문서.txt",
+              "size": 5157,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  세계수의 미궁\n제작자 :  동글이아빠\n플랫폼 :  NDS\n장르 :  던전 탐색 RPG\n패치버전 :  0.8.7B\n\n원본롬 정보(일본어)\n용량   : 16,777,216 바이트 (16.00 MB)\nMD5    : 9D560E45DDAD7057FD3192E2B88112A4\nCRC32  : EB27DA6E\n\n내용 :\n세계수의 미궁은 직접 꾸린 모험가 일행으로 거대한 수해를 내려가는 닌텐도 DS용 던전 RPG입니다. 직업 조합을 짜고 강적을 피해 길을 찾는 재미가 큽니다.\n\n달라진 점\n- 직업 조합과 강적을 피해 길을 찾는 재미가 큽니다. 지도를 손으로 그리거나 같은 길에서 전투를 반복하는 일이 부담스럽다면 탐험 치트를 이용하세요.\n- 마을 광장이나 던전에서 SELECT+START를 약 0.4초간 누릅니다. L/R로 쪽을 넘기고 상하로 항목, 좌우로 값을 바꿉니다. A로 적용하고 B로 취소합니다. 여관이나 중간 저장으로 설정도 저장됩니다.\n- 치트 2쪽의 힌트 개수, 힌트 내용, 지도에 ? 표시를 따로 켜고 끌 수 있습니다. 처음에는 모두 꺼져 있습니다. 지도에는 현재 층에서 위치를 확인한 목표만 표시됩니다.\n- 던전에서 멈춘 뒤 치트 첫 쪽에서 위 한 번, A로 중간 저장을 엽니다. 왼쪽으로 예를 선택하고 A로 저장합니다. 여관과 저장 칸을 공유합니다. 이어서 시작으로 현재 층과 위치에서 다시 시작합니다.\n- 직접 지도를 그리기 어렵다면 오토맵을 기본에서 왼쪽으로 한 번 옮겨 숨김 포함을 고르세요. 일반은 벽·문·계단·상자·채집과 피해 지형을, 숨김 포함은 숨은 길·함정·워프와 F.O.E. 출현 지점도 표시합니다.\n- 지하 1·11·12층에서는 지도 점수와 기준을 확인할 수 있습니다.\n- 11·12층의 지도 임무에서 점수가 통과해도 보고할 수 없던 문제를 수정했습니다. 일반 또는 숨김 포함을 A로 적용하고 미완료인 층에서 한 칸 이동한 뒤 대화를 끝까지 진행하세요. 기본 또는 자동 지도 OFF에서는 답사율도 61% 이상이어야 합니다.\n- 치트 1쪽에서 해당 임무의 층별 완료 상태나 답사율을 확인할 수 있습니다. 이동 속도는 1.0~2.0배입니다. B를 누른 채 빠르게 걸을 수 있습니다.\n- 일반 전투 빈도를 7단계로 조정합니다. SELECT를 누른 채 걸으면 일반 전투를 잠시 피합니다. 고정 전투와 이벤트 전투는 유지됩니다.\n- 공격·방어·경험치·획득금·드롭률을 조절하고 전투 후 회복, TP와 소지금 무제한을 선택할 수 있습니다. START+Y는 즉시 회복입니다.\n- 상태창과 장비창에 근력, 체력, 민첩, 행운, 기술을 한글로 표기했습니다. 설명에 쓰인 약어도 바꿨습니다.\n- 전투에 직업과 초상별 말투, 몬스터 종류 및 타격 속성에 따른 짧은 반응을 넣었습니다. 아군의 말투는 초상과 직업에서 착안한 창작 설정입니다.\n- 전투 표시는 피격, 데미지, 둘다, 없음 중 고릅니다. 숫자가 겹치면 한 번만 표시하고, 외침 뒤의 검은 네모를 없앴습니다.\n- 자음과 모음을 조합해 한글 이름을 만들고 지도에 메모를 남길 수 있습니다. 자세한 설명은 동봉한 사용 안내를 확인하세요.\n- 음악 감상은 처음부터 26곡 모두 열립니다. 좌우로 선택하고 A로 재생하거나 Y로 멈춥니다. 2편 인계 암호는 지하 25층을 클리어한 기록을 불러와 Y, SELECT 순서로 누른 뒤 확인합니다.\n- 일본판 원본에만 적용하세요. 이전 한글 패치와 겹쳐 적용하지 마세요. 기존 세이브는 먼저 백업해 주세요.\n\n편의기능 SELECT+START 약 0.4초 (마을 광장, 던전)\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.8.7B_261224\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.7B_261224\n- 첫 화면의 세 버튼과 마을 시설 목록, 치트 글씨를 키웠습니다. 마을에서 선택한 글자가 잠시 사라지던 문제와 아래 화면에 치트가 안 보이던 문제를 수정했습니다.\n- 대사와 모험가 등록 화면에 물마루Thin을 적용하고 글자가 좌우로 찌그러지던 문제를 고쳤습니다. 오프닝과 설정 제목을 16픽셀로 다시 만들고 전투, 캠프, 직업, 장비, 확인 버튼과 자판 글씨를 다듬었습니다.\n- 한글 자판의 ㄱ과 ㄳ을 구분하고 키 옆에 남던 점을 제거했습니다. 긴 전투 문구 47개의 줄바꿈을 조정했습니다.\n"
+            },
+            {
+              "name": "(세계수의 미궁 1 KR v0.8.7B_01) Sekaiju no Meikyuu (Japan) 스샷_05.png",
+              "path": "patch-library/games/nds-c3c7fecb/versions/v0.8.7B/files/(세계수의 미궁 1 KR v0.8.7B_01) Sekaiju no Meikyuu (Japan) 스샷_05.png",
+              "size": 223329,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(세계수의 미궁 1 KR v0.8.7B_01) Sekaiju no Meikyuu (Japan) 스샷_01_000-020_출처v0.8.7.png",
+              "path": "patch-library/games/nds-c3c7fecb/versions/v0.8.7B/files/(세계수의 미궁 1 KR v0.8.7B_01) Sekaiju no Meikyuu (Japan) 스샷_01_000-020_출처v0.8.7.png",
+              "size": 2188700,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "(세계수의 미궁 1 KR v0.8.7B_01) Sekaiju no Meikyuu (Japan) 스샷_02_020-040_출처v0.8.7.png",
+              "path": "patch-library/games/nds-c3c7fecb/versions/v0.8.7B/files/(세계수의 미궁 1 KR v0.8.7B_01) Sekaiju no Meikyuu (Japan) 스샷_02_020-040_출처v0.8.7.png",
+              "size": 1600659,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(세계수의 미궁 1 KR v0.8.7B_01) Sekaiju no Meikyuu (Japan) 스샷_03_040-060_출처v0.8.7.png",
+              "path": "patch-library/games/nds-c3c7fecb/versions/v0.8.7B/files/(세계수의 미궁 1 KR v0.8.7B_01) Sekaiju no Meikyuu (Japan) 스샷_03_040-060_출처v0.8.7.png",
+              "size": 1620557,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(세계수의 미궁 1 KR v0.8.7B_01) Sekaiju no Meikyuu (Japan) 스샷_04_060-080_출처v0.8.7.png",
+              "path": "patch-library/games/nds-c3c7fecb/versions/v0.8.7B/files/(세계수의 미궁 1 KR v0.8.7B_01) Sekaiju no Meikyuu (Japan) 스샷_04_060-080_출처v0.8.7.png",
+              "size": 1689820,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/nds-c3c7fecb/versions/v0.8.7B/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/nds-c3c7fecb/versions/v0.8.7B/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/nds-c3c7fecb/versions/v0.8.7B/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 1,
+          "fingerprint": "2dc0d74740bc79cb66016a4b7af7b0e04d7aeadffaef6784602d0df39be43b77"
+        }
+      ],
+      "intro": "세계수의 미궁은 직접 꾸린 모험가 일행으로 거대한 수해를 내려가는 닌텐도 DS용 던전 RPG입니다. 직업 조합을 짜고 강적을 피해 길을 찾는 재미가 큽니다.",
+      "year": "2007",
+      "maker": "아틀러스",
+      "genre": "던전 탐색 RPG",
+      "infoSource": "https://www.nintendo.co.jp/ds/software/akyj/index.html"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T09:51:43.639Z"
+  "updatedAt": "2027-01-02T09:52:06.288Z"
 }
