@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 85개 · 배포 98개**
+**작품 86개 · 배포 99개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -61,6 +61,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | SFC | [마다라2](games/sfc-e3e31973/README.md) | v0.9.3A | 2026-12-25 |
 | SFC | [마신전생1](games/sfc-7f9d78cb/README.md) | v0.9.2N | 2026-12-24 |
 | SFC | [마신전생2](games/sfc-809d7a5e/README.md) | v0.9.2L | 2027-01-02 |
+| SFC | [멀티배구](games/sfc-a32de575/README.md) | v1.0 | 2026-10-29 |
 | SFC | [메탈맥스 리턴즈](games/sfc-8c0f3b64/README.md) | v0.8.5D | 2026-12-26 |
 | SFC | [메탈맥스2](games/sfc-8841cd86/README.md) | v0.8.1H | 2026-12-30 |
 | SFC | [몬스터메이커 키즈](games/sfc-6c8648f6/README.md) | v0.9.1 | 2026-12-29 |

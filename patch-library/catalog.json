@@ -10952,6 +10952,11 @@
       "updatedAt": "2027-01-02T09:45:32.560Z"
     },
     {
+      "intro": "『ソングマスター』（SONG MASTER）は、1992年11月27日に、やのまんから発売されたスーパーファミコン用ロールプレイングゲーム。",
+      "year": "1992",
+      "maker": "Japan Art Media",
+      "genre": "롤플레잉 게임 (RPG)",
+      "infoSource": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%B3%E3%82%B0%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC",
       "id": "sfc-2804e7fd",
       "title": "송 마스터",
       "platform": "SFC",
@@ -10959,18 +10964,9 @@
         "Song Master",
         "ソングマスター"
       ],
-      "latestVersion": "0.8.1",
-      "updatedAt": "2027-01-02T09:46:00.387Z",
       "versions": [
         {
           "version": "0.8.1",
-          "revisionId": "v0.8.1",
-          "revision": 1,
-          "date": "2026-11-11",
-          "path": "patch-library/games/sfc-2804e7fd/versions/v0.8.1",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(송 마스터 KR v0.8.1_01) Song Master (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n송 마스터 한글 v0.8.F_261111_10 — 보스전 치트 차단 수정\n\n실행: SFC SongMaster_KO_v0.8.F_261111_10.sfc\n진행 저장: 같은 이름의 .srm을 에뮬레이터의 저장 폴더에 두고 게임 안의 ‘불러오기’로 이어 하세요.\n동봉 저장은 기존 09판과 동일한 손바유 숲 진행(유리19/시온19/엘 란22, 소지금39363)입니다.\n기존 원본 저장과 이전 .090/.oops는 별도로 보존했습니다. 이전 ROM의 전투 중 퀵세이브 호환성은 검증하지 않았습니다.\n\n수정 내용\n‘반드시 패배해야 하는 이벤트에서만 치트 승리를 막는다’는 요청과 달리, 확인되지 않은 이벤트 전투까지 차단하던 잘못된 허용 목록을 제거했습니다.\n원본 이벤트 전투 32곳의 대사·승패·후속 흐름을 대조했으며 필패로 보호할 대상은 발견되지 않았습니다. 기존판에서 사이클롭스를 포함해 9곳에 적용되던 불필요한 차단을 해제했습니다.\n보스의 변신·HP별 연출이나 동료의 임종 대사를 필패 조건으로 취급하지 않습니다.\n기존 번역 교정, 메뉴, 이름 입력, 게임의 적 능력치·승패·이벤트 처리는 유지했습니다.\n\n전투 중 사용\nSELECT + START: 편의기능 메뉴 열기\n방향키 상하: 항목 선택 / 좌우: 설정 변경 / B: 닫기\nSTART + Y: 즉시 회복\n공격 배율·HP 1·즉사·방어 배율·무적·전투 후 회복을 보스전에서도 사용할 수 있습니다.\n\n검증\n기존 차단 9곳의 실제 전투 진입과 치트 메뉴, 사이클롭스의 공격 2배·무적·HP 1·즉사·즉시 회복·전투 후 회복을 확인했습니다.\nHP 1과 즉사로 승리한 뒤 후속 대사·원본 사건 완료 플래그·왕궁 복귀까지 확인했습니다.\n전투 검증은 원본 명령과 필요한 등장인물을 준비한 통제된 에뮬레이터 진입에서 수행했습니다. 게임 처음부터 해당 장면까지 자연 진행하거나 전 구간을 실기 플레이한 검증은 아닙니다.\n번역 데이터 불변, 메뉴 회귀, ROM 글꼴/문자열 역검증, 동일 소스 재빌드와 xdelta 재적용 일치를 확인했습니다.\n\n이전 전체 원문 대조표와 교정 변경표도 함께 제공하며, 상세 근거는 ‘수정내역.md’와 ‘검증기록’에 있습니다.\n\nxdelta 적용 원본: 헤더 없는 Song Master (Japan).sfc, 1,048,576바이트\n원본 CRC32: 4FA5FC25\n원본 SHA256: c9775382e46ff3187dc2630ee290a56f75a8a6b75d448ccbf9204d8b50dbb7b4\n최종 ROM SHA256: d9c037d782630cbaacd8bdeaf44d7a4789a4f66cb0c6480833e3e4f51b9a6bff",
-          "createdAt": "2027-01-02T09:46:00.387Z",
           "files": [
             {
               "name": "(송 마스터 KR v0.8.1_01) Song Master (Japan).xdelta",
@@ -11049,17 +11045,109 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.8.1",
+          "date": "2026-11-11",
+          "path": "patch-library/games/sfc-2804e7fd/versions/v0.8.1",
+          "description": "",
+          "createdAt": "2027-01-02T09:46:00.387Z",
+          "revision": 1,
           "serial": 1,
+          "notes": "[패치별 적용 대상]\nfiles/(송 마스터 KR v0.8.1_01) Song Master (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n송 마스터 한글 v0.8.F_261111_10 — 보스전 치트 차단 수정\n\n실행: SFC SongMaster_KO_v0.8.F_261111_10.sfc\n진행 저장: 같은 이름의 .srm을 에뮬레이터의 저장 폴더에 두고 게임 안의 ‘불러오기’로 이어 하세요.\n동봉 저장은 기존 09판과 동일한 손바유 숲 진행(유리19/시온19/엘 란22, 소지금39363)입니다.\n기존 원본 저장과 이전 .090/.oops는 별도로 보존했습니다. 이전 ROM의 전투 중 퀵세이브 호환성은 검증하지 않았습니다.\n\n수정 내용\n‘반드시 패배해야 하는 이벤트에서만 치트 승리를 막는다’는 요청과 달리, 확인되지 않은 이벤트 전투까지 차단하던 잘못된 허용 목록을 제거했습니다.\n원본 이벤트 전투 32곳의 대사·승패·후속 흐름을 대조했으며 필패로 보호할 대상은 발견되지 않았습니다. 기존판에서 사이클롭스를 포함해 9곳에 적용되던 불필요한 차단을 해제했습니다.\n보스의 변신·HP별 연출이나 동료의 임종 대사를 필패 조건으로 취급하지 않습니다.\n기존 번역 교정, 메뉴, 이름 입력, 게임의 적 능력치·승패·이벤트 처리는 유지했습니다.\n\n전투 중 사용\nSELECT + START: 편의기능 메뉴 열기\n방향키 상하: 항목 선택 / 좌우: 설정 변경 / B: 닫기\nSTART + Y: 즉시 회복\n공격 배율·HP 1·즉사·방어 배율·무적·전투 후 회복을 보스전에서도 사용할 수 있습니다.\n\n검증\n기존 차단 9곳의 실제 전투 진입과 치트 메뉴, 사이클롭스의 공격 2배·무적·HP 1·즉사·즉시 회복·전투 후 회복을 확인했습니다.\nHP 1과 즉사로 승리한 뒤 후속 대사·원본 사건 완료 플래그·왕궁 복귀까지 확인했습니다.\n전투 검증은 원본 명령과 필요한 등장인물을 준비한 통제된 에뮬레이터 진입에서 수행했습니다. 게임 처음부터 해당 장면까지 자연 진행하거나 전 구간을 실기 플레이한 검증은 아닙니다.\n번역 데이터 불변, 메뉴 회귀, ROM 글꼴/문자열 역검증, 동일 소스 재빌드와 xdelta 재적용 일치를 확인했습니다.\n\n이전 전체 원문 대조표와 교정 변경표도 함께 제공하며, 상세 근거는 ‘수정내역.md’와 ‘검증기록’에 있습니다.\n\nxdelta 적용 원본: 헤더 없는 Song Master (Japan).sfc, 1,048,576바이트\n원본 CRC32: 4FA5FC25\n원본 SHA256: c9775382e46ff3187dc2630ee290a56f75a8a6b75d448ccbf9204d8b50dbb7b4\n최종 ROM SHA256: d9c037d782630cbaacd8bdeaf44d7a4789a4f66cb0c6480833e3e4f51b9a6bff",
           "fingerprint": "51bc0c34a4f41facc51bab7f5830d2b3127fa81229c8e173d768b477047df257"
         }
       ],
-      "intro": "『ソングマスター』（SONG MASTER）は、1992年11月27日に、やのまんから発売されたスーパーファミコン用ロールプレイングゲーム。",
-      "year": "1992",
-      "maker": "Japan Art Media",
-      "genre": "롤플레잉 게임 (RPG)",
-      "infoSource": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%B3%E3%82%B0%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC"
+      "latestVersion": "0.8.1",
+      "updatedAt": "2027-01-02T09:46:00.387Z"
+    },
+    {
+      "id": "sfc-a32de575",
+      "title": "멀티배구",
+      "platform": "SFC",
+      "aliases": [],
+      "latestVersion": "1.0",
+      "updatedAt": "2027-01-02T09:46:31.820Z",
+      "versions": [
+        {
+          "version": "1.0",
+          "revisionId": "v1.0",
+          "revision": 1,
+          "date": "2026-10-29",
+          "path": "patch-library/games/sfc-a32de575/versions/v1.0",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/(멀티플레이 배구 KR v1.0_01) Multi Play Volleyball (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  멀티플레이 배구\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  배구\n패치버전 :  1.0\n\n원본롬 정보(일본어)\n용량   : 1,048,576 바이트 (1.00 MB)\nMD5    : 177C79BCD095D112889845188E8D082D\nCRC32  : 60844B65\n\n내용 :\n멀티플레이 배구는 팩인비디오가 1994년에 낸 슈퍼패미컴용 배구 게임입니다. 여러 나라의 대표팀을 고르고 네 명까지 함께 즐길 수 있습니다.\n\n달라진 점\n- 메뉴와 경기 화면의 문구를 한글로 바꿨습니다.\n- 도움 메뉴에서 양쪽 점수를 바꾸거나 고정하고, 이전 점수로 되돌릴 수 있습니다. START+Y는 이전 점수 복구입니다.\n\n편의기능 경기 중 SELECT+START\n\n\n__________________________________________________________\n\nv1.0_261029\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0_261029\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
+          "createdAt": "2027-01-02T09:46:31.820Z",
+          "files": [
+            {
+              "name": "(멀티플레이 배구 KR v1.0_01) Multi Play Volleyball (Japan).xdelta",
+              "path": "patch-library/games/sfc-a32de575/versions/v1.0/files/(멀티플레이 배구 KR v1.0_01) Multi Play Volleyball (Japan).xdelta",
+              "size": 181367,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(멀티플레이 배구 KR v1.0_01) Multi Play Volleyball (Japan) 배포문서.txt",
+              "path": "patch-library/games/sfc-a32de575/versions/v1.0/files/(멀티플레이 배구 KR v1.0_01) Multi Play Volleyball (Japan) 배포문서.txt",
+              "size": 1482,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  멀티플레이 배구\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  배구\n패치버전 :  1.0\n\n원본롬 정보(일본어)\n용량   : 1,048,576 바이트 (1.00 MB)\nMD5    : 177C79BCD095D112889845188E8D082D\nCRC32  : 60844B65\n\n내용 :\n멀티플레이 배구는 팩인비디오가 1994년에 낸 슈퍼패미컴용 배구 게임입니다. 여러 나라의 대표팀을 고르고 네 명까지 함께 즐길 수 있습니다.\n\n달라진 점\n- 메뉴와 경기 화면의 문구를 한글로 바꿨습니다.\n- 도움 메뉴에서 양쪽 점수를 바꾸거나 고정하고, 이전 점수로 되돌릴 수 있습니다. START+Y는 이전 점수 복구입니다.\n\n편의기능 경기 중 SELECT+START\n\n\n__________________________________________________________\n\nv1.0_261029\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0_261029\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.\n"
+            },
+            {
+              "name": "(멀티플레이 배구 KR v1.0_01) Multi Play Volleyball (Japan) 스샷_05.png",
+              "path": "patch-library/games/sfc-a32de575/versions/v1.0/files/(멀티플레이 배구 KR v1.0_01) Multi Play Volleyball (Japan) 스샷_05.png",
+              "size": 3175281,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(멀티플레이 배구 KR v1.0_01) Multi Play Volleyball (Japan) 스샷_04.png",
+              "path": "patch-library/games/sfc-a32de575/versions/v1.0/files/(멀티플레이 배구 KR v1.0_01) Multi Play Volleyball (Japan) 스샷_04.png",
+              "size": 3046417,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(멀티플레이 배구 KR v1.0_01) Multi Play Volleyball (Japan) 스샷_03.png",
+              "path": "patch-library/games/sfc-a32de575/versions/v1.0/files/(멀티플레이 배구 KR v1.0_01) Multi Play Volleyball (Japan) 스샷_03.png",
+              "size": 3320206,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(멀티플레이 배구 KR v1.0_01) Multi Play Volleyball (Japan) 스샷_02.png",
+              "path": "patch-library/games/sfc-a32de575/versions/v1.0/files/(멀티플레이 배구 KR v1.0_01) Multi Play Volleyball (Japan) 스샷_02.png",
+              "size": 3188573,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(멀티플레이 배구 KR v1.0_01) Multi Play Volleyball (Japan) 스샷_01.png",
+              "path": "patch-library/games/sfc-a32de575/versions/v1.0/files/(멀티플레이 배구 KR v1.0_01) Multi Play Volleyball (Japan) 스샷_01.png",
+              "size": 3466662,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/sfc-a32de575/versions/v1.0/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/sfc-a32de575/versions/v1.0/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/sfc-a32de575/versions/v1.0/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 1,
+          "fingerprint": "32f1c17da84119fd7a4a928f3d7bf2b804dff6a18bb6573aa0d87f0001968bae"
+        }
+      ],
+      "intro": "멀티플레이 배구는 팩인비디오가 1994년에 낸 슈퍼패미컴용 배구 게임입니다. 여러 나라의 대표팀을 고르고 네 명까지 함께 즐길 수 있습니다.",
+      "genre": "배구"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T09:46:00.387Z"
+  "updatedAt": "2027-01-02T09:46:31.820Z"
 }
