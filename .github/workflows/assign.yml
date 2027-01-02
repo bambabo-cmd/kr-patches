@@ -1,0 +1,18 @@
+# 새 오류 제보가 올라오면 담당자를 지정한다. GitHub 휴대폰 앱은 담당자로 지정될 때 알림을 보낸다.
+# 제보 글의 내용은 읽지 않는다.
+name: 새 제보 담당자 지정
+on:
+  issues:
+    types: [opened]
+permissions:
+  issues: write
+jobs:
+  assign:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NUM: ${{ github.event.issue.number }}
+        run: gh api -X POST "repos/$REPO/issues/$NUM/assignees" -f "assignees[]=bambabo-cmd" --silent
