@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 141개 · 배포 158개**
+**작품 142개 · 배포 159개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -26,6 +26,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | GBC | [넥타리스](games/gbc-7a1c34f4/README.md) | v0.8.1A | 2026-12-30 |
 | GBC | [도카폰 밀레니엄퀘스트](games/gbc-147992b3/README.md) | v0.8.1 | 2026-12-28 |
 | GBC | [에스트폴리스 전기 되살아나는 전설](games/gbc-f7a93848/README.md) | v0.9.5 | 2026-10-11 |
+| GBC | [족 족 히어로즈](games/gbc-c722312a/README.md) | v0.7.3 | 2026-12-28 |
 | GBC | [천지를먹다](games/gbc-03bf937c/README.md) | v0.9.4 | 2026-11-09 |
 | GBC | [철구파이트 DX](games/gbc-53f67129/README.md) | v0.8.1 | 2026-12-28 |
 | GBC | [파워프로군 포켓1](games/gbc-3ab9e357/README.md) | v0.9.8 | 2026-10-25 |
