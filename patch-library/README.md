@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 174개 · 배포 191개**
+**작품 175개 · 배포 192개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -84,6 +84,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | PCECD | [솔모나주](games/pcecd-0dd30f3d/README.md) | v0.8.1A | 2027-01-01 |
 | PS1 | [메디에빌](games/ps1-1d572c63/README.md) | v0.9C | 2027-01-01 |
 | PS1 | [헤라클레스의 모험](games/ps1-a4c2cc92/README.md) | v0.8.6C | 2027-01-02 |
+| SFC | [갑룡전설 빌거스트](games/sfc-f683cacf/README.md) | v0.8B | 2026-12-29 |
 | SFC | [강철 기사2](games/sfc-c802b172/README.md) | v0.8.1A | 2027-01-02 |
 | SFC | [고대마법 바즈](games/sfc-1a917be8/README.md) | v0.8.1 | 2026-12-29 |
 | SFC | [그란히스토리아](games/sfc-d3a70081/README.md) | v0.8.1 | 2026-12-29 |
