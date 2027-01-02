@@ -10765,24 +10765,20 @@
       "updatedAt": "2027-01-02T09:44:36.948Z"
     },
     {
+      "intro": "슈퍼 SWIV는 1992년에 나온 슈퍼패미컴용 세로 슈팅 게임입니다. 헬리콥터나 지프를 골라 적진을 돌파합니다.",
+      "year": "1992",
+      "maker": "스퀘어 에닉스 유럽",
+      "genre": "슈팅",
+      "infoSource": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BCSWIV",
       "id": "sfc-a55b23e1",
       "title": "Super SWIV",
       "platform": "SFC",
       "aliases": [
         "スーパーSWIV"
       ],
-      "latestVersion": "1.0",
-      "updatedAt": "2027-01-02T09:45:02.133Z",
       "versions": [
         {
           "version": "1.0",
-          "revisionId": "v1.0",
-          "revision": 1,
-          "date": "2026-11-06",
-          "path": "patch-library/games/sfc-a55b23e1/versions/v1.0",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(슈퍼 SWIV KR v1.0_01) Super SWIV (Japan) (En).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  슈퍼 SWIV\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  슈팅\n패치버전 :  1.0\n\n원본롬 정보(일본판)\n용량   : 1,048,576 바이트 (1.00 MB)\nMD5    : E1140DB6E8558B2A5592CFB9E2EF3CC7\nCRC32  : 70F28A6D\n\n내용 :\n슈퍼 SWIV는 1992년에 나온 슈퍼패미컴용 세로 슈팅 게임입니다. 헬리콥터나 지프를 골라 적진을 돌파합니다.\n\n달라진 점\n- 메뉴와 안내 문구를 한글로 바꿨습니다.\n- 편의기능에서 공격, 방어, 잔기 무제한을 정합니다.\n\n편의기능 SELECT+START\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv1.0_261106\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0_261106\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
-          "createdAt": "2027-01-02T09:45:02.133Z",
           "files": [
             {
               "name": "(슈퍼 SWIV KR v1.0_01) Super SWIV (Japan) (En).xdelta",
@@ -10847,17 +10843,115 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v1.0",
+          "date": "2026-11-06",
+          "path": "patch-library/games/sfc-a55b23e1/versions/v1.0",
+          "description": "",
+          "createdAt": "2027-01-02T09:45:02.133Z",
+          "revision": 1,
           "serial": 1,
+          "notes": "[패치별 적용 대상]\nfiles/(슈퍼 SWIV KR v1.0_01) Super SWIV (Japan) (En).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  슈퍼 SWIV\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  슈팅\n패치버전 :  1.0\n\n원본롬 정보(일본판)\n용량   : 1,048,576 바이트 (1.00 MB)\nMD5    : E1140DB6E8558B2A5592CFB9E2EF3CC7\nCRC32  : 70F28A6D\n\n내용 :\n슈퍼 SWIV는 1992년에 나온 슈퍼패미컴용 세로 슈팅 게임입니다. 헬리콥터나 지프를 골라 적진을 돌파합니다.\n\n달라진 점\n- 메뉴와 안내 문구를 한글로 바꿨습니다.\n- 편의기능에서 공격, 방어, 잔기 무제한을 정합니다.\n\n편의기능 SELECT+START\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv1.0_261106\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0_261106\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
           "fingerprint": "13b2ce2118c4029d599db963e9d402617502920487c39e49706198ceda9e87d5"
         }
       ],
-      "intro": "슈퍼 SWIV는 1992년에 나온 슈퍼패미컴용 세로 슈팅 게임입니다. 헬리콥터나 지프를 골라 적진을 돌파합니다.",
-      "year": "1992",
-      "maker": "스퀘어 에닉스 유럽",
-      "genre": "슈팅",
-      "infoSource": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BCSWIV"
+      "latestVersion": "1.0",
+      "updatedAt": "2027-01-02T09:45:02.133Z"
+    },
+    {
+      "id": "sfc-a089f98a",
+      "title": "스타오션",
+      "platform": "SFC",
+      "aliases": [
+        "Star Ocean",
+        "スターオーシャン"
+      ],
+      "latestVersion": "1.0D",
+      "updatedAt": "2027-01-02T09:45:32.560Z",
+      "versions": [
+        {
+          "version": "1.0D",
+          "revisionId": "v1.0D",
+          "revision": 1,
+          "date": "2026-11-06",
+          "path": "patch-library/games/sfc-a089f98a/versions/v1.0D",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/(스타오션 KR v1.0D_01) Star Ocean (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n스타오션 04r14 · 우주선 자막 재빌드\n\nPython 3 표준 라이브러리만 필요합니다. 이 폴더의 subtitles.json에서 15개 줄의 내용을 편집한 뒤 다음 명령을 실행합니다. 입력은 헤더 없는 04r13 한국어 롬입니다. 파일 이름에 공백이 있으면 큰따옴표로 감싸세요.\n\n  python build.py 04r13.sfc 04r14.sfc --report streams.json\n\n숫자_1은 윗줄, 숫자_2는 아랫줄입니다. 12개 화면의 15개 줄을 원본 위치에 다시 압축합니다. 208픽셀이나 일본판 압축 슬롯 용량을 넘는 줄은 키와 함께 오류를 표시합니다. 이 경우 해당 줄을 짧게 수정하세요. 글꼴은 입력 롬에 들어 있는 ThinMulmaru 비트맵에서 읽습니다. 완성형 한글 11,172자, 호환 자모 51자, 표시 가능한 ASCII를 지원합니다. 기존 15줄의 타일을 재현해 입력을 확인하고 새 데이터의 압축을 다시 풀어 원본 렌더링과 비교합니다.\n\n기본 문안으로 만든 배포본의 CRC32는 2F6DB3E0, SHA-256은 74b02148df2e50f57a7b7d90af5f316ccfcd7556fec36eaea7c4a07eeeefedf7입니다. verified_streams.json에는 각 줄의 폭·실제 압축 크기·공간 용량·타일 SHA-256이 있습니다.\n\n별도로 제공되는 .xdelta 패치는 헤더 없는 일본판(SHA-256 efae37be832d0ea1490784d57bef00761a8bf0b5bcef9c23f558e063441c3876, CRC32 3DBDFDBF)을 입력으로 사용합니다.\n\n  xdelta3 -d -s original.sfc release.xdelta 04r14.sfc",
+          "createdAt": "2027-01-02T09:45:32.560Z",
+          "files": [
+            {
+              "name": "(스타오션 KR v1.0D_01) Star Ocean (Japan) 배포문서.txt",
+              "path": "patch-library/games/sfc-a089f98a/versions/v1.0D/files/(스타오션 KR v1.0D_01) Star Ocean (Japan) 배포문서.txt",
+              "size": 1479,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "스타오션 04r14 · 우주선 자막 재빌드\n\nPython 3 표준 라이브러리만 필요합니다. 이 폴더의 subtitles.json에서 15개 줄의 내용을 편집한 뒤 다음 명령을 실행합니다. 입력은 헤더 없는 04r13 한국어 롬입니다. 파일 이름에 공백이 있으면 큰따옴표로 감싸세요.\n\n  python build.py 04r13.sfc 04r14.sfc --report streams.json\n\n숫자_1은 윗줄, 숫자_2는 아랫줄입니다. 12개 화면의 15개 줄을 원본 위치에 다시 압축합니다. 208픽셀이나 일본판 압축 슬롯 용량을 넘는 줄은 키와 함께 오류를 표시합니다. 이 경우 해당 줄을 짧게 수정하세요. 글꼴은 입력 롬에 들어 있는 ThinMulmaru 비트맵에서 읽습니다. 완성형 한글 11,172자, 호환 자모 51자, 표시 가능한 ASCII를 지원합니다. 기존 15줄의 타일을 재현해 입력을 확인하고 새 데이터의 압축을 다시 풀어 원본 렌더링과 비교합니다.\n\n기본 문안으로 만든 배포본의 CRC32는 2F6DB3E0, SHA-256은 74b02148df2e50f57a7b7d90af5f316ccfcd7556fec36eaea7c4a07eeeefedf7입니다. verified_streams.json에는 각 줄의 폭·실제 압축 크기·공간 용량·타일 SHA-256이 있습니다.\n\n별도로 제공되는 .xdelta 패치는 헤더 없는 일본판(SHA-256 efae37be832d0ea1490784d57bef00761a8bf0b5bcef9c23f558e063441c3876, CRC32 3DBDFDBF)을 입력으로 사용합니다.\n\n  xdelta3 -d -s original.sfc release.xdelta 04r14.sfc\n"
+            },
+            {
+              "name": "(스타오션 KR v1.0D_01) Star Ocean (Japan).xdelta",
+              "path": "patch-library/games/sfc-a089f98a/versions/v1.0D/files/(스타오션 KR v1.0D_01) Star Ocean (Japan).xdelta",
+              "size": 362107,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(스타오션 KR v1.0D_01) Star Ocean (Japan) 스샷_05.png",
+              "path": "patch-library/games/sfc-a089f98a/versions/v1.0D/files/(스타오션 KR v1.0D_01) Star Ocean (Japan) 스샷_05.png",
+              "size": 1333149,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(스타오션 KR v1.0D_01) Star Ocean (Japan) 스샷_04.png",
+              "path": "patch-library/games/sfc-a089f98a/versions/v1.0D/files/(스타오션 KR v1.0D_01) Star Ocean (Japan) 스샷_04.png",
+              "size": 6188289,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(스타오션 KR v1.0D_01) Star Ocean (Japan) 스샷_03.png",
+              "path": "patch-library/games/sfc-a089f98a/versions/v1.0D/files/(스타오션 KR v1.0D_01) Star Ocean (Japan) 스샷_03.png",
+              "size": 2604284,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(스타오션 KR v1.0D_01) Star Ocean (Japan) 스샷_02.png",
+              "path": "patch-library/games/sfc-a089f98a/versions/v1.0D/files/(스타오션 KR v1.0D_01) Star Ocean (Japan) 스샷_02.png",
+              "size": 2250656,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(스타오션 KR v1.0D_01) Star Ocean (Japan) 스샷_01.png",
+              "path": "patch-library/games/sfc-a089f98a/versions/v1.0D/files/(스타오션 KR v1.0D_01) Star Ocean (Japan) 스샷_01.png",
+              "size": 4331389,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/sfc-a089f98a/versions/v1.0D/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/sfc-a089f98a/versions/v1.0D/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/sfc-a089f98a/versions/v1.0D/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 1,
+          "fingerprint": "e7ba7a998dccb6e2072ceeeeacdc69f1b420938247ec2b565b235d9bccb537bb"
+        }
+      ],
+      "intro": "스타 오션(Star Ocean)은 1996년에 트라이에이스가 개발하고 에닉스가 슈퍼 패미컴용으로 배급한 액션 롤플레잉 게임이다. 또한, 당시 시스템으로서는 드물게 게임 인트로와 전투 중 대사 출력 시 성우의 음성을 삽입했다.",
+      "year": "1996",
+      "maker": "트라이에이스",
+      "genre": "액션 RPG, 스페이스 오페라 게임",
+      "infoSource": "https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%83%80_%EC%98%A4%EC%85%98_(%EB%B9%84%EB%94%94%EC%98%A4_%EA%B2%8C%EC%9E%84)"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T09:45:02.133Z"
+  "updatedAt": "2027-01-02T09:45:32.560Z"
 }
