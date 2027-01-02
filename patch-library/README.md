@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 63개 · 배포 76개**
+**작품 64개 · 배포 77개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -36,6 +36,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | NDS | [던전오브윈다리아](games/nds-6ab25839/README.md) | v0.8.1 | 2026-12-30 |
 | NDS | [매지컬 스타사인](games/nds-c7654717/README.md) | v0.8.6 | 2026-12-30 |
 | NDS | [무한항로](games/nds-a6f7356c/README.md) | v0.9.3E | 2026-12-30 |
+| NDS | [세계수의미궁3](games/nds-2bd66068/README.md) | v0.8.2G | 2026-12-25 |
 | NDS | [에그몬스터 히어로-반숙영웅 외전](games/nds-7822ed95/README.md) | v0.8.3 | 2026-12-28 |
 | NDS | [엠블렘오브건담](games/nds-721011d9/README.md) | v0.8.2 | 2026-12-27 |
 | NDS | [카게의전설2](games/nds-92f58a9c/README.md) | v0.8.2 | 2026-12-30 |
