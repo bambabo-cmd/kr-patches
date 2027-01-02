@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 116개 · 배포 129개**
+**작품 117개 · 배포 130개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -90,6 +90,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | SFC | [미란드라](games/sfc-9a1d898a/README.md) | v0.8.1 | 2026-12-30 |
 | SFC | [바하무트 라군](games/sfc-78ee7cc5/README.md) | v0.9.1C | 2026-12-28 |
 | SFC | [베른 월드](games/sfc-c4c375cb/README.md) | v0.9.2 | 2026-10-18 |
+| SFC | [브랜디시](games/sfc-256e131d/README.md) | v0.8 | 2026-12-05 |
 | SFC | [산리오상하이](games/sfc-8af5979b/README.md) | v1.0F | 2026-10-29 |
 | SFC | [송 마스터](games/sfc-2804e7fd/README.md) | v0.8.1 | 2026-11-11 |
 | SFC | [스타오션](games/sfc-a089f98a/README.md) | v1.0D | 2026-11-06 |
