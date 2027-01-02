@@ -11324,6 +11324,11 @@
       "updatedAt": "2027-01-02T09:47:30.594Z"
     },
     {
+      "intro": "쥬라기 공원은 오션이 1993년에 낸 슈퍼패미컴용 액션 게임입니다. 그랜트 박사가 되어 섬을 돌아다니고, 건물 안에서는 1인칭 시점으로 탐색합니다.",
+      "year": "1993",
+      "maker": "오션 소프트웨어",
+      "genre": "액션",
+      "infoSource": "https://en.wikipedia.org/wiki/Jurassic_Park_(SNES_video_game)",
       "id": "sfc-976d6835",
       "title": "쥬라기공원",
       "platform": "SFC",
@@ -11331,18 +11336,9 @@
         "Jurassic Park",
         "ジュラシック・パーク"
       ],
-      "latestVersion": "1.0",
-      "updatedAt": "2027-01-02T09:47:59.245Z",
       "versions": [
         {
           "version": "1.0",
-          "revisionId": "v1.0",
-          "revision": 1,
-          "date": "2026-11-28",
-          "path": "patch-library/games/sfc-976d6835/versions/v1.0",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(쥬라기공원 KR v1.0_01) Jurassic Park (USA).xdelta   →   일반판(파일명 기준)\nfiles/(쥬라기공원 KR v1.0_01) Jurassic Park (USA) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  쥬라기 공원\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  액션\n패치버전 :  1.0\n\n원본롬 정보(북미판)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : BB9C2F667CED16A2E605B385C041C744\nCRC32  : 77540CB9\n\n내용 :\n쥬라기 공원은 오션이 1993년에 낸 슈퍼패미컴용 액션 게임입니다. 그랜트 박사가 되어 섬을 돌아다니고, 건물 안에서는 1인칭 시점으로 탐색합니다.\n\n달라진 점\n- 대화, 안내, 공룡 상식, 컴퓨터 화면의 문구를 한글로 바꿨습니다.\n- 편의기능에서 탄약과 충격봉을 무한으로 쓸 수 있습니다.\n- 편의기능은 L/R로 쪽을 넘깁니다. 바꾼 뒤에는 설정 저장을 고르세요.\n\n편의기능 SELECT+START 약 0.5초\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv1.0_261128\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0_261128\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
-          "createdAt": "2027-01-02T09:47:59.245Z",
           "files": [
             {
               "name": "(쥬라기공원 KR v1.0_01) Jurassic Park (USA).xdelta",
@@ -11420,17 +11416,120 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v1.0",
+          "date": "2026-11-28",
+          "path": "patch-library/games/sfc-976d6835/versions/v1.0",
+          "description": "",
+          "createdAt": "2027-01-02T09:47:59.245Z",
+          "revision": 1,
           "serial": 1,
+          "notes": "[패치별 적용 대상]\nfiles/(쥬라기공원 KR v1.0_01) Jurassic Park (USA).xdelta   →   일반판(파일명 기준)\nfiles/(쥬라기공원 KR v1.0_01) Jurassic Park (USA) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  쥬라기 공원\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  액션\n패치버전 :  1.0\n\n원본롬 정보(북미판)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : BB9C2F667CED16A2E605B385C041C744\nCRC32  : 77540CB9\n\n내용 :\n쥬라기 공원은 오션이 1993년에 낸 슈퍼패미컴용 액션 게임입니다. 그랜트 박사가 되어 섬을 돌아다니고, 건물 안에서는 1인칭 시점으로 탐색합니다.\n\n달라진 점\n- 대화, 안내, 공룡 상식, 컴퓨터 화면의 문구를 한글로 바꿨습니다.\n- 편의기능에서 탄약과 충격봉을 무한으로 쓸 수 있습니다.\n- 편의기능은 L/R로 쪽을 넘깁니다. 바꾼 뒤에는 설정 저장을 고르세요.\n\n편의기능 SELECT+START 약 0.5초\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv1.0_261128\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0_261128\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
           "fingerprint": "fd8ae41a9ec57509450d5c5ecff4106c25f2634d477a1b85b2cd93682d39e647"
         }
       ],
-      "intro": "쥬라기 공원은 오션이 1993년에 낸 슈퍼패미컴용 액션 게임입니다. 그랜트 박사가 되어 섬을 돌아다니고, 건물 안에서는 1인칭 시점으로 탐색합니다.",
-      "year": "1993",
-      "maker": "오션 소프트웨어",
-      "genre": "액션",
-      "infoSource": "https://en.wikipedia.org/wiki/Jurassic_Park_(SNES_video_game)"
+      "latestVersion": "1.0",
+      "updatedAt": "2027-01-02T09:47:59.245Z"
+    },
+    {
+      "id": "sfc-a120a13a",
+      "title": "인디아나존스",
+      "platform": "SFC",
+      "aliases": [],
+      "latestVersion": "1.0",
+      "updatedAt": "2027-01-02T09:48:26.965Z",
+      "versions": [
+        {
+          "version": "1.0",
+          "revisionId": "v1.0",
+          "revision": 1,
+          "date": "2026-11-28",
+          "path": "patch-library/games/sfc-a120a13a/versions/v1.0",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/(인디아나 존스 KR v1.0_01) Indiana Jones' Greatest Adventures (USA).xdelta   →   일반판(파일명 기준)\nfiles/(인디아나 존스 KR v1.0_01) Indiana Jones' Greatest Adventures (USA) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n인디아나 존스 최고의 모험 — 한국어 패치\n작업: 261127_인디아나존스_01\n대상: Indiana Jones' Greatest Adventures (USA), 헤더 없는 원본 2MiB\n\n1. 실행과 패치\n\n함께 제공한 261127_IndianaJones_KO_02.sfc을 SFC/SNES 에뮬레이터에서 실행하면 됩니다.\n원본에서 직접 만들려면 IndianaJones_KO_Patcher.html을 웹 브라우저로 열고,\n원본 ROM과 261127_IndianaJones_KO_02.xdelta을 선택한 뒤 패치를 적용하세요.\nHTML 패처는 외부 서버 연결 없이 파일을 처리하며 원본·패치·결과 해시를 검사합니다.\n패치 파일만 필요한 경우 일반 xdelta3 적용기도 사용할 수 있습니다.\n\n원본 SHA256:\ncf611b40f9570e8fcfdc21db623965da62561e8ca82ded59e432ba6fb0bfb562\n결과 SHA256:\n91f4f1b843c570ddefaabfd6e19bcea341dd652fb343595137d07a1ab09c30c7\n결과 크기: 4,194,304바이트 / SRAM: 32,768바이트\n\n2. 한국어 적용 범위\n\n- 메뉴, 난이도, 음악명, 28개 구간명, 8개 조작 유형, 암호 안내, 제작진과\n  엔딩 문구 등 원문 표의 171개 항목.\n- 별도 그림으로 저장된 영화 장면 자막 68개.\n- 제목, 세 영화의 제목, 준비 표시, 법률 안내, 지명 18개,\n  게임 종료·이어하기·선택지·점수·지도 암호 표시 등 일반 그림 36개.\n- 새 치트 메뉴, 원작 그림 암호 목록과 저장 안내.\n\n게임 그림은 원래 화면 크기·팔레트·보호 영역을 유지하여 직접 픽셀 편집했습니다.\n회사명과 상표, 법률 문구의 연도, 점수·숫자·암호 기호·물리 버튼명은 보존합니다.\n작은 본문과 메뉴에는 Galmuri7 8px를 사용했습니다. 제목은 원래 기울기와\n색상을 유지한 픽셀 글자이며 자세한 글꼴·타일 기록은 translation과 reports에 있습니다.\n\n3. 치트 메뉴\n\n실제 플레이 중 또는 원래 암호 입력 화면에서 SELECT + START를 약 0.5초\n누르고 있으면 열립니다. 전환·사망·시연 중에는 열리지 않습니다.\n\n위/아래: 항목 선택\n왼쪽/오른쪽: 값 변경 또는 암호 선택\nL/R: 페이지 변경\nA: 선택한 동작 실행\nB: 닫기\n\n1쪽 — 공격력, 방어력, 체력 고정, 잔기 무제한, 폭탄 무제한\n공격력과 방어력은 1, 2, 3, 4, 5, 10, 20, 30배 중에서 선택합니다.\n방어력은 원작의 정수 체력 단위에 맞춰 누적 피격을 계산합니다.\n폭탄 무제한은 보유한 폭탄의 소비를 막습니다.\n\n2쪽 — 체력 회복, 암호 목록, 설정 저장, 기본값 복원\n플레이 중 START + Y로도 현재 체력을 회복할 수 있습니다.\n기본값 복원은 치트 설정을 초기화하며 등록한 암호 목록은 유지합니다.\n\n3쪽 — 등록한 암호 목록\n원래 암호 화면에서 A를 누르면 선택한 네 기호가 자동 입력되고 메뉴가 닫힙니다.\n그다음 원작의 확인 버튼으로 진행하세요. 원래 수동 입력도 그대로 사용할 수 있습니다.\nSELECT를 누르면 현재 설정과 등록한 암호 목록을 명시적으로 저장합니다.\n\n4. 저장과 원작 암호\n\n설정을 바꾸거나 암호를 확인한 뒤에는 2쪽의 ‘설정 저장’ 또는 3쪽의 SELECT로\n저장하세요. 에뮬레이터를 정상 종료하고 배터리 저장 파일을 함께 보관하세요.\n이 저장은 치트 설정과 등록한 암호 목록을 보관합니다. 진행 위치는 원작 암호로 이어갑니다.\n\n암호는 원작에 실제 표시되거나 원래 입력창에 정상 암호 조합을 입력할 때 등록됩니다.\n처음에는 목록이 비어 있습니다. 실제 기호 그림을 포함한 정상 진행 암호 30개는\nguides/261127_IndianaJones_Password_Guide_01.html에서 난이도별로 확인할 수 있습니다.\n이 안내 파일도 오프라인에서 열리며 검색·인쇄·TSV 내려받기를 지원합니다.\n\n5. 포함 파일과 검증 범위\n\nROM / 원본 기준 xdelta / 오프라인 HTML 패처 / 실제 기호 암호 안내 /\n번역표와 용어집 / 글꼴·그림 기록 / 제작 코드 / 실제 실행 PNG 40장 /\n가로 1920px, 4열×10행 합본 / 검사 기록과 라이선스.\n\nscreenshots의 개별 PNG는 실제 실행에서 얻은 원본 바이트를 보존합니다.\n합본만 원래 비율을 유지해 확대·배치했습니다.\n\n실제 검증은 공식 MesenCE 2.2.1 코어에서 이 결과 ROM을 실행한 기록에 근거합니다.\n메뉴, 암호, 치트, 저장과 관측한 장면의 구체 범위는\nreports/current/RELEASE_RUNTIME_QA.json에 기록되어 있습니다.\n모든 구간의 일반 플레이 완주 또는 실물 하드웨어 호환성 전체를 검증한 것은 아닙니다.\nHTML 내부의 정확한 디코더와 xdelta 재적용 결과는 결과 ROM과 일치하며,\n브라우저 버튼 동작 자체는 별도로 검증하지 않았습니다.",
+          "createdAt": "2027-01-02T09:48:26.965Z",
+          "files": [
+            {
+              "name": "(인디아나 존스 KR v1.0_01) Indiana Jones' Greatest Adventures (USA) 배포문서.txt",
+              "path": "patch-library/games/sfc-a120a13a/versions/v1.0/files/(인디아나 존스 KR v1.0_01) Indiana Jones' Greatest Adventures (USA) 배포문서.txt",
+              "size": 4852,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "인디아나 존스 최고의 모험 — 한국어 패치\n작업: 261127_인디아나존스_01\n대상: Indiana Jones' Greatest Adventures (USA), 헤더 없는 원본 2MiB\n\n1. 실행과 패치\n\n함께 제공한 261127_IndianaJones_KO_02.sfc을 SFC/SNES 에뮬레이터에서 실행하면 됩니다.\n원본에서 직접 만들려면 IndianaJones_KO_Patcher.html을 웹 브라우저로 열고,\n원본 ROM과 261127_IndianaJones_KO_02.xdelta을 선택한 뒤 패치를 적용하세요.\nHTML 패처는 외부 서버 연결 없이 파일을 처리하며 원본·패치·결과 해시를 검사합니다.\n패치 파일만 필요한 경우 일반 xdelta3 적용기도 사용할 수 있습니다.\n\n원본 SHA256:\ncf611b40f9570e8fcfdc21db623965da62561e8ca82ded59e432ba6fb0bfb562\n결과 SHA256:\n91f4f1b843c570ddefaabfd6e19bcea341dd652fb343595137d07a1ab09c30c7\n결과 크기: 4,194,304바이트 / SRAM: 32,768바이트\n\n2. 한국어 적용 범위\n\n- 메뉴, 난이도, 음악명, 28개 구간명, 8개 조작 유형, 암호 안내, 제작진과\n  엔딩 문구 등 원문 표의 171개 항목.\n- 별도 그림으로 저장된 영화 장면 자막 68개.\n- 제목, 세 영화의 제목, 준비 표시, 법률 안내, 지명 18개,\n  게임 종료·이어하기·선택지·점수·지도 암호 표시 등 일반 그림 36개.\n- 새 치트 메뉴, 원작 그림 암호 목록과 저장 안내.\n\n게임 그림은 원래 화면 크기·팔레트·보호 영역을 유지하여 직접 픽셀 편집했습니다.\n회사명과 상표, 법률 문구의 연도, 점수·숫자·암호 기호·물리 버튼명은 보존합니다.\n작은 본문과 메뉴에는 Galmuri7 8px를 사용했습니다. 제목은 원래 기울기와\n색상을 유지한 픽셀 글자이며 자세한 글꼴·타일 기록은 translation과 reports에 있습니다.\n\n3. 치트 메뉴\n\n실제 플레이 중 또는 원래 암호 입력 화면에서 SELECT + START를 약 0.5초\n누르고 있으면 열립니다. 전환·사망·시연 중에는 열리지 않습니다.\n\n위/아래: 항목 선택\n왼쪽/오른쪽: 값 변경 또는 암호 선택\nL/R: 페이지 변경\nA: 선택한 동작 실행\nB: 닫기\n\n1쪽 — 공격력, 방어력, 체력 고정, 잔기 무제한, 폭탄 무제한\n공격력과 방어력은 1, 2, 3, 4, 5, 10, 20, 30배 중에서 선택합니다.\n방어력은 원작의 정수 체력 단위에 맞춰 누적 피격을 계산합니다.\n폭탄 무제한은 보유한 폭탄의 소비를 막습니다.\n\n2쪽 — 체력 회복, 암호 목록, 설정 저장, 기본값 복원\n플레이 중 START + Y로도 현재 체력을 회복할 수 있습니다.\n기본값 복원은 치트 설정을 초기화하며 등록한 암호 목록은 유지합니다.\n\n3쪽 — 등록한 암호 목록\n원래 암호 화면에서 A를 누르면 선택한 네 기호가 자동 입력되고 메뉴가 닫힙니다.\n그다음 원작의 확인 버튼으로 진행하세요. 원래 수동 입력도 그대로 사용할 수 있습니다.\nSELECT를 누르면 현재 설정과 등록한 암호 목록을 명시적으로 저장합니다.\n\n4. 저장과 원작 암호\n\n설정을 바꾸거나 암호를 확인한 뒤에는 2쪽의 ‘설정 저장’ 또는 3쪽의 SELECT로\n저장하세요. 에뮬레이터를 정상 종료하고 배터리 저장 파일을 함께 보관하세요.\n이 저장은 치트 설정과 등록한 암호 목록을 보관합니다. 진행 위치는 원작 암호로 이어갑니다.\n\n암호는 원작에 실제 표시되거나 원래 입력창에 정상 암호 조합을 입력할 때 등록됩니다.\n처음에는 목록이 비어 있습니다. 실제 기호 그림을 포함한 정상 진행 암호 30개는\nguides/261127_IndianaJones_Password_Guide_01.html에서 난이도별로 확인할 수 있습니다.\n이 안내 파일도 오프라인에서 열리며 검색·인쇄·TSV 내려받기를 지원합니다.\n\n5. 포함 파일과 검증 범위\n\nROM / 원본 기준 xdelta / 오프라인 HTML 패처 / 실제 기호 암호 안내 /\n번역표와 용어집 / 글꼴·그림 기록 / 제작 코드 / 실제 실행 PNG 40장 /\n가로 1920px, 4열×10행 합본 / 검사 기록과 라이선스.\n\nscreenshots의 개별 PNG는 실제 실행에서 얻은 원본 바이트를 보존합니다.\n합본만 원래 비율을 유지해 확대·배치했습니다.\n\n실제 검증은 공식 MesenCE 2.2.1 코어에서 이 결과 ROM을 실행한 기록에 근거합니다.\n메뉴, 암호, 치트, 저장과 관측한 장면의 구체 범위는\nreports/current/RELEASE_RUNTIME_QA.json에 기록되어 있습니다.\n모든 구간의 일반 플레이 완주 또는 실물 하드웨어 호환성 전체를 검증한 것은 아닙니다.\nHTML 내부의 정확한 디코더와 xdelta 재적용 결과는 결과 ROM과 일치하며,\n브라우저 버튼 동작 자체는 별도로 검증하지 않았습니다.\n"
+            },
+            {
+              "name": "(인디아나 존스 KR v1.0_01) Indiana Jones' Greatest Adventures (USA) 스샷_01.png",
+              "path": "patch-library/games/sfc-a120a13a/versions/v1.0/files/(인디아나 존스 KR v1.0_01) Indiana Jones' Greatest Adventures (USA) 스샷_01.png",
+              "size": 951608,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "(인디아나 존스 KR v1.0_01) Indiana Jones' Greatest Adventures (USA).xdelta",
+              "path": "patch-library/games/sfc-a120a13a/versions/v1.0/files/(인디아나 존스 KR v1.0_01) Indiana Jones' Greatest Adventures (USA).xdelta",
+              "size": 65524,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(인디아나 존스 KR v1.0_01) Indiana Jones' Greatest Adventures (USA) 패처.html",
+              "path": "patch-library/games/sfc-a120a13a/versions/v1.0/files/(인디아나 존스 KR v1.0_01) Indiana Jones' Greatest Adventures (USA) 패처.html",
+              "size": 24055,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(인디아나 존스 KR v1.0_01) Indiana Jones' Greatest Adventures (USA)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(인디아나 존스 KR v1.0_01) Indiana Jones' Greatest Adventures (USA) 스샷_05.png",
+              "path": "patch-library/games/sfc-a120a13a/versions/v1.0/files/(인디아나 존스 KR v1.0_01) Indiana Jones' Greatest Adventures (USA) 스샷_05.png",
+              "size": 1634243,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(인디아나 존스 KR v1.0_01) Indiana Jones' Greatest Adventures (USA) 스샷_04.png",
+              "path": "patch-library/games/sfc-a120a13a/versions/v1.0/files/(인디아나 존스 KR v1.0_01) Indiana Jones' Greatest Adventures (USA) 스샷_04.png",
+              "size": 1398229,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(인디아나 존스 KR v1.0_01) Indiana Jones' Greatest Adventures (USA) 스샷_03.png",
+              "path": "patch-library/games/sfc-a120a13a/versions/v1.0/files/(인디아나 존스 KR v1.0_01) Indiana Jones' Greatest Adventures (USA) 스샷_03.png",
+              "size": 1585321,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(인디아나 존스 KR v1.0_01) Indiana Jones' Greatest Adventures (USA) 스샷_02.png",
+              "path": "patch-library/games/sfc-a120a13a/versions/v1.0/files/(인디아나 존스 KR v1.0_01) Indiana Jones' Greatest Adventures (USA) 스샷_02.png",
+              "size": 1843053,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/sfc-a120a13a/versions/v1.0/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/sfc-a120a13a/versions/v1.0/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/sfc-a120a13a/versions/v1.0/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 1,
+          "fingerprint": "f1471b9a9db1f1dcb0ac25c2677874f5d8dede97a3ac9cac40464fcd63c41a35"
+        }
+      ]
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T09:47:59.245Z"
+  "updatedAt": "2027-01-02T09:48:26.965Z"
 }

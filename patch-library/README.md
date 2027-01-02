@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 89개 · 배포 102개**
+**작품 90개 · 배포 103개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -85,6 +85,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | SFC | [오니2-Bakumatsu Kourinden Oni](games/sfc-bc953f4f/README.md) | v0.8.1A | 2026-12-30 |
 | SFC | [워터월드](games/sfc-b90d0678/README.md) | v1.0B | 2026-11-28 |
 | SFC | [원더러스 매직](games/sfc-4e5ee59e/README.md) | v0.7.1 | 2026-12-29 |
+| SFC | [인디아나존스](games/sfc-a120a13a/README.md) | v1.0 | 2026-11-28 |
 | SFC | [전일본 프로레슬링](games/sfc-eabb7943/README.md) | v1.0 | 2026-11-01 |
 | SFC | [쥬라기공원](games/sfc-976d6835/README.md) | v1.0 | 2026-11-28 |
 | SFC | [지금 용사모집중 한그릇 더](games/sfc-8718cc68/README.md) | v0.8.1B | 2027-01-02 |
