@@ -13349,22 +13349,15 @@
       "updatedAt": "2027-01-02T09:57:02.908Z"
     },
     {
+      "intro": "천지를 먹다는 캡콤이 1994년에 낸 게임보이용 RPG입니다. 모토미야 히로시의 만화를 바탕으로 유비 일행이 되어 삼국지의 세계를 여행합니다.",
+      "genre": "RPG",
       "id": "gb-865d313d",
       "title": "천지를먹다",
       "platform": "GB",
       "aliases": [],
-      "latestVersion": "0.9.4",
-      "updatedAt": "2027-01-02T09:57:35.348Z",
       "versions": [
         {
           "version": "0.9.4",
-          "revisionId": "v0.9.4",
-          "revision": 1,
-          "date": "2026-09-27",
-          "path": "patch-library/games/gb-865d313d/versions/v0.9.4",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(천지를 먹다 KR v0.9.4_01) Tenchi o Kurau (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(천지를 먹다 KR v0.9.4_01) Tenchi o Kurau (Japan)-2.xdelta   →   원본용\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  천지를 먹다\n제작자 :  동글이아빠\n플랫폼 :  GB\n장르 :  RPG\n패치버전 :  0.9.4\n\n원본롬 정보(일본어)\n용량   : 262,144 바이트 (0.25 MB)\nMD5    : 8C69230B2E8BBE15CEE83E89A7CB19DC\nCRC32  : A9018354\n\n내용 :\n천지를 먹다는 캡콤이 1994년에 낸 게임보이용 RPG입니다. 모토미야 히로시의 만화를 바탕으로 유비 일행이 되어 삼국지의 세계를 여행합니다.\n\n달라진 점\n- 대사, 메뉴, 지도와 타이틀 로고를 한글로 바꿨습니다.\n- 편의기능에서 경험치 배수, 공격력 배수, 전투 후 회복, 적 출현을 정합니다.\n\n편의기능 SELECT+START\n즉시 회복 START+A\n\n\n__________________________________________________________\n\nv0.9.4_260927\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.4_260927\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
-          "createdAt": "2027-01-02T09:57:35.348Z",
           "files": [
             {
               "name": "(천지를 먹다 KR v0.9.4_01) Tenchi o Kurau (Japan).xdelta",
@@ -13441,8 +13434,103 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.9.4",
+          "date": "2026-09-27",
+          "path": "patch-library/games/gb-865d313d/versions/v0.9.4",
+          "description": "",
+          "createdAt": "2027-01-02T09:57:35.348Z",
+          "revision": 1,
           "serial": 1,
+          "notes": "[패치별 적용 대상]\nfiles/(천지를 먹다 KR v0.9.4_01) Tenchi o Kurau (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(천지를 먹다 KR v0.9.4_01) Tenchi o Kurau (Japan)-2.xdelta   →   원본용\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  천지를 먹다\n제작자 :  동글이아빠\n플랫폼 :  GB\n장르 :  RPG\n패치버전 :  0.9.4\n\n원본롬 정보(일본어)\n용량   : 262,144 바이트 (0.25 MB)\nMD5    : 8C69230B2E8BBE15CEE83E89A7CB19DC\nCRC32  : A9018354\n\n내용 :\n천지를 먹다는 캡콤이 1994년에 낸 게임보이용 RPG입니다. 모토미야 히로시의 만화를 바탕으로 유비 일행이 되어 삼국지의 세계를 여행합니다.\n\n달라진 점\n- 대사, 메뉴, 지도와 타이틀 로고를 한글로 바꿨습니다.\n- 편의기능에서 경험치 배수, 공격력 배수, 전투 후 회복, 적 출현을 정합니다.\n\n편의기능 SELECT+START\n즉시 회복 START+A\n\n\n__________________________________________________________\n\nv0.9.4_260927\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.4_260927\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
           "fingerprint": "3ed425a42805876bbc92c89568862385e76df0bf359e231d4cd00b46dc853eb1"
+        }
+      ],
+      "latestVersion": "0.9.4",
+      "updatedAt": "2027-01-02T09:57:35.348Z"
+    },
+    {
+      "id": "gbc-03bf937c",
+      "title": "천지를먹다",
+      "platform": "GBC",
+      "aliases": [],
+      "latestVersion": "0.9.4",
+      "updatedAt": "2027-01-02T09:58:00.034Z",
+      "versions": [
+        {
+          "version": "0.9.4",
+          "revisionId": "v0.9.4",
+          "revision": 1,
+          "date": "2026-11-09",
+          "path": "patch-library/games/gbc-03bf937c/versions/v0.9.4",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/(천지를 먹다 KR v0.9.4_01) Tenchi o Kurau (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  천지를 먹다 DX\n제작자 :  동글이아빠\n플랫폼 :  GBC\n장르 :  RPG\n패치버전 :  0.9.4\n\n원본롬 정보(일본어)\n용량   : 262,144 바이트 (0.25 MB)\nMD5    : 8C69230B2E8BBE15CEE83E89A7CB19DC\nCRC32  : A9018354\n\n내용 :\n천지를 먹다는 캡콤이 1994년에 낸 게임보이용 RPG입니다. 모토미야 히로시의 만화를 바탕으로 유비 일행이 되어 삼국지의 세계를 여행합니다.\n\n달라진 점\n- 대사, 메뉴, 지도와 타이틀 로고를 한글로 바꿨습니다.\n- 편의기능에서 경험치 배수, 공격력 배수, 전투 후 회복, 적 출현을 정합니다.\n- 흑백이던 화면에 게임보이 컬러용 색을 입혔습니다.\n\n편의기능 SELECT+START\n즉시 회복 START+A\n\n\n__________________________________________________________\n\nv0.9.4_261109\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.4_261109\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
+          "createdAt": "2027-01-02T09:58:00.034Z",
+          "files": [
+            {
+              "name": "(천지를 먹다 KR v0.9.4_01) Tenchi o Kurau (Japan).xdelta",
+              "path": "patch-library/games/gbc-03bf937c/versions/v0.9.4/files/(천지를 먹다 KR v0.9.4_01) Tenchi o Kurau (Japan).xdelta",
+              "size": 249537,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(천지를 먹다 KR v0.9.4_01) Tenchi o Kurau (Japan) 배포문서.txt",
+              "path": "patch-library/games/gbc-03bf937c/versions/v0.9.4/files/(천지를 먹다 KR v0.9.4_01) Tenchi o Kurau (Japan) 배포문서.txt",
+              "size": 1522,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  천지를 먹다 DX\n제작자 :  동글이아빠\n플랫폼 :  GBC\n장르 :  RPG\n패치버전 :  0.9.4\n\n원본롬 정보(일본어)\n용량   : 262,144 바이트 (0.25 MB)\nMD5    : 8C69230B2E8BBE15CEE83E89A7CB19DC\nCRC32  : A9018354\n\n내용 :\n천지를 먹다는 캡콤이 1994년에 낸 게임보이용 RPG입니다. 모토미야 히로시의 만화를 바탕으로 유비 일행이 되어 삼국지의 세계를 여행합니다.\n\n달라진 점\n- 대사, 메뉴, 지도와 타이틀 로고를 한글로 바꿨습니다.\n- 편의기능에서 경험치 배수, 공격력 배수, 전투 후 회복, 적 출현을 정합니다.\n- 흑백이던 화면에 게임보이 컬러용 색을 입혔습니다.\n\n편의기능 SELECT+START\n즉시 회복 START+A\n\n\n__________________________________________________________\n\nv0.9.4_261109\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.4_261109\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.\n"
+            },
+            {
+              "name": "(천지를 먹다 KR v0.9.4_01) Tenchi o Kurau (Japan) 스샷_05.png",
+              "path": "patch-library/games/gbc-03bf937c/versions/v0.9.4/files/(천지를 먹다 KR v0.9.4_01) Tenchi o Kurau (Japan) 스샷_05.png",
+              "size": 2190391,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(천지를 먹다 KR v0.9.4_01) Tenchi o Kurau (Japan) 스샷_04.png",
+              "path": "patch-library/games/gbc-03bf937c/versions/v0.9.4/files/(천지를 먹다 KR v0.9.4_01) Tenchi o Kurau (Japan) 스샷_04.png",
+              "size": 2608631,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(천지를 먹다 KR v0.9.4_01) Tenchi o Kurau (Japan) 스샷_03.png",
+              "path": "patch-library/games/gbc-03bf937c/versions/v0.9.4/files/(천지를 먹다 KR v0.9.4_01) Tenchi o Kurau (Japan) 스샷_03.png",
+              "size": 2760798,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(천지를 먹다 KR v0.9.4_01) Tenchi o Kurau (Japan) 스샷_02.png",
+              "path": "patch-library/games/gbc-03bf937c/versions/v0.9.4/files/(천지를 먹다 KR v0.9.4_01) Tenchi o Kurau (Japan) 스샷_02.png",
+              "size": 2761108,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(천지를 먹다 KR v0.9.4_01) Tenchi o Kurau (Japan) 스샷_01.png",
+              "path": "patch-library/games/gbc-03bf937c/versions/v0.9.4/files/(천지를 먹다 KR v0.9.4_01) Tenchi o Kurau (Japan) 스샷_01.png",
+              "size": 2472435,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/gbc-03bf937c/versions/v0.9.4/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/gbc-03bf937c/versions/v0.9.4/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/gbc-03bf937c/versions/v0.9.4/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 1,
+          "fingerprint": "4a6fbf6cadb379c08402725cc00ea3bddaceb07ea0ffb8f03931de7297d1afc7"
         }
       ],
       "intro": "천지를 먹다는 캡콤이 1994년에 낸 게임보이용 RPG입니다. 모토미야 히로시의 만화를 바탕으로 유비 일행이 되어 삼국지의 세계를 여행합니다.",
@@ -13450,5 +13538,5 @@
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T09:57:35.348Z"
+  "updatedAt": "2027-01-02T09:58:00.034Z"
 }

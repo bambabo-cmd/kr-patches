@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 109개 · 배포 122개**
+**작품 110개 · 배포 123개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -22,6 +22,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | GBA | [크로켓그레이트](games/gba-40fca646/README.md) | v0.8.3 | 2027-01-01 |
 | GBA | [테일즈오브더월드-서머너즈리니지](games/gba-7e6e9a8c/README.md) | v0.8.8A | 2027-01-02 |
 | GBC | [넥타리스](games/gbc-7a1c34f4/README.md) | v0.8.1A | 2026-12-30 |
+| GBC | [천지를먹다](games/gbc-03bf937c/README.md) | v0.9.4 | 2026-11-09 |
 | GBC | [포욘의던전룸2-대패수물어외전](games/gbc-d0c45a06/README.md) | v0.8.5 | 2026-12-30 |
 | GBC | [풍래의시렌2-사막의마성](games/gbc-ed32c5be/README.md) | v0.9A | 2027-01-02 |
 | GBC | [HarryPotter 1 - sorcerer's stone](games/gbc-a00c43f9/README.md) | v0.8.1A | 2027-01-02 |
