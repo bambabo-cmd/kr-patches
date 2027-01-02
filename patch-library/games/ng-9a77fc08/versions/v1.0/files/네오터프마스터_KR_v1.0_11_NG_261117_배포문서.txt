@@ -1,0 +1,11 @@
+네오 터프 마스터즈 (Neo Geo, NGH-200 / MAME 세트 turfmast) 한글 패치 turfmast_kr_20261117_11
+
+각 .xdelta 를 같은 이름의 원본 롬 파일에 적용하세요 (xdelta3 -d -s 원본 패치 결과).
+
+파일            원본 CRC32   패치 후 CRC32
+200-c1.bin      8E7BF41A     A253560E
+200-c2.bin      5A65A8CE     D3D1D204
+200-p1.bin      28C83048     1E4D3BC8
+200-s1.bin      9A5402B2     9C683E31
+
+바뀌지 않은 파일: 200-m1.bin, 200-v1.bin, 200-v2.bin, 200-v3.bin, 200-v4.bin
