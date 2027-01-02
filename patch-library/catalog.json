@@ -22598,22 +22598,15 @@
       "updatedAt": "2027-01-02T11:07:44.459Z"
     },
     {
+      "intro": "몬스터메이커 2는 소프엘이 1991년에 낸 게임보이용 RPG입니다. 카드 게임 몬스터메이커의 세계에서 펼쳐지는 두 번째 모험입니다.",
+      "genre": "RPG",
       "id": "gb-b324f6a2",
       "title": "MonsterMaker2",
       "platform": "GB",
       "aliases": [],
-      "latestVersion": "0.9.2",
-      "updatedAt": "2027-01-02T11:08:19.012Z",
       "versions": [
         {
           "version": "0.9.2",
-          "revisionId": "v0.9.2",
-          "revision": 1,
-          "date": "2026-10-17",
-          "path": "patch-library/games/gb-b324f6a2/versions/v0.9.2",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(몬스터메이커 2 KR v0.9.2_01) Monster Maker 2 - Uru no Hiken (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  몬스터메이커 2\n제작자 :  동글이아빠\n플랫폼 :  GBC\n장르 :  RPG\n패치버전 :  0.9.2\n\n원본롬 정보(일본어)\n용량   : 262,144 바이트 (0.25 MB)\nMD5    : 214F461D32073E12F0F8BE8F25D0F4ED\nCRC32  : 66E708FC\n\n내용 :\n몬스터메이커 2는 소프엘이 1991년에 낸 게임보이용 RPG입니다. 카드 게임 몬스터메이커의 세계에서 펼쳐지는 두 번째 모험입니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 치트 메뉴에서 공격, 방어, 재화 배수, 전투 후 회복, 상태 면역을 정합니다.\n\n편의기능 SELECT+START\n즉시 회복 SELECT+A (메뉴에서 START+A로 바꿀 수 있음)\n\n\n__________________________________________________________\n\nv0.9.2_261017\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.2_261017\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
-          "createdAt": "2027-01-02T11:08:19.012Z",
           "files": [
             {
               "name": "(몬스터메이커 2 KR v0.9.2_01) Monster Maker 2 - Uru no Hiken (Japan).xdelta",
@@ -22678,14 +22671,109 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.9.2",
+          "date": "2026-10-17",
+          "path": "patch-library/games/gb-b324f6a2/versions/v0.9.2",
+          "description": "",
+          "createdAt": "2027-01-02T11:08:19.012Z",
+          "revision": 1,
           "serial": 1,
+          "notes": "[패치별 적용 대상]\nfiles/(몬스터메이커 2 KR v0.9.2_01) Monster Maker 2 - Uru no Hiken (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  몬스터메이커 2\n제작자 :  동글이아빠\n플랫폼 :  GBC\n장르 :  RPG\n패치버전 :  0.9.2\n\n원본롬 정보(일본어)\n용량   : 262,144 바이트 (0.25 MB)\nMD5    : 214F461D32073E12F0F8BE8F25D0F4ED\nCRC32  : 66E708FC\n\n내용 :\n몬스터메이커 2는 소프엘이 1991년에 낸 게임보이용 RPG입니다. 카드 게임 몬스터메이커의 세계에서 펼쳐지는 두 번째 모험입니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 치트 메뉴에서 공격, 방어, 재화 배수, 전투 후 회복, 상태 면역을 정합니다.\n\n편의기능 SELECT+START\n즉시 회복 SELECT+A (메뉴에서 START+A로 바꿀 수 있음)\n\n\n__________________________________________________________\n\nv0.9.2_261017\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.2_261017\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
           "fingerprint": "8564c65381f044e85a0ab164368a142ce999aa9d21bf57b9dc79d0af6ce78089"
         }
       ],
-      "intro": "몬스터메이커 2는 소프엘이 1991년에 낸 게임보이용 RPG입니다. 카드 게임 몬스터메이커의 세계에서 펼쳐지는 두 번째 모험입니다.",
+      "latestVersion": "0.9.2",
+      "updatedAt": "2027-01-02T11:08:19.012Z"
+    },
+    {
+      "id": "gb-b224f50f",
+      "title": "MonsterMaker1",
+      "platform": "GB",
+      "aliases": [],
+      "latestVersion": "0.9.2",
+      "updatedAt": "2027-01-02T11:08:45.770Z",
+      "versions": [
+        {
+          "version": "0.9.2",
+          "revisionId": "v0.9.2",
+          "revision": 1,
+          "date": "2026-10-17",
+          "path": "patch-library/games/gb-b224f50f/versions/v0.9.2",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/(몬스터메이커 1 KR v0.9.2_01) Monster Maker (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  몬스터메이커\n제작자 :  동글이아빠\n플랫폼 :  GBC\n장르 :  RPG\n패치버전 :  0.9.2\n\n원본롬 정보(일본어)\n용량   : 131,072 바이트 (0.12 MB)\nMD5    : 51DFF0233C9D348AB59341D8AFBB6275\nCRC32  : 725EE86C\n\n내용 :\n몬스터메이커는 소프엘이 1990년에 낸 게임보이용 RPG입니다. 같은 이름의 카드 게임 세계를 바탕으로 던전을 탐험하고 몬스터와 싸웁니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 편의 설정에서 공격, 방어, 재화 배수, 전투 후 회복, 상태 면역을 정합니다.\n\n편의기능 SELECT+START\n즉시 회복 SELECT+A (메뉴에서 START+B로 바꿀 수 있음)\n\n\n__________________________________________________________\n\nv0.9.2_261017\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.2_261017\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
+          "createdAt": "2027-01-02T11:08:45.770Z",
+          "files": [
+            {
+              "name": "(몬스터메이커 1 KR v0.9.2_01) Monster Maker (Japan).xdelta",
+              "path": "patch-library/games/gb-b224f50f/versions/v0.9.2/files/(몬스터메이커 1 KR v0.9.2_01) Monster Maker (Japan).xdelta",
+              "size": 60677,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(몬스터메이커 1 KR v0.9.2_01) Monster Maker (Japan) 배포문서.txt",
+              "path": "patch-library/games/gb-b224f50f/versions/v0.9.2/files/(몬스터메이커 1 KR v0.9.2_01) Monster Maker (Japan) 배포문서.txt",
+              "size": 1469,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  몬스터메이커\n제작자 :  동글이아빠\n플랫폼 :  GBC\n장르 :  RPG\n패치버전 :  0.9.2\n\n원본롬 정보(일본어)\n용량   : 131,072 바이트 (0.12 MB)\nMD5    : 51DFF0233C9D348AB59341D8AFBB6275\nCRC32  : 725EE86C\n\n내용 :\n몬스터메이커는 소프엘이 1990년에 낸 게임보이용 RPG입니다. 같은 이름의 카드 게임 세계를 바탕으로 던전을 탐험하고 몬스터와 싸웁니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 편의 설정에서 공격, 방어, 재화 배수, 전투 후 회복, 상태 면역을 정합니다.\n\n편의기능 SELECT+START\n즉시 회복 SELECT+A (메뉴에서 START+B로 바꿀 수 있음)\n\n\n__________________________________________________________\n\nv0.9.2_261017\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.2_261017\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.\n"
+            },
+            {
+              "name": "(몬스터메이커 1 KR v0.9.2_01) Monster Maker (Japan) 스샷_05.png",
+              "path": "patch-library/games/gb-b224f50f/versions/v0.9.2/files/(몬스터메이커 1 KR v0.9.2_01) Monster Maker (Japan) 스샷_05.png",
+              "size": 1831679,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(몬스터메이커 1 KR v0.9.2_01) Monster Maker (Japan) 스샷_04.png",
+              "path": "patch-library/games/gb-b224f50f/versions/v0.9.2/files/(몬스터메이커 1 KR v0.9.2_01) Monster Maker (Japan) 스샷_04.png",
+              "size": 1824286,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(몬스터메이커 1 KR v0.9.2_01) Monster Maker (Japan) 스샷_03.png",
+              "path": "patch-library/games/gb-b224f50f/versions/v0.9.2/files/(몬스터메이커 1 KR v0.9.2_01) Monster Maker (Japan) 스샷_03.png",
+              "size": 2557752,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(몬스터메이커 1 KR v0.9.2_01) Monster Maker (Japan) 스샷_02.png",
+              "path": "patch-library/games/gb-b224f50f/versions/v0.9.2/files/(몬스터메이커 1 KR v0.9.2_01) Monster Maker (Japan) 스샷_02.png",
+              "size": 2507327,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(몬스터메이커 1 KR v0.9.2_01) Monster Maker (Japan) 스샷_01.png",
+              "path": "patch-library/games/gb-b224f50f/versions/v0.9.2/files/(몬스터메이커 1 KR v0.9.2_01) Monster Maker (Japan) 스샷_01.png",
+              "size": 2190161,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/gb-b224f50f/versions/v0.9.2/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/gb-b224f50f/versions/v0.9.2/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/gb-b224f50f/versions/v0.9.2/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 1,
+          "fingerprint": "d5338f44e74960134b003090774ec31e02cab4c2dbc755695c46496df65dffb1"
+        }
+      ],
+      "intro": "몬스터메이커는 소프엘이 1990년에 낸 게임보이용 RPG입니다. 같은 이름의 카드 게임 세계를 바탕으로 던전을 탐험하고 몬스터와 싸웁니다.",
       "genre": "RPG"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T11:08:19.012Z"
+  "updatedAt": "2027-01-02T11:08:45.770Z"
 }
