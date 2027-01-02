@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 191개 · 배포 208개**
+**작품 192개 · 배포 209개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -121,6 +121,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | SFC | [루드라의 비보](games/sfc-5fe689ee/README.md) | v0.8E | 2026-12-29 |
 | SFC | [루인암](games/sfc-a943d8c3/README.md) | v0.8.1A | 2027-01-02 |
 | SFC | [리조이스-아레사](games/sfc-56bd7dd8/README.md) | v0.8.6 | 2026-12-29 |
+| SFC | [리틀마스터](games/sfc-13650e0f/README.md) | v0.8.1 | 2026-12-29 |
 | SFC | [마그나 브라반](games/sfc-287010cb/README.md) | v0.8.1 | 2026-12-29 |
 | SFC | [마다라2](games/sfc-e3e31973/README.md) | v0.9.3A | 2026-12-25 |
 | SFC | [마신전생1](games/sfc-7f9d78cb/README.md) | v0.9.2N | 2026-12-24 |
