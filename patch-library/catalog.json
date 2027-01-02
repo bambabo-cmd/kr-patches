@@ -11148,22 +11148,15 @@
       "updatedAt": "2027-01-02T09:46:31.820Z"
     },
     {
+      "intro": "몬스터메이커 3은 소프엘이 1993년에 낸 슈퍼패미컴용 RPG입니다. 카드 게임 몬스터메이커의 세계와 인물들이 등장합니다.",
+      "genre": "RPG",
       "id": "sfc-b55052d8",
       "title": "MonsterMaker3",
       "platform": "SFC",
       "aliases": [],
-      "latestVersion": "0.9.1",
-      "updatedAt": "2027-01-02T09:46:57.953Z",
       "versions": [
         {
           "version": "0.9.1",
-          "revisionId": "v0.9.1",
-          "revision": 1,
-          "date": "2026-10-16",
-          "path": "patch-library/games/sfc-b55052d8/versions/v0.9.1",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(몬스터메이커 3 KR v0.9.1_01) Monster Maker III - Hikari no Majutsushi (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  몬스터메이커 3 빛의 마술사\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  0.9.1\n\n원본롬 정보(일본어)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : 92C04C8DB939A53BDE5808E66E54ED10\nCRC32  : D1E14D4F\n\n내용 :\n몬스터메이커 3은 소프엘이 1993년에 낸 슈퍼패미컴용 RPG입니다. 카드 게임 몬스터메이커의 세계와 인물들이 등장합니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 편의 기능에서 공격력, 방어력, 경험치, 전투 보수금, 전투 후 회복, 상태 면역, 인카운터, 전투 연출과 이동 속도를 정합니다.\n\n편의기능 SELECT+START\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.9.1_261016\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.1_261016\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
-          "createdAt": "2027-01-02T09:46:57.953Z",
           "files": [
             {
               "name": "(몬스터메이커 3 KR v0.9.1_01) Monster Maker III - Hikari no Majutsushi (Japan).xdelta",
@@ -11228,14 +11221,109 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.9.1",
+          "date": "2026-10-16",
+          "path": "patch-library/games/sfc-b55052d8/versions/v0.9.1",
+          "description": "",
+          "createdAt": "2027-01-02T09:46:57.953Z",
+          "revision": 1,
           "serial": 1,
+          "notes": "[패치별 적용 대상]\nfiles/(몬스터메이커 3 KR v0.9.1_01) Monster Maker III - Hikari no Majutsushi (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  몬스터메이커 3 빛의 마술사\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  0.9.1\n\n원본롬 정보(일본어)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : 92C04C8DB939A53BDE5808E66E54ED10\nCRC32  : D1E14D4F\n\n내용 :\n몬스터메이커 3은 소프엘이 1993년에 낸 슈퍼패미컴용 RPG입니다. 카드 게임 몬스터메이커의 세계와 인물들이 등장합니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 편의 기능에서 공격력, 방어력, 경험치, 전투 보수금, 전투 후 회복, 상태 면역, 인카운터, 전투 연출과 이동 속도를 정합니다.\n\n편의기능 SELECT+START\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.9.1_261016\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.1_261016\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
           "fingerprint": "63fe08c4c0e55605e82e05aacb623e28f109d5597175a53b8b1b29619985d90a"
         }
       ],
-      "intro": "몬스터메이커 3은 소프엘이 1993년에 낸 슈퍼패미컴용 RPG입니다. 카드 게임 몬스터메이커의 세계와 인물들이 등장합니다.",
-      "genre": "RPG"
+      "latestVersion": "0.9.1",
+      "updatedAt": "2027-01-02T09:46:57.953Z"
+    },
+    {
+      "id": "sfc-c0552512",
+      "title": "메탈워리어즈(U)",
+      "platform": "SFC",
+      "aliases": [],
+      "latestVersion": "0.9.3",
+      "updatedAt": "2027-01-02T09:47:30.594Z",
+      "versions": [
+        {
+          "version": "0.9.3",
+          "revisionId": "v0.9.3",
+          "revision": 1,
+          "date": "2026-10-14",
+          "path": "patch-library/games/sfc-c0552512/versions/v0.9.3",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/(메탈워리어즈 KR v0.9.3_01) Metal Warriors (USA).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  메탈 워리어즈\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  액션\n패치버전 :  0.9.3\n\n원본롬 정보(북미판)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : 1B1282421D39A473F634958C28DCA0D4\nCRC32  : F2AB92D4\n\n내용 :\n메탈 워리어즈는 루카스아츠가 만들고 코나미가 1995년에 낸 슈퍼패미컴용 로봇 액션 게임입니다. 여러 기체를 갈아타며 우주와 지상에서 싸웁니다.\n\n달라진 점\n- 대화, 메뉴, 임무 설명을 한글로 바꿨습니다.\n- 미니맵과 기체·장비 선택 기능을 더했습니다.\n- 편의 기능에서 공격력, 방어력, 미니맵과 그 위치, 기체 변경, 아이템팩을 정합니다.\n\n편의기능 SELECT+START\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.9.3_261014\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.3_261014\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
+          "createdAt": "2027-01-02T09:47:30.594Z",
+          "files": [
+            {
+              "name": "(메탈워리어즈 KR v0.9.3_01) Metal Warriors (USA).xdelta",
+              "path": "patch-library/games/sfc-c0552512/versions/v0.9.3/files/(메탈워리어즈 KR v0.9.3_01) Metal Warriors (USA).xdelta",
+              "size": 155131,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(메탈워리어즈 KR v0.9.3_01) Metal Warriors (USA) 배포문서.txt",
+              "path": "patch-library/games/sfc-c0552512/versions/v0.9.3/files/(메탈워리어즈 KR v0.9.3_01) Metal Warriors (USA) 배포문서.txt",
+              "size": 1525,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  메탈 워리어즈\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  액션\n패치버전 :  0.9.3\n\n원본롬 정보(북미판)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : 1B1282421D39A473F634958C28DCA0D4\nCRC32  : F2AB92D4\n\n내용 :\n메탈 워리어즈는 루카스아츠가 만들고 코나미가 1995년에 낸 슈퍼패미컴용 로봇 액션 게임입니다. 여러 기체를 갈아타며 우주와 지상에서 싸웁니다.\n\n달라진 점\n- 대화, 메뉴, 임무 설명을 한글로 바꿨습니다.\n- 미니맵과 기체·장비 선택 기능을 더했습니다.\n- 편의 기능에서 공격력, 방어력, 미니맵과 그 위치, 기체 변경, 아이템팩을 정합니다.\n\n편의기능 SELECT+START\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.9.3_261014\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.3_261014\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.\n"
+            },
+            {
+              "name": "(메탈워리어즈 KR v0.9.3_01) Metal Warriors (USA) 스샷_05.png",
+              "path": "patch-library/games/sfc-c0552512/versions/v0.9.3/files/(메탈워리어즈 KR v0.9.3_01) Metal Warriors (USA) 스샷_05.png",
+              "size": 5153932,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(메탈워리어즈 KR v0.9.3_01) Metal Warriors (USA) 스샷_04.png",
+              "path": "patch-library/games/sfc-c0552512/versions/v0.9.3/files/(메탈워리어즈 KR v0.9.3_01) Metal Warriors (USA) 스샷_04.png",
+              "size": 5270317,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(메탈워리어즈 KR v0.9.3_01) Metal Warriors (USA) 스샷_03.png",
+              "path": "patch-library/games/sfc-c0552512/versions/v0.9.3/files/(메탈워리어즈 KR v0.9.3_01) Metal Warriors (USA) 스샷_03.png",
+              "size": 3745595,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(메탈워리어즈 KR v0.9.3_01) Metal Warriors (USA) 스샷_02.png",
+              "path": "patch-library/games/sfc-c0552512/versions/v0.9.3/files/(메탈워리어즈 KR v0.9.3_01) Metal Warriors (USA) 스샷_02.png",
+              "size": 3539606,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(메탈워리어즈 KR v0.9.3_01) Metal Warriors (USA) 스샷_01.png",
+              "path": "patch-library/games/sfc-c0552512/versions/v0.9.3/files/(메탈워리어즈 KR v0.9.3_01) Metal Warriors (USA) 스샷_01.png",
+              "size": 3140312,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/sfc-c0552512/versions/v0.9.3/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/sfc-c0552512/versions/v0.9.3/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/sfc-c0552512/versions/v0.9.3/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 1,
+          "fingerprint": "f402630fd66ba1794e4ab8f57eeab03427838dcc04268e15d4003cce907f1d84"
+        }
+      ],
+      "intro": "메탈 워리어즈는 루카스아츠가 만들고 코나미가 1995년에 낸 슈퍼패미컴용 로봇 액션 게임입니다. 여러 기체를 갈아타며 우주와 지상에서 싸웁니다.",
+      "genre": "액션"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T09:46:57.953Z"
+  "updatedAt": "2027-01-02T09:47:30.594Z"
 }
