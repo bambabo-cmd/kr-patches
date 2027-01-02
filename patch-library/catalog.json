@@ -10441,6 +10441,11 @@
       "updatedAt": "2027-01-02T09:43:00.686Z"
     },
     {
+      "intro": "Several video games based on the 1995 film Waterworld have been released for the Super Nintendo Entertainment System, Genesis, Virtual Boy, MS-DOS, Microsoft Windows and Game Boy, along with unpublished versions for the Sega Saturn, Atari Jaguar, 3DO and PlayStation.",
+      "year": "1995",
+      "maker": "오션 소프트웨어",
+      "genre": "액션 게임",
+      "infoSource": "https://en.wikipedia.org/wiki/Waterworld_video_games",
       "id": "sfc-b90d0678",
       "title": "워터월드",
       "platform": "SFC",
@@ -10448,18 +10453,9 @@
         "Waterworld",
         "ウォーターワールド"
       ],
-      "latestVersion": "1.0B",
-      "updatedAt": "2027-01-02T09:43:33.986Z",
       "versions": [
         {
           "version": "1.0B",
-          "revisionId": "v1.0B",
-          "revision": 1,
-          "date": "2026-11-28",
-          "path": "patch-library/games/sfc-b90d0678/versions/v1.0B",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(워터월드 KR v1.0B_01) Waterworld (Europe).xdelta   →   일반판(파일명 기준)\nfiles/(워터월드 KR v1.0B_01) Waterworld (Europe) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n워터월드 한글판 — 원작 디자인 음악 플레이어 (261128_KO_04)\n작업: 261128_워터월드사운드듣기_01\n\n[시작 방법]\n시작 메뉴의 세 번째 항목 \"사운드 듣기\"를 선택하세요.\n시작 메뉴: 위/아래로 선택, A 또는 START로 실행. 흰색 화살표가 현재 항목입니다.\n\n[화면과 표시 정보]\n원작 지도 화면의 나무 테두리·바탕·색상과 원작 체력 막대의 픽셀을 사용합니다.\n곡명, 작곡가, 현재 곡 번호/전체 수, 누적 재생시간, 한 번 재생되는 길이,\n진행 막대, 재생/일시정지/정지 상태, 반복 방식, 음량과 조작 안내를 표시합니다.\n한글은 Neo둥근모16, ThinMulmaru12의 원래 설계 격자, Galmuri7의 원래8픽셀 크기로\n그리며 글자를 축소·늘이거나 부드럽게 보간하지 않습니다.\n원작 음악 선택 항목은16개입니다. 같은 곡을 서로 다른 게임 상황에 사용하는\n1쌍을 포함하므로 서로 다른 곡은15개입니다. 원작 효과음64개도 선택할 수 있습니다.\n\n[조작]\n위/아래: 배경음악 / 효과음 종류 전환\n왼쪽/오른쪽: 번호 선택 (양 끝에서 순환; 선택 뒤 A로 재생)\nA: 음악 재생 / 일시정지 / 이어 재생; 효과음은 다시 재생\nL/R: 이전 / 다음 번호를 선택하여 바로 재생\nX: 정지하고 재생시간을0으로 초기화\nY: 한 곡 반복 → 차례 재생 → 무작위 → 한 번 재생\nSELECT를 누른 채 왼쪽/오른쪽: 음량을10% 단위로 조절 (0~100%)\nB 또는 START: 시작 메뉴로 돌아가기\n\n[재생시간과 길이]\n\"누적 재생\"은 현재 곡을 재생한 시간이며 일시정지 중에는 증가하지 않습니다.\n한 곡 반복에서는 누적 시간은 이어지고, 진행 막대는 처음부터 다시 차오릅니다.\n다른 곡을 선택하거나 다시 시작하면 누적 시간이 초기화됩니다. 최대 표시는99:59입니다.\n일시정지는 원작 음악 드라이버의 기능을 사용합니다. 재개하면 저장된 음표 대기 시간부터\n이어지므로, 원곡의 쉼표 구간에서 재개하면 다음 음표까지 소리가 나지 않을 수 있습니다.\n\"한 번 길이\"는 PAL 버전의 첫 재생 구간을 기준으로 초 단위 올림하여 표시합니다.\n따라서 분수 초로 끝나는 곡은 화면의 끝 시간보다1초 미만 먼저 다음 동작을 합니다.\n원작의 무한 반복곡도 이 구간이 끝나면 선택한 반복 정책에 따라 처음부터 다시\n재생하거나 다음 곡으로 넘어가며, 도입부가 있는 곡은 도입부도 다시 재생합니다.\n\"한 번 재생\"에서는 마지막에 정지하고 진행 막대가 끝까지 찹니다.\n\n길이는 음원 파일 이름이나 외부 앨범 길이를 가져온 값이 아닙니다.\n원본16곡의 시퀀스 명령·템포·반복 구조를 분석하고 실제 게임의 음악 타이머와\n진행 구간을 대조했습니다. 게임 오버·오프닝은 실제 PCM의 마지막 소리 뒤0.2초를\n더한 구간입니다. 전체 첫 구간을 직접 실행한 것은01/04/0B번, 일부 구간을\n대조한 것은00/03번입니다. 나머지는 같은 검증된 타이머를 사용한 원본 명령 분석값입니다.\n공식 코어의 기본 SPC 출력 클록32040Hz를 기준으로 했으며 다른 APU 클록 설정이나\n실물 기기의 발진 오차에 따라 실제 소리 길이가 조금 달라질 수 있습니다.\n\n효과음은 음악과 다른 짧은 소리입니다. 전체 길이는\"--:--\"로 표시합니다.\n효과음의 재생시간/상태는 마지막 실행 후 경과를 나타내며, 소리는 자연스럽게 끝납니다.\n곡명과 작곡가의 기준: Dean Evans의 공개 음반 페이지와 원본 게임 장면.\nhttps://deanevans.bandcamp.com/album/super-16-bit-snes-music-anthology\n공개 곡명과 내부 번호의 대응을 확정하지 않은4항목은 지상 구역1/2,\n미사용곡A/B라는 설명형 이름을 사용합니다. 전체 원장과 근거는 제작 자료에 있습니다.\n\n[이전 기능]\n본문 글꼴의 획 복원과 치트 안내문 픽셀 유실 수정이 포함되어 있습니다.\n암호 입력, 실제로 확인한 암호의 기록, 치트 설정 및 명시적 저장 기능을 유지합니다.\n치트 메뉴: SELECT+START 약0.5초 유지(PAL25프레임). Y로 설정 저장.\n빠른 회복: START+Y. SRAM은 종전과 같은32KiB입니다.\n기존 배터리 저장 파일을 쓰려면 새 ROM과 같은 기본 이름으로 맞추세요.\n버전 변경 뒤에는 이전 ROM의 에뮬레이터 저장 상태 대신 새 ROM을 처음부터 실행하세요.\n\n[포함 파일]\n261128_Waterworld_KO_04.sfc: 음악 플레이어와 한글화를 포함한 실행 ROM\n261128_Waterworld_KO_04.xdelta: 원본 Europe ROM에 적용하는 패치\nWaterworld_KO_Patcher.html: 인터넷 없이 원본 ROM과 xdelta를 선택하여 적용하는 도구\ntools: 추출 자료, 번역, 빌드·검사 코드와 정확한 입력 자산을 포함한 제작 묶음\nscreenshots: 현재 ROM에서 캡처한40장의 원본 PNG와 별도의1920픽셀4열×10행 합본\nreports: 실제 컨트롤러 입력, 오디오·화면 검증, 해시와 원본 보존 기록\n\n원본: Waterworld (Europe), 헤더 없는2,097,152바이트\n원본 SHA256: 0fadb3b67bfb7d750d873e7601dd5ffdfd33b8ebda833a18a3c999c7f8aa9e15\n수정 ROM:4,194,304바이트, PAL, SRAM32KiB\n수정 ROM SHA256: 545ab3c4b7671094155068eabe3efdaa80ef62280bdd8329238d5a6c2d467125\n\n[검증 범위와 남은 제한]\n최종 실제 검증 결과와 실행 증거는 reports/current/RELEASE_RUNTIME_QA.json에 있습니다.\n공식 MesenCE2.2.1의 수정하지 않은 코어에서 일반 컨트롤러 입력으로 실행하며,\n원래 SPC/DSP 출력을 WAV로 녹음하고 실제 화면·VRAM·글꼴 픽셀을 대조합니다.\n이 버전은 실기 검증 또는 게임의 모든 경로를 완주했다는 의미는 아닙니다.\n판독 불가능한 원본 어뢰 그림 표식1곳(UNKNOWN1)은 보존합니다.\n엔딩·전맵·암호 자연 획득 전 경로 등 종전의 미확인 범위는 그대로 명시합니다.",
-          "createdAt": "2027-01-02T09:43:33.986Z",
           "files": [
             {
               "name": "(워터월드 KR v1.0B_01) Waterworld (Europe) 배포문서.txt",
@@ -10572,17 +10568,109 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v1.0B",
+          "date": "2026-11-28",
+          "path": "patch-library/games/sfc-b90d0678/versions/v1.0B",
+          "description": "",
+          "createdAt": "2027-01-02T09:43:33.986Z",
+          "revision": 1,
           "serial": 1,
+          "notes": "[패치별 적용 대상]\nfiles/(워터월드 KR v1.0B_01) Waterworld (Europe).xdelta   →   일반판(파일명 기준)\nfiles/(워터월드 KR v1.0B_01) Waterworld (Europe) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n워터월드 한글판 — 원작 디자인 음악 플레이어 (261128_KO_04)\n작업: 261128_워터월드사운드듣기_01\n\n[시작 방법]\n시작 메뉴의 세 번째 항목 \"사운드 듣기\"를 선택하세요.\n시작 메뉴: 위/아래로 선택, A 또는 START로 실행. 흰색 화살표가 현재 항목입니다.\n\n[화면과 표시 정보]\n원작 지도 화면의 나무 테두리·바탕·색상과 원작 체력 막대의 픽셀을 사용합니다.\n곡명, 작곡가, 현재 곡 번호/전체 수, 누적 재생시간, 한 번 재생되는 길이,\n진행 막대, 재생/일시정지/정지 상태, 반복 방식, 음량과 조작 안내를 표시합니다.\n한글은 Neo둥근모16, ThinMulmaru12의 원래 설계 격자, Galmuri7의 원래8픽셀 크기로\n그리며 글자를 축소·늘이거나 부드럽게 보간하지 않습니다.\n원작 음악 선택 항목은16개입니다. 같은 곡을 서로 다른 게임 상황에 사용하는\n1쌍을 포함하므로 서로 다른 곡은15개입니다. 원작 효과음64개도 선택할 수 있습니다.\n\n[조작]\n위/아래: 배경음악 / 효과음 종류 전환\n왼쪽/오른쪽: 번호 선택 (양 끝에서 순환; 선택 뒤 A로 재생)\nA: 음악 재생 / 일시정지 / 이어 재생; 효과음은 다시 재생\nL/R: 이전 / 다음 번호를 선택하여 바로 재생\nX: 정지하고 재생시간을0으로 초기화\nY: 한 곡 반복 → 차례 재생 → 무작위 → 한 번 재생\nSELECT를 누른 채 왼쪽/오른쪽: 음량을10% 단위로 조절 (0~100%)\nB 또는 START: 시작 메뉴로 돌아가기\n\n[재생시간과 길이]\n\"누적 재생\"은 현재 곡을 재생한 시간이며 일시정지 중에는 증가하지 않습니다.\n한 곡 반복에서는 누적 시간은 이어지고, 진행 막대는 처음부터 다시 차오릅니다.\n다른 곡을 선택하거나 다시 시작하면 누적 시간이 초기화됩니다. 최대 표시는99:59입니다.\n일시정지는 원작 음악 드라이버의 기능을 사용합니다. 재개하면 저장된 음표 대기 시간부터\n이어지므로, 원곡의 쉼표 구간에서 재개하면 다음 음표까지 소리가 나지 않을 수 있습니다.\n\"한 번 길이\"는 PAL 버전의 첫 재생 구간을 기준으로 초 단위 올림하여 표시합니다.\n따라서 분수 초로 끝나는 곡은 화면의 끝 시간보다1초 미만 먼저 다음 동작을 합니다.\n원작의 무한 반복곡도 이 구간이 끝나면 선택한 반복 정책에 따라 처음부터 다시\n재생하거나 다음 곡으로 넘어가며, 도입부가 있는 곡은 도입부도 다시 재생합니다.\n\"한 번 재생\"에서는 마지막에 정지하고 진행 막대가 끝까지 찹니다.\n\n길이는 음원 파일 이름이나 외부 앨범 길이를 가져온 값이 아닙니다.\n원본16곡의 시퀀스 명령·템포·반복 구조를 분석하고 실제 게임의 음악 타이머와\n진행 구간을 대조했습니다. 게임 오버·오프닝은 실제 PCM의 마지막 소리 뒤0.2초를\n더한 구간입니다. 전체 첫 구간을 직접 실행한 것은01/04/0B번, 일부 구간을\n대조한 것은00/03번입니다. 나머지는 같은 검증된 타이머를 사용한 원본 명령 분석값입니다.\n공식 코어의 기본 SPC 출력 클록32040Hz를 기준으로 했으며 다른 APU 클록 설정이나\n실물 기기의 발진 오차에 따라 실제 소리 길이가 조금 달라질 수 있습니다.\n\n효과음은 음악과 다른 짧은 소리입니다. 전체 길이는\"--:--\"로 표시합니다.\n효과음의 재생시간/상태는 마지막 실행 후 경과를 나타내며, 소리는 자연스럽게 끝납니다.\n곡명과 작곡가의 기준: Dean Evans의 공개 음반 페이지와 원본 게임 장면.\nhttps://deanevans.bandcamp.com/album/super-16-bit-snes-music-anthology\n공개 곡명과 내부 번호의 대응을 확정하지 않은4항목은 지상 구역1/2,\n미사용곡A/B라는 설명형 이름을 사용합니다. 전체 원장과 근거는 제작 자료에 있습니다.\n\n[이전 기능]\n본문 글꼴의 획 복원과 치트 안내문 픽셀 유실 수정이 포함되어 있습니다.\n암호 입력, 실제로 확인한 암호의 기록, 치트 설정 및 명시적 저장 기능을 유지합니다.\n치트 메뉴: SELECT+START 약0.5초 유지(PAL25프레임). Y로 설정 저장.\n빠른 회복: START+Y. SRAM은 종전과 같은32KiB입니다.\n기존 배터리 저장 파일을 쓰려면 새 ROM과 같은 기본 이름으로 맞추세요.\n버전 변경 뒤에는 이전 ROM의 에뮬레이터 저장 상태 대신 새 ROM을 처음부터 실행하세요.\n\n[포함 파일]\n261128_Waterworld_KO_04.sfc: 음악 플레이어와 한글화를 포함한 실행 ROM\n261128_Waterworld_KO_04.xdelta: 원본 Europe ROM에 적용하는 패치\nWaterworld_KO_Patcher.html: 인터넷 없이 원본 ROM과 xdelta를 선택하여 적용하는 도구\ntools: 추출 자료, 번역, 빌드·검사 코드와 정확한 입력 자산을 포함한 제작 묶음\nscreenshots: 현재 ROM에서 캡처한40장의 원본 PNG와 별도의1920픽셀4열×10행 합본\nreports: 실제 컨트롤러 입력, 오디오·화면 검증, 해시와 원본 보존 기록\n\n원본: Waterworld (Europe), 헤더 없는2,097,152바이트\n원본 SHA256: 0fadb3b67bfb7d750d873e7601dd5ffdfd33b8ebda833a18a3c999c7f8aa9e15\n수정 ROM:4,194,304바이트, PAL, SRAM32KiB\n수정 ROM SHA256: 545ab3c4b7671094155068eabe3efdaa80ef62280bdd8329238d5a6c2d467125\n\n[검증 범위와 남은 제한]\n최종 실제 검증 결과와 실행 증거는 reports/current/RELEASE_RUNTIME_QA.json에 있습니다.\n공식 MesenCE2.2.1의 수정하지 않은 코어에서 일반 컨트롤러 입력으로 실행하며,\n원래 SPC/DSP 출력을 WAV로 녹음하고 실제 화면·VRAM·글꼴 픽셀을 대조합니다.\n이 버전은 실기 검증 또는 게임의 모든 경로를 완주했다는 의미는 아닙니다.\n판독 불가능한 원본 어뢰 그림 표식1곳(UNKNOWN1)은 보존합니다.\n엔딩·전맵·암호 자연 획득 전 경로 등 종전의 미확인 범위는 그대로 명시합니다.",
           "fingerprint": "66407ee8ef0c96ae73de108c24e2502ac27b900be8ead4b0cca9a60e5c8a3b19"
         }
       ],
-      "intro": "Several video games based on the 1995 film Waterworld have been released for the Super Nintendo Entertainment System, Genesis, Virtual Boy, MS-DOS, Microsoft Windows and Game Boy, along with unpublished versions for the Sega Saturn, Atari Jaguar, 3DO and PlayStation.",
-      "year": "1995",
-      "maker": "오션 소프트웨어",
-      "genre": "액션 게임",
-      "infoSource": "https://en.wikipedia.org/wiki/Waterworld_video_games"
+      "latestVersion": "1.0B",
+      "updatedAt": "2027-01-02T09:43:33.986Z"
+    },
+    {
+      "id": "sfc-c4c375cb",
+      "title": "베른 월드",
+      "platform": "SFC",
+      "aliases": [],
+      "latestVersion": "0.9.2",
+      "updatedAt": "2027-01-02T09:44:14.774Z",
+      "versions": [
+        {
+          "version": "0.9.2",
+          "revisionId": "v0.9.2",
+          "revision": 1,
+          "date": "2026-10-18",
+          "path": "patch-library/games/sfc-c4c375cb/versions/v0.9.2",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/(베른 월드 KR v0.9.2_WIP43) Verne World (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  베른 월드\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  0.9.2\n\n원본롬 정보(일본어)\n용량   : 2,621,440 바이트 (2.50 MB)\nMD5    : FD026CC607B25F1F81A41AE56E116DCF\nCRC32  : 832C8449\n\n내용 :\n베른 월드는 반프레스토가 1995년에 낸 슈퍼패미컴용 RPG입니다. 2028년 여름, 쥘 베른의 소설로 꾸민 놀이공원에 홀로 갇힌 청년이 일곱 섬을 돌며 비밀을 풉니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- X+Y로 전체 일격필살을 쓸 수 있습니다.\n\n편의기능 SELECT+START\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.9.2_261018\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.2_261018\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
+          "createdAt": "2027-01-02T09:44:14.774Z",
+          "files": [
+            {
+              "name": "(베른 월드 KR v0.9.2_WIP43) Verne World (Japan).xdelta",
+              "path": "patch-library/games/sfc-c4c375cb/versions/v0.9.2/files/(베른 월드 KR v0.9.2_WIP43) Verne World (Japan).xdelta",
+              "size": 272284,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(베른 월드 KR v0.9.2_WIP43) Verne World (Japan) 배포문서.txt",
+              "path": "patch-library/games/sfc-c4c375cb/versions/v0.9.2/files/(베른 월드 KR v0.9.2_WIP43) Verne World (Japan) 배포문서.txt",
+              "size": 1401,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  베른 월드\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  0.9.2\n\n원본롬 정보(일본어)\n용량   : 2,621,440 바이트 (2.50 MB)\nMD5    : FD026CC607B25F1F81A41AE56E116DCF\nCRC32  : 832C8449\n\n내용 :\n베른 월드는 반프레스토가 1995년에 낸 슈퍼패미컴용 RPG입니다. 2028년 여름, 쥘 베른의 소설로 꾸민 놀이공원에 홀로 갇힌 청년이 일곱 섬을 돌며 비밀을 풉니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- X+Y로 전체 일격필살을 쓸 수 있습니다.\n\n편의기능 SELECT+START\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.9.2_261018\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.2_261018\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.\n"
+            },
+            {
+              "name": "(베른 월드 KR v0.9.2_WIP43) Verne World (Japan) 스샷_05.png",
+              "path": "patch-library/games/sfc-c4c375cb/versions/v0.9.2/files/(베른 월드 KR v0.9.2_WIP43) Verne World (Japan) 스샷_05.png",
+              "size": 1641937,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(베른 월드 KR v0.9.2_WIP43) Verne World (Japan) 스샷_04.png",
+              "path": "patch-library/games/sfc-c4c375cb/versions/v0.9.2/files/(베른 월드 KR v0.9.2_WIP43) Verne World (Japan) 스샷_04.png",
+              "size": 1530178,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(베른 월드 KR v0.9.2_WIP43) Verne World (Japan) 스샷_03.png",
+              "path": "patch-library/games/sfc-c4c375cb/versions/v0.9.2/files/(베른 월드 KR v0.9.2_WIP43) Verne World (Japan) 스샷_03.png",
+              "size": 1611697,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(베른 월드 KR v0.9.2_WIP43) Verne World (Japan) 스샷_02.png",
+              "path": "patch-library/games/sfc-c4c375cb/versions/v0.9.2/files/(베른 월드 KR v0.9.2_WIP43) Verne World (Japan) 스샷_02.png",
+              "size": 1369693,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(베른 월드 KR v0.9.2_WIP43) Verne World (Japan) 스샷_01.png",
+              "path": "patch-library/games/sfc-c4c375cb/versions/v0.9.2/files/(베른 월드 KR v0.9.2_WIP43) Verne World (Japan) 스샷_01.png",
+              "size": 1500062,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/sfc-c4c375cb/versions/v0.9.2/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/sfc-c4c375cb/versions/v0.9.2/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/sfc-c4c375cb/versions/v0.9.2/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 1,
+          "fingerprint": "edb15f5ab8bfa62b6b8ffc20a4ee59b94a704bf7a8a24e16d10a9aefd4c0cea6"
+        }
+      ],
+      "intro": "베른 월드는 반프레스토가 1995년에 낸 슈퍼패미컴용 RPG입니다. 2028년 여름, 쥘 베른의 소설로 꾸민 놀이공원에 홀로 갇힌 청년이 일곱 섬을 돌며 비밀을 풉니다.",
+      "genre": "RPG"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T09:43:33.986Z"
+  "updatedAt": "2027-01-02T09:44:14.774Z"
 }
