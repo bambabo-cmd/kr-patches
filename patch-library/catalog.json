@@ -6135,6 +6135,11 @@
       "updatedAt": "2027-01-02T08:58:58.217Z"
     },
     {
+      "intro": "대패수물어 2는 허드슨이 1996년에 낸 슈퍼패미컴용 RPG입니다. 불의 조개의 용사가 개성 있는 패수 동료들과 세계를 구하는 이야기입니다.",
+      "year": "1996",
+      "maker": "Birthday",
+      "genre": "RPG",
+      "infoSource": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%B2%9D%E7%8D%A3%E7%89%A9%E8%AA%9EII",
       "id": "sfc-84c3f3a2",
       "title": "Daikaiju Monogatari 2",
       "platform": "SFC",
@@ -6142,18 +6147,9 @@
         "Daikaijū Monogatari II",
         "大貝獣物語II"
       ],
-      "latestVersion": "0.9.8A",
-      "updatedAt": "2027-01-02T08:59:52.588Z",
       "versions": [
         {
           "version": "0.9.8A",
-          "revisionId": "v0.9.8A",
-          "revision": 1,
-          "date": "2027-01-02",
-          "path": "patch-library/games/sfc-84c3f3a2/versions/v0.9.8A",
-          "description": "",
-          "notes": "이전 버전 스크린샷 · 1번 v0.9.8, 2번 v0.9.8, 3번 v0.9.8, 4번 v0.9.8, 5번 v0.9.8\n\n[패치별 적용 대상]\nfiles/(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  대패수물어 2\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  0.9.8A\n\n원본롬 정보(일본어)\n용량   : 5,242,880 바이트 (5.00 MB)\nMD5    : A356461694F781EB64EE75A29AA984FF\nCRC32  : A6C98FFE\n\n내용 :\n대패수물어 2는 허드슨이 1996년에 낸 슈퍼패미컴용 RPG입니다. 불의 조개의 용사가 개성 있는 패수 동료들과 세계를 구하는 이야기입니다.\n\n달라진 점\n- 대사를 모두 한글로 번역하고 메뉴와 이름을 한글로 바꿨습니다.\n\n편의기능 SELECT+START\n즉시 회복 SELECT+Y\n\n\n__________________________________________________________\n\nv0.9.8A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.8A_270102\n- 메뉴, 전투 창, 저장 창에 글자가 나올 때 화면 맨 위가 순간 검게 번쩍이던 것을 고쳤습니다.\n\nv0.9.8_260908\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
-          "createdAt": "2027-01-02T08:59:52.588Z",
           "files": [
             {
               "name": "(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan).xdelta",
@@ -6245,17 +6241,136 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.9.8A",
+          "date": "2027-01-02",
+          "path": "patch-library/games/sfc-84c3f3a2/versions/v0.9.8A",
+          "description": "",
+          "createdAt": "2027-01-02T08:59:52.588Z",
+          "revision": 1,
           "serial": 122,
+          "notes": "이전 버전 스크린샷 · 1번 v0.9.8, 2번 v0.9.8, 3번 v0.9.8, 4번 v0.9.8, 5번 v0.9.8\n\n[패치별 적용 대상]\nfiles/(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  대패수물어 2\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  0.9.8A\n\n원본롬 정보(일본어)\n용량   : 5,242,880 바이트 (5.00 MB)\nMD5    : A356461694F781EB64EE75A29AA984FF\nCRC32  : A6C98FFE\n\n내용 :\n대패수물어 2는 허드슨이 1996년에 낸 슈퍼패미컴용 RPG입니다. 불의 조개의 용사가 개성 있는 패수 동료들과 세계를 구하는 이야기입니다.\n\n달라진 점\n- 대사를 모두 한글로 번역하고 메뉴와 이름을 한글로 바꿨습니다.\n\n편의기능 SELECT+START\n즉시 회복 SELECT+Y\n\n\n__________________________________________________________\n\nv0.9.8A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.8A_270102\n- 메뉴, 전투 창, 저장 창에 글자가 나올 때 화면 맨 위가 순간 검게 번쩍이던 것을 고쳤습니다.\n\nv0.9.8_260908\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
           "fingerprint": "b59377d386834d24c7d0c5d222a66c2d5f615d29f6878a2efa34cbbc9f023cdd"
         }
       ],
-      "intro": "대패수물어 2는 허드슨이 1996년에 낸 슈퍼패미컴용 RPG입니다. 불의 조개의 용사가 개성 있는 패수 동료들과 세계를 구하는 이야기입니다.",
-      "year": "1996",
-      "maker": "Birthday",
-      "genre": "RPG",
-      "infoSource": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%B2%9D%E7%8D%A3%E7%89%A9%E8%AA%9EII"
+      "latestVersion": "0.9.8A",
+      "updatedAt": "2027-01-02T08:59:52.588Z"
+    },
+    {
+      "id": "gbc-ed32c5be",
+      "title": "풍래의시렌2-사막의마성",
+      "platform": "GBC",
+      "aliases": [],
+      "latestVersion": "0.9A",
+      "updatedAt": "2027-01-02T09:00:25.628Z",
+      "versions": [
+        {
+          "version": "0.9A",
+          "revisionId": "v0.9A",
+          "revision": 1,
+          "date": "2027-01-02",
+          "path": "patch-library/games/gbc-ed32c5be/versions/v0.9A",
+          "description": "",
+          "notes": "이전 버전 스크린샷 · 2번 v0.9, 3번 v0.9, 4번 v0.9, 5번 v0.9\n\n[패치별 적용 대상]\nfiles/(풍래의 시렌 GB2 KR v0.9A_20) Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (AFMJ).xdelta   →   일반판(파일명 기준)\nfiles/(풍래의 시렌 GB2 KR v0.9A_20) Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (AFMJ) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  풍래의 시렌 GB2 사막의 마성\n제작자 :  동글이아빠\n플랫폼 :  GBC\n장르 :  로그라이크 RPG\n패치버전 :  0.9A\n\n원본롬 정보(일본어)\n용량   : 4,194,304 바이트 (4.00 MB)\nMD5    : 9E3D4FF0BA3D6DEEC5080F6DBED4FEF8\nCRC32  : 2C97E90F\n\n내용 :\n풍래의 시렌 GB2 사막의 마성은 춘소프트가 2001년에 낸 게임보이 컬러용 로그라이크 RPG입니다. 들어갈 때마다 모습이 바뀌는 던전을 떠돌이 시렌이 탐험합니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 편의기능에서 공격력, 방어력, 경험치, 중요 아이템 확률, 처치 후 회복을 정합니다.\n- 한글 입력기를 지원합니다.\n\n편의기능 START+SELECT\n즉시 회복 START+A\n\n\n__________________________________________________________\n\nv0.9A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9A_270102\n- 조작 설명이나 상태 화면에서 회복키(START+A)를 누르면 제목 위에 상태줄이 겹쳐 그려지던 것을 고쳤습니다.\n\nv0.9_261009\n- 편의기능 제목이 잘리지 않도록 위쪽 여백을 넓혔습니다.\n- 말하는 사람이 표시되지 않을 때 나오던 흰 네모를 원작의 별표 모양으로 되돌렸습니다.",
+          "createdAt": "2027-01-02T09:00:25.628Z",
+          "files": [
+            {
+              "name": "(풍래의 시렌 GB2 KR v0.9A_20) Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (AFMJ).xdelta",
+              "path": "patch-library/games/gbc-ed32c5be/versions/v0.9A/files/(풍래의 시렌 GB2 KR v0.9A_20) Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (AFMJ).xdelta",
+              "size": 249595,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(풍래의 시렌 GB2 KR v0.9A_20) Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (AFMJ) 패처.html",
+              "path": "patch-library/games/gbc-ed32c5be/versions/v0.9A/files/(풍래의 시렌 GB2 KR v0.9A_20) Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (AFMJ) 패처.html",
+              "size": 2633041,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(풍래의 시렌 GB2 KR v0.9A_20) Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (AFMJ)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(풍래의 시렌 GB2 KR v0.9A_20) Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (AFMJ) 배포문서.txt",
+              "path": "patch-library/games/gbc-ed32c5be/versions/v0.9A/files/(풍래의 시렌 GB2 KR v0.9A_20) Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (AFMJ) 배포문서.txt",
+              "size": 1822,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  풍래의 시렌 GB2 사막의 마성\n제작자 :  동글이아빠\n플랫폼 :  GBC\n장르 :  로그라이크 RPG\n패치버전 :  0.9A\n\n원본롬 정보(일본어)\n용량   : 4,194,304 바이트 (4.00 MB)\nMD5    : 9E3D4FF0BA3D6DEEC5080F6DBED4FEF8\nCRC32  : 2C97E90F\n\n내용 :\n풍래의 시렌 GB2 사막의 마성은 춘소프트가 2001년에 낸 게임보이 컬러용 로그라이크 RPG입니다. 들어갈 때마다 모습이 바뀌는 던전을 떠돌이 시렌이 탐험합니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 편의기능에서 공격력, 방어력, 경험치, 중요 아이템 확률, 처치 후 회복을 정합니다.\n- 한글 입력기를 지원합니다.\n\n편의기능 START+SELECT\n즉시 회복 START+A\n\n\n__________________________________________________________\n\nv0.9A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9A_270102\n- 조작 설명이나 상태 화면에서 회복키(START+A)를 누르면 제목 위에 상태줄이 겹쳐 그려지던 것을 고쳤습니다.\n\nv0.9_261009\n- 편의기능 제목이 잘리지 않도록 위쪽 여백을 넓혔습니다.\n- 말하는 사람이 표시되지 않을 때 나오던 흰 네모를 원작의 별표 모양으로 되돌렸습니다.\n"
+            },
+            {
+              "name": "(풍래의 시렌 GB2 KR v0.9A_20) Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (AFMJ) 전후비교.png",
+              "path": "patch-library/games/gbc-ed32c5be/versions/v0.9A/files/(풍래의 시렌 GB2 KR v0.9A_20) Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (AFMJ) 전후비교.png",
+              "size": 18550,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(풍래의 시렌 GB2 KR v0.9A_20) Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (AFMJ) 전후비교.gif",
+              "path": "patch-library/games/gbc-ed32c5be/versions/v0.9A/files/(풍래의 시렌 GB2 KR v0.9A_20) Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (AFMJ) 전후비교.gif",
+              "size": 30668,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(풍래의 시렌 GB2 KR v0.9A_20) Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (AFMJ) 스샷_01.gif",
+              "path": "patch-library/games/gbc-ed32c5be/versions/v0.9A/files/(풍래의 시렌 GB2 KR v0.9A_20) Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (AFMJ) 스샷_01.gif",
+              "size": 3245312,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "(풍래의 시렌 GB2 KR v0.9A_20) Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (AFMJ) 스샷_02_출처v0.9.png",
+              "path": "patch-library/games/gbc-ed32c5be/versions/v0.9A/files/(풍래의 시렌 GB2 KR v0.9A_20) Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (AFMJ) 스샷_02_출처v0.9.png",
+              "size": 2998553,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(풍래의 시렌 GB2 KR v0.9A_20) Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (AFMJ) 스샷_03_출처v0.9.png",
+              "path": "patch-library/games/gbc-ed32c5be/versions/v0.9A/files/(풍래의 시렌 GB2 KR v0.9A_20) Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (AFMJ) 스샷_03_출처v0.9.png",
+              "size": 2188722,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(풍래의 시렌 GB2 KR v0.9A_20) Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (AFMJ) 스샷_04_출처v0.9.png",
+              "path": "patch-library/games/gbc-ed32c5be/versions/v0.9A/files/(풍래의 시렌 GB2 KR v0.9A_20) Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (AFMJ) 스샷_04_출처v0.9.png",
+              "size": 2670232,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(풍래의 시렌 GB2 KR v0.9A_20) Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (AFMJ) 스샷_05_출처v0.9.png",
+              "path": "patch-library/games/gbc-ed32c5be/versions/v0.9A/files/(풍래의 시렌 GB2 KR v0.9A_20) Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (AFMJ) 스샷_05_출처v0.9.png",
+              "size": 3428756,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/gbc-ed32c5be/versions/v0.9A/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/gbc-ed32c5be/versions/v0.9A/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/gbc-ed32c5be/versions/v0.9A/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 20,
+          "fingerprint": "ba61a8839eb6744205517dd27991f9382676e6342502450ae40416c6360c22f1"
+        }
+      ],
+      "intro": "풍래의 시렌 GB2 사막의 마성은 춘소프트가 2001년에 낸 게임보이 컬러용 로그라이크 RPG입니다. 들어갈 때마다 모습이 바뀌는 던전을 떠돌이 시렌이 탐험합니다.",
+      "genre": "로그라이크 RPG"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T08:59:52.588Z"
+  "updatedAt": "2027-01-02T09:00:25.628Z"
 }
