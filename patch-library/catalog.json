@@ -5112,13 +5112,6 @@
       "versions": [
         {
           "version": "0.8.2A",
-          "revisionId": "v0.8.2A",
-          "revision": 1,
-          "date": "2027-01-02",
-          "path": "patch-library/games/gba-f8f80a06/versions/v0.8.2A",
-          "description": "",
-          "notes": "이전 버전 스크린샷 · 5번 v0.8.2, 4번 v0.8.2, 2번 v0.8.2, 3번 v0.8.2, 1번 v0.8.2\n\n[패치별 적용 대상]\nfiles/(컴뱃 초로Q KR v0.8.2A_04) Combat Choro Q - Advance Daisakusen (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(컴뱃 초로Q KR v0.8.2A_04) Combat Choro Q - Advance Daisakusen (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  컴뱃 초로Q 어드밴스 대작전\n제작자 :  동글이아빠\n플랫폼 :  GBA\n장르 :  시뮬레이션\n패치버전 :  0.8.2A\n\n원본롬 정보(일본어)\n용량   : 4,194,304 바이트 (4.00 MB)\nMD5    : 9FACD164F8558A699B6676868216AF91\nCRC32  : 4E5BFA90\n\n내용 :\n2002년 TAKARA가 발매한 게임보이 어드밴스용 턴제 시뮬레이션 게임입니다. 포탑, 차체, 서브웨폰, 실드, 옵션을 갈아 끼운 Q탱크 부대를 이끌고 육각형 칸으로 된 전장을 돌파합니다. 100종이 넘는 파츠를 조합하는 재미가 있습니다.\n\n달라진 점\n- 편의 기능 메뉴 (지역 지도와 전투 지도에서 SELECT+START, 쪽 넘기기 L / R)\n  전투 : 공격 배수, 방어 배수, QP 배수, 전투 후 HP·PP 회복, 전투 후 상태 해제, 탄수·횟수 무한\n  속도와 범위 : 대사 속도, 이동 속도, 전투 연출 속도, 이동 범위, 공격 범위\n  표시와 실행 : 전투 표시, 이벤트 힌트, 지도 정보, 전투 음악 변화, 지금 회복, QP 최대\n- 처음에는 전투 표시(둘다)와 지도 정보(켬)만 켜져 있고 나머지는 원작과 같습니다. 설정은 저장됩니다.\n- 방어 30배는 모든 피해와 상태 이상을 막습니다. 공격 20배는 적의 HP를 1 남기고 30배는 한 번에 쓰러뜨립니다.\n- 파츠를 바꿀 때 지금 파츠와의 화력, 사정, 이동, 장갑 차이가 바로 보입니다.\n- 팀 이름을 한글로 입력할 수 있습니다(최대 8자).\n- 원본에서 만든 세이브를 그대로 쓸 수 있습니다. 다른 버전의 세이브스테이트는 쓰지 마시고 게임 안의 저장을 사용해 주세요.\n- 통신 대전에서는 편의 기능이 모두 꺼집니다.\n\n원작 이용자가 지적한 불편과 대응\n- 적이 생각하는 시간이 길고 후반에는 몇 분씩 걸림 → 판단 방식은 그대로 두고 계산을 빠르게 바꿨습니다.\n- 파츠 화면이 여러 쪽으로 나뉘어 비교하기 불편함 → 고르는 화면에 바로 비교 수치를 보여 줍니다.\n- 돈이 모이지 않고 아군이 약함 → QP 배수와 방어 배수를 고를 수 있습니다(기본은 원작과 같음).\n\n편의기능 SELECT+START\n즉시 회복 START+B\n\n\n__________________________________________________________\n\nv0.8.2A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.2A_270102\n- 치트 메뉴를 닫을 때 화면 전체가 한 번 깨져 번쩍이던 것을 고쳤습니다.\n\nv0.8.2_261230\n- 방어 30배에서도 스턴·패닉·마킹에 걸리던 문제를 고쳤습니다. 이제 모든 피해와 상태 이상을 막습니다.\n- 방어 30배에서 아군·우방의 범위 공격에 휘말리면 피해를 입던 문제를 고쳤습니다.\n- 직접 조준하는 핀포인트 공격에 공격 배수가 적용되지 않던 문제를 고쳤습니다. 20배는 그 파츠의 PP를 1 남기고, 30배는 바로 부숩니다.\n- 즉시 회복(START+B)이 적 차례에도 되고, 스턴·패닉·마킹도 풀어 줍니다.\n- 전투 명령 '포메이션'이 '옵션'으로 잘못 적혀 있던 것을 고쳤습니다.\n- 파츠 교환에서 '바꿀 수 있는 파츠가 없습니다'의 끝부분이 지워지던 문제를 고쳤습니다.\n- 데이터 메뉴에서 커서를 옮기면 앞 문장의 글자가 남던 문제를 고쳤습니다.\n- 공장 재활용 그림에 남아 있던 일본어를 한글로 바꿨습니다.\n\nv0.8.1_261227\n- 공격 배수를 올렸을 때 넓은 범위 공격에 휘말린 아군까지 배수로 피해를 입던 문제를 고쳤습니다.\n- 방어 최대에서도 적의 '크래시' 공격에 한 번에 격파되던 문제를 고쳤습니다.\n- 편의 기능 메뉴에서 버튼을 빠르게 누르면 입력이 빠지던 문제를 고쳤습니다.\n- 이동 범위를 크게 올리면 범위 표시 전에 2~4초 멈추던 문제를 고쳤습니다.\n- 핀포인트 공격 화면의 '조준 설정!'과 옵션 '부적' 연출의 글씨를 한글로 바꿨습니다.\n- 훈련 등의 대사 10곳을 다듬어 한두 단어만 다음 창으로 넘어가지 않게 했습니다.",
-          "createdAt": "2027-01-02T13:21:12.583Z",
           "files": [
             {
               "name": "(컴뱃 초로Q KR v0.8.2A_04) Combat Choro Q - Advance Daisakusen (Japan).xdelta",
@@ -5210,7 +5203,14 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.8.2A",
+          "date": "2027-01-02",
+          "path": "patch-library/games/gba-f8f80a06/versions/v0.8.2A",
+          "description": "",
+          "createdAt": "2027-01-02T13:21:12.583Z",
+          "revision": 1,
           "serial": 4,
+          "notes": "이전 버전 스크린샷 · 5번 v0.8.2, 4번 v0.8.2, 2번 v0.8.2, 3번 v0.8.2, 1번 v0.8.2\n\n[패치별 적용 대상]\nfiles/(컴뱃 초로Q KR v0.8.2A_04) Combat Choro Q - Advance Daisakusen (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(컴뱃 초로Q KR v0.8.2A_04) Combat Choro Q - Advance Daisakusen (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  컴뱃 초로Q 어드밴스 대작전\n제작자 :  동글이아빠\n플랫폼 :  GBA\n장르 :  시뮬레이션\n패치버전 :  0.8.2A\n\n원본롬 정보(일본어)\n용량   : 4,194,304 바이트 (4.00 MB)\nMD5    : 9FACD164F8558A699B6676868216AF91\nCRC32  : 4E5BFA90\n\n내용 :\n2002년 TAKARA가 발매한 게임보이 어드밴스용 턴제 시뮬레이션 게임입니다. 포탑, 차체, 서브웨폰, 실드, 옵션을 갈아 끼운 Q탱크 부대를 이끌고 육각형 칸으로 된 전장을 돌파합니다. 100종이 넘는 파츠를 조합하는 재미가 있습니다.\n\n달라진 점\n- 편의 기능 메뉴 (지역 지도와 전투 지도에서 SELECT+START, 쪽 넘기기 L / R)\n  전투 : 공격 배수, 방어 배수, QP 배수, 전투 후 HP·PP 회복, 전투 후 상태 해제, 탄수·횟수 무한\n  속도와 범위 : 대사 속도, 이동 속도, 전투 연출 속도, 이동 범위, 공격 범위\n  표시와 실행 : 전투 표시, 이벤트 힌트, 지도 정보, 전투 음악 변화, 지금 회복, QP 최대\n- 처음에는 전투 표시(둘다)와 지도 정보(켬)만 켜져 있고 나머지는 원작과 같습니다. 설정은 저장됩니다.\n- 방어 30배는 모든 피해와 상태 이상을 막습니다. 공격 20배는 적의 HP를 1 남기고 30배는 한 번에 쓰러뜨립니다.\n- 파츠를 바꿀 때 지금 파츠와의 화력, 사정, 이동, 장갑 차이가 바로 보입니다.\n- 팀 이름을 한글로 입력할 수 있습니다(최대 8자).\n- 원본에서 만든 세이브를 그대로 쓸 수 있습니다. 다른 버전의 세이브스테이트는 쓰지 마시고 게임 안의 저장을 사용해 주세요.\n- 통신 대전에서는 편의 기능이 모두 꺼집니다.\n\n원작 이용자가 지적한 불편과 대응\n- 적이 생각하는 시간이 길고 후반에는 몇 분씩 걸림 → 판단 방식은 그대로 두고 계산을 빠르게 바꿨습니다.\n- 파츠 화면이 여러 쪽으로 나뉘어 비교하기 불편함 → 고르는 화면에 바로 비교 수치를 보여 줍니다.\n- 돈이 모이지 않고 아군이 약함 → QP 배수와 방어 배수를 고를 수 있습니다(기본은 원작과 같음).\n\n편의기능 SELECT+START\n즉시 회복 START+B\n\n\n__________________________________________________________\n\nv0.8.2A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.2A_270102\n- 치트 메뉴를 닫을 때 화면 전체가 한 번 깨져 번쩍이던 것을 고쳤습니다.\n\nv0.8.2_261230\n- 방어 30배에서도 스턴·패닉·마킹에 걸리던 문제를 고쳤습니다. 이제 모든 피해와 상태 이상을 막습니다.\n- 방어 30배에서 아군·우방의 범위 공격에 휘말리면 피해를 입던 문제를 고쳤습니다.\n- 직접 조준하는 핀포인트 공격에 공격 배수가 적용되지 않던 문제를 고쳤습니다. 20배는 그 파츠의 PP를 1 남기고, 30배는 바로 부숩니다.\n- 즉시 회복(START+B)이 적 차례에도 되고, 스턴·패닉·마킹도 풀어 줍니다.\n- 전투 명령 '포메이션'이 '옵션'으로 잘못 적혀 있던 것을 고쳤습니다.\n- 파츠 교환에서 '바꿀 수 있는 파츠가 없습니다'의 끝부분이 지워지던 문제를 고쳤습니다.\n- 데이터 메뉴에서 커서를 옮기면 앞 문장의 글자가 남던 문제를 고쳤습니다.\n- 공장 재활용 그림에 남아 있던 일본어를 한글로 바꿨습니다.\n\nv0.8.1_261227\n- 공격 배수를 올렸을 때 넓은 범위 공격에 휘말린 아군까지 배수로 피해를 입던 문제를 고쳤습니다.\n- 방어 최대에서도 적의 '크래시' 공격에 한 번에 격파되던 문제를 고쳤습니다.\n- 편의 기능 메뉴에서 버튼을 빠르게 누르면 입력이 빠지던 문제를 고쳤습니다.\n- 이동 범위를 크게 올리면 범위 표시 전에 2~4초 멈추던 문제를 고쳤습니다.\n- 핀포인트 공격 화면의 '조준 설정!'과 옵션 '부적' 연출의 글씨를 한글로 바꿨습니다.\n- 훈련 등의 대사 10곳을 다듬어 한두 단어만 다음 창으로 넘어가지 않게 했습니다.",
           "fingerprint": "52fcf387065cca8f07a9adf8ed1561ec07bf22768e123e65e152c3325e64092f"
         },
         {
@@ -24042,6 +24042,109 @@
       "aliases": [],
       "versions": [
         {
+          "version": "0.8.5A",
+          "revisionId": "v0.8.5A",
+          "revision": 1,
+          "date": "2027-01-02",
+          "path": "patch-library/games/gbc-42f4e676/versions/v0.8.5A",
+          "description": "",
+          "notes": "이전 버전 스크린샷 · 1번 v0.8.5, 2번 v0.8.5, 3번 v0.8.5, 4번 v0.8.5, 5번 v0.8.5\n\n[패치별 적용 대상]\nfiles/(레드아리마 KR v0.8.5A_113) Red Arremer - Makaimura Gaiden (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(레드아리마 KR v0.8.5A_113) Red Arremer - Makaimura Gaiden (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  마계촌 외전 - 더 데몬 다크니스\n제작자 :  동글이아빠\n플랫폼 :  GBC\n장르 :  액션\n패치버전 :  0.8.5A\n\n원본롬 정보(일본어)\n용량   : 131,072 바이트 (0.12 MB)\nMD5    : DAEE829005D9C4BD5F636004BFFFDFE3\nCRC32  : AE0122AA\n\n내용 :\n마계촌 외전은 캡콤이 1990년에 낸 게임보이용 액션 게임입니다. 마계촌의 강적 레드 아리마가 주인공이 되어 비행과 불꽃으로 마계를 지킵니다.\n\n달라진 점\n- 대사, 메뉴, 타이틀 로고를 한글로 바꾸고 게임보이 컬러용 색을 입혔습니다.\n- 편의기능 1쪽: 공격·방어·영혼 배수, 비행·목숨·영혼 무제한, 피해 표시\n- 편의기능 2쪽: 대사·전투·이동 속도(1.0~2.0배), 효과 외침, 회복 단축키, 전투 후 회복, 진행 저장\n- 편의기능 3쪽: B 대시, 지역 이동, 던전 탈출\n- 방어 30배에서는 피해를 받지 않습니다.\n- 편의 설정은 자동으로 저장됩니다.\n\n편의기능 SELECT+START\n즉시 회복 START+B\n\n\n__________________________________________________________\n\nv0.8.5A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.5A_270102\n- 편의기능 창을 닫을 때 첫 화면이 어긋나 보이던 것을 고쳤습니다.\n\nv0.8.5_261226\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
+          "createdAt": "2027-01-02T13:24:49.107Z",
+          "files": [
+            {
+              "name": "(레드아리마 KR v0.8.5A_113) Red Arremer - Makaimura Gaiden (Japan).xdelta",
+              "path": "patch-library/games/gbc-42f4e676/versions/v0.8.5A/files/(레드아리마 KR v0.8.5A_113) Red Arremer - Makaimura Gaiden (Japan).xdelta",
+              "size": 39991,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(레드아리마 KR v0.8.5A_113) Red Arremer - Makaimura Gaiden (Japan) 패처.html",
+              "path": "patch-library/games/gbc-42f4e676/versions/v0.8.5A/files/(레드아리마 KR v0.8.5A_113) Red Arremer - Makaimura Gaiden (Japan) 패처.html",
+              "size": 2354515,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(레드아리마 KR v0.8.5A_113) Red Arremer - Makaimura Gaiden (Japan)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(레드아리마 KR v0.8.5A_113) Red Arremer - Makaimura Gaiden (Japan) 배포문서.txt",
+              "path": "patch-library/games/gbc-42f4e676/versions/v0.8.5A/files/(레드아리마 KR v0.8.5A_113) Red Arremer - Makaimura Gaiden (Japan) 배포문서.txt",
+              "size": 1909,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  마계촌 외전 - 더 데몬 다크니스\n제작자 :  동글이아빠\n플랫폼 :  GBC\n장르 :  액션\n패치버전 :  0.8.5A\n\n원본롬 정보(일본어)\n용량   : 131,072 바이트 (0.12 MB)\nMD5    : DAEE829005D9C4BD5F636004BFFFDFE3\nCRC32  : AE0122AA\n\n내용 :\n마계촌 외전은 캡콤이 1990년에 낸 게임보이용 액션 게임입니다. 마계촌의 강적 레드 아리마가 주인공이 되어 비행과 불꽃으로 마계를 지킵니다.\n\n달라진 점\n- 대사, 메뉴, 타이틀 로고를 한글로 바꾸고 게임보이 컬러용 색을 입혔습니다.\n- 편의기능 1쪽: 공격·방어·영혼 배수, 비행·목숨·영혼 무제한, 피해 표시\n- 편의기능 2쪽: 대사·전투·이동 속도(1.0~2.0배), 효과 외침, 회복 단축키, 전투 후 회복, 진행 저장\n- 편의기능 3쪽: B 대시, 지역 이동, 던전 탈출\n- 방어 30배에서는 피해를 받지 않습니다.\n- 편의 설정은 자동으로 저장됩니다.\n\n편의기능 SELECT+START\n즉시 회복 START+B\n\n\n__________________________________________________________\n\nv0.8.5A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.5A_270102\n- 편의기능 창을 닫을 때 첫 화면이 어긋나 보이던 것을 고쳤습니다.\n\nv0.8.5_261226\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.\n"
+            },
+            {
+              "name": "(레드아리마 KR v0.8.5A_113) Red Arremer - Makaimura Gaiden (Japan) 전후비교.png",
+              "path": "patch-library/games/gbc-42f4e676/versions/v0.8.5A/files/(레드아리마 KR v0.8.5A_113) Red Arremer - Makaimura Gaiden (Japan) 전후비교.png",
+              "size": 34593,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(레드아리마 KR v0.8.5A_113) Red Arremer - Makaimura Gaiden (Japan) 전후비교.gif",
+              "path": "patch-library/games/gbc-42f4e676/versions/v0.8.5A/files/(레드아리마 KR v0.8.5A_113) Red Arremer - Makaimura Gaiden (Japan) 전후비교.gif",
+              "size": 84326,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(레드아리마 KR v0.8.5A_113) Red Arremer - Makaimura Gaiden (Japan) 스샷_01_출처v0.8.5.png",
+              "path": "patch-library/games/gbc-42f4e676/versions/v0.8.5A/files/(레드아리마 KR v0.8.5A_113) Red Arremer - Makaimura Gaiden (Japan) 스샷_01_출처v0.8.5.png",
+              "size": 2932030,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "(레드아리마 KR v0.8.5A_113) Red Arremer - Makaimura Gaiden (Japan) 스샷_02_출처v0.8.5.png",
+              "path": "patch-library/games/gbc-42f4e676/versions/v0.8.5A/files/(레드아리마 KR v0.8.5A_113) Red Arremer - Makaimura Gaiden (Japan) 스샷_02_출처v0.8.5.png",
+              "size": 3070989,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(레드아리마 KR v0.8.5A_113) Red Arremer - Makaimura Gaiden (Japan) 스샷_03_출처v0.8.5.png",
+              "path": "patch-library/games/gbc-42f4e676/versions/v0.8.5A/files/(레드아리마 KR v0.8.5A_113) Red Arremer - Makaimura Gaiden (Japan) 스샷_03_출처v0.8.5.png",
+              "size": 3117501,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(레드아리마 KR v0.8.5A_113) Red Arremer - Makaimura Gaiden (Japan) 스샷_04_출처v0.8.5.png",
+              "path": "patch-library/games/gbc-42f4e676/versions/v0.8.5A/files/(레드아리마 KR v0.8.5A_113) Red Arremer - Makaimura Gaiden (Japan) 스샷_04_출처v0.8.5.png",
+              "size": 3309421,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(레드아리마 KR v0.8.5A_113) Red Arremer - Makaimura Gaiden (Japan) 스샷_05_출처v0.8.5.png",
+              "path": "patch-library/games/gbc-42f4e676/versions/v0.8.5A/files/(레드아리마 KR v0.8.5A_113) Red Arremer - Makaimura Gaiden (Japan) 스샷_05_출처v0.8.5.png",
+              "size": 3230520,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/gbc-42f4e676/versions/v0.8.5A/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/gbc-42f4e676/versions/v0.8.5A/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/gbc-42f4e676/versions/v0.8.5A/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 113,
+          "fingerprint": "246aecaf9e32804b5edb38a406b41c90ea1098f36a91f109ec463beab22a6ee8"
+        },
+        {
           "version": "0.8.5",
           "files": [
             {
@@ -24138,8 +24241,10 @@
           "fingerprint": "5483f208e31680b24ab625ca12beba2e226f9974090f61c6cbfa2ea591b1a7d7"
         }
       ],
-      "latestVersion": "0.8.5",
-      "updatedAt": "2027-01-02T11:06:39.211Z"
+      "latestVersion": "0.8.5A",
+      "updatedAt": "2027-01-02T13:24:49.107Z",
+      "intro": "마계촌 외전은 캡콤이 1990년에 낸 게임보이용 액션 게임입니다. 마계촌의 강적 레드 아리마가 주인공이 되어 비행과 불꽃으로 마계를 지킵니다.",
+      "genre": "액션"
     },
     {
       "intro": "세계수의 미궁 II 제왕의 성배는 하이 라가드에서 모험가 길드를 꾸려 세계수를 오르는 던전 탐색 RPG입니다. 직업 조합을 바꾸며 강적을 공략하고 직접 지도를 완성하는 재미가 있습니다.",
@@ -25233,5 +25338,5 @@
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T13:21:12.583Z"
+  "updatedAt": "2027-01-02T13:24:49.107Z"
 }
