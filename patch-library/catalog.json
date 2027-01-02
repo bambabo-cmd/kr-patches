@@ -10583,22 +10583,15 @@
       "updatedAt": "2027-01-02T09:43:33.986Z"
     },
     {
+      "intro": "베른 월드는 반프레스토가 1995년에 낸 슈퍼패미컴용 RPG입니다. 2028년 여름, 쥘 베른의 소설로 꾸민 놀이공원에 홀로 갇힌 청년이 일곱 섬을 돌며 비밀을 풉니다.",
+      "genre": "RPG",
       "id": "sfc-c4c375cb",
       "title": "베른 월드",
       "platform": "SFC",
       "aliases": [],
-      "latestVersion": "0.9.2",
-      "updatedAt": "2027-01-02T09:44:14.774Z",
       "versions": [
         {
           "version": "0.9.2",
-          "revisionId": "v0.9.2",
-          "revision": 1,
-          "date": "2026-10-18",
-          "path": "patch-library/games/sfc-c4c375cb/versions/v0.9.2",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(베른 월드 KR v0.9.2_WIP43) Verne World (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  베른 월드\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  0.9.2\n\n원본롬 정보(일본어)\n용량   : 2,621,440 바이트 (2.50 MB)\nMD5    : FD026CC607B25F1F81A41AE56E116DCF\nCRC32  : 832C8449\n\n내용 :\n베른 월드는 반프레스토가 1995년에 낸 슈퍼패미컴용 RPG입니다. 2028년 여름, 쥘 베른의 소설로 꾸민 놀이공원에 홀로 갇힌 청년이 일곱 섬을 돌며 비밀을 풉니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- X+Y로 전체 일격필살을 쓸 수 있습니다.\n\n편의기능 SELECT+START\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.9.2_261018\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.2_261018\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
-          "createdAt": "2027-01-02T09:44:14.774Z",
           "files": [
             {
               "name": "(베른 월드 KR v0.9.2_WIP43) Verne World (Japan).xdelta",
@@ -10663,14 +10656,115 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.9.2",
+          "date": "2026-10-18",
+          "path": "patch-library/games/sfc-c4c375cb/versions/v0.9.2",
+          "description": "",
+          "createdAt": "2027-01-02T09:44:14.774Z",
+          "revision": 1,
           "serial": 1,
+          "notes": "[패치별 적용 대상]\nfiles/(베른 월드 KR v0.9.2_WIP43) Verne World (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  베른 월드\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  0.9.2\n\n원본롬 정보(일본어)\n용량   : 2,621,440 바이트 (2.50 MB)\nMD5    : FD026CC607B25F1F81A41AE56E116DCF\nCRC32  : 832C8449\n\n내용 :\n베른 월드는 반프레스토가 1995년에 낸 슈퍼패미컴용 RPG입니다. 2028년 여름, 쥘 베른의 소설로 꾸민 놀이공원에 홀로 갇힌 청년이 일곱 섬을 돌며 비밀을 풉니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- X+Y로 전체 일격필살을 쓸 수 있습니다.\n\n편의기능 SELECT+START\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.9.2_261018\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.2_261018\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
           "fingerprint": "edb15f5ab8bfa62b6b8ffc20a4ee59b94a704bf7a8a24e16d10a9aefd4c0cea6"
         }
       ],
-      "intro": "베른 월드는 반프레스토가 1995년에 낸 슈퍼패미컴용 RPG입니다. 2028년 여름, 쥘 베른의 소설로 꾸민 놀이공원에 홀로 갇힌 청년이 일곱 섬을 돌며 비밀을 풉니다.",
-      "genre": "RPG"
+      "latestVersion": "0.9.2",
+      "updatedAt": "2027-01-02T09:44:14.774Z"
+    },
+    {
+      "id": "sfc-8f32e790",
+      "title": "True Ries",
+      "platform": "SFC",
+      "aliases": [
+        "True Lies",
+        "トゥルーライズ"
+      ],
+      "latestVersion": "1.0",
+      "updatedAt": "2027-01-02T09:44:36.948Z",
+      "versions": [
+        {
+          "version": "1.0",
+          "revisionId": "v1.0",
+          "revision": 1,
+          "date": "2026-11-04",
+          "path": "patch-library/games/sfc-8f32e790/versions/v1.0",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/(트루라이즈 KR v1.0_05) True Lies (Japan) (En).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  트루 라이즈\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  액션\n패치버전 :  1.0\n\n원본롬 정보(일본판)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : 8C40F310DF027E936BA18DA320856225\nCRC32  : 6150D3F9\n\n내용 :\n트루 라이즈는 같은 이름의 영화를 옮긴 슈퍼패미컴용 액션 게임입니다. 첩보원 해리 태스커가 되어 테러 조직을 막습니다.\n\n달라진 점\n- 대화, 임무 설명, 메뉴, 게임 오버 화면을 한글로 바꿨습니다.\n- 편의기능에서 공격·방어 배수, 무한 탄약, 무한 목숨, 스테이지 이동과 즉시 클리어를 쓸 수 있습니다.\n- 패스워드 화면에서 SELECT를 누르면 패스워드 목록이 나옵니다.\n\n편의기능 SELECT+START\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv1.0_261104\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0_261104\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
+          "createdAt": "2027-01-02T09:44:36.948Z",
+          "files": [
+            {
+              "name": "(트루라이즈 KR v1.0_05) True Lies (Japan) (En).xdelta",
+              "path": "patch-library/games/sfc-8f32e790/versions/v1.0/files/(트루라이즈 KR v1.0_05) True Lies (Japan) (En).xdelta",
+              "size": 56130,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(트루라이즈 KR v1.0_05) True Lies (Japan) (En) 배포문서.txt",
+              "path": "patch-library/games/sfc-8f32e790/versions/v1.0/files/(트루라이즈 KR v1.0_05) True Lies (Japan) (En) 배포문서.txt",
+              "size": 1552,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  트루 라이즈\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  액션\n패치버전 :  1.0\n\n원본롬 정보(일본판)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : 8C40F310DF027E936BA18DA320856225\nCRC32  : 6150D3F9\n\n내용 :\n트루 라이즈는 같은 이름의 영화를 옮긴 슈퍼패미컴용 액션 게임입니다. 첩보원 해리 태스커가 되어 테러 조직을 막습니다.\n\n달라진 점\n- 대화, 임무 설명, 메뉴, 게임 오버 화면을 한글로 바꿨습니다.\n- 편의기능에서 공격·방어 배수, 무한 탄약, 무한 목숨, 스테이지 이동과 즉시 클리어를 쓸 수 있습니다.\n- 패스워드 화면에서 SELECT를 누르면 패스워드 목록이 나옵니다.\n\n편의기능 SELECT+START\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv1.0_261104\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0_261104\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.\n"
+            },
+            {
+              "name": "(트루라이즈 KR v1.0_05) True Lies (Japan) (En) 스샷_05.png",
+              "path": "patch-library/games/sfc-8f32e790/versions/v1.0/files/(트루라이즈 KR v1.0_05) True Lies (Japan) (En) 스샷_05.png",
+              "size": 1396348,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(트루라이즈 KR v1.0_05) True Lies (Japan) (En) 스샷_04.png",
+              "path": "patch-library/games/sfc-8f32e790/versions/v1.0/files/(트루라이즈 KR v1.0_05) True Lies (Japan) (En) 스샷_04.png",
+              "size": 1124454,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(트루라이즈 KR v1.0_05) True Lies (Japan) (En) 스샷_03.png",
+              "path": "patch-library/games/sfc-8f32e790/versions/v1.0/files/(트루라이즈 KR v1.0_05) True Lies (Japan) (En) 스샷_03.png",
+              "size": 1371413,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(트루라이즈 KR v1.0_05) True Lies (Japan) (En) 스샷_02.png",
+              "path": "patch-library/games/sfc-8f32e790/versions/v1.0/files/(트루라이즈 KR v1.0_05) True Lies (Japan) (En) 스샷_02.png",
+              "size": 1256152,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(트루라이즈 KR v1.0_05) True Lies (Japan) (En) 스샷_01.png",
+              "path": "patch-library/games/sfc-8f32e790/versions/v1.0/files/(트루라이즈 KR v1.0_05) True Lies (Japan) (En) 스샷_01.png",
+              "size": 1171261,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/sfc-8f32e790/versions/v1.0/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/sfc-8f32e790/versions/v1.0/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/sfc-8f32e790/versions/v1.0/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 5,
+          "fingerprint": "2f813671f9f1ca78462bba77abba5f8e5c2c604b55538e4fad32fd314e5dfc6d"
+        }
+      ],
+      "intro": "트루 라이즈는 같은 이름의 영화를 옮긴 슈퍼패미컴용 액션 게임입니다. 첩보원 해리 태스커가 되어 테러 조직을 막습니다.",
+      "year": "1994",
+      "maker": "크롬 스튜디오 멜버른",
+      "genre": "액션",
+      "infoSource": "https://en.wikipedia.org/wiki/True_Lies_(video_game)"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T09:44:14.774Z"
+  "updatedAt": "2027-01-02T09:44:36.948Z"
 }

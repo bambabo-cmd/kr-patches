@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 81개 · 배포 94개**
+**작품 82개 · 배포 95개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -89,5 +89,6 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | SFC | [환수여단](games/sfc-f1982ed8/README.md) | v0.8.9A | 2027-01-01 |
 | SFC | [Daikaiju Monogatari 2](games/sfc-84c3f3a2/README.md) | v0.9.8A | 2027-01-02 |
 | SFC | [G.O.D](games/sfc-c827311d/README.md) | v0.9.6F | 2026-12-04 |
+| SFC | [True Ries](games/sfc-8f32e790/README.md) | v1.0 | 2026-11-04 |
 
 각 작품의 글에서 이전 버전과 파일을 확인할 수 있습니다.
