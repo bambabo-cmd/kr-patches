@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 61개 · 배포 74개**
+**작품 62개 · 배포 75개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -61,6 +61,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | SFC | [아라비안나이트-사막의정령왕](games/sfc-940940a7/README.md) | v0.9.5 | 2026-11-07 |
 | SFC | [에스트폴리스 전기2](games/sfc-e49bc856/README.md) | v0.9.9A | 2027-01-02 |
 | SFC | [에스팍스](games/sfc-24195708/README.md) | v0.8.4A | 2027-01-02 |
+| SFC | [영원의 피레나](games/sfc-3e0448cb/README.md) | v0.9.1 | 2026-12-27 |
 | SFC | [오니1-Kishin Kourinden Oni](games/sfc-be191c55/README.md) | v0.8.6 | 2026-12-29 |
 | SFC | [오니2-Bakumatsu Kourinden Oni](games/sfc-bc953f4f/README.md) | v0.8.1A | 2026-12-30 |
 | SFC | [원더러스 매직](games/sfc-4e5ee59e/README.md) | v0.7.1 | 2026-12-29 |
