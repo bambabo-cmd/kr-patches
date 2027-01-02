@@ -1,0 +1,121 @@
+# 다이나미 트레이스
+
+**기종:** SFC · **최신:** v0.8.1
+
+![플레이 화면 미리보기](versions/v0.8.1/preview/scroll-preview.gif)
+
+[40장 모아보기 · 4×10](versions/v0.8.1/preview/contact-sheet-4x10.png)
+
+[전체 작품 목록](../../README.md)
+
+## 버전 기록
+
+| 버전 | 배포일 | 파일 수 | 전후 비교 |
+| --- | --- | --- | --- |
+| v0.8.1 | 2026-12-29 | 9 | [비교 1](versions/v0.8.1/files/%28%EB%8B%A4%EC%9D%B4%EB%82%98%EB%A7%88%EC%9D%B4%20%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C%20KR%20v0.8.1_11%29%20Dynami%20Tracer%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png) |
+
+## v0.8.1
+
+**배포일:** 2026-12-29
+
+### 배포 내용
+
+    [패치별 적용 대상]
+    files/(다이나마이 트레이서 KR v0.8.1_11) Dynami Tracer (Japan).xdelta   →   일반판(파일명 기준)
+    files/(다이나마이 트레이서 KR v0.8.1_11) Dynami Tracer (Japan) 패처.html   →   일반판(파일명 기준)
+    [/적용 대상]
+    
+    ---
+    [한글 패치 배포 안내 및 저작권 고지]
+    
+    1. 원작 저작권 관련 안내
+    본 패치는 개인적 연구 및 비영리 팬 번역 목적으로 제작된 비공식 유저 패치입니다.
+    게임 내 모든 그래픽, 사운드, 시나리오, 시스템 등 원작에 관한 일체의 지식재산권 및 저작권은 원 개발사 및 권리사([스퀘어])에 있습니다.
+    원작 권리사의 공식 요청 또는 권리 침해 관련 제재가 있을 경우, 본 패치의 배포는 사전 예고 없이 즉시 중단되거나 삭제될 수 있습니다.
+    
+    2. 롬 파일(ROM/ISO) 미제공 원칙
+    본 패치는 원본 롬(ROM)이나 게임 실행 파일 자체를 포함하지 않으며, 오직 번역 데이터가 담긴 패치 파일([.xdelta]) 형식으로만 배포됩니다.
+    패치 적용을 위한 정품 원본 롬 파일은 반드시 이용자가 직접 소장 중인 정품 매체로부터 덤프하여 사용하여야 합니다. 원본 롬 파일의 공유 요청이나 불법 공유에는 일절 대응하지 않습니다.
+    
+    3. 상업적 이용 및 재가공/합본 제작 금지
+    상업적 이용 절대 금지: 본 패치를 영리 목적으로 판매, 대여, 유료 스트리밍 리워드 제공 등 상업적인 일체의 행위에 이용하는 것을 엄격히 금지합니다.
+    
+    4. 면책 조항 (Disclaimer)
+    본 패치의 사용으로 인해 발생하는 데이터 손상, 기기 오작동, 원작 권리사와의 분쟁 등 일체의 문제에 대해 제작자는 법적 책임을 지지 않습니다. 패치 적용 및 사용에 대한 책임은 전적으로 사용자 본인에게 있습니다.
+    ---
+    ** 이 패치는 완성된 버전이 아닙니다. 사용하시되 중간에 어떤 문제가 생길 지 알 수 없습니다.
+    플레이 중 문제가 발생하면 댓글을 달지 마시고 검수게시판에 게시글로 작성해주세요.
+    혹 게시물 작성 권한이 없으시면 본인 블로그에 작성하시고 링크를 달아주시면 수정해보도록 노력해보겠습니다.
+    
+    *** 검수게시물 작성 시 사용하시는 에뮬레이터 종류(코어), 버전, 사용하신 패치 버전,
+    진행상태와 오류유형(리셋, 프리징, 대사문제 등), 세이브파일(SRM, SAV 등) 세이브스테이트 파일 등,
+    문제 직전이나 직후의 스크린샷이 포함되면 가장 좋습니다.
+    ---
+    원본롬 정보(일본어)
+    용량   : 1,048,576 바이트 (1.00 MB)
+    MD5    : 37DC9FE89A424BE039B6EB476ACD582F
+    CRC32  : 41DAE33C
+    
+    내용 :
+    편의기능 SELECT+START (행성 이동, 우주로 돌아가기, 현재 위치 저장)
+    1996년 위성방송(사테라뷰)으로 나온 레이스 어드벤처입니다. 선수 6명 가운데 한 명을 골라 별을 돌며 보물을 모으고, 도착 순위와 보물 점수를 더해 우승을 겨룹니다.
+    위성방송 장치 없이 일반 슈퍼패미컴 게임처럼 실행하고 게임 안에서 두 곳에 저장할 수 있습니다.
+    패처 사용법 : 패처.html을 브라우저로 열고 원본 롬(SFC, ZIP, 7z)을 끌어 놓으면 한글판이 만들어집니다. 인터넷 연결은 필요 없습니다.
+    이번 판에서 달라진 점
+    보물 목록을 넘기면 점수가 틀린 숫자로 보이던 것을 고쳤습니다.
+    순위표에서 "위" 글자가 빠지고 제목이 한쪽으로 치우친 것을 고쳤습니다.
+    행성 간판의 뭉친 글자를 다시 그리고, 어덜츠 간판에 남아 있던 일본어를 "어른별"로 바꿨습니다.
+    출발 선수 소개에서 ▼ 표시가 글과 떨어진 곳에 나오던 것과 이름 앞이 벌어지던 것을 고쳤습니다.
+    이름 입력창의 테두리와 제목 줄, 편의 메뉴 마지막 줄이 안내 글에 붙던 것을 고쳤습니다.
+    이야기 글, 엔딩 노래 가사, 간판과 묘비 글을 원작처럼 가운데로 맞추고 대사 몇 곳을 다듬었습니다.
+    v0.8에서 게임 안에 저장한 파일은 그대로 쓸 수 있습니다. 순간저장(스테이트)은 새로 만들어 쓰세요.
+    ---
+    __________________________________________________________
+    v0.8.1_261229
+    __________________________________________________________
+
+### 전후 비교
+
+<p>
+<a href="versions/v0.8.1/files/%28%EB%8B%A4%EC%9D%B4%EB%82%98%EB%A7%88%EC%9D%B4%20%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C%20KR%20v0.8.1_11%29%20Dynami%20Tracer%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png"><img src="versions/v0.8.1/files/%28%EB%8B%A4%EC%9D%B4%EB%82%98%EB%A7%88%EC%9D%B4%20%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C%20KR%20v0.8.1_11%29%20Dynami%20Tracer%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png" width="320" alt="v0.8.1 전후 비교 1" title="(다이나마이 트레이서 KR v0.8.1_11) Dynami Tracer (Japan) 전후비교.png"></a>
+</p>
+
+### 다운로드
+
+| 종류 | 파일 | 크기 |
+| --- | --- | --- |
+| 패치 | [(다이나마이 트레이서 KR v0.8.1\_11) Dynami Tracer (Japan).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-cfc1e992/versions/v0.8.1/files/%28%EB%8B%A4%EC%9D%B4%EB%82%98%EB%A7%88%EC%9D%B4%20%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C%20KR%20v0.8.1_11%29%20Dynami%20Tracer%20%28Japan%29.xdelta) | 302.0 KiB |
+| 배포문서 | [(다이나마이 트레이서 KR v0.8.1\_11) Dynami Tracer (Japan) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-cfc1e992/versions/v0.8.1/files/%28%EB%8B%A4%EC%9D%B4%EB%82%98%EB%A7%88%EC%9D%B4%20%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C%20KR%20v0.8.1_11%29%20Dynami%20Tracer%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 4.0 KiB |
+| 스크린샷 | [(다이나마이 트레이서 KR v0.8.1\_11) Dynami Tracer (Japan) 스샷\_01\_000-020.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-cfc1e992/versions/v0.8.1/files/%28%EB%8B%A4%EC%9D%B4%EB%82%98%EB%A7%88%EC%9D%B4%20%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C%20KR%20v0.8.1_11%29%20Dynami%20Tracer%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01_000-020.png) | 524.6 KiB |
+| 스크린샷 | [(다이나마이 트레이서 KR v0.8.1\_11) Dynami Tracer (Japan) 스샷\_02\_020-040.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-cfc1e992/versions/v0.8.1/files/%28%EB%8B%A4%EC%9D%B4%EB%82%98%EB%A7%88%EC%9D%B4%20%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C%20KR%20v0.8.1_11%29%20Dynami%20Tracer%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02_020-040.png) | 419.0 KiB |
+| 스크린샷 | [(다이나마이 트레이서 KR v0.8.1\_11) Dynami Tracer (Japan) 스샷\_03\_040-060.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-cfc1e992/versions/v0.8.1/files/%28%EB%8B%A4%EC%9D%B4%EB%82%98%EB%A7%88%EC%9D%B4%20%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C%20KR%20v0.8.1_11%29%20Dynami%20Tracer%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03_040-060.png) | 645.1 KiB |
+| 스크린샷 | [(다이나마이 트레이서 KR v0.8.1\_11) Dynami Tracer (Japan) 스샷\_04\_060-080.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-cfc1e992/versions/v0.8.1/files/%28%EB%8B%A4%EC%9D%B4%EB%82%98%EB%A7%88%EC%9D%B4%20%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C%20KR%20v0.8.1_11%29%20Dynami%20Tracer%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04_060-080.png) | 526.5 KiB |
+| 스크린샷 | [(다이나마이 트레이서 KR v0.8.1\_11) Dynami Tracer (Japan) 스샷\_05\_080-100.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-cfc1e992/versions/v0.8.1/files/%28%EB%8B%A4%EC%9D%B4%EB%82%98%EB%A7%88%EC%9D%B4%20%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C%20KR%20v0.8.1_11%29%20Dynami%20Tracer%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05_080-100.png) | 721.9 KiB |
+| HTML 패처 | [(다이나마이 트레이서 KR v0.8.1\_11) Dynami Tracer (Japan) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-cfc1e992/versions/v0.8.1/files/%28%EB%8B%A4%EC%9D%B4%EB%82%98%EB%A7%88%EC%9D%B4%20%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C%20KR%20v0.8.1_11%29%20Dynami%20Tracer%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 2.6 MiB |
+
+### 스크린샷
+
+#### 스크린샷 1
+
+![스크린샷 1](versions/v0.8.1/files/%28%EB%8B%A4%EC%9D%B4%EB%82%98%EB%A7%88%EC%9D%B4%20%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C%20KR%20v0.8.1_11%29%20Dynami%20Tracer%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01_000-020.png)
+
+#### 스크린샷 2
+
+![스크린샷 2](versions/v0.8.1/files/%28%EB%8B%A4%EC%9D%B4%EB%82%98%EB%A7%88%EC%9D%B4%20%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C%20KR%20v0.8.1_11%29%20Dynami%20Tracer%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02_020-040.png)
+
+#### 스크린샷 3
+
+![스크린샷 3](versions/v0.8.1/files/%28%EB%8B%A4%EC%9D%B4%EB%82%98%EB%A7%88%EC%9D%B4%20%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C%20KR%20v0.8.1_11%29%20Dynami%20Tracer%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03_040-060.png)
+
+#### 스크린샷 4
+
+![스크린샷 4](versions/v0.8.1/files/%28%EB%8B%A4%EC%9D%B4%EB%82%98%EB%A7%88%EC%9D%B4%20%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C%20KR%20v0.8.1_11%29%20Dynami%20Tracer%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04_060-080.png)
+
+#### 스크린샷 5
+
+![스크린샷 5](versions/v0.8.1/files/%28%EB%8B%A4%EC%9D%B4%EB%82%98%EB%A7%88%EC%9D%B4%20%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C%20KR%20v0.8.1_11%29%20Dynami%20Tracer%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05_080-100.png)
+
+
+---
+
+이 글은 한글패치 보관소에서 생성했습니다.
