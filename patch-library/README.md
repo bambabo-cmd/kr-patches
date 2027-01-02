@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 195개 · 배포 214개**
+**작품 196개 · 배포 215개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -200,6 +200,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | SFC | [RPG쯔쿠루 2](games/sfc-76c0cf72/README.md) | v0.9.1 | 2026-12-29 |
 | SFC | [Super SWIV](games/sfc-a55b23e1/README.md) | v1.0 | 2026-11-06 |
 | SFC | [True Ries](games/sfc-8f32e790/README.md) | v1.0 | 2026-11-04 |
+| SMS | [아르고스의 십자검](games/sms-d483efdb/README.md) | v1.0 | 2026-11-17 |
 | WSC | [랑그릿사밀레니엄](games/wsc-37c1b6d8/README.md) | v0.8.3 | 2026-12-29 |
 | WSC | [아크더래드-기신부활](games/wsc-afb2aea0/README.md) | v0.8.4 | 2026-12-29 |
 | WSC | [와일드카드](games/wsc-6980da5b/README.md) | v0.8.5 | 2026-12-29 |
