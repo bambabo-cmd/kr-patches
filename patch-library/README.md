@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 197개 · 배포 223개**
+**작품 197개 · 배포 224개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -193,7 +193,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | SFC | [Daikaiju Monogatari 2](games/sfc-84c3f3a2/README.md) | v0.9.8A | 2027-01-02 |
 | SFC | [DreamMaze 꿈의미궁 대모험](games/sfc-8f774738/README.md) | v0.8.1 | 2026-12-29 |
 | SFC | [FlashBack](games/sfc-1df0e0a6/README.md) | v0.8.1 | 2026-12-29 |
-| SFC | [G.O.D](games/sfc-c827311d/README.md) | v0.9.6F | 2026-12-04 |
+| SFC | [G.O.D](games/sfc-c827311d/README.md) | v0.9.6G | 2027-01-02 |
 | SFC | [Holy Striker](games/sfc-6734b425/README.md) | v0.8.1 | 2026-12-29 |
 | SFC | [MonsterMaker3](games/sfc-b55052d8/README.md) | v0.9.1 | 2026-10-16 |
 | SFC | [Mystic Ark](games/sfc-fc95f9f4/README.md) | v1.2 | 2026-10-11 |

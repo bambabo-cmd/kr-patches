@@ -10721,6 +10721,109 @@
       "aliases": [],
       "versions": [
         {
+          "version": "0.9.6G",
+          "revisionId": "v0.9.6G",
+          "revision": 1,
+          "date": "2027-01-02",
+          "path": "patch-library/games/sfc-c827311d/versions/v0.9.6G",
+          "description": "",
+          "notes": "이전 버전 스크린샷 · 1번 v0.9.6F, 2번 v0.9.6F, 3번 v0.9.6F, 4번 v0.9.6F, 5번 v0.9.6F\n\n[패치별 적용 대상]\nfiles/(G.O.D KR v0.9.6G_07) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(G.O.D KR v0.9.6G_07) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  G.O.D 깨어나라고 부르는 소리가 들려\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  0.9.6G\n\n원본롬 정보(일본어)\n용량   : 3,145,728 바이트 (3.00 MB)\nMD5    : ED35A998C76D415C518CDEE1959D2AFA\nCRC32  : 4D2CE16F\n\n내용 :\nG.O.D는 이매지니어가 1996년에 낸 슈퍼패미컴용 RPG입니다. 1999년에 외계인의 침략을 본 소년 겐이 10년 뒤 저항 조직의 일원이 되어 세계 여러 나라를 돌며 싸웁니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 치트 설정에서 공격력, 방어력, 경험치, 획득 돈, 전투 후 회복, 인카운터, 전체 회복을 정합니다.\n\n편의기능 SELECT+START\n\n\n__________________________________________________________\n\nv0.9.6G_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.6G_270102\n- 치트 설정을 열 때 깨진 화면이 잠깐 비치던 것을 고쳤습니다.\n\nv0.9.6F_261204\n- 마지막 엔딩 화면에 그림으로 남아 있던 일본어 문구를 \"당신은 신이 되었습니다.\"로 바꿨습니다.",
+          "createdAt": "2027-01-02T13:18:11.044Z",
+          "files": [
+            {
+              "name": "(G.O.D KR v0.9.6G_07) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan).xdelta",
+              "path": "patch-library/games/sfc-c827311d/versions/v0.9.6G/files/(G.O.D KR v0.9.6G_07) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan).xdelta",
+              "size": 460677,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(G.O.D KR v0.9.6G_07) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 패처.html",
+              "path": "patch-library/games/sfc-c827311d/versions/v0.9.6G/files/(G.O.D KR v0.9.6G_07) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 패처.html",
+              "size": 2914334,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(G.O.D KR v0.9.6G_07) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(G.O.D KR v0.9.6G_07) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 배포문서.txt",
+              "path": "patch-library/games/sfc-c827311d/versions/v0.9.6G/files/(G.O.D KR v0.9.6G_07) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 배포문서.txt",
+              "size": 1660,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  G.O.D 깨어나라고 부르는 소리가 들려\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  0.9.6G\n\n원본롬 정보(일본어)\n용량   : 3,145,728 바이트 (3.00 MB)\nMD5    : ED35A998C76D415C518CDEE1959D2AFA\nCRC32  : 4D2CE16F\n\n내용 :\nG.O.D는 이매지니어가 1996년에 낸 슈퍼패미컴용 RPG입니다. 1999년에 외계인의 침략을 본 소년 겐이 10년 뒤 저항 조직의 일원이 되어 세계 여러 나라를 돌며 싸웁니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 치트 설정에서 공격력, 방어력, 경험치, 획득 돈, 전투 후 회복, 인카운터, 전체 회복을 정합니다.\n\n편의기능 SELECT+START\n\n\n__________________________________________________________\n\nv0.9.6G_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.6G_270102\n- 치트 설정을 열 때 깨진 화면이 잠깐 비치던 것을 고쳤습니다.\n\nv0.9.6F_261204\n- 마지막 엔딩 화면에 그림으로 남아 있던 일본어 문구를 \"당신은 신이 되었습니다.\"로 바꿨습니다.\n"
+            },
+            {
+              "name": "(G.O.D KR v0.9.6G_07) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 전후비교.png",
+              "path": "patch-library/games/sfc-c827311d/versions/v0.9.6G/files/(G.O.D KR v0.9.6G_07) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 전후비교.png",
+              "size": 46339,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(G.O.D KR v0.9.6G_07) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 전후비교.gif",
+              "path": "patch-library/games/sfc-c827311d/versions/v0.9.6G/files/(G.O.D KR v0.9.6G_07) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 전후비교.gif",
+              "size": 231759,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(G.O.D KR v0.9.6G_07) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 스샷_01_출처v0.9.6F.png",
+              "path": "patch-library/games/sfc-c827311d/versions/v0.9.6G/files/(G.O.D KR v0.9.6G_07) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 스샷_01_출처v0.9.6F.png",
+              "size": 3886164,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "(G.O.D KR v0.9.6G_07) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 스샷_02_출처v0.9.6F.png",
+              "path": "patch-library/games/sfc-c827311d/versions/v0.9.6G/files/(G.O.D KR v0.9.6G_07) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 스샷_02_출처v0.9.6F.png",
+              "size": 1472353,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(G.O.D KR v0.9.6G_07) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 스샷_03_출처v0.9.6F.png",
+              "path": "patch-library/games/sfc-c827311d/versions/v0.9.6G/files/(G.O.D KR v0.9.6G_07) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 스샷_03_출처v0.9.6F.png",
+              "size": 4464140,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(G.O.D KR v0.9.6G_07) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 스샷_04_출처v0.9.6F.png",
+              "path": "patch-library/games/sfc-c827311d/versions/v0.9.6G/files/(G.O.D KR v0.9.6G_07) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 스샷_04_출처v0.9.6F.png",
+              "size": 1543015,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(G.O.D KR v0.9.6G_07) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 스샷_05_출처v0.9.6F.png",
+              "path": "patch-library/games/sfc-c827311d/versions/v0.9.6G/files/(G.O.D KR v0.9.6G_07) G.O.D - Mezame yo to Yobu Koe ga Kikoe (Japan) 스샷_05_출처v0.9.6F.png",
+              "size": 1525245,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/sfc-c827311d/versions/v0.9.6G/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/sfc-c827311d/versions/v0.9.6G/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/sfc-c827311d/versions/v0.9.6G/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 7,
+          "fingerprint": "093be6b9c1e35cf99ca4de92341ed4b8e3aab1327d01b2716291e7369dbd1982"
+        },
+        {
           "version": "0.9.6F",
           "files": [
             {
@@ -10804,8 +10907,8 @@
           "fingerprint": "4859bbf37d8e2d0529708048c7a3bdbe1ed270453a7f3a77192522e41a63d8bb"
         }
       ],
-      "latestVersion": "0.9.6F",
-      "updatedAt": "2027-01-02T09:32:02.654Z"
+      "latestVersion": "0.9.6G",
+      "updatedAt": "2027-01-02T13:18:11.044Z"
     },
     {
       "intro": "도레미 판타지는 허드슨이 1996년에 낸 슈퍼패미컴용 액션 게임입니다. 소년 미론이 비눗방울로 적을 가두며 붙잡힌 요정 아리스를 구하러 갑니다.",
@@ -12925,13 +13028,6 @@
       "versions": [
         {
           "version": "0.8.7C",
-          "revisionId": "v0.8.7C",
-          "revision": 1,
-          "date": "2027-01-02",
-          "path": "patch-library/games/nds-c3c7fecb/versions/v0.8.7C",
-          "description": "",
-          "notes": "이전 버전 스크린샷 · 5번 v0.8.7B, 1번 v0.8.7, 2번 v0.8.7, 3번 v0.8.7, 4번 v0.8.7\n\n[패치별 적용 대상]\nfiles/(세계수의 미궁 1 KR v0.8.7C_01) Sekaiju no Meikyuu (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(세계수의 미궁 1 KR v0.8.7C_01) Sekaiju no Meikyuu (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  세계수의 미궁\n제작자 :  동글이아빠\n플랫폼 :  NDS\n장르 :  던전 탐색 RPG\n패치버전 :  0.8.7C\n\n원본롬 정보(일본어)\n용량   : 16,777,216 바이트 (16.00 MB)\nMD5    : 9D560E45DDAD7057FD3192E2B88112A4\nCRC32  : EB27DA6E\n\n내용 :\n세계수의 미궁은 직접 꾸린 모험가 일행으로 거대한 수해를 내려가는 닌텐도 DS용 던전 RPG입니다. 직업 조합을 짜고 강적을 피해 길을 찾는 재미가 큽니다.\n\n달라진 점\n- 직업 조합과 강적을 피해 길을 찾는 재미가 큽니다. 지도를 손으로 그리거나 같은 길에서 전투를 반복하는 일이 부담스럽다면 탐험 치트를 이용하세요.\n- 마을 광장이나 던전에서 SELECT+START를 약 0.4초간 누릅니다. L/R로 쪽을 넘기고 상하로 항목, 좌우로 값을 바꿉니다. A로 적용하고 B로 취소합니다. 여관이나 중간 저장으로 설정도 저장됩니다.\n- 치트 2쪽의 힌트 개수, 힌트 내용, 지도에 ? 표시를 따로 켜고 끌 수 있습니다. 처음에는 모두 꺼져 있습니다. 지도에는 현재 층에서 위치를 확인한 목표만 표시됩니다.\n- 던전에서 멈춘 뒤 치트 첫 쪽에서 위 한 번, A로 중간 저장을 엽니다. 왼쪽으로 예를 선택하고 A로 저장합니다. 여관과 저장 칸을 공유합니다. 이어서 시작으로 현재 층과 위치에서 다시 시작합니다.\n- 직접 지도를 그리기 어렵다면 오토맵을 기본에서 왼쪽으로 한 번 옮겨 숨김 포함을 고르세요. 일반은 벽·문·계단·상자·채집과 피해 지형을, 숨김 포함은 숨은 길·함정·워프와 F.O.E. 출현 지점도 표시합니다.\n- 지하 1·11·12층에서는 지도 점수와 기준을 확인할 수 있습니다.\n- 11·12층의 지도 임무에서 점수가 통과해도 보고할 수 없던 문제를 수정했습니다. 일반 또는 숨김 포함을 A로 적용하고 미완료인 층에서 한 칸 이동한 뒤 대화를 끝까지 진행하세요. 기본 또는 자동 지도 OFF에서는 답사율도 61% 이상이어야 합니다.\n- 치트 1쪽에서 해당 임무의 층별 완료 상태나 답사율을 확인할 수 있습니다. 이동 속도는 1.0~2.0배입니다. B를 누른 채 빠르게 걸을 수 있습니다.\n- 일반 전투 빈도를 7단계로 조정합니다. SELECT를 누른 채 걸으면 일반 전투를 잠시 피합니다. 고정 전투와 이벤트 전투는 유지됩니다.\n- 공격·방어·경험치·획득금·드롭률을 조절하고 전투 후 회복, TP와 소지금 무제한을 선택할 수 있습니다. START+Y는 즉시 회복입니다.\n- 상태창과 장비창에 근력, 체력, 민첩, 행운, 기술을 한글로 표기했습니다. 설명에 쓰인 약어도 바꿨습니다.\n- 전투에 직업과 초상별 말투, 몬스터 종류 및 타격 속성에 따른 짧은 반응을 넣었습니다. 아군의 말투는 초상과 직업에서 착안한 창작 설정입니다.\n- 전투 표시는 피격, 데미지, 둘다, 없음 중 고릅니다. 숫자가 겹치면 한 번만 표시하고, 외침 뒤의 검은 네모를 없앴습니다.\n- 자음과 모음을 조합해 한글 이름을 만들고 지도에 메모를 남길 수 있습니다. 자세한 설명은 동봉한 사용 안내를 확인하세요.\n- 음악 감상은 처음부터 26곡 모두 열립니다. 좌우로 선택하고 A로 재생하거나 Y로 멈춥니다. 2편 인계 암호는 지하 25층을 클리어한 기록을 불러와 Y, SELECT 순서로 누른 뒤 확인합니다.\n- 일본판 원본에만 적용하세요. 이전 한글 패치와 겹쳐 적용하지 마세요. 기존 세이브는 먼저 백업해 주세요.\n\n편의기능 SELECT+START 약 0.4초 (마을 광장, 던전)\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.8.7C_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.7C_270102\n- 치트 창을 닫을 때 단추를 떼기 전까지 아래 화면이 깨져 보이던 것을 고쳤습니다.\n\nv0.8.7B_261224\n- 첫 화면의 세 버튼과 마을 시설 목록, 치트 글씨를 키웠습니다. 마을에서 선택한 글자가 잠시 사라지던 문제와 아래 화면에 치트가 안 보이던 문제를 수정했습니다.\n- 대사와 모험가 등록 화면에 물마루Thin을 적용하고 글자가 좌우로 찌그러지던 문제를 고쳤습니다. 오프닝과 설정 제목을 16픽셀로 다시 만들고 전투, 캠프, 직업, 장비, 확인 버튼과 자판 글씨를 다듬었습니다.\n- 한글 자판의 ㄱ과 ㄳ을 구분하고 키 옆에 남던 점을 제거했습니다. 긴 전투 문구 47개의 줄바꿈을 조정했습니다.",
-          "createdAt": "2027-01-02T13:17:49.163Z",
           "files": [
             {
               "name": "(세계수의 미궁 1 KR v0.8.7C_01) Sekaiju no Meikyuu (Japan).xdelta",
@@ -13023,7 +13119,14 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.8.7C",
+          "date": "2027-01-02",
+          "path": "patch-library/games/nds-c3c7fecb/versions/v0.8.7C",
+          "description": "",
+          "createdAt": "2027-01-02T13:17:49.163Z",
+          "revision": 1,
           "serial": 1,
+          "notes": "이전 버전 스크린샷 · 5번 v0.8.7B, 1번 v0.8.7, 2번 v0.8.7, 3번 v0.8.7, 4번 v0.8.7\n\n[패치별 적용 대상]\nfiles/(세계수의 미궁 1 KR v0.8.7C_01) Sekaiju no Meikyuu (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(세계수의 미궁 1 KR v0.8.7C_01) Sekaiju no Meikyuu (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  세계수의 미궁\n제작자 :  동글이아빠\n플랫폼 :  NDS\n장르 :  던전 탐색 RPG\n패치버전 :  0.8.7C\n\n원본롬 정보(일본어)\n용량   : 16,777,216 바이트 (16.00 MB)\nMD5    : 9D560E45DDAD7057FD3192E2B88112A4\nCRC32  : EB27DA6E\n\n내용 :\n세계수의 미궁은 직접 꾸린 모험가 일행으로 거대한 수해를 내려가는 닌텐도 DS용 던전 RPG입니다. 직업 조합을 짜고 강적을 피해 길을 찾는 재미가 큽니다.\n\n달라진 점\n- 직업 조합과 강적을 피해 길을 찾는 재미가 큽니다. 지도를 손으로 그리거나 같은 길에서 전투를 반복하는 일이 부담스럽다면 탐험 치트를 이용하세요.\n- 마을 광장이나 던전에서 SELECT+START를 약 0.4초간 누릅니다. L/R로 쪽을 넘기고 상하로 항목, 좌우로 값을 바꿉니다. A로 적용하고 B로 취소합니다. 여관이나 중간 저장으로 설정도 저장됩니다.\n- 치트 2쪽의 힌트 개수, 힌트 내용, 지도에 ? 표시를 따로 켜고 끌 수 있습니다. 처음에는 모두 꺼져 있습니다. 지도에는 현재 층에서 위치를 확인한 목표만 표시됩니다.\n- 던전에서 멈춘 뒤 치트 첫 쪽에서 위 한 번, A로 중간 저장을 엽니다. 왼쪽으로 예를 선택하고 A로 저장합니다. 여관과 저장 칸을 공유합니다. 이어서 시작으로 현재 층과 위치에서 다시 시작합니다.\n- 직접 지도를 그리기 어렵다면 오토맵을 기본에서 왼쪽으로 한 번 옮겨 숨김 포함을 고르세요. 일반은 벽·문·계단·상자·채집과 피해 지형을, 숨김 포함은 숨은 길·함정·워프와 F.O.E. 출현 지점도 표시합니다.\n- 지하 1·11·12층에서는 지도 점수와 기준을 확인할 수 있습니다.\n- 11·12층의 지도 임무에서 점수가 통과해도 보고할 수 없던 문제를 수정했습니다. 일반 또는 숨김 포함을 A로 적용하고 미완료인 층에서 한 칸 이동한 뒤 대화를 끝까지 진행하세요. 기본 또는 자동 지도 OFF에서는 답사율도 61% 이상이어야 합니다.\n- 치트 1쪽에서 해당 임무의 층별 완료 상태나 답사율을 확인할 수 있습니다. 이동 속도는 1.0~2.0배입니다. B를 누른 채 빠르게 걸을 수 있습니다.\n- 일반 전투 빈도를 7단계로 조정합니다. SELECT를 누른 채 걸으면 일반 전투를 잠시 피합니다. 고정 전투와 이벤트 전투는 유지됩니다.\n- 공격·방어·경험치·획득금·드롭률을 조절하고 전투 후 회복, TP와 소지금 무제한을 선택할 수 있습니다. START+Y는 즉시 회복입니다.\n- 상태창과 장비창에 근력, 체력, 민첩, 행운, 기술을 한글로 표기했습니다. 설명에 쓰인 약어도 바꿨습니다.\n- 전투에 직업과 초상별 말투, 몬스터 종류 및 타격 속성에 따른 짧은 반응을 넣었습니다. 아군의 말투는 초상과 직업에서 착안한 창작 설정입니다.\n- 전투 표시는 피격, 데미지, 둘다, 없음 중 고릅니다. 숫자가 겹치면 한 번만 표시하고, 외침 뒤의 검은 네모를 없앴습니다.\n- 자음과 모음을 조합해 한글 이름을 만들고 지도에 메모를 남길 수 있습니다. 자세한 설명은 동봉한 사용 안내를 확인하세요.\n- 음악 감상은 처음부터 26곡 모두 열립니다. 좌우로 선택하고 A로 재생하거나 Y로 멈춥니다. 2편 인계 암호는 지하 25층을 클리어한 기록을 불러와 Y, SELECT 순서로 누른 뒤 확인합니다.\n- 일본판 원본에만 적용하세요. 이전 한글 패치와 겹쳐 적용하지 마세요. 기존 세이브는 먼저 백업해 주세요.\n\n편의기능 SELECT+START 약 0.4초 (마을 광장, 던전)\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.8.7C_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.7C_270102\n- 치트 창을 닫을 때 단추를 떼기 전까지 아래 화면이 깨져 보이던 것을 고쳤습니다.\n\nv0.8.7B_261224\n- 첫 화면의 세 버튼과 마을 시설 목록, 치트 글씨를 키웠습니다. 마을에서 선택한 글자가 잠시 사라지던 문제와 아래 화면에 치트가 안 보이던 문제를 수정했습니다.\n- 대사와 모험가 등록 화면에 물마루Thin을 적용하고 글자가 좌우로 찌그러지던 문제를 고쳤습니다. 오프닝과 설정 제목을 16픽셀로 다시 만들고 전투, 캠프, 직업, 장비, 확인 버튼과 자판 글씨를 다듬었습니다.\n- 한글 자판의 ㄱ과 ㄳ을 구분하고 키 옆에 남던 점을 제거했습니다. 긴 전투 문구 47개의 줄바꿈을 조정했습니다.",
           "fingerprint": "914166d99a163adc85e5285d0aa3f08bddc3778394237d010c1dcf16c2f65e48"
         },
         {
@@ -24452,5 +24555,5 @@
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T13:17:49.163Z"
+  "updatedAt": "2027-01-02T13:18:11.044Z"
 }
