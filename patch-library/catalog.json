@@ -13959,22 +13959,15 @@
       "updatedAt": "2027-01-02T09:59:59.895Z"
     },
     {
+      "intro": "침묵의 유적은 타이토가 2002년에 낸 게임보이 어드밴스용 RPG입니다. 에스트폴리스 전기의 세계를 배경으로 한 외전입니다.",
+      "genre": "RPG",
       "id": "gba-a01de80b",
       "title": "에스트폴리스 외전",
       "platform": "GBA",
       "aliases": [],
-      "latestVersion": "0.9.1A",
-      "updatedAt": "2027-01-02T10:00:28.587Z",
       "versions": [
         {
           "version": "0.9.1A",
-          "revisionId": "v0.9.1A",
-          "revision": 1,
-          "date": "2026-12-12",
-          "path": "patch-library/games/gba-a01de80b/versions/v0.9.1A",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(에스트폴리스 외전 KR v0.9.1A_WIP132) Chinmoku no Iseki - Estpolis Gaiden (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  침묵의 유적 - 에스트폴리스 외전\n제작자 :  동글이아빠\n플랫폼 :  GBA\n장르 :  RPG\n패치버전 :  0.9.1A\n\n원본롬 정보(일본어)\n용량   : 8,388,608 바이트 (8.00 MB)\nMD5    : DE794CA5B1D1892FBC8BFAE8C6F2441B\nCRC32  : 2C00B4E6\n\n내용 :\n침묵의 유적은 타이토가 2002년에 낸 게임보이 어드밴스용 RPG입니다. 에스트폴리스 전기의 세계를 배경으로 한 외전입니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n\n편의기능 SELECT+START\n즉시 회복 L+R\n\n\n__________________________________________________________\n\nv0.9.1A_261212\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.1A_261212\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
-          "createdAt": "2027-01-02T10:00:28.587Z",
           "files": [
             {
               "name": "(에스트폴리스 외전 KR v0.9.1A_WIP132) Chinmoku no Iseki - Estpolis Gaiden (Japan).xdelta",
@@ -14039,14 +14032,109 @@
             "width": 384,
             "height": 288
           },
+          "revisionId": "v0.9.1A",
+          "date": "2026-12-12",
+          "path": "patch-library/games/gba-a01de80b/versions/v0.9.1A",
+          "description": "",
+          "createdAt": "2027-01-02T10:00:28.587Z",
+          "revision": 1,
           "serial": 1,
+          "notes": "[패치별 적용 대상]\nfiles/(에스트폴리스 외전 KR v0.9.1A_WIP132) Chinmoku no Iseki - Estpolis Gaiden (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  침묵의 유적 - 에스트폴리스 외전\n제작자 :  동글이아빠\n플랫폼 :  GBA\n장르 :  RPG\n패치버전 :  0.9.1A\n\n원본롬 정보(일본어)\n용량   : 8,388,608 바이트 (8.00 MB)\nMD5    : DE794CA5B1D1892FBC8BFAE8C6F2441B\nCRC32  : 2C00B4E6\n\n내용 :\n침묵의 유적은 타이토가 2002년에 낸 게임보이 어드밴스용 RPG입니다. 에스트폴리스 전기의 세계를 배경으로 한 외전입니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n\n편의기능 SELECT+START\n즉시 회복 L+R\n\n\n__________________________________________________________\n\nv0.9.1A_261212\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.1A_261212\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
           "fingerprint": "0416604f09e2b7f975221e5cea831430dd16cc2cc7c574c8c57dd527c1b6495d"
         }
       ],
-      "intro": "침묵의 유적은 타이토가 2002년에 낸 게임보이 어드밴스용 RPG입니다. 에스트폴리스 전기의 세계를 배경으로 한 외전입니다.",
-      "genre": "RPG"
+      "latestVersion": "0.9.1A",
+      "updatedAt": "2027-01-02T10:00:28.587Z"
+    },
+    {
+      "id": "nds-8fd7b2a7",
+      "title": "FrontMission 1st",
+      "platform": "NDS",
+      "aliases": [],
+      "latestVersion": "0.9",
+      "updatedAt": "2027-01-02T10:01:00.669Z",
+      "versions": [
+        {
+          "version": "0.9",
+          "revisionId": "v0.9",
+          "revision": 1,
+          "date": "2026-10-03",
+          "path": "patch-library/games/nds-8fd7b2a7/versions/v0.9",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/(프론트미션 1st KR v0.9_WIP21) Front Mission 1st (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  프론트 미션 더 퍼스트\n제작자 :  동글이아빠\n플랫폼 :  NDS\n장르 :  시뮬레이션 RPG\n패치버전 :  0.9\n\n원본롬 정보(일본어)\n용량   : 67,108,864 바이트 (64.00 MB)\nMD5    : 340CBC97E458B14FF053660753F46833\nCRC32  : E34DE496\n\n내용 :\n프론트 미션은 스퀘어의 시뮬레이션 RPG를 2007년에 닌텐도 DS로 옮긴 작품입니다. 인형 병기 반처의 팔, 다리, 몸통을 골라 꾸미며 전쟁의 진실을 쫓습니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 즉시 회복은 파손된 팔과 다리도 되살립니다.\n\n편의기능 SELECT+START\n즉시 회복 L+R\n\n\n__________________________________________________________\n\nv0.9_261003\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9_261003\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
+          "createdAt": "2027-01-02T10:01:00.669Z",
+          "files": [
+            {
+              "name": "(프론트미션 1st KR v0.9_WIP21) Front Mission 1st (Japan).xdelta",
+              "path": "patch-library/games/nds-8fd7b2a7/versions/v0.9/files/(프론트미션 1st KR v0.9_WIP21) Front Mission 1st (Japan).xdelta",
+              "size": 1472310,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(프론트미션 1st KR v0.9_WIP21) Front Mission 1st (Japan) 배포문서.txt",
+              "path": "patch-library/games/nds-8fd7b2a7/versions/v0.9/files/(프론트미션 1st KR v0.9_WIP21) Front Mission 1st (Japan) 배포문서.txt",
+              "size": 1427,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  프론트 미션 더 퍼스트\n제작자 :  동글이아빠\n플랫폼 :  NDS\n장르 :  시뮬레이션 RPG\n패치버전 :  0.9\n\n원본롬 정보(일본어)\n용량   : 67,108,864 바이트 (64.00 MB)\nMD5    : 340CBC97E458B14FF053660753F46833\nCRC32  : E34DE496\n\n내용 :\n프론트 미션은 스퀘어의 시뮬레이션 RPG를 2007년에 닌텐도 DS로 옮긴 작품입니다. 인형 병기 반처의 팔, 다리, 몸통을 골라 꾸미며 전쟁의 진실을 쫓습니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 즉시 회복은 파손된 팔과 다리도 되살립니다.\n\n편의기능 SELECT+START\n즉시 회복 L+R\n\n\n__________________________________________________________\n\nv0.9_261003\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9_261003\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.\n"
+            },
+            {
+              "name": "(프론트미션 1st KR v0.9_WIP21) Front Mission 1st (Japan) 스샷_05.png",
+              "path": "patch-library/games/nds-8fd7b2a7/versions/v0.9/files/(프론트미션 1st KR v0.9_WIP21) Front Mission 1st (Japan) 스샷_05.png",
+              "size": 2077693,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(프론트미션 1st KR v0.9_WIP21) Front Mission 1st (Japan) 스샷_04.png",
+              "path": "patch-library/games/nds-8fd7b2a7/versions/v0.9/files/(프론트미션 1st KR v0.9_WIP21) Front Mission 1st (Japan) 스샷_04.png",
+              "size": 3079098,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(프론트미션 1st KR v0.9_WIP21) Front Mission 1st (Japan) 스샷_03.png",
+              "path": "patch-library/games/nds-8fd7b2a7/versions/v0.9/files/(프론트미션 1st KR v0.9_WIP21) Front Mission 1st (Japan) 스샷_03.png",
+              "size": 2790403,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(프론트미션 1st KR v0.9_WIP21) Front Mission 1st (Japan) 스샷_02.png",
+              "path": "patch-library/games/nds-8fd7b2a7/versions/v0.9/files/(프론트미션 1st KR v0.9_WIP21) Front Mission 1st (Japan) 스샷_02.png",
+              "size": 1684575,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(프론트미션 1st KR v0.9_WIP21) Front Mission 1st (Japan) 스샷_01.png",
+              "path": "patch-library/games/nds-8fd7b2a7/versions/v0.9/files/(프론트미션 1st KR v0.9_WIP21) Front Mission 1st (Japan) 스샷_01.png",
+              "size": 1563403,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/nds-8fd7b2a7/versions/v0.9/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/nds-8fd7b2a7/versions/v0.9/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/nds-8fd7b2a7/versions/v0.9/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 1,
+          "fingerprint": "584d55b30100af04193c951be1e56f60a2d573e5349194b19e1ae543f6862629"
+        }
+      ],
+      "intro": "프론트 미션은 스퀘어의 시뮬레이션 RPG를 2007년에 닌텐도 DS로 옮긴 작품입니다. 인형 병기 반처의 팔, 다리, 몸통을 골라 꾸미며 전쟁의 진실을 쫓습니다.",
+      "genre": "시뮬레이션 RPG"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T10:00:28.587Z"
+  "updatedAt": "2027-01-02T10:01:00.669Z"
 }
