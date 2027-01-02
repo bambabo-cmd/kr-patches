@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 51개 · 배포 52개**
+**작품 51개 · 배포 53개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -41,7 +41,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | SFC | [라플라스의 마](games/sfc-af8fcc75/README.md) | v0.9A | 2027-01-02 |
 | SFC | [로맨싱사가1](games/sfc-fccadb28/README.md) | v0.9.2 | 2026-12-29 |
 | SFC | [로맨싱사가2](games/sfc-ffcadfe1/README.md) | v0.9.1C | 2027-01-02 |
-| SFC | [로맨싱사가3](games/sfc-fecade4e/README.md) | v0.8.8 | 2026-12-30 |
+| SFC | [로맨싱사가3](games/sfc-fecade4e/README.md) | v0.8.8B | 2027-01-02 |
 | SFC | [마신전생2](games/sfc-809d7a5e/README.md) | v0.9.2K | 2026-12-28 |
 | SFC | [메탈맥스2](games/sfc-8841cd86/README.md) | v0.8.1H | 2026-12-30 |
 | SFC | [몬스터메이커 키즈](games/sfc-6c8648f6/README.md) | v0.9.1 | 2026-12-29 |
