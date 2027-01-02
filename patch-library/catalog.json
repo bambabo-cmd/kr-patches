@@ -22503,22 +22503,15 @@
       "updatedAt": "2027-01-02T11:07:13.127Z"
     },
     {
+      "intro": "더 슈퍼 시노비 II는 세가가 1993년에 낸 메가드라이브용 액션 게임입니다. 조 무사시가 되살아난 네오 지드를 쫓아 다시 싸움에 나섭니다.",
+      "genre": "액션",
       "id": "md-5a44f7a5",
       "title": "슈퍼시노비 2",
       "platform": "MD",
       "aliases": [],
-      "latestVersion": "1.0C",
-      "updatedAt": "2027-01-02T11:07:44.459Z",
       "versions": [
         {
           "version": "1.0C",
-          "revisionId": "v1.0C",
-          "revision": 1,
-          "date": "2026-11-15",
-          "path": "patch-library/games/md-5a44f7a5/versions/v1.0C",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(슈퍼시노비 2 KR v1.0C_10) Super Shinobi II, The (Japan, Korea) (Ja).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  더 슈퍼 시노비 II\n제작자 :  동글이아빠\n플랫폼 :  MD\n장르 :  액션\n패치버전 :  1.0C\n\n원본롬 정보(일본·한국판)\n용량   : 1,048,576 바이트 (1.00 MB)\nMD5    : 6CE59F3E7EE52DC8C6DF7B4D8A166826\nCRC32  : 5B412816\n\n내용 :\n더 슈퍼 시노비 II는 세가가 1993년에 낸 메가드라이브용 액션 게임입니다. 조 무사시가 되살아난 네오 지드를 쫓아 다시 싸움에 나섭니다.\n\n달라진 점\n- 타이틀, 메뉴, 이야기 문구를 한글로 바꿨습니다.\n- 편의기능에서 공격, 방어, 공중 무적, 충돌 무적, 스테이지 이동을 쓸 수 있습니다.\n\n편의기능 일시정지 중 A\n즉시 회복 일시정지 중 C\n\n\n__________________________________________________________\n\nv1.0C_261115\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0C_261115\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
-          "createdAt": "2027-01-02T11:07:44.459Z",
           "files": [
             {
               "name": "(슈퍼시노비 2 KR v1.0C_10) Super Shinobi II, The (Japan, Korea) (Ja).xdelta",
@@ -22590,14 +22583,109 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v1.0C",
+          "date": "2026-11-15",
+          "path": "patch-library/games/md-5a44f7a5/versions/v1.0C",
+          "description": "",
+          "createdAt": "2027-01-02T11:07:44.459Z",
+          "revision": 1,
           "serial": 10,
+          "notes": "[패치별 적용 대상]\nfiles/(슈퍼시노비 2 KR v1.0C_10) Super Shinobi II, The (Japan, Korea) (Ja).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  더 슈퍼 시노비 II\n제작자 :  동글이아빠\n플랫폼 :  MD\n장르 :  액션\n패치버전 :  1.0C\n\n원본롬 정보(일본·한국판)\n용량   : 1,048,576 바이트 (1.00 MB)\nMD5    : 6CE59F3E7EE52DC8C6DF7B4D8A166826\nCRC32  : 5B412816\n\n내용 :\n더 슈퍼 시노비 II는 세가가 1993년에 낸 메가드라이브용 액션 게임입니다. 조 무사시가 되살아난 네오 지드를 쫓아 다시 싸움에 나섭니다.\n\n달라진 점\n- 타이틀, 메뉴, 이야기 문구를 한글로 바꿨습니다.\n- 편의기능에서 공격, 방어, 공중 무적, 충돌 무적, 스테이지 이동을 쓸 수 있습니다.\n\n편의기능 일시정지 중 A\n즉시 회복 일시정지 중 C\n\n\n__________________________________________________________\n\nv1.0C_261115\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0C_261115\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
           "fingerprint": "9cab5af602872c7ed25724eaea521cf9c97bd10ffe532bb57b52e5b7578629db"
         }
       ],
-      "intro": "더 슈퍼 시노비 II는 세가가 1993년에 낸 메가드라이브용 액션 게임입니다. 조 무사시가 되살아난 네오 지드를 쫓아 다시 싸움에 나섭니다.",
-      "genre": "액션"
+      "latestVersion": "1.0C",
+      "updatedAt": "2027-01-02T11:07:44.459Z"
+    },
+    {
+      "id": "gb-b324f6a2",
+      "title": "MonsterMaker2",
+      "platform": "GB",
+      "aliases": [],
+      "latestVersion": "0.9.2",
+      "updatedAt": "2027-01-02T11:08:19.012Z",
+      "versions": [
+        {
+          "version": "0.9.2",
+          "revisionId": "v0.9.2",
+          "revision": 1,
+          "date": "2026-10-17",
+          "path": "patch-library/games/gb-b324f6a2/versions/v0.9.2",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/(몬스터메이커 2 KR v0.9.2_01) Monster Maker 2 - Uru no Hiken (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  몬스터메이커 2\n제작자 :  동글이아빠\n플랫폼 :  GBC\n장르 :  RPG\n패치버전 :  0.9.2\n\n원본롬 정보(일본어)\n용량   : 262,144 바이트 (0.25 MB)\nMD5    : 214F461D32073E12F0F8BE8F25D0F4ED\nCRC32  : 66E708FC\n\n내용 :\n몬스터메이커 2는 소프엘이 1991년에 낸 게임보이용 RPG입니다. 카드 게임 몬스터메이커의 세계에서 펼쳐지는 두 번째 모험입니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 치트 메뉴에서 공격, 방어, 재화 배수, 전투 후 회복, 상태 면역을 정합니다.\n\n편의기능 SELECT+START\n즉시 회복 SELECT+A (메뉴에서 START+A로 바꿀 수 있음)\n\n\n__________________________________________________________\n\nv0.9.2_261017\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.2_261017\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
+          "createdAt": "2027-01-02T11:08:19.012Z",
+          "files": [
+            {
+              "name": "(몬스터메이커 2 KR v0.9.2_01) Monster Maker 2 - Uru no Hiken (Japan).xdelta",
+              "path": "patch-library/games/gb-b324f6a2/versions/v0.9.2/files/(몬스터메이커 2 KR v0.9.2_01) Monster Maker 2 - Uru no Hiken (Japan).xdelta",
+              "size": 100756,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(몬스터메이커 2 KR v0.9.2_01) Monster Maker 2 - Uru no Hiken (Japan) 배포문서.txt",
+              "path": "patch-library/games/gb-b324f6a2/versions/v0.9.2/files/(몬스터메이커 2 KR v0.9.2_01) Monster Maker 2 - Uru no Hiken (Japan) 배포문서.txt",
+              "size": 1459,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  몬스터메이커 2\n제작자 :  동글이아빠\n플랫폼 :  GBC\n장르 :  RPG\n패치버전 :  0.9.2\n\n원본롬 정보(일본어)\n용량   : 262,144 바이트 (0.25 MB)\nMD5    : 214F461D32073E12F0F8BE8F25D0F4ED\nCRC32  : 66E708FC\n\n내용 :\n몬스터메이커 2는 소프엘이 1991년에 낸 게임보이용 RPG입니다. 카드 게임 몬스터메이커의 세계에서 펼쳐지는 두 번째 모험입니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 치트 메뉴에서 공격, 방어, 재화 배수, 전투 후 회복, 상태 면역을 정합니다.\n\n편의기능 SELECT+START\n즉시 회복 SELECT+A (메뉴에서 START+A로 바꿀 수 있음)\n\n\n__________________________________________________________\n\nv0.9.2_261017\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.2_261017\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.\n"
+            },
+            {
+              "name": "(몬스터메이커 2 KR v0.9.2_01) Monster Maker 2 - Uru no Hiken (Japan) 스샷_05.png",
+              "path": "patch-library/games/gb-b324f6a2/versions/v0.9.2/files/(몬스터메이커 2 KR v0.9.2_01) Monster Maker 2 - Uru no Hiken (Japan) 스샷_05.png",
+              "size": 2238271,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(몬스터메이커 2 KR v0.9.2_01) Monster Maker 2 - Uru no Hiken (Japan) 스샷_04.png",
+              "path": "patch-library/games/gb-b324f6a2/versions/v0.9.2/files/(몬스터메이커 2 KR v0.9.2_01) Monster Maker 2 - Uru no Hiken (Japan) 스샷_04.png",
+              "size": 1703781,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(몬스터메이커 2 KR v0.9.2_01) Monster Maker 2 - Uru no Hiken (Japan) 스샷_03.png",
+              "path": "patch-library/games/gb-b324f6a2/versions/v0.9.2/files/(몬스터메이커 2 KR v0.9.2_01) Monster Maker 2 - Uru no Hiken (Japan) 스샷_03.png",
+              "size": 1529149,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(몬스터메이커 2 KR v0.9.2_01) Monster Maker 2 - Uru no Hiken (Japan) 스샷_02.png",
+              "path": "patch-library/games/gb-b324f6a2/versions/v0.9.2/files/(몬스터메이커 2 KR v0.9.2_01) Monster Maker 2 - Uru no Hiken (Japan) 스샷_02.png",
+              "size": 1597164,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(몬스터메이커 2 KR v0.9.2_01) Monster Maker 2 - Uru no Hiken (Japan) 스샷_01.png",
+              "path": "patch-library/games/gb-b324f6a2/versions/v0.9.2/files/(몬스터메이커 2 KR v0.9.2_01) Monster Maker 2 - Uru no Hiken (Japan) 스샷_01.png",
+              "size": 2176837,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/gb-b324f6a2/versions/v0.9.2/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/gb-b324f6a2/versions/v0.9.2/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/gb-b324f6a2/versions/v0.9.2/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 1,
+          "fingerprint": "8564c65381f044e85a0ab164368a142ce999aa9d21bf57b9dc79d0af6ce78089"
+        }
+      ],
+      "intro": "몬스터메이커 2는 소프엘이 1991년에 낸 게임보이용 RPG입니다. 카드 게임 몬스터메이커의 세계에서 펼쳐지는 두 번째 모험입니다.",
+      "genre": "RPG"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T11:07:44.459Z"
+  "updatedAt": "2027-01-02T11:08:19.012Z"
 }

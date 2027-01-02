@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 189개 · 배포 206개**
+**작품 190개 · 배포 207개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -10,6 +10,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | --- | --- | --- | --- |
 | ARC | [아르고스의 전사](games/arc-82fed928/README.md) | v1.1 | 2026-11-17 |
 | GB | [천지를먹다](games/gb-865d313d/README.md) | v0.9.4 | 2026-09-27 |
+| GB | [MonsterMaker2](games/gb-b324f6a2/README.md) | v0.9.2 | 2026-10-17 |
 | GBA | [매지컬베케이션](games/gba-b06b313a/README.md) | v0.8.2 | 2026-12-29 |
 | GBA | [무적코털보보보9극전사개그융합](games/gba-888b8445/README.md) | v0.8.8 | 2026-12-28 |
 | GBA | [무적코털보보보오의87.5폭렬코털진권](games/gba-8b598f67/README.md) | v0.8.7A | 2026-12-28 |
