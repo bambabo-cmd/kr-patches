@@ -70,6 +70,7 @@ const REPO='https://raw.githubusercontent.com/bambabo-cmd/kr-patches/main/',GH='
 const COV=JSON.parse(document.getElementById('cov').textContent),LOCAL=document.documentElement.dataset.covers;
 const SITE=LOCAL?'':'https://bambabo-cmd.github.io/kr-patches/',QA=SITE+'qa/';
 const P={SFC:['슈퍼패미컴','#6a5fa8','Nintendo_-_Super_Nintendo_Entertainment_System'],NDS:['닌텐도 DS','#4d5a63','Nintendo_-_Nintendo_DS'],GBC:['게임보이 컬러','#5a3f93','Nintendo_-_Game_Boy_Color'],GBA:['게임보이 어드밴스','#3b3f8f','Nintendo_-_Game_Boy_Advance'],GB:['게임보이','#5b6236','Nintendo_-_Game_Boy'],MD:['메가드라이브','#1f2a44','Sega_-_Mega_Drive_-_Genesis'],MDCD:['메가CD','#23395b','Sega_-_Mega-CD_-_Sega_CD'],GG:['게임기어','#2b4c7e','Sega_-_Game_Gear'],WSC:['원더스완 컬러','#1f6f78','Bandai_-_WonderSwan_Color'],WS:['원더스완','#1f6f78','Bandai_-_WonderSwan'],PS1:['플레이스테이션','#4a4a55','Sony_-_PlayStation'],PCECD:['PC엔진 CD','#a3421f','NEC_-_PC_Engine_CD_-_TurboGrafx-CD'],NGP:['네오지오포켓 컬러','#8a5a14','SNK_-_Neo_Geo_Pocket_Color'],NG:['네오지오','#7a1f2b','SNK_-_Neo_Geo'],ARC:['오락실','#8c2f39','MAME'],FC:['패미컴','#9f1b30','Nintendo_-_Nintendo_Entertainment_System'],'3DS':['닌텐도 3DS','#8c2f39','Nintendo_-_Nintendo_3DS'],DC:['드림캐스트','#2f6690','Sega_-_Dreamcast'],SS:['세가 새턴','#3b4a6b','Sega_-_Saturn'],PS2:['플레이스테이션 2','#27408b','Sony_-_PlayStation_2'],PSP:['PSP','#3a3a42','Sony_-_PlayStation_Portable'],N64:['닌텐도 64','#2f6b3a','Nintendo_-_Nintendo_64']};
+let DL=[];const isParts=f=>Array.isArray(f?.parts)&&f.parts.length>0;
 const pf=x=>P[x.platform]||[String(x.platform||'기타'),'#9f1b30',''];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const raw=p=>/^https:\/\//.test(p)?p:REPO+String(p).split('/').map(encodeURIComponent).join('/');
@@ -138,11 +139,11 @@ function home(){document.title='한글패치 보관소';tone('#9f1b30');
   scrollTo(0,pos)}
 const tone=c=>document.documentElement.style.setProperty('--tone',/^#[0-9a-f]{6}$/i.test(c)?c:'#9f1b30');
 
-function page(x){const f=list(x.v.files),by=c=>f.filter(y=>y.category===c&&y.path),t=by('document').find(d=>d.plainText)?.plainText||x.v.notes||'',d=doc(t),pt=by('patcher'),xd=by('patch'),main=pt[0]||xd[0],second=pt[0]&&xd[0];
+function page(x){DL=[];const f=list(x.v.files),by=c=>f.filter(y=>y.category===c&&(y.path||isParts(y))),t=by('document').find(d=>d.plainText)?.plainText||x.v.notes||'',d=doc(t),pt=by('patcher'),xd=by('patch'),main=pt[0]||xd[0],second=pt[0]&&xd[0];
   const kr=s=>(String(s||'').match(/[가-힣]/g)||[]).length>String(s||'').length*.3,intro=kr(x.intro)?String(x.intro):d.intro.join(' ');const lead=intro.length>150?(intro.match(/^.{20,150}\.\s/)||[''])[0].trim():intro;
   const rest=intro.slice(lead.length).trim();tone(COV[x.id]?.c||pf(x)[1]);document.title=x.title+' 한글패치 v'+x.latestVersion;
   const facts=[['기종',pf(x)[0]],['장르',x.genre||d.genre],['개발·발매',[x.maker,x.year].filter(Boolean).join(' · ')],['적용 대상',x.region],['패치 버전','v'+x.latestVersion],['패치 제작일',x.made],['올린 날',x.up]].filter(a=>a[1]);
-  const kind=y=>y.category==='patcher'?'HTML 패처':'xdelta 패치',dl=(y,cls,txt)=>`<a class="btn ${cls}" href="${esc(raw(y.path))}" data-dl="${esc(y.name)}">${txt}</a>`;
+  const kind=y=>y.category==='patcher'?'HTML 패처':'xdelta 패치',dl=(y,cls,txt)=>`<a class="btn ${cls}" href="${isParts(y)?'#/'+esc(x.id):esc(raw(y.path))}" data-f="${DL.push(y)-1}" data-dl="${esc(y.name)}">${txt}</a>`;
   const src=u=>/^https:\/\//.test(u||'')?` <a href="${esc(u)}" rel="noopener" target="_blank">출처</a>`:'';
   const same=G.filter(y=>y.platform===x.platform&&y.id!==x.id),i=G.indexOf(x),rel=[...same.filter(y=>G.indexOf(y)>i),...same].slice(0,6).filter((y,k,a)=>a.indexOf(y)===k);
   const li=a=>a.map(s=>`<li>${esc(s)}</li>`).join(''),sheet=x.v.preview?.contactSheetPath,ss=by('screenshot'),cm=by('comparison'),hist=d.hist.filter(h=>h.l.length);
@@ -174,11 +175,31 @@ $('#prev').onclick=()=>big(cur-1);$('#next').onclick=()=>big(cur+1);$('#shut').o
 dg.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')big(cur-1);if(e.key==='ArrowRight')big(cur+1)});
 
 // 다른 주소의 파일은 그냥 누르면 글자로 열리므로 받아서 저장한다
-app.addEventListener('click',async e=>{const a=e.target.closest('[data-dl]');if(!a)return;e.preventDefault();if(a.dataset.busy)return;a.dataset.busy=1;const old=a.innerHTML;
-  try{const r=await fetch(a.href);if(!r.ok)throw 0;const tot=+r.headers.get('content-length')&&!r.headers.get('content-encoding')?+r.headers.get('content-length'):0,rd=r.body.getReader(),b=[];let n=0;
-    for(;;){const{done,value}=await rd.read();if(done)break;b.push(value);n+=value.length;a.textContent='받는 중 '+(tot?Math.floor(n/tot*100)+'%':mb(n))}
-    const u=URL.createObjectURL(new Blob(b,{type:'application/octet-stream'})),l=document.createElement('a');l.href=u;l.download=a.dataset.dl;document.body.append(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),6e4);a.innerHTML=old}
-  catch{a.textContent='받지 못했습니다. 다시 누르기'}delete a.dataset.busy});
+// 25MB가 넘는 파일은 조각(parts)으로 올라온다. 차례로 받아 잇고, 크기와 검사값이 맞을 때만 저장한다
+const K=new Uint32Array(64);{const f=x=>(x-Math.floor(x))*4294967296;let n=2,i=0;while(i<64){let p=true;for(let d=2;d*d<=n;d++)if(n%d===0){p=false;break}if(p)K[i++]=f(Math.cbrt(n));n++}}
+function sha256(){const H=new Uint32Array([0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19]),W=new Int32Array(64),t=new Uint8Array(128);let n=0,len=0;
+  const run=(u,o,end)=>{for(;o+64<=end;o+=64){for(let i=0,j=o;i<16;i++,j+=4)W[i]=u[j]<<24|u[j+1]<<16|u[j+2]<<8|u[j+3];
+      for(let i=16;i<64;i++){const x=W[i-15],y=W[i-2];W[i]=((x>>>7|x<<25)^(x>>>18|x<<14)^x>>>3)+W[i-7]+((y>>>17|y<<15)^(y>>>19|y<<13)^y>>>10)+W[i-16]|0}
+      let a=H[0]|0,b=H[1]|0,c=H[2]|0,d=H[3]|0,e=H[4]|0,f=H[5]|0,g=H[6]|0,h=H[7]|0;
+      for(let i=0;i<64;i++){const x=h+((e>>>6|e<<26)^(e>>>11|e<<21)^(e>>>25|e<<7))+(e&f^~e&g)+K[i]+W[i]|0,y=((a>>>2|a<<30)^(a>>>13|a<<19)^(a>>>22|a<<10))+(a&b^a&c^b&c)|0;h=g;g=f;f=e;e=d+x|0;d=c;c=b;b=a;a=x+y|0}
+      H[0]+=a;H[1]+=b;H[2]+=c;H[3]+=d;H[4]+=e;H[5]+=f;H[6]+=g;H[7]+=h}return o};
+  return{add(u){let o=0;len+=u.length;if(n){o=Math.min(64-n,u.length);t.set(u.subarray(0,o),n);n+=o;if(n<64)return;run(t,0,64);n=0}o=run(u,o,u.length);t.set(u.subarray(o));n=u.length-o},
+    hex(){const e=n<56?64:128;t.fill(0,n);t[n]=128;const v=new DataView(t.buffer);v.setUint32(e-8,Math.floor(len/536870912));v.setUint32(e-4,len*8>>>0);run(t,0,e);return[...H].map(x=>x.toString(16).padStart(8,'0')).join('')}}}
+const HEX=/^[0-9a-f]{64}$/;
+async function pull(url,tick){const r=await fetch(url);if(!r.ok)throw 0;const tot=+r.headers.get('content-length')&&!r.headers.get('content-encoding')?+r.headers.get('content-length'):0,rd=r.body.getReader(),b=[];let n=0;
+  for(;;){const{done,value}=await rd.read();if(done)return new Blob(b);b.push(value);n+=value.length;tick(n,tot)}}
+async function join(f,tick,got){const ps=f.parts,bad=()=>{throw Error('sum')};
+  if(!HEX.test(f.sha256)||ps.reduce((s,p)=>s+(+p?.size||NaN),0)!==f.size||ps.some(p=>!HEX.test(p.sha256)||!/^patch-library\/(?!.*\.\.)/.test(p.path)))bad();
+  const all=sha256();let n=0;
+  for(let i=0;i<ps.length;i++){const p=ps[i];
+    for(let k=0;!got[i];k++){try{const b=await pull(raw(p.path),m=>tick(n+Math.min(m,p.size)));if(b.size!==p.size)throw Error('sum');const h=sha256();h.add(new Uint8Array(await b.arrayBuffer()));if(h.hex()!==p.sha256)throw Error('sum');got[i]=b}catch(e){if(k>1)throw e;await new Promise(r=>setTimeout(r,800*(k+1)))}}
+    all.add(new Uint8Array(await got[i].arrayBuffer()));n+=p.size;tick(n)}
+  if(all.hex()!==f.sha256){got.length=0;bad()}return got}
+app.addEventListener('click',async e=>{const a=e.target.closest('[data-dl]');if(!a)return;e.preventDefault();if(a.dataset.busy)return;a.dataset.busy=1;const old=a.dataset.old??=a.innerHTML,f=DL[a.dataset.f];
+  try{const pct=(n,t)=>{a.textContent='받는 중 '+(t?Math.floor(n/t*100)+'%':mb(n))};pct(0,1);
+    const b=isParts(f)?await join(f,n=>pct(n,f.size),f.got||=[]):[await pull(a.href,pct)];
+    const u=URL.createObjectURL(new Blob(b,{type:'application/octet-stream'})),l=document.createElement('a');l.href=u;l.download=a.dataset.dl;document.body.append(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),6e4);a.innerHTML=old;delete f.got}
+  catch(x){a.textContent=x?.message==='sum'?'받은 파일이 원본과 다릅니다. 다시 누르기':'받지 못했습니다. 다시 누르기'}delete a.dataset.busy});
 
 function route(){let id='';try{id=decodeURIComponent(location.hash.replace(/^#\/?/,''))}catch{}const x=G.find(g=>g.id===id);gen++;cells=[];if(dg.open)dg.close();x?page(x):home()}
 document.addEventListener('click',e=>{if(e.target.closest('.card,.stand a')&&$('#find'))pos=scrollY},true);
