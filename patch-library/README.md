@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 47개 · 배포 47개**
+**작품 47개 · 배포 48개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -39,7 +39,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | PS1 | [헤라클레스의 모험](games/ps1-a4c2cc92/README.md) | v0.8.6 | 2026-12-29 |
 | SFC | [기동전사Z건담](games/sfc-12d9f8a1/README.md) | v0.8.1B | 2027-01-01 |
 | SFC | [로맨싱사가1](games/sfc-fccadb28/README.md) | v0.9.2 | 2026-12-29 |
-| SFC | [로맨싱사가2](games/sfc-ffcadfe1/README.md) | v0.9.1B | 2026-12-29 |
+| SFC | [로맨싱사가2](games/sfc-ffcadfe1/README.md) | v0.9.1C | 2027-01-02 |
 | SFC | [로맨싱사가3](games/sfc-fecade4e/README.md) | v0.8.8 | 2026-12-30 |
 | SFC | [마신전생2](games/sfc-809d7a5e/README.md) | v0.9.2K | 2026-12-28 |
 | SFC | [메탈맥스2](games/sfc-8841cd86/README.md) | v0.8.1H | 2026-12-30 |
