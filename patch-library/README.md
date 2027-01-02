@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 168개 · 배포 185개**
+**작품 169개 · 배포 186개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -91,6 +91,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | SFC | [데어 랑그릿사](games/sfc-e392aefe/README.md) | v1.0 | 2026-12-22 |
 | SFC | [도레미 판타지](games/sfc-2206dda0/README.md) | v1.0A | 2026-11-30 |
 | SFC | [듀얼오브2](games/sfc-4aafb6f6/README.md) | v0.8.4 | 2026-12-29 |
+| SFC | [드래곤나이트4](games/sfc-11b3ce32/README.md) | v0.9.1 | 2026-12-29 |
 | SFC | [라디컬드리머](games/sfc-3f108b5f/README.md) | v0.8.1 | 2026-12-28 |
 | SFC | [라스트바이블3](games/sfc-67d50e9c/README.md) | v0.8.1 | 2026-12-29 |
 | SFC | [라이브어라이브](games/sfc-5c6bd701/README.md) | v0.9.2 | 2026-12-29 |
