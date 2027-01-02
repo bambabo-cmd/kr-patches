@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 103개 · 배포 116개**
+**작품 104개 · 배포 117개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -63,6 +63,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | SFC | [데어 랑그릿사](games/sfc-e392aefe/README.md) | v1.0 | 2026-12-22 |
 | SFC | [도레미 판타지](games/sfc-2206dda0/README.md) | v1.0A | 2026-11-30 |
 | SFC | [라플라스의 마](games/sfc-af8fcc75/README.md) | v0.9A | 2027-01-02 |
+| SFC | [러브퀘스트](games/sfc-8e9c1c22/README.md) | v1.0F | 2026-10-29 |
 | SFC | [로맨싱사가1](games/sfc-fccadb28/README.md) | v0.9.2A | 2027-01-02 |
 | SFC | [로맨싱사가2](games/sfc-ffcadfe1/README.md) | v0.9.1C | 2027-01-02 |
 | SFC | [로맨싱사가3](games/sfc-fecade4e/README.md) | v0.8.8B | 2027-01-02 |

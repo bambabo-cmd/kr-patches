@@ -12755,22 +12755,15 @@
       "updatedAt": "2027-01-02T09:54:05.435Z"
     },
     {
+      "intro": "섀도우런은 컴파일이 1996년에 낸 메가CD용 게임입니다. 마법과 기계가 함께 있는 미래의 도쿄에서 섀도우러너들이 사건을 쫓습니다.",
+      "genre": "어드벤처 RPG",
       "id": "mdcd-b0610191",
       "title": "쉐도우런 CD - ShadowRun-CD",
       "platform": "MDCD",
       "aliases": [],
-      "latestVersion": "0.9.5",
-      "updatedAt": "2027-01-02T09:54:31.625Z",
       "versions": [
         {
           "version": "0.9.5",
-          "revisionId": "v0.9.5",
-          "revision": 1,
-          "date": "2026-11-22",
-          "path": "patch-library/games/mdcd-b0610191/versions/v0.9.5",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(쉐도우런 CD KR v0.9.5_01) Shadowrun (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  섀도우런\n제작자 :  동글이아빠\n플랫폼 :  MDCD\n장르 :  어드벤처 RPG\n패치버전 :  0.9.5\n\n원본롬 정보(일본어, Track 1)\n용량   : 218,696,016 바이트 (208.56 MB)\nMD5    : 27ED6D15549A8D9CDCE6F61F98E2D844\nCRC32  : 04F1BC85\n\n내용 :\n섀도우런은 컴파일이 1996년에 낸 메가CD용 게임입니다. 마법과 기계가 함께 있는 미래의 도쿄에서 섀도우러너들이 사건을 쫓습니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 일본판 메가CD BIOS가 필요합니다.\n\n편의기능 C+START (6버튼 패드는 MODE+START)\n즉시 회복 C+B (6버튼 패드는 Y+START)\n\n\n__________________________________________________________\n\nv0.9.5_261122\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.5_261122\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
-          "createdAt": "2027-01-02T09:54:31.625Z",
           "files": [
             {
               "name": "(쉐도우런 CD KR v0.9.5_01) Shadowrun (Japan).xdelta",
@@ -12835,14 +12828,115 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.9.5",
+          "date": "2026-11-22",
+          "path": "patch-library/games/mdcd-b0610191/versions/v0.9.5",
+          "description": "",
+          "createdAt": "2027-01-02T09:54:31.625Z",
+          "revision": 1,
           "serial": 1,
+          "notes": "[패치별 적용 대상]\nfiles/(쉐도우런 CD KR v0.9.5_01) Shadowrun (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  섀도우런\n제작자 :  동글이아빠\n플랫폼 :  MDCD\n장르 :  어드벤처 RPG\n패치버전 :  0.9.5\n\n원본롬 정보(일본어, Track 1)\n용량   : 218,696,016 바이트 (208.56 MB)\nMD5    : 27ED6D15549A8D9CDCE6F61F98E2D844\nCRC32  : 04F1BC85\n\n내용 :\n섀도우런은 컴파일이 1996년에 낸 메가CD용 게임입니다. 마법과 기계가 함께 있는 미래의 도쿄에서 섀도우러너들이 사건을 쫓습니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 일본판 메가CD BIOS가 필요합니다.\n\n편의기능 C+START (6버튼 패드는 MODE+START)\n즉시 회복 C+B (6버튼 패드는 Y+START)\n\n\n__________________________________________________________\n\nv0.9.5_261122\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.5_261122\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
           "fingerprint": "f96ed8775822a5e764c4182bb7fd50edb1078c2acfa749acee1f996942b66b0c"
         }
       ],
-      "intro": "섀도우런은 컴파일이 1996년에 낸 메가CD용 게임입니다. 마법과 기계가 함께 있는 미래의 도쿄에서 섀도우러너들이 사건을 쫓습니다.",
-      "genre": "어드벤처 RPG"
+      "latestVersion": "0.9.5",
+      "updatedAt": "2027-01-02T09:54:31.625Z"
+    },
+    {
+      "id": "sfc-8e9c1c22",
+      "title": "러브퀘스트",
+      "platform": "SFC",
+      "aliases": [
+        "Love Quest",
+        "ラブクエスト"
+      ],
+      "latestVersion": "1.0F",
+      "updatedAt": "2027-01-02T09:54:59.542Z",
+      "versions": [
+        {
+          "version": "1.0F",
+          "revisionId": "v1.0F",
+          "revision": 1,
+          "date": "2026-10-29",
+          "path": "patch-library/games/sfc-8e9c1c22/versions/v1.0F",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/(러브퀘스트 KR v1.0F_01) Love Quest (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  러브 퀘스트\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  1.0F\n\n원본롬 정보(일본어)\n용량   : 1,572,864 바이트 (1.50 MB)\nMD5    : AFC11B5034B065CE866DB40EC1EB5A1F\nCRC32  : 92FAD6FC\n\n내용 :\n러브 퀘스트는 도쿠마쇼텐이 1995년에 낸 슈퍼패미컴용 RPG입니다. 결혼식 도중 사라진 신부 유카를 찾아 나선 주인공의 소동을 익살스럽게 그립니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 치트 메뉴에서 공격, 방어, 경험치, 돈 배수, 아이템 확률, 전투 뒤 회복, 인카운터, 즉시 회복, 장소 이동, 던전 탈출을 쓸 수 있습니다.\n\n편의기능 SELECT+START\n\n\n__________________________________________________________\n\nv1.0F_261029\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0F_261029\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
+          "createdAt": "2027-01-02T09:54:59.542Z",
+          "files": [
+            {
+              "name": "(러브퀘스트 KR v1.0F_01) Love Quest (Japan).xdelta",
+              "path": "patch-library/games/sfc-8e9c1c22/versions/v1.0F/files/(러브퀘스트 KR v1.0F_01) Love Quest (Japan).xdelta",
+              "size": 1317709,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(러브퀘스트 KR v1.0F_01) Love Quest (Japan) 배포문서.txt",
+              "path": "patch-library/games/sfc-8e9c1c22/versions/v1.0F/files/(러브퀘스트 KR v1.0F_01) Love Quest (Japan) 배포문서.txt",
+              "size": 1491,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  러브 퀘스트\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  1.0F\n\n원본롬 정보(일본어)\n용량   : 1,572,864 바이트 (1.50 MB)\nMD5    : AFC11B5034B065CE866DB40EC1EB5A1F\nCRC32  : 92FAD6FC\n\n내용 :\n러브 퀘스트는 도쿠마쇼텐이 1995년에 낸 슈퍼패미컴용 RPG입니다. 결혼식 도중 사라진 신부 유카를 찾아 나선 주인공의 소동을 익살스럽게 그립니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 치트 메뉴에서 공격, 방어, 경험치, 돈 배수, 아이템 확률, 전투 뒤 회복, 인카운터, 즉시 회복, 장소 이동, 던전 탈출을 쓸 수 있습니다.\n\n편의기능 SELECT+START\n\n\n__________________________________________________________\n\nv1.0F_261029\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0F_261029\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.\n"
+            },
+            {
+              "name": "(러브퀘스트 KR v1.0F_01) Love Quest (Japan) 스샷_05.png",
+              "path": "patch-library/games/sfc-8e9c1c22/versions/v1.0F/files/(러브퀘스트 KR v1.0F_01) Love Quest (Japan) 스샷_05.png",
+              "size": 3664128,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(러브퀘스트 KR v1.0F_01) Love Quest (Japan) 스샷_04.png",
+              "path": "patch-library/games/sfc-8e9c1c22/versions/v1.0F/files/(러브퀘스트 KR v1.0F_01) Love Quest (Japan) 스샷_04.png",
+              "size": 3350504,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(러브퀘스트 KR v1.0F_01) Love Quest (Japan) 스샷_03.png",
+              "path": "patch-library/games/sfc-8e9c1c22/versions/v1.0F/files/(러브퀘스트 KR v1.0F_01) Love Quest (Japan) 스샷_03.png",
+              "size": 4152986,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(러브퀘스트 KR v1.0F_01) Love Quest (Japan) 스샷_02.png",
+              "path": "patch-library/games/sfc-8e9c1c22/versions/v1.0F/files/(러브퀘스트 KR v1.0F_01) Love Quest (Japan) 스샷_02.png",
+              "size": 3052974,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(러브퀘스트 KR v1.0F_01) Love Quest (Japan) 스샷_01.png",
+              "path": "patch-library/games/sfc-8e9c1c22/versions/v1.0F/files/(러브퀘스트 KR v1.0F_01) Love Quest (Japan) 스샷_01.png",
+              "size": 2986855,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/sfc-8e9c1c22/versions/v1.0F/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/sfc-8e9c1c22/versions/v1.0F/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/sfc-8e9c1c22/versions/v1.0F/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 1,
+          "fingerprint": "b0059385f56d60fd75d5635131c03d4f12c6c04ff2ebf300356526bbec274e3d"
+        }
+      ],
+      "intro": "러브 퀘스트는 도쿠마쇼텐이 1995년에 낸 슈퍼패미컴용 RPG입니다. 결혼식 도중 사라진 신부 유카를 찾아 나선 주인공의 소동을 익살스럽게 그립니다.",
+      "year": "1995",
+      "maker": "シーラボ(SFC版)",
+      "genre": "RPG",
+      "infoSource": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%96%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T09:54:31.625Z"
+  "updatedAt": "2027-01-02T09:54:59.542Z"
 }
