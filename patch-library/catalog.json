@@ -354,6 +354,114 @@
       "aliases": [],
       "versions": [
         {
+          "version": "0.8.1A",
+          "revisionId": "v0.8.1A",
+          "revision": 1,
+          "date": "2027-01-01",
+          "path": "patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan) 패처.html   →   일반판(파일명 기준)\nfiles/(솔모나주 KR v0.8.1A_13 R45에서) Sol Moonarge (Japan).xdelta   →   이전 패치판용 · R45\nfiles/(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan).xdelta   →   원본용\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  솔 모나주\n제작자 :  동글이아빠\n플랫폼 :  PCECD\n장르 :  RPG\n패치버전 :  0.8.1A\n\n원본롬 정보(일본어)\n[CHD]\n용량   : 244,376,595 바이트 (233.06 MB)\nMD5    : 650753F456C1B19B516D38D59945C6CB\nCRC32  : 188E2435\n\n[BIN] (23개 트랙이 한 파일에 든 BIN)\n용량   : 522,795,504 바이트 (498.58 MB)\nMD5    : 6A2A74FE51ACBFCF2B1E29622CC0CCBC\nCRC32  : 6DD1355A\n\n내용 :\n1993년 아이렘이 PC엔진 슈퍼 CD-ROM²용으로 낸 롤플레잉 게임입니다. 달의 신녀를 지키던 검사 슬레이유와 아들 소니아가 별의 씨앗을 노리는 실버에게 맞서는 이야기입니다.\n\n달라진 점\n- RUN+SELECT 편의기능 메뉴\n  전투 후 회복, 적 출현, 무한 마력, 소지금 최대, 공격력·방어력·경험치·전투 보상금·아이템 확률 배수, 어디서나 저장, 지역 이동, 던전 탈출\n- 자막 설정 : 타이틀 화면에서 SELECT (세로 / 가로 / 끔)\n- 메뉴와 전투, 대사, 컷신 자막, 엔딩 후기까지 한글로 나옵니다. 제작진 목록은 원작 그대로 영문입니다.\n- 방어력 30배에서는 피해와 상태 이상을 받지 않습니다. 소니아가 혼자 블랙과 싸우는 전투는 체력이 줄어야 이야기가 이어지므로 원작대로 진행됩니다.\n- 실행하려면 일본판 Super System Card 3.0(syscard3.pce)이 필요합니다.\n- 이전 한글판(v0.8F r45)의 게임 내 저장을 그대로 쓸 수 있습니다. 강제 저장(세이브스테이트)은 이어 쓰지 말고 게임 내 저장으로 불러오세요.\n\n편의기능 RUN+SELECT (필드)\n자막 설정 SELECT (타이틀)\n\n\n__________________________________________________________\n\nv0.8.1A_270101\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.1A_270101\n- HTML 패처에서 결과를 CHD 파일 하나로 받을 수 있게 했습니다. 게임 내용은 v0.8.1과 같습니다.\n\nv0.8.1_261229\n- 일부 지역에서 SELECT 메뉴나 상태 화면을 열면 검은 화면으로 멈추던 문제를 고쳤습니다.\n- 마을 대사에 엉뚱한 글자가 하나 더 끼던 문제를 고쳤습니다. (즐도겁게 / 즐겁게, 책모임자 / 책임자)\n- 전투 문구의 숫자가 작게 떠 있고 간격이 벌어지던 것을 고쳤습니다.\n- 전투 중 상태 이상 이름이 일본어로 나오던 것을 한글로 바꿨습니다. (죽은척, 수면, 중독, 혼란, 봉인)\n- 동료가 파프와 폰치인 구간에서 이름이 마피와 노스로 나오던 것을 고쳤습니다.\n- 창 밖으로 넘쳐 겹치던 대사의 줄바꿈을 고쳤습니다.\n- 방어력 30배에서 상태 이상과 일부 보스의 특수 피해가 들어오던 것을 막았습니다.",
+          "createdAt": "2027-01-02T10:02:55.173Z",
+          "files": [
+            {
+              "name": "(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan) 패처.html",
+              "path": "patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan) 패처.html",
+              "size": 4438178,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(솔모나주 KR v0.8.1A_13 R45에서) Sol Moonarge (Japan).xdelta",
+              "path": "patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/(솔모나주 KR v0.8.1A_13 R45에서) Sol Moonarge (Japan).xdelta",
+              "size": 117537,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "incremental",
+                "source": "R45",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan).xdelta",
+              "path": "patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan).xdelta",
+              "size": 1840263,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "original",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan) 스샷_01_000-020.png",
+              "path": "patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan) 스샷_01_000-020.png",
+              "size": 2542975,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan) 스샷_02_020-040.png",
+              "path": "patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan) 스샷_02_020-040.png",
+              "size": 3192330,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan) 스샷_03_040-060.png",
+              "path": "patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan) 스샷_03_040-060.png",
+              "size": 3058300,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan) 스샷_04_060-080.png",
+              "path": "patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan) 스샷_04_060-080.png",
+              "size": 3942221,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan) 스샷_05_080-100.png",
+              "path": "patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan) 스샷_05_080-100.png",
+              "size": 2756686,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan) 전후비교.png",
+              "path": "patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan) 전후비교.png",
+              "size": 911642,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan) 배포문서.txt",
+              "path": "patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan) 배포문서.txt",
+              "size": 3259,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  솔 모나주\n제작자 :  동글이아빠\n플랫폼 :  PCECD\n장르 :  RPG\n패치버전 :  0.8.1A\n\n원본롬 정보(일본어)\n[CHD]\n용량   : 244,376,595 바이트 (233.06 MB)\nMD5    : 650753F456C1B19B516D38D59945C6CB\nCRC32  : 188E2435\n\n[BIN] (23개 트랙이 한 파일에 든 BIN)\n용량   : 522,795,504 바이트 (498.58 MB)\nMD5    : 6A2A74FE51ACBFCF2B1E29622CC0CCBC\nCRC32  : 6DD1355A\n\n내용 :\n1993년 아이렘이 PC엔진 슈퍼 CD-ROM²용으로 낸 롤플레잉 게임입니다. 달의 신녀를 지키던 검사 슬레이유와 아들 소니아가 별의 씨앗을 노리는 실버에게 맞서는 이야기입니다.\n\n달라진 점\n- RUN+SELECT 편의기능 메뉴\n  전투 후 회복, 적 출현, 무한 마력, 소지금 최대, 공격력·방어력·경험치·전투 보상금·아이템 확률 배수, 어디서나 저장, 지역 이동, 던전 탈출\n- 자막 설정 : 타이틀 화면에서 SELECT (세로 / 가로 / 끔)\n- 메뉴와 전투, 대사, 컷신 자막, 엔딩 후기까지 한글로 나옵니다. 제작진 목록은 원작 그대로 영문입니다.\n- 방어력 30배에서는 피해와 상태 이상을 받지 않습니다. 소니아가 혼자 블랙과 싸우는 전투는 체력이 줄어야 이야기가 이어지므로 원작대로 진행됩니다.\n- 실행하려면 일본판 Super System Card 3.0(syscard3.pce)이 필요합니다.\n- 이전 한글판(v0.8F r45)의 게임 내 저장을 그대로 쓸 수 있습니다. 강제 저장(세이브스테이트)은 이어 쓰지 말고 게임 내 저장으로 불러오세요.\n\n편의기능 RUN+SELECT (필드)\n자막 설정 SELECT (타이틀)\n\n\n__________________________________________________________\n\nv0.8.1A_270101\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.1A_270101\n- HTML 패처에서 결과를 CHD 파일 하나로 받을 수 있게 했습니다. 게임 내용은 v0.8.1과 같습니다.\n\nv0.8.1_261229\n- 일부 지역에서 SELECT 메뉴나 상태 화면을 열면 검은 화면으로 멈추던 문제를 고쳤습니다.\n- 마을 대사에 엉뚱한 글자가 하나 더 끼던 문제를 고쳤습니다. (즐도겁게 / 즐겁게, 책모임자 / 책임자)\n- 전투 문구의 숫자가 작게 떠 있고 간격이 벌어지던 것을 고쳤습니다.\n- 전투 중 상태 이상 이름이 일본어로 나오던 것을 한글로 바꿨습니다. (죽은척, 수면, 중독, 혼란, 봉인)\n- 동료가 파프와 폰치인 구간에서 이름이 마피와 노스로 나오던 것을 고쳤습니다.\n- 창 밖으로 넘쳐 겹치던 대사의 줄바꿈을 고쳤습니다.\n- 방어력 30배에서 상태 이상과 일부 보스의 특수 피해가 들어오던 것을 막았습니다.\n"
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 13,
+          "fingerprint": "e8a2ea89772e51a9836db32600064e214a3d2604278de267ec4fa78038e354f7"
+        },
+        {
           "version": "0.8.1",
           "files": [
             {
@@ -473,8 +581,10 @@
           "fingerprint": "6b4d906f8bff1b1f9dab95c6a1017abde5e8b92f1cc91a4d2dfed6715241b49e"
         }
       ],
-      "latestVersion": "0.8.1",
-      "updatedAt": "2027-01-01T01:54:55.878Z"
+      "latestVersion": "0.8.1A",
+      "updatedAt": "2027-01-02T10:02:55.173Z",
+      "intro": "1993년 아이렘이 PC엔진 슈퍼 CD-ROM²용으로 낸 롤플레잉 게임입니다. 달의 신녀를 지키던 검사 슬레이유와 아들 소니아가 별의 씨앗을 노리는 실버에게 맞서는 이야기입니다.",
+      "genre": "RPG"
     },
     {
       "id": "pcecd-46bbb95d",
@@ -14337,6 +14447,11 @@
       "updatedAt": "2027-01-02T10:01:58.676Z"
     },
     {
+      "intro": "바리암은 휴먼이 1993년에 낸 메가CD용 가로 슈팅 게임입니다. 전투기와 로봇으로 변신하며 네 가지 무기로 싸웁니다.",
+      "year": "1993",
+      "maker": "휴먼 (기업)",
+      "genre": "슈팅",
+      "infoSource": "https://www.wikidata.org/wiki/Q2884500",
       "id": "mdcd-bc1cc520",
       "title": "바리암",
       "platform": "MDCD",
@@ -14344,18 +14459,9 @@
         "Bari-Arm",
         "バリ・アーム"
       ],
-      "latestVersion": "1.0.3",
-      "updatedAt": "2027-01-02T10:02:26.795Z",
       "versions": [
         {
           "version": "1.0.3",
-          "revisionId": "v1.0.3",
-          "revision": 1,
-          "date": "2026-11-22",
-          "path": "patch-library/games/mdcd-bc1cc520/versions/v1.0.3",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(바리암 KR v1.0.3_06) Bari-Arm (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  바리암\n제작자 :  동글이아빠\n플랫폼 :  MDCD\n장르 :  슈팅\n패치버전 :  1.0.3\n\n원본롬 정보(일본어, Track 01)\n용량   : 16,849,728 바이트 (16.07 MB)\nMD5    : B085A96A1F51FD4F29900AF0BD1F86FD\nCRC32  : AF764474\n\n내용 :\n바리암은 휴먼이 1993년에 낸 메가CD용 가로 슈팅 게임입니다. 전투기와 로봇으로 변신하며 네 가지 무기로 싸웁니다.\n\n달라진 점\n- 메뉴와 이야기를 한글로 바꾸고 음성에는 한글 자막을 넣었습니다.\n- 자막은 가로, 세로, 끔 중에서 고릅니다.\n- 편의기능에서 무제한 컨티뉴, 특수무기 즉시 충전, 무적, 공격력, 스테이지 선택을 쓸 수 있습니다.\n- 한글 이름을 입력할 수 있습니다.\n\n편의기능 A+C+START 약 0.5초 (6버튼 패드는 MODE+START)\n\n\n__________________________________________________________\n\nv1.0.3_261122\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0.3_261122\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
-          "createdAt": "2027-01-02T10:02:26.795Z",
           "files": [
             {
               "name": "(바리암 KR v1.0.3_06) Bari-Arm (Japan).xdelta",
@@ -14420,17 +14526,21 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v1.0.3",
+          "date": "2026-11-22",
+          "path": "patch-library/games/mdcd-bc1cc520/versions/v1.0.3",
+          "description": "",
+          "createdAt": "2027-01-02T10:02:26.795Z",
+          "revision": 1,
           "serial": 6,
+          "notes": "[패치별 적용 대상]\nfiles/(바리암 KR v1.0.3_06) Bari-Arm (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  바리암\n제작자 :  동글이아빠\n플랫폼 :  MDCD\n장르 :  슈팅\n패치버전 :  1.0.3\n\n원본롬 정보(일본어, Track 01)\n용량   : 16,849,728 바이트 (16.07 MB)\nMD5    : B085A96A1F51FD4F29900AF0BD1F86FD\nCRC32  : AF764474\n\n내용 :\n바리암은 휴먼이 1993년에 낸 메가CD용 가로 슈팅 게임입니다. 전투기와 로봇으로 변신하며 네 가지 무기로 싸웁니다.\n\n달라진 점\n- 메뉴와 이야기를 한글로 바꾸고 음성에는 한글 자막을 넣었습니다.\n- 자막은 가로, 세로, 끔 중에서 고릅니다.\n- 편의기능에서 무제한 컨티뉴, 특수무기 즉시 충전, 무적, 공격력, 스테이지 선택을 쓸 수 있습니다.\n- 한글 이름을 입력할 수 있습니다.\n\n편의기능 A+C+START 약 0.5초 (6버튼 패드는 MODE+START)\n\n\n__________________________________________________________\n\nv1.0.3_261122\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0.3_261122\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
           "fingerprint": "06cebbaaf4a1013ccb9618e2cf747f241198498cbddf7a7eed682f1ddbf58abb"
         }
       ],
-      "intro": "바리암은 휴먼이 1993년에 낸 메가CD용 가로 슈팅 게임입니다. 전투기와 로봇으로 변신하며 네 가지 무기로 싸웁니다.",
-      "year": "1993",
-      "maker": "휴먼 (기업)",
-      "genre": "슈팅",
-      "infoSource": "https://www.wikidata.org/wiki/Q2884500"
+      "latestVersion": "1.0.3",
+      "updatedAt": "2027-01-02T10:02:26.795Z"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T10:02:26.795Z"
+  "updatedAt": "2027-01-02T10:02:55.173Z"
 }

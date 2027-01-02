@@ -1,13 +1,18 @@
 # 솔모나주
 
-> **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+**기종:** PCECD · **최신:** v0.8.1A
 
-**기종:** PCECD · **최신:** v0.8.1
+![플레이 화면 미리보기](versions/v0.8.1A/preview/scroll-preview.gif)
 
-![플레이 화면 미리보기](versions/v0.8.1/preview/scroll-preview.gif)
+[40장 모아보기 · 4×10](versions/v0.8.1A/preview/contact-sheet-4x10.png)
 
-[40장 모아보기 · 4×10](versions/v0.8.1/preview/contact-sheet-4x10.png)
+## 게임 소개
+
+1993년 아이렘이 PC엔진 슈퍼 CD-ROM²용으로 낸 롤플레잉 게임입니다. 달의 신녀를 지키던 검사 슬레이유와 아들 소니아가 별의 씨앗을 노리는 실버에게 맞서는 이야기입니다.
+
+| 항목 | 내용 |
+| --- | --- |
+| 장르 | RPG |
 
 [전체 작품 목록](../../README.md)
 
@@ -15,11 +20,132 @@
 
 | 버전 | 배포일 | 파일 수 | 전후 비교 |
 | --- | --- | --- | --- |
+| v0.8.1A | 2027-01-01 | 10 | [비교 1](versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png) |
 | v0.8.1 | 2026-12-29 | 11 | [비교 1](versions/v0.8.1/files/%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC_KR_v0.8.1_12_PCECD_261229_%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png) |
+
+## v0.8.1A
+
+**배포일:** 2027-01-01
+
+### 배포 내용
+
+    [패치별 적용 대상]
+    files/(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan) 패처.html   →   일반판(파일명 기준)
+    files/(솔모나주 KR v0.8.1A_13 R45에서) Sol Moonarge (Japan).xdelta   →   이전 패치판용 · R45
+    files/(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan).xdelta   →   원본용
+    [/적용 대상]
+    
+    *출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. 
+    *패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. 
+    
+    아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. 
+    
+    1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] 
+    2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] 
+    
+    게임명 :  솔 모나주
+    제작자 :  동글이아빠
+    플랫폼 :  PCECD
+    장르 :  RPG
+    패치버전 :  0.8.1A
+    
+    원본롬 정보(일본어)
+    [CHD]
+    용량   : 244,376,595 바이트 (233.06 MB)
+    MD5    : 650753F456C1B19B516D38D59945C6CB
+    CRC32  : 188E2435
+    
+    [BIN] (23개 트랙이 한 파일에 든 BIN)
+    용량   : 522,795,504 바이트 (498.58 MB)
+    MD5    : 6A2A74FE51ACBFCF2B1E29622CC0CCBC
+    CRC32  : 6DD1355A
+    
+    내용 :
+    1993년 아이렘이 PC엔진 슈퍼 CD-ROM²용으로 낸 롤플레잉 게임입니다. 달의 신녀를 지키던 검사 슬레이유와 아들 소니아가 별의 씨앗을 노리는 실버에게 맞서는 이야기입니다.
+    
+    달라진 점
+    - RUN+SELECT 편의기능 메뉴
+      전투 후 회복, 적 출현, 무한 마력, 소지금 최대, 공격력·방어력·경험치·전투 보상금·아이템 확률 배수, 어디서나 저장, 지역 이동, 던전 탈출
+    - 자막 설정 : 타이틀 화면에서 SELECT (세로 / 가로 / 끔)
+    - 메뉴와 전투, 대사, 컷신 자막, 엔딩 후기까지 한글로 나옵니다. 제작진 목록은 원작 그대로 영문입니다.
+    - 방어력 30배에서는 피해와 상태 이상을 받지 않습니다. 소니아가 혼자 블랙과 싸우는 전투는 체력이 줄어야 이야기가 이어지므로 원작대로 진행됩니다.
+    - 실행하려면 일본판 Super System Card 3.0(syscard3.pce)이 필요합니다.
+    - 이전 한글판(v0.8F r45)의 게임 내 저장을 그대로 쓸 수 있습니다. 강제 저장(세이브스테이트)은 이어 쓰지 말고 게임 내 저장으로 불러오세요.
+    
+    편의기능 RUN+SELECT (필드)
+    자막 설정 SELECT (타이틀)
+    
+    
+    __________________________________________________________
+    
+    v0.8.1A_270101
+    
+    __________________________________________________________
+    
+    아래는 버전 이력
+    
+    v0.8.1A_270101
+    - HTML 패처에서 결과를 CHD 파일 하나로 받을 수 있게 했습니다. 게임 내용은 v0.8.1과 같습니다.
+    
+    v0.8.1_261229
+    - 일부 지역에서 SELECT 메뉴나 상태 화면을 열면 검은 화면으로 멈추던 문제를 고쳤습니다.
+    - 마을 대사에 엉뚱한 글자가 하나 더 끼던 문제를 고쳤습니다. (즐도겁게 / 즐겁게, 책모임자 / 책임자)
+    - 전투 문구의 숫자가 작게 떠 있고 간격이 벌어지던 것을 고쳤습니다.
+    - 전투 중 상태 이상 이름이 일본어로 나오던 것을 한글로 바꿨습니다. (죽은척, 수면, 중독, 혼란, 봉인)
+    - 동료가 파프와 폰치인 구간에서 이름이 마피와 노스로 나오던 것을 고쳤습니다.
+    - 창 밖으로 넘쳐 겹치던 대사의 줄바꿈을 고쳤습니다.
+    - 방어력 30배에서 상태 이상과 일부 보스의 특수 피해가 들어오던 것을 막았습니다.
+
+### 전후 비교
+
+<p>
+<a href="versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png"><img src="versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png" width="320" alt="v0.8.1A 전후 비교 1" title="(솔모나주 KR v0.8.1A_13) Sol Moonarge (Japan) 전후비교.png"></a>
+</p>
+
+### 다운로드
+
+| 종류 | 파일 | 크기 |
+| --- | --- | --- |
+| HTML 패처 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 4.2 MiB |
+| 패치 | [(솔모나주 KR v0.8.1A\_13 R45에서) Sol Moonarge (Japan).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%20R45%EC%97%90%EC%84%9C%29%20Sol%20Moonarge%20%28Japan%29.xdelta) | 114.8 KiB |
+| 패치 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29.xdelta) | 1.8 MiB |
+| 스크린샷 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan) 스샷\_01\_000-020.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01_000-020.png) | 2.4 MiB |
+| 스크린샷 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan) 스샷\_02\_020-040.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02_020-040.png) | 3.0 MiB |
+| 스크린샷 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan) 스샷\_03\_040-060.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03_040-060.png) | 2.9 MiB |
+| 스크린샷 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan) 스샷\_04\_060-080.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04_060-080.png) | 3.8 MiB |
+| 스크린샷 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan) 스샷\_05\_080-100.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05_080-100.png) | 2.6 MiB |
+| 배포문서 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 3.2 KiB |
+
+### 스크린샷
+
+#### 스크린샷 1
+
+![스크린샷 1](versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01_000-020.png)
+
+#### 스크린샷 2
+
+![스크린샷 2](versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02_020-040.png)
+
+#### 스크린샷 3
+
+![스크린샷 3](versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03_040-060.png)
+
+#### 스크린샷 4
+
+![스크린샷 4](versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04_060-080.png)
+
+#### 스크린샷 5
+
+![스크린샷 5](versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05_080-100.png)
+
 
 ## v0.8.1
 
 **배포일:** 2026-12-29
+
+![플레이 화면 미리보기](versions/v0.8.1/preview/scroll-preview.gif)
+
+[40장 모아보기 · 4×10](versions/v0.8.1/preview/contact-sheet-4x10.png)
 
 ### 배포 내용
 

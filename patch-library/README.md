@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 119개 · 배포 132개**
+**작품 119개 · 배포 133개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -66,7 +66,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | NGP | [네오터프마스터 포켓](games/ngp-7349a839/README.md) | v1.0A | 2026-11-17 |
 | NGP | [베이스볼스타즈 컬러](games/ngp-92b780ef/README.md) | v1.0D | 2026-11-17 |
 | PCECD | [기장 루가2](games/pcecd-46bbb95d/README.md) | v0.8.5A | 2026-12-29 |
-| PCECD | [솔모나주](games/pcecd-0dd30f3d/README.md) | v0.8.1 | 2026-12-29 |
+| PCECD | [솔모나주](games/pcecd-0dd30f3d/README.md) | v0.8.1A | 2027-01-01 |
 | PS1 | [메디에빌](games/ps1-1d572c63/README.md) | v0.9B | 2026-12-30 |
 | PS1 | [헤라클레스의 모험](games/ps1-a4c2cc92/README.md) | v0.8.6C | 2027-01-02 |
 | SFC | [강철 기사2](games/sfc-c802b172/README.md) | v0.8.1A | 2027-01-02 |
