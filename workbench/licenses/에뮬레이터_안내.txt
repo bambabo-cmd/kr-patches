@@ -2,14 +2,18 @@
 
 이름              기종              라이선스                     원래 소스
 Snes9x            슈퍼패미컴        비상업용 (Snes9x 라이선스)   https://github.com/libretro/snes9x
-Genesis Plus GX   메가드라이브      비상업용                     https://github.com/libretro/Genesis-Plus-GX
+Genesis Plus GX   메가드라이브, 메가CD, 마스터시스템, 게임기어
+                                    비상업용                     https://github.com/libretro/Genesis-Plus-GX
 mGBA              게임보이 어드밴스  MPL 2.0                      https://github.com/libretro/mgba
 Gambatte          게임보이·컬러     GPL 2                        https://github.com/libretro/gambatte-libretro
 Nestopia UE       패미컴            GPL 2                        https://github.com/libretro/nestopia
+Beetle PCE FAST   PC엔진, PC엔진 CD GPL 2                        https://github.com/libretro/beetle-pce-fast-libretro
 
 각 에뮬레이터를 브라우저용(WebAssembly, emsdk 3.1.64)으로 만들었고 따로 떨어진 프로그램으로 들어 있습니다.
-GPL 2인 Gambatte와 Nestopia UE의 전체 소스, 다섯 에뮬레이터에 공통으로 쓴 연결 코드는
+GPL 2인 Gambatte, Nestopia UE, Beetle PCE FAST의 전체 소스, 여섯 에뮬레이터에 공통으로 쓴 연결 코드는
 emulator-source-gpl.tar.xz 로 함께 드립니다.
 https://grenholic.github.io/kr-patches/workbench/emulator-source-gpl.tar.xz
+
+바이오스와 시스템 카드는 들어 있지 않습니다.
 
 Snes9x와 Genesis Plus GX의 조건 때문에 이 도구를 팔거나 돈을 받고 나눌 수 없습니다.
