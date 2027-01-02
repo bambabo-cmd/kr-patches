@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>한글화 깨짐 유발 스트레스 테스트 지시서 02 · 2027-01-02</title><style>:root{color-scheme:light dark;--bg:#f5f4f0;--card:#fff;--ink:#22211e;--dim:#6b6860;--line:#dcd9d0;--key:#1f5fbf}@media(prefers-color-scheme:dark){:root{--bg:#191a1c;--card:#232528;--ink:#eceae4;--dim:#a29f97;--line:#393c41;--key:#8ab4f8}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,"Malgun Gothic",sans-serif;overflow-wrap:anywhere}main{max-width:860px;margin:0 auto;padding:24px 16px 80px}a{color:var(--key)}h1{font-size:24px;line-height:1.35}h2{font-size:19px;margin:32px 0 8px}h3{font-size:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:12px 0}.card h2{margin:0 0 4px}.card p{margin:4px 0}.dim{color:var(--dim);font-size:14px}.t{overflow-x:auto}table{border-collapse:collapse;min-width:100%}td,th{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top;font-size:14.5px}pre{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px;overflow-x:auto;font-size:13.5px}code{font-family:ui-monospace,Consolas,monospace}img{max-width:100%;image-rendering:pixelated}</style></head><body><main>
+<p class="dim"><a href="./">검수 지시서 목록</a> · <a href="stress-test-02.md" download="한글화_깨짐유발_스트레스테스트_지시서_02_270102.md">원문(MD) 받기</a></p>
+<h1>한글화 깨짐 유발 스트레스 테스트 지시서 02 · 2027-01-02</h1>
+<p>한글패치를 검수하는 모든 AI(Claude, ChatGPT, Codex, Gemini 등)가 따르는 <strong>필수 검수</strong>다. 이 문서만 읽고도 할 수 있게 썼다. 함께 받은 <code>stress_test.py</code>와 <code>status_board.py</code>가 있으면 쓰고, 없으면 5절을 보고 같은 검사를 직접 만든다.</p>
+<p><strong>목적:</strong> 정상으로 보이는지 확인하는 검사가 아니다. <strong>깨지는 조건을 일부러 만들어서</strong> 숨은 깨짐을 찾는 검사다.</p>
+<p><strong>필요한 이유:</strong> SFC 마신전생2에서 특기 목록 글자가 깨진다는 제보가 왔다. 앞선 검수는 메뉴를 열어 보고 통과시켰다. 이 깨짐은 목록을 한참 넘기고 여닫아 글자 저장 위치가 특정 구간에 걸렸을 때, 긴 설명을 열어야만 나온다. 한두 번 열어 보는 검수나 스샷으로는 찾을 수 없다.</p>
+<h2>1. 꼭 지킬 것</h2>
+<ol>
+<li><strong>새 한글화와 전체 검수에서는 생략하지 않는다.</strong> 이 검사를 하지 않았으면 &quot;검수 완료&quot;라고 쓰지 않는다.</li>
+<li><strong>멈춘 화면이 아니라 모든 프레임을 검사한다.</strong> 비교는 스크립트가 하고, AI는 후보로 나온 화면만 열어 본다.</li>
+<li><strong>검사가 결함을 실제로 잡는지 먼저 확인한다</strong>(4절 2단계). 잡는지 모르는 검사의 &quot;이상 없음&quot;은 근거가 아니다.</li>
+<li><strong>한글판끼리만 비교하고 끝내지 않는다.</strong> 두 판이 똑같이 깨지면 차이가 0으로 나온다. 원본과도 비교한다.</li>
+<li>메모리 값을 바꾸는 것은 시험에서만 한다. 그렇게 찾은 깨짐은 <strong>실제 조작만으로도 나올 수 있는 값인지</strong> 확인한다.</li>
+<li><strong>회복키와 치트 메뉴 키가 있으면 키 조합 검수를 반드시 한다</strong>(4절 4단계). 따로 한 번씩 눌러 본 것으로 대신하지 않는다.</li>
+<li><strong>검수 현황표를 만들어 보여 주고 계속 갱신한다</strong>(8절).</li>
+<li>하지 않은 검사를 했다고 쓰지 않는다. 못 한 것은 이유와 함께 &quot;미확인&quot;으로 적는다.</li>
+</ol>
+<h2>2. 범위</h2>
+<div class="t"><table>
+<thead>
+<tr>
+<th>작업</th>
+<th>할 것</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>새 한글화, 전체 검수, 엔딩 검수</td>
+<td>3절의 해당 유형 전부, 모든 메뉴와 창</td>
+</tr>
+<tr>
+<td>폰트·글자 출력·창·커서·화면 전송 코드 수정</td>
+<td>그 코드를 쓰는 모든 화면 + 이전 판과 비교</td>
+</tr>
+<tr>
+<td>치트 메뉴, 배속, 회복키 등 기능 추가</td>
+<td>3절 5·6·7·9·13번 + 그 기능을 쓸 수 있는 모든 화면</td>
+</tr>
+<tr>
+<td>깨짐·멈춤 제보</td>
+<td>제보 조건을 재현한 뒤, 같은 원인이 있을 수 있는 다른 화면까지</td>
+</tr>
+<tr>
+<td>대사 문구만 수정</td>
+<td>고친 문구와 같은 창에서 3절 2·3번만. 코드와 글꼴이 그대로일 때만 해당</td>
+</tr>
+<tr>
+<td>배포 문서만 수정</td>
+<td>하지 않아도 된다</td>
+</tr>
+</tbody></table></div>
+<h2>3. 깨짐을 일으키는 방법</h2>
+<p>게임에 있는 것은 모두 한다. 없는 것은 &quot;해당 없음&quot;과 이유를 적는다.</p>
+<div class="t"><table>
+<thead>
+<tr>
+<th>번호</th>
+<th>숨은 결함</th>
+<th>일부러 만드는 조건</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><strong>글자 칸 겹침.</strong> 글자를 돌려 쓰는 칸을 다른 글자가 덮음</td>
+<td>글자 칸의 현재 위치를 처음·중간·끝 직전으로 바꿔 놓고 같은 단추를 누른다. 네 번 모두 화면이 같아야 한다. 주소를 모르면 목록을 0·5·20·50번 넘기고 나서 같은 화면을 연다</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>긴 글자가 옆을 덮음</strong></td>
+<td>가장 긴 이름, 가장 긴 설명, 최대 수치, 가득 찬 목록을 한 화면에 모은다. 긴 설명에서 짧은 설명으로, 다시 반대로 넘긴다</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>이전 내용이 남음</strong></td>
+<td>목록의 첫 줄과 끝 줄, 마지막 불완전한 쪽, 빈 목록을 오간다. 창을 닫자마자 다른 창을 연다</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>넘기는 순간 깨짐</strong>(한 번에 너무 많이 전송)</td>
+<td>방향키를 누른 채로 끝까지 스크롤하고, 좌우와 쪽 넘김을 쉬지 않고 누른다. 적이나 효과가 많은 화면에서도 한다</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>다른 화면의 찌꺼기</strong></td>
+<td>상점, 상태창, 전투, 지도, 대사를 <strong>닫은 직후</strong> 치트 메뉴와 게임 메뉴를 연다. 반대 순서도 한다</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>연출 중 끼어들기</strong></td>
+<td>창이 열리고 닫히는 중, 화면이 밝아지고 어두워지는 중, 대사가 찍히는 중, 적 차례에 단추와 회복키를 누른다</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>빠른 진행에서 깨짐</strong></td>
+<td>배속, 대사 넘김, 전투 연출 생략을 켜고 전투 시작·끝, 이벤트, 화면 전환을 지난다. 끈 상태와 비교한다</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>전투·이벤트 직후 깨짐</strong></td>
+<td>일반 전투, 보스전, 승급, 아이템 획득, 턴 교체가 끝나고 지도로 돌아오는 순간을 프레임마다 본다. 단추 누르는 시점을 바꿔 여러 번 한다</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>기능이 겹칠 때 깨짐</strong></td>
+<td>힌트·피해 숫자·자막 같은 추가 표시를 모두 켠 채 창을 연다. 최대 배율로 체력이 큰 적을 친다(수치 넘침)</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>저장과 이어 하기</strong></td>
+<td>게임 안 저장 → 전원을 껐다 켜기 → 불러오기 → 바로 메뉴. 이전 판의 게임 안 저장도 새 판에서 연다</td>
+</tr>
+<tr>
+<td>11</td>
+<td><strong>오래 켜 두면 깨짐</strong></td>
+<td>메뉴 여닫기, 상점, 전투를 같은 실행에서 수백 번 이어서 한다. 중간에 상태를 다시 불러오지 않는다</td>
+</tr>
+<tr>
+<td>12</td>
+<td><strong>에뮬레이터마다 다름</strong></td>
+<td>구현이 다른 에뮬레이터 두 개에서 켜서 위 조건을 짧게 반복한다. NDS는 DeSmuME와 멜론DS 둘 다 필수</td>
+</tr>
+<tr>
+<td>13</td>
+<td><strong>키 조합에서 멈춤·깨짐</strong></td>
+<td>회복키와 치트 메뉴 키를 누르는 순서, 간격, 길이를 바꾸고 다른 단추와 겹쳐 누른다. 자세한 것은 4절 4단계</td>
+</tr>
+</tbody></table></div>
+<p><strong>기종별로 더 볼 것</strong></p>
+<div class="t"><table>
+<thead>
+<tr>
+<th>기종</th>
+<th>볼 것</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>SFC</td>
+<td>화면이 켜진 동안의 VRAM 전송, 고해상도 글자 창, 창 배치표의 뒤쪽 절반</td>
+</tr>
+<tr>
+<td>메가드라이브·메가CD</td>
+<td>치트 메뉴가 쓴 타일과 팔레트가 닫은 뒤 그대로 돌아오는지, 밝아지는 중의 색</td>
+</tr>
+<tr>
+<td>GB·GBC</td>
+<td>화면이 그려지는 중의 VRAM 쓰기, 뱅크 전환, 창이 열린 채 스크롤</td>
+</tr>
+<tr>
+<td>GBA·NDS</td>
+<td>글자 캐시가 꽉 찼을 때, NDS는 위아래 두 화면과 본편이 메모리에 올라오기 전의 추가 코드</td>
+</tr>
+<tr>
+<td>PS1·PC엔진 CD·메가CD</td>
+<td>디스크를 읽는 중의 메뉴 조작, 장면 전환 뒤 글꼴 다시 올리기</td>
+</tr>
+</tbody></table></div>
+<h2>4. 순서</h2>
+<p><strong>1단계. 시작 상태 만들기.</strong> 메뉴가 다른 화면마다 하나씩 상태를 저장한다: 필드, 전투 명령, 아이템·기술·장비 목록, 상점 구입과 판매, 저장 화면, 지도, 치트 메뉴, 그 밖의 전용 화면. 아이템과 기술은 시험용 저장에서 가득 채운다. <strong>지금 검사할 롬으로</strong> 켜서 만든다. 이전 판에서 만든 상태에는 옛 글자가 남아 있어 가짜 깨짐이 나온다. 상태에는 배터리 메모리(SRAM)도 같이 담는다(libretro_run.py는 자동). 빠지면 정상 롬도 글자가 깨지거나 멈춘다. 걸린 화면은 상태를 불러오지 않고 처음부터 다시 해서도 나오는지 본 뒤 결함으로 센다.</p>
+<p><strong>2단계. 검사가 결함을 잡는지 확인하기.</strong> 알려진 결함이 있는 이전 판을 같은 방법으로 돌려 잡히는지 본다. 그런 판이 없으면 시험용 사본에 결함을 하나 만든다(예: 글자 칸 하나를 다른 글자로 덮기). 잡지 못하면 조건이나 검사를 고친 뒤 진행한다.</p>
+<p><strong>3단계. 무작위 조작.</strong> 시작 상태마다 단추를 무작위로 누르며 모든 프레임을 검사한다. 무작위 번호(seed)를 남겨 그대로 다시 할 수 있게 한다.</p>
+<div class="t"><table>
+<thead>
+<tr>
+<th>경우</th>
+<th>시작 상태마다</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>먼저 짧게</td>
+<td>2가지 순서 × 30번 누르기</td>
+</tr>
+<tr>
+<td>기본</td>
+<td>8가지 순서 × 90번 누르기</td>
+</tr>
+<tr>
+<td>공통 글자·전송 코드 수정, 제보된 화면</td>
+<td>20가지 이상</td>
+</tr>
+</tbody></table></div>
+<p>이 수는 시작값이다. 새 화면이나 새 결함이 계속 나오면 늘린다. 무작위로 들어가지 못한 메뉴는 직접 눌러 들어가서 그 자리의 상태를 만들어 다시 돌린다.</p>
+<p><strong>4단계. 겨냥한 조작과 키 조합.</strong> 3절의 2~11번은 무작위로 잘 나오지 않으므로 순서를 정해 놓고 한다. 13번 키 조합은 아래처럼 한다.</p>
+<p>실제로 이 시험에서 나온 결함이다. 모두 앞선 실행 검수를 통과하고 배포한 판이었다.</p>
+<div class="t"><table>
+<thead>
+<tr>
+<th>게임</th>
+<th>나온 조건</th>
+<th>증상</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>PS1 헤라클레스의 모험</td>
+<td>START를 <strong>먼저 누른 채</strong> □로 회복</td>
+<td>넓은 구역에서 멈춤</td>
+</tr>
+<tr>
+<td>SFC 루인암</td>
+<td>SELECT를 먼저 누르고 치트 메뉴를 열었다 닫기</td>
+<td>아래 상태창이 깨진 채 남음</td>
+</tr>
+<tr>
+<td>SFC 강철의 기사 2</td>
+<td>전차 배치 화면에서 SELECT+START</td>
+<td>멈춤</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><strong>조합키:</strong> 즉시 회복, 치트 메뉴 등 패치가 추가한 조합키 전부. 배포 문서의 단축키 목록과 대조한다.</li>
+<li><strong>누르는 순서:</strong> 첫 키를 먼저, 둘째 키를 먼저, 동시에.</li>
+<li><strong>먼저 누른 시간:</strong> 0~20프레임. <strong>함께 누르는 시간:</strong> 2, 4, 10, 50프레임. <strong>다시 누르기:</strong> 한 번, 연달아 두 번.</li>
+<li><strong>바로 앞 동작:</strong> 다른 창을 여는 중, 닫는 중, 조합키의 한쪽만 눌러 원래 메뉴나 일시정지가 열린 직후.</li>
+<li><strong>바로 뒤 동작:</strong> 창을 닫고, 이동하고, 원래 메뉴를 다시 연다.</li>
+<li><strong>화면:</strong> 필드, 가장 넓거나 복잡한 지역, 전투 명령 창, 적 차례, 대상 선택, 대사, 상점, 배치·편성 같은 전용 화면, 저장 화면, 미니게임, 화면 전환 중.</li>
+<li><strong>분량:</strong> 화면과 조합키마다 처음 40번, 공통 입력 코드를 고쳤으면 200번 이상. 시작값이므로 결함이 나오면 늘린다.</li>
+</ul>
+<div class="t"><table>
+<thead>
+<tr>
+<th>볼 것</th>
+<th>정상</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>멈춤</td>
+<td>창을 닫고 여러 단추를 눌렀을 때 조합키를 쓰지 않은 실행처럼 반응한다</td>
+</tr>
+<tr>
+<td>잔상과 깨짐</td>
+<td>창을 모두 닫고 기다리면 조합키를 쓰지 않은 화면과 같다(바뀐 체력 숫자와 움직이는 인물은 빼고)</td>
+</tr>
+<tr>
+<td>눌린 단추가 샘</td>
+<td>회복하면서 일시정지가 걸리거나, 메뉴를 닫은 단추로 조사·공격·저장이 되지 않는다</td>
+</tr>
+<tr>
+<td>효과</td>
+<td>필드와 전투 모두 체력·마법력·상태이상이 회복된다. 쓸 수 없는 화면에서는 아무 일도 일어나지 않는다</td>
+</tr>
+</tbody></table></div>
+<p>후보가 나오면 <strong>조합키의 한쪽만 눌러도 같은지</strong> 본다. 같으면 원래 메뉴의 현상일 수 있으니 원본에서 같은 단추를 눌러 비교한다. 결함을 고쳤으면 같은 순서로 다시 하고, 그 조합키를 쓸 수 있는 모든 화면에서 40번씩 다시 한다.</p>
+<p><strong>5단계. 후보 판정.</strong> 후보마다 시작·가운데·끝 프레임을 열어 보고 같은 조건의 원본과 비교한다.</p>
+<div class="t"><table>
+<thead>
+<tr>
+<th>판정</th>
+<th>기준</th>
+<th>처리</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>한글판 결함</td>
+<td>원본에는 없다</td>
+<td>고친다</td>
+</tr>
+<tr>
+<td>원작 결함</td>
+<td>원본도 같다</td>
+<td>기록하고 알린다. 수정은 사용자가 원작 오류 수정을 골랐을 때</td>
+</tr>
+<tr>
+<td>정상 차이</td>
+<td>난수, 시계, 깜빡이는 커서, 번역으로 바뀐 글자</td>
+<td>이유를 적고 뺀다</td>
+</tr>
+<tr>
+<td>시험 때문에 생김</td>
+<td>실제로는 나올 수 없는 값, 이전 판의 상태</td>
+<td>조건을 고쳐 다시 한다</td>
+</tr>
+<tr>
+<td>판단 못 함</td>
+<td>원본이 없거나 재현이 안 됨</td>
+<td>미확인으로 남긴다</td>
+</tr>
+</tbody></table></div>
+<p><strong>6단계. 고치고 다시.</strong> 원인을 찾으면 <strong>같은 코드나 같은 칸을 쓰는 다른 화면</strong>을 모두 찾아 함께 본다. 고친 뒤 (가) 결함을 찾은 그 순서, (나) 3단계 전체, (다) 이전 판과의 비교를 다시 한다. 고친 화면 말고 달라진 곳이 없어야 한다.</p>
+<h2>5. 도구</h2>
+<p><strong>준비:</strong> 파이썬 3.8 이상, numpy, pillow, libretro 코어. 코어는 <code>pip install stable-retro</code>로 받은 패키지의 <code>cores</code> 폴더에 있다. <code>stress_test.py</code>와 <code>libretro_run.py</code>는 같은 폴더에 둔다.</p>
+<pre><code class="language-bash"># 시작 상태 만들기 (단추 순서는 게임에 맞게)
+python3 libretro_run.py 코어.so 게임.sfc &quot;600 START 120 A 120&quot; --save 메뉴.state -o 메뉴.png
+
+# 1번 글자 칸 겹침: 같은 롬, 글자 칸 위치만 다르게, 모든 프레임 비교
+python3 stress_test.py vary 코어.so 게임.sfc 메뉴.state --poke 2DE=40,78,A8,C4 --pre &quot;B 46&quot; --open &quot;DOWN 46 A 46&quot;
+
+# 이전 판과 새 판 비교: 고친 곳 말고 달라진 화면 찾기
+python3 stress_test.py pair 코어.so 새판.sfc 메뉴.state --ref 이전판.sfc
+
+# 키 조합: 순서, 간격, 길이를 바꿔 겹쳐 누르기 (멈춤, 남은 조각)
+python3 stress_test.py combo 코어.so 게임.sfc 메뉴.state --combo START+Y --combo SELECT+START --close B
+
+# 롬 하나만: 한두 프레임 번쩍임, 멈춤
+python3 stress_test.py solo 코어.so 게임.sfc 메뉴.state
+</code></pre>
+<ul>
+<li>후보가 나오면 그림(PNG), 움직임(GIF), 그대로 다시 할 수 있는 단추 기록(JSON)이 출력 폴더에 생긴다.</li>
+<li><code>--poke</code>는 <code>작업 메모리 위치=값,값,값</code>이며 16진수다. 글자를 그리는 코드에서 &quot;다음에 쓸 칸 번호&quot;를 찾아 넣는다. <strong>값은 메뉴를 닫은 상태에서 바꾸고 그다음에 메뉴를 연다.</strong> 열린 채로 바꾸면 정상 롬도 깨진 것으로 나온다.</li>
+<li><code>--keys &quot;Y:8 DOWN:6 UP:2&quot;</code>처럼 그 화면에서 쓰는 단추의 비중을 높이면 더 잘 찾는다.</li>
+<li><code>pair</code>는 진행 속도가 같은 두 판에만 쓴다. 일본어 원본은 글자와 속도가 달라 모두 다르게 나오므로, 후보 장면만 시점을 맞춰 눈으로 비교한다.</li>
+<li><code>combo</code>는 조합키를 누른 실행과 누르지 않은 실행을 비교한다. 그림은 왼쪽이 누른 쪽이다. <code>다른 점 수</code>가 큰 것부터 본다. 눌린 단추가 새는 것과 회복 효과는 판정하지 않으므로 따로 확인한다. <code>--close</code>에는 그 게임에서 창을 닫는 단추를 넣는다.</li>
+<li><code>solo</code>는 번쩍임 뒤에 원래 화면으로 돌아오는 것만 잡는다. 화면이 바뀌는 도중의 깨짐은 <code>vary</code>, <code>pair</code>, 원본 비교로 찾는다.</li>
+<li>어느 검사도 처음부터 끝까지 똑같이 깨진 화면은 잡지 못한다. 대표 화면은 따로 열어 본다.</li>
+</ul>
+<p><strong>도구를 쓸 수 없을 때</strong></p>
+<ul>
+<li><strong>emucap 같은 에뮬레이터 연결:</strong> 상태 저장 → 한 프레임씩 진행 → 캡처를 반복한다. 3절의 1·2·5·8·13번부터 한다.</li>
+<li><strong>스크립트를 직접 만들 때:</strong> 상태 불러오기 → 글자 칸 위치만 바꾸기 → 같은 단추 → 프레임마다 화면 해시 비교. 이것이 가장 잘 잡는 검사다.</li>
+<li><strong>실행이 전혀 안 될 때:</strong> 코드에서 글자 칸 범위, 가장 긴 문자열, 한 프레임 전송량을 계산해 겹침을 확인하고, 아래 표를 사용자에게 준다. 이 경우 스트레스 테스트는 <strong>미확인</strong>이다.</li>
+</ul>
+<p><code>장면 / 누를 단추 순서 / 볼 곳 / 정상 모습</code></p>
+<h2>6. 끝내는 기준</h2>
+<ul>
+<li><input disabled="" type="checkbox"> 결함이 있는 롬에서 검사가 결함을 잡았다</li>
+<li><input disabled="" type="checkbox"> 모든 메뉴와 창에 시작 상태가 있고 3단계를 마쳤다</li>
+<li><input disabled="" type="checkbox"> 패치가 추가한 모든 조합키로 키 조합 검수를 했다</li>
+<li><input disabled="" type="checkbox"> 3절 13가지가 각각 통과, 해당 없음, 미확인 중 하나로 적혀 있다</li>
+<li><input disabled="" type="checkbox"> 후보를 모두 판정했고 한글판 결함이 0건이다</li>
+<li><input disabled="" type="checkbox"> 마지막 수정 뒤의 <strong>최종 롬</strong>으로 다시 돌렸다</li>
+<li><input disabled="" type="checkbox"> 현황표의 숫자가 작업 기록과 맞고, 마지막 상태로 갱신했다</li>
+</ul>
+<p>하나라도 빠지면 &quot;스트레스 테스트 일부 완료&quot;로 적고 남은 것을 밝힌다.</p>
+<h2>7. 기록과 보고</h2>
+<p>작업 기록에 아래 표를 넣는다. 결함은 스샷과 함께 <strong>수정 전후가 나란히 움직이는 GIF</strong>로 보여 준다.</p>
+<pre><code class="language-text">스트레스 테스트 (지시서 02)
+롬: 파일명, MD5 / 에뮬레이터와 버전
+검출 확인: 어떤 결함 롬에서 몇 번 중 몇 번 잡힘
+| 화면 | 방법(3절 번호) | 순서 수 × 누른 횟수 | 검사 프레임 | 후보 | 한글판 결함 | 판정 |
+| 조합키 | 화면 | 시험 횟수 | 멈춤 | 잔상 | 단추 샘 | 효과 | 판정 |
+고친 것: 증상, 나오는 조건, 원인, 수정, 같은 원인으로 함께 본 화면
+미확인: 항목, 이유
+</code></pre>
+<p>사용자에게는 고친 것, 확인한 화면, 못 본 것 순으로 짧게 쓴다. 배포 문서에는 검사 횟수나 도구를 적지 않는다.</p>
+<h2>8. 검수 현황표</h2>
+<p>게임마다 찾은 결함 수와 고친 수를 한눈에 보는 표다. <strong>검수를 시작할 때 만들어 먼저 보여 주고</strong>, 결함을 확정했을 때, 고쳐서 재시험을 통과했을 때, 게임 하나가 끝났을 때마다 갱신한다. 게임이 하나뿐이어도 만든다.</p>
+<pre><code class="language-text">검수 현황 (날짜 시각 기준)
+문제 확인한 게임 N · 찾은 결함 N · 수정한 결함 N · 검사 끝난 게임 N / 전체 N
+| 게임 | 기종 | 찾음 | 고침 | 결함 내용 | 상태 |
+단계별 게임: 끝남, 재시험 중, 수정 중, 키 조합 시험 중, 후보 판정 중, 자동 검사 중, 대기
+</code></pre>
+<p><strong>세는 법</strong></p>
+<ul>
+<li><strong>찾음:</strong> 판정이 끝난 한글판 결함만 센다. 후보는 세지 않는다. 원인이 같으면 여러 화면에 나와도 1건이고, 내용에 화면을 모두 적는다.</li>
+<li><strong>고침:</strong> 고친 롬으로 다시 시험해 사라진 것만 센다. 원인을 찾았거나 수정 중인 것은 세지 않고 상태에 적는다.</li>
+<li><strong>원작에도 있는 결함:</strong> 고친 경우에만 찾음과 고침에 넣고 &quot;원작에도 있음&quot;이라고 적는다. 고치지 않은 것은 기록에만 남긴다.</li>
+<li>고치는 중에 새로 만든 결함도 센다. 숫자를 줄이려고 지우거나 합치지 않는다. 판정을 바꾸면 이유를 적는다.</li>
+<li>결함 내용은 사용자가 알아볼 말로 쓴다. 메모리 주소나 코드 이름은 작업 기록에만 적는다.</li>
+<li>&quot;결함 없음&quot;은 정해진 검사를 모두 마친 게임에만 쓴다. 아직이면 지금 단계를 적는다.</li>
+</ul>
+<p><strong>보여 주는 방법</strong> (되는 것 중 위에 있는 것)</p>
+<ol>
+<li>웹 페이지나 문서를 만들 수 있으면 하나를 만들고 <strong>같은 링크를 계속 갱신</strong>한다. 갱신할 때마다 새 페이지를 만들지 않는다.</li>
+<li>파일을 만들 수 있으면 <code>status_board.py</code>로 <code>현황표.html</code>과 <code>현황표.md</code>를 만든다. <code>현황.json</code>만 고치고 다시 실행하면 된다.</li>
+<li>둘 다 안 되면 위 표를 답변에 그대로 쓴다. 갱신할 때는 바뀐 행만이 아니라 표 전체를 다시 쓰고 바뀐 곳을 한 줄로 알린다.</li>
+</ol>
+<pre><code class="language-bash">python3 status_board.py 현황.json
+</code></pre>
+<p>대화가 끊기거나 다른 AI로 넘길 때는 <code>현황.json</code>이나 마지막 표를 함께 넘긴다.</p>
+<h2>9. 다른 AI에게 맡길 때 붙여 넣는 글</h2>
+<pre><code class="language-text">첨부한 &quot;한글화_깨짐유발_스트레스테스트_지시서&quot;를 끝까지 읽고 이 게임을 검사해줘.
+- 게임과 기종: (이름, 기종)
+- 검사할 한글판: (파일) / 원본: (파일) / 이전 판: (있으면 파일)
+- 회복키, 치트 메뉴 키: (예: START+Y, SELECT+START)
+- 이미 알려진 깨짐: (있으면 적기)
+먼저 지금 환경에서 에뮬레이터를 실행할 수 있는지 확인하고, 안 되면 그렇다고 말해줘.
+한글판 결함은 고친 뒤 최종 롬으로 다시 검사해줘.
+회복키와 치트 메뉴 키를 겹쳐 누르는 키 조합 검수(4절 4단계)를 빼지 마.
+8절의 검수 현황표를 먼저 보여주고, 결함을 찾거나 고칠 때마다 갱신해줘. 마지막에 7절 양식으로 보고해줘.
+</code></pre>
+<h2>부록. 도구를 시험한 결과 (2027-01-02, snes9x 코어)</h2>
+<div class="t"><table>
+<thead>
+<tr>
+<th>시험</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>마신전생2 v0.9.2K(결함 있음), 특기 목록, <code>vary</code></td>
+<td>3번 중 3번 깨짐을 잡음</td>
+</tr>
+<tr>
+<td>v0.9.2L(고친 판), 같은 조건</td>
+<td>3번 중 0번 (23,232프레임)</td>
+</tr>
+<tr>
+<td>두 판 비교 <code>pair</code></td>
+<td>2번 중 2번 달라진 곳을 찾음</td>
+</tr>
+<tr>
+<td>일부러 번쩍임과 멈춤을 넣은 시험용 코어, <code>solo</code></td>
+<td>둘 다 잡음</td>
+</tr>
+<tr>
+<td>루인암 v0.8.1(상태창 결함 있음), 첫 마을, <code>combo</code> 24번</td>
+<td>네 가지 순서 중 두 가지에서 깨진 상태창을 잡음</td>
+</tr>
+<tr>
+<td>마신전생2 v0.9.2L 지도, <code>combo</code> 12번</td>
+<td>후보 없음</td>
+</tr>
+<tr>
+<td>일부러 멈춤과 잔상을 넣은 시험용 코어, <code>combo</code> 20번</td>
+<td>둘 다 잡음. 결함을 뺀 코어에서는 0번</td>
+</tr>
+</tbody></table></div>
+<p>루인암에서는 맨 아래 한 줄만 다른 후보도 나왔다. START만 눌러도 같은 줄이 달라져 키 조합 때문은 아니며, 원본과는 비교하지 않았다.</p>
+<p>SFC로만 실제 게임을 시험했다. 다른 기종은 같은 방식으로 돌아가게 만들었지만 이 도구로는 확인하지 않았다. 처음 쓰는 기종에서는 4절 2단계를 반드시 먼저 한다.</p>
+
+</main></body></html>
