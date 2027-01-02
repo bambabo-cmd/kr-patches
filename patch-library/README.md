@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 53개 · 배포 55개**
+**작품 54개 · 배포 56개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -16,6 +16,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | GBC | [넥타리스](games/gbc-7a1c34f4/README.md) | v0.8.1A | 2026-12-30 |
 | GBC | [포욘의던전룸2-대패수물어외전](games/gbc-d0c45a06/README.md) | v0.8.5 | 2026-12-30 |
 | GBC | [풍래의시렌2-사막의마성](games/gbc-ed32c5be/README.md) | v0.9A | 2027-01-02 |
+| GBC | [HarryPotter 1 - sorcerer's stone](games/gbc-a00c43f9/README.md) | v0.8.1A | 2027-01-02 |
 | GBC | [HarryPotter 2 - the chamber of secrets](games/gbc-01c9aa2e/README.md) | v0.8.6 | 2026-12-28 |
 | GG | [샤이닝포스외전1](games/gg-3833e958/README.md) | v1.0B | 2026-12-31 |
 | GG | [샤이닝포스외전2](games/gg-3b33ee11/README.md) | v1.0A | 2026-12-31 |
