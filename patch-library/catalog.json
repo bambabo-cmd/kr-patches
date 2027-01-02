@@ -22388,6 +22388,11 @@
       "updatedAt": "2027-01-02T11:06:39.211Z"
     },
     {
+      "intro": "세계수의 미궁 II 제왕의 성배는 하이 라가드에서 모험가 길드를 꾸려 세계수를 오르는 던전 탐색 RPG입니다. 직업 조합을 바꾸며 강적을 공략하고 직접 지도를 완성하는 재미가 있습니다.",
+      "year": "2008",
+      "maker": "아틀러스",
+      "genre": "던전 탐색 RPG",
+      "infoSource": "https://www.nintendo.co.jp/ds/software/yikj/index.html",
       "id": "nds-2cd661fb",
       "title": "세계수의미궁2",
       "platform": "NDS",
@@ -22396,18 +22401,9 @@
         "Etrian Odyssey II",
         "世界樹の迷宮II 諸王の聖杯"
       ],
-      "latestVersion": "0.8.2G",
-      "updatedAt": "2027-01-02T11:07:13.127Z",
       "versions": [
         {
           "version": "0.8.2G",
-          "revisionId": "v0.8.2G",
-          "revision": 1,
-          "date": "2026-12-24",
-          "path": "patch-library/games/nds-2cd661fb/versions/v0.8.2G",
-          "description": "",
-          "notes": "이전 버전 스크린샷 · 2번 v0.8.2B, 3번 v0.8.2, 4번 v0.8.2, 5번 v0.8.2\n\n[패치별 적용 대상]\nfiles/(세계수의 미궁 2 KR v0.8.2G_01) Sekaiju no Meikyuu II - Shoou no Seihai (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(세계수의 미궁 2 KR v0.8.2G_01) Sekaiju no Meikyuu II - Shoou no Seihai (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  세계수의 미궁 II 제왕의 성배\n제작자 :  동글이아빠\n플랫폼 :  NDS\n장르 :  던전 탐색 RPG\n패치버전 :  0.8.2G\n\n원본롬 정보(일본어 초판)\n용량   : 33,554,432 바이트 (32.00 MB)\nMD5    : 2869F269A307F875766555819D08460B\nCRC32  : 21BC5FBF\n\n원본롬 정보(일본어 Rev 1)\n용량   : 33,554,432 바이트 (32.00 MB)\nMD5    : 0611649225D468EDACC586DAB50AA5BC\nCRC32  : B5E997CC\n\n내용 :\n세계수의 미궁 II 제왕의 성배는 하이 라가드에서 모험가 길드를 꾸려 세계수를 오르는 던전 탐색 RPG입니다. 직업 조합을 바꾸며 강적을 공략하고 직접 지도를 완성하는 재미가 있습니다.\n\n달라진 점\n- SELECT+START를 약 0.35초 동안 함께 누르면 편의 기능 설정이 열립니다. 두 버튼을 놓은 뒤 조작하세요.\n- 방향키 위아래로 항목을 선택하고 좌우로 값을 바꿉니다. L과 R로 페이지를 넘깁니다.\n- START로 적용하고 B로 취소합니다. 변경한 설정은 여관 등에서 게임을 저장하면 함께 기록됩니다.\n- START+Y로 파티를 회복합니다.\n- SELECT를 누른 채 이동하면 일반 전투를 피합니다.\n- B를 누른 채 이동하면 두 배 속도로 걷습니다.\n- X로 지도를 확대하거나 축소합니다.\n- 세계수의 미궁 Ⅱ 제왕의 성배는 하이 라가드에서 모험가 길드를 꾸려 세계수를 오르는 던전 탐색 RPG입니다.\n- 일본판 초판과 Rev 1을 지원합니다. 어느 쪽에서 적용해도 초판 기반 한글판이 되며 Rev 1의 변경 사항이 모두 유지되지는 않습니다.\n- 탐험과 지도에서 오토맵 단계를 일반으로 바꾸면 지나간 곳의 벽과 문, 계단, 보물 상자, 채집 지점도 기록합니다. 숨김 포함은 샛길과 함정 등도 표시합니다.\n- 일반 전투 빈도, 이동 속도, 미션 힌트, 공격과 방어, 전투 후 회복, TP, 전투 표시, 전투 속도, 경험치, 획득금, 드롭률, 소지금을 조절할 수 있습니다.\n- 이름과 지도 메모에 한글을 입력할 수 있습니다. 전작 암호는 한글 독음으로 표시합니다. Y를 누르거나 전환을 터치하면 원문과 한글을 번갈아 볼 수 있습니다.\n- 오프닝과 엔딩의 글자를 키웠습니다. 엔딩 첫 문단이 깨지던 문제를 고치고 지도 사용법 그림을 한글로 바꿨습니다.\n- 저장 기록이 없어도 타이틀의 환경 설정에서 음악 감상을 바로 이용할 수 있습니다.\n- 던전에서는 Y로 캠프를 열고 SELECT로 환경 설정에 들어가세요. ‘자동 지도’에서 ↓를 네 번 누르면 ‘음악 감상’입니다.\n- ←와 →로 곡을 고르고 A로 재생합니다. 같은 곡에서 A를 누르면 처음부터 다시 재생합니다. Y로 정지합니다.\n- B를 누르면 ‘돌아가기’로 이동합니다. A로 확정하면 이전 화면으로 돌아갑니다. 던전에서는 탐험 음악이 다시 나옵니다.\n- 음악 27곡과 효과음 2개를 모두 열었습니다. 마지막 항목에서 →를 누르면 첫 곡으로, 첫 곡에서 ←를 누르면 마지막 항목으로 이동합니다.\n- 곡명에 물마루 Thin을 적용하고 표시 칸을 넓혔습니다. 스토리 진행도와 클리어 여부는 바뀌지 않습니다.\n- 던전에서 이동과 대화가 끝나면 SELECT와 START를 함께 약 0.4초 누르고 놓으세요.\n- 설정 1쪽 ‘탐험과 지도’에서 ↑ 한 번 → 중간 저장 → A → ← 예 → A 순서로 저장합니다.\n- 처음 선택은 ‘아니요’입니다. ‘아니요’에서 A를 누르거나 B를 누르면 설정창으로 돌아갑니다.\n- ‘저장했습니다.’가 뜨면 A를 눌러 같은 자리에서 계속 탐험하세요. 저장 중에는 전원을 끄지 마세요.\n- ‘저장 불가’가 뜨면 전투나 메뉴를 끝내고 던전에서 멈춘 뒤 다시 여세요.\n- 저장할 때 바꾼 설정도 적용됩니다. 던전 위치와 방향, 파티, 지도, 오토맵·전투 속도 등 설정 14개가 함께 복원됩니다.\n- 타이틀의 ‘중단 재개’로 중간 저장을 여러 번 불러올 수 있습니다. 여관의 일반 기록은 별도로 남습니다.\n\n편의기능 SELECT+START 약 0.35초\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.8.2G_261224\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.2G_261224\n- 20층 천공의 여왕 임무와 12층 얼음꽃 임무, 8층 불도마뱀 깃털 임무의 미션 힌트가 진행 단계에 맞게 바뀌도록 고쳤습니다.",
-          "createdAt": "2027-01-02T11:07:13.127Z",
           "files": [
             {
               "name": "(세계수의 미궁 2 KR v0.8.2G_01) Sekaiju no Meikyuu II - Shoou no Seihai (Japan).xdelta",
@@ -22492,17 +22488,116 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.8.2G",
+          "date": "2026-12-24",
+          "path": "patch-library/games/nds-2cd661fb/versions/v0.8.2G",
+          "description": "",
+          "createdAt": "2027-01-02T11:07:13.127Z",
+          "revision": 1,
           "serial": 1,
+          "notes": "이전 버전 스크린샷 · 2번 v0.8.2B, 3번 v0.8.2, 4번 v0.8.2, 5번 v0.8.2\n\n[패치별 적용 대상]\nfiles/(세계수의 미궁 2 KR v0.8.2G_01) Sekaiju no Meikyuu II - Shoou no Seihai (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(세계수의 미궁 2 KR v0.8.2G_01) Sekaiju no Meikyuu II - Shoou no Seihai (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  세계수의 미궁 II 제왕의 성배\n제작자 :  동글이아빠\n플랫폼 :  NDS\n장르 :  던전 탐색 RPG\n패치버전 :  0.8.2G\n\n원본롬 정보(일본어 초판)\n용량   : 33,554,432 바이트 (32.00 MB)\nMD5    : 2869F269A307F875766555819D08460B\nCRC32  : 21BC5FBF\n\n원본롬 정보(일본어 Rev 1)\n용량   : 33,554,432 바이트 (32.00 MB)\nMD5    : 0611649225D468EDACC586DAB50AA5BC\nCRC32  : B5E997CC\n\n내용 :\n세계수의 미궁 II 제왕의 성배는 하이 라가드에서 모험가 길드를 꾸려 세계수를 오르는 던전 탐색 RPG입니다. 직업 조합을 바꾸며 강적을 공략하고 직접 지도를 완성하는 재미가 있습니다.\n\n달라진 점\n- SELECT+START를 약 0.35초 동안 함께 누르면 편의 기능 설정이 열립니다. 두 버튼을 놓은 뒤 조작하세요.\n- 방향키 위아래로 항목을 선택하고 좌우로 값을 바꿉니다. L과 R로 페이지를 넘깁니다.\n- START로 적용하고 B로 취소합니다. 변경한 설정은 여관 등에서 게임을 저장하면 함께 기록됩니다.\n- START+Y로 파티를 회복합니다.\n- SELECT를 누른 채 이동하면 일반 전투를 피합니다.\n- B를 누른 채 이동하면 두 배 속도로 걷습니다.\n- X로 지도를 확대하거나 축소합니다.\n- 세계수의 미궁 Ⅱ 제왕의 성배는 하이 라가드에서 모험가 길드를 꾸려 세계수를 오르는 던전 탐색 RPG입니다.\n- 일본판 초판과 Rev 1을 지원합니다. 어느 쪽에서 적용해도 초판 기반 한글판이 되며 Rev 1의 변경 사항이 모두 유지되지는 않습니다.\n- 탐험과 지도에서 오토맵 단계를 일반으로 바꾸면 지나간 곳의 벽과 문, 계단, 보물 상자, 채집 지점도 기록합니다. 숨김 포함은 샛길과 함정 등도 표시합니다.\n- 일반 전투 빈도, 이동 속도, 미션 힌트, 공격과 방어, 전투 후 회복, TP, 전투 표시, 전투 속도, 경험치, 획득금, 드롭률, 소지금을 조절할 수 있습니다.\n- 이름과 지도 메모에 한글을 입력할 수 있습니다. 전작 암호는 한글 독음으로 표시합니다. Y를 누르거나 전환을 터치하면 원문과 한글을 번갈아 볼 수 있습니다.\n- 오프닝과 엔딩의 글자를 키웠습니다. 엔딩 첫 문단이 깨지던 문제를 고치고 지도 사용법 그림을 한글로 바꿨습니다.\n- 저장 기록이 없어도 타이틀의 환경 설정에서 음악 감상을 바로 이용할 수 있습니다.\n- 던전에서는 Y로 캠프를 열고 SELECT로 환경 설정에 들어가세요. ‘자동 지도’에서 ↓를 네 번 누르면 ‘음악 감상’입니다.\n- ←와 →로 곡을 고르고 A로 재생합니다. 같은 곡에서 A를 누르면 처음부터 다시 재생합니다. Y로 정지합니다.\n- B를 누르면 ‘돌아가기’로 이동합니다. A로 확정하면 이전 화면으로 돌아갑니다. 던전에서는 탐험 음악이 다시 나옵니다.\n- 음악 27곡과 효과음 2개를 모두 열었습니다. 마지막 항목에서 →를 누르면 첫 곡으로, 첫 곡에서 ←를 누르면 마지막 항목으로 이동합니다.\n- 곡명에 물마루 Thin을 적용하고 표시 칸을 넓혔습니다. 스토리 진행도와 클리어 여부는 바뀌지 않습니다.\n- 던전에서 이동과 대화가 끝나면 SELECT와 START를 함께 약 0.4초 누르고 놓으세요.\n- 설정 1쪽 ‘탐험과 지도’에서 ↑ 한 번 → 중간 저장 → A → ← 예 → A 순서로 저장합니다.\n- 처음 선택은 ‘아니요’입니다. ‘아니요’에서 A를 누르거나 B를 누르면 설정창으로 돌아갑니다.\n- ‘저장했습니다.’가 뜨면 A를 눌러 같은 자리에서 계속 탐험하세요. 저장 중에는 전원을 끄지 마세요.\n- ‘저장 불가’가 뜨면 전투나 메뉴를 끝내고 던전에서 멈춘 뒤 다시 여세요.\n- 저장할 때 바꾼 설정도 적용됩니다. 던전 위치와 방향, 파티, 지도, 오토맵·전투 속도 등 설정 14개가 함께 복원됩니다.\n- 타이틀의 ‘중단 재개’로 중간 저장을 여러 번 불러올 수 있습니다. 여관의 일반 기록은 별도로 남습니다.\n\n편의기능 SELECT+START 약 0.35초\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.8.2G_261224\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.2G_261224\n- 20층 천공의 여왕 임무와 12층 얼음꽃 임무, 8층 불도마뱀 깃털 임무의 미션 힌트가 진행 단계에 맞게 바뀌도록 고쳤습니다.",
           "fingerprint": "45044796911b68d052207c38ffcccf229a5a868d1dd4e3e9ff37656cc86d052a"
         }
       ],
-      "intro": "세계수의 미궁 II 제왕의 성배는 하이 라가드에서 모험가 길드를 꾸려 세계수를 오르는 던전 탐색 RPG입니다. 직업 조합을 바꾸며 강적을 공략하고 직접 지도를 완성하는 재미가 있습니다.",
-      "year": "2008",
-      "maker": "아틀러스",
-      "genre": "던전 탐색 RPG",
-      "infoSource": "https://www.nintendo.co.jp/ds/software/yikj/index.html"
+      "latestVersion": "0.8.2G",
+      "updatedAt": "2027-01-02T11:07:13.127Z"
+    },
+    {
+      "id": "md-5a44f7a5",
+      "title": "슈퍼시노비 2",
+      "platform": "MD",
+      "aliases": [],
+      "latestVersion": "1.0C",
+      "updatedAt": "2027-01-02T11:07:44.459Z",
+      "versions": [
+        {
+          "version": "1.0C",
+          "revisionId": "v1.0C",
+          "revision": 1,
+          "date": "2026-11-15",
+          "path": "patch-library/games/md-5a44f7a5/versions/v1.0C",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/(슈퍼시노비 2 KR v1.0C_10) Super Shinobi II, The (Japan, Korea) (Ja).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  더 슈퍼 시노비 II\n제작자 :  동글이아빠\n플랫폼 :  MD\n장르 :  액션\n패치버전 :  1.0C\n\n원본롬 정보(일본·한국판)\n용량   : 1,048,576 바이트 (1.00 MB)\nMD5    : 6CE59F3E7EE52DC8C6DF7B4D8A166826\nCRC32  : 5B412816\n\n내용 :\n더 슈퍼 시노비 II는 세가가 1993년에 낸 메가드라이브용 액션 게임입니다. 조 무사시가 되살아난 네오 지드를 쫓아 다시 싸움에 나섭니다.\n\n달라진 점\n- 타이틀, 메뉴, 이야기 문구를 한글로 바꿨습니다.\n- 편의기능에서 공격, 방어, 공중 무적, 충돌 무적, 스테이지 이동을 쓸 수 있습니다.\n\n편의기능 일시정지 중 A\n즉시 회복 일시정지 중 C\n\n\n__________________________________________________________\n\nv1.0C_261115\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0C_261115\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
+          "createdAt": "2027-01-02T11:07:44.459Z",
+          "files": [
+            {
+              "name": "(슈퍼시노비 2 KR v1.0C_10) Super Shinobi II, The (Japan, Korea) (Ja).xdelta",
+              "path": "patch-library/games/md-5a44f7a5/versions/v1.0C/files/(슈퍼시노비 2 KR v1.0C_10) Super Shinobi II, The (Japan, Korea) (Ja).xdelta",
+              "size": 15278,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(슈퍼시노비 2 KR v1.0C_10) Super Shinobi II, The (Japan, Korea) (Ja) 배포문서.txt",
+              "path": "patch-library/games/md-5a44f7a5/versions/v1.0C/files/(슈퍼시노비 2 KR v1.0C_10) Super Shinobi II, The (Japan, Korea) (Ja) 배포문서.txt",
+              "size": 1476,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  더 슈퍼 시노비 II\n제작자 :  동글이아빠\n플랫폼 :  MD\n장르 :  액션\n패치버전 :  1.0C\n\n원본롬 정보(일본·한국판)\n용량   : 1,048,576 바이트 (1.00 MB)\nMD5    : 6CE59F3E7EE52DC8C6DF7B4D8A166826\nCRC32  : 5B412816\n\n내용 :\n더 슈퍼 시노비 II는 세가가 1993년에 낸 메가드라이브용 액션 게임입니다. 조 무사시가 되살아난 네오 지드를 쫓아 다시 싸움에 나섭니다.\n\n달라진 점\n- 타이틀, 메뉴, 이야기 문구를 한글로 바꿨습니다.\n- 편의기능에서 공격, 방어, 공중 무적, 충돌 무적, 스테이지 이동을 쓸 수 있습니다.\n\n편의기능 일시정지 중 A\n즉시 회복 일시정지 중 C\n\n\n__________________________________________________________\n\nv1.0C_261115\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0C_261115\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.\n"
+            },
+            {
+              "name": "(슈퍼시노비 2 KR v1.0C_10) Super Shinobi II, The (Japan, Korea) (Ja) 스샷_05.png",
+              "path": "patch-library/games/md-5a44f7a5/versions/v1.0C/files/(슈퍼시노비 2 KR v1.0C_10) Super Shinobi II, The (Japan, Korea) (Ja) 스샷_05.png",
+              "size": 4700658,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(슈퍼시노비 2 KR v1.0C_10) Super Shinobi II, The (Japan, Korea) (Ja) 스샷_04.png",
+              "path": "patch-library/games/md-5a44f7a5/versions/v1.0C/files/(슈퍼시노비 2 KR v1.0C_10) Super Shinobi II, The (Japan, Korea) (Ja) 스샷_04.png",
+              "size": 3881630,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(슈퍼시노비 2 KR v1.0C_10) Super Shinobi II, The (Japan, Korea) (Ja) 스샷_03.png",
+              "path": "patch-library/games/md-5a44f7a5/versions/v1.0C/files/(슈퍼시노비 2 KR v1.0C_10) Super Shinobi II, The (Japan, Korea) (Ja) 스샷_03.png",
+              "size": 3658610,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(슈퍼시노비 2 KR v1.0C_10) Super Shinobi II, The (Japan, Korea) (Ja) 스샷_02.png",
+              "path": "patch-library/games/md-5a44f7a5/versions/v1.0C/files/(슈퍼시노비 2 KR v1.0C_10) Super Shinobi II, The (Japan, Korea) (Ja) 스샷_02.png",
+              "size": 4519269,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(슈퍼시노비 2 KR v1.0C_10) Super Shinobi II, The (Japan, Korea) (Ja) 스샷_01.png",
+              "path": "patch-library/games/md-5a44f7a5/versions/v1.0C/files/(슈퍼시노비 2 KR v1.0C_10) Super Shinobi II, The (Japan, Korea) (Ja) 스샷_01.png",
+              "size": 3539911,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "(슈퍼시노비 2 KR v1.0C_10) Super Shinobi II, The (Japan, Korea) (Ja) 전후비교.png",
+              "path": "patch-library/games/md-5a44f7a5/versions/v1.0C/files/(슈퍼시노비 2 KR v1.0C_10) Super Shinobi II, The (Japan, Korea) (Ja) 전후비교.png",
+              "size": 72526,
+              "category": "comparison",
+              "screenshotGroup": null
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/md-5a44f7a5/versions/v1.0C/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/md-5a44f7a5/versions/v1.0C/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/md-5a44f7a5/versions/v1.0C/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 10,
+          "fingerprint": "9cab5af602872c7ed25724eaea521cf9c97bd10ffe532bb57b52e5b7578629db"
+        }
+      ],
+      "intro": "더 슈퍼 시노비 II는 세가가 1993년에 낸 메가드라이브용 액션 게임입니다. 조 무사시가 되살아난 네오 지드를 쫓아 다시 싸움에 나섭니다.",
+      "genre": "액션"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T11:07:13.127Z"
+  "updatedAt": "2027-01-02T11:07:44.459Z"
 }
