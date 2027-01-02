@@ -21818,18 +21818,9 @@
       "title": "매지컬베케이션",
       "platform": "GBA",
       "aliases": [],
-      "latestVersion": "0.8.2",
-      "updatedAt": "2027-01-02T11:00:01.267Z",
       "versions": [
         {
           "version": "0.8.2",
-          "revisionId": "v0.8.2",
-          "revision": 1,
-          "date": "2026-12-29",
-          "path": "patch-library/games/gba-b06b313a/versions/v0.8.2",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(매지컬베케이션 KR v0.8.2_01) Magical Vacation (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(매지컬베케이션 KR v0.8.2_01) Magical Vacation (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n---\n[한글 패치 배포 안내 및 저작권 고지]\n\n1. 원작 저작권 관련 안내\n본 패치는 개인적 연구 및 비영리 팬 번역 목적으로 제작된 비공식 유저 패치입니다.\n게임 내 모든 그래픽, 사운드, 시나리오, 시스템 등 원작에 관한 일체의 지식재산권 및 저작권은 원 개발사 및 권리사([브라우니 브라운/닌텐도])에 있습니다.\n원작 권리사의 공식 요청 또는 권리 침해 관련 제재가 있을 경우, 본 패치의 배포는 사전 예고 없이 즉시 중단되거나 삭제될 수 있습니다.\n\n2. 롬 파일(ROM/ISO) 미제공 원칙\n본 패치는 원본 롬(ROM)이나 게임 실행 파일 자체를 포함하지 않으며, 오직 번역 데이터가 담긴 패치 파일([.xdelta / .html]) 형식으로만 배포됩니다.\n패치 적용을 위한 정품 원본 롬 파일은 반드시 이용자가 직접 소장 중인 정품 매체로부터 덤프하여 사용하여야 합니다. 원본 롬 파일의 공유 요청이나 불법 공유에는 일절 대응하지 않습니다.\n\n3. 상업적 이용 및 재가공/합본 제작 금지\n상업적 이용 절대 금지: 본 패치를 영리 목적으로 판매, 대여, 유료 스트리밍 리워드 제공 등 상업적인 일체의 행위에 이용하는 것을 엄격히 금지합니다.\n\n4. 면책 조항 (Disclaimer)\n본 패치의 사용으로 인해 발생하는 데이터 손상, 기기 오작동, 원작 권리사와의 분쟁 등 일체의 문제에 대해 제작자는 법적 책임을 지지 않습니다. 패치 적용 및 사용에 대한 책임은 전적으로 사용자 본인에게 있습니다.\n---\n** 이 패치는 완성된 버전이 아닙니다. 사용하시되 중간에 어떤 문제가 생길 지 알 수 없습니다.\n플레이 중 문제가 발생하면 댓글을 달지 마시고 검수게시판에 게시글로 작성해주세요.\n혹 게시물 작성 권한이 없으시면 본인 블로그에 작성하시고 링크를 달아주시면 수정해보도록 노력해보겠습니다.\n\n*** 검수게시물 작성 시 사용하시는 에뮬레이터 종류(코어), 버전, 사용하신 패치 버전,\n진행상태와 오류유형(리셋, 프리징, 대사문제 등), 세이브파일(SRM, SAV 등) 세이브스테이트 파일 등,\n문제 직전이나 직후의 스크린샷이 포함되면 가장 좋습니다.\n---\n원본롬 정보(일본어)\n용량   : 8,388,608 바이트 (8.00 MB)\nMD5    : 814CD6FB465041DA0C39C40D89993339\nCRC32  : 59CBE914\n\n내용 :\n치트·편의 메뉴 SELECT+START\n회복 R을 누른 채 START (전투 중에도 가능)\n\n마법학교 학생들이 캠프를 떠났다가 이세계로 끌려가 모험하는 게임보이 어드밴스용 RPG입니다.\n게임 속 대사와 메뉴를 한글로 옮겼고, 이름도 한글로 입력할 수 있습니다.\n\n이번 판(v0.8.2)에서 달라진 점\n- 메뉴 창 제목과 타이틀의 통신 안내에 남아 있던 일본어를 한글로 바꿨습니다.\n- 스태프롤에 한자로 남아 있던 이름 16명을 한글로 바꿨습니다.\n- 긴 대사의 끝 글자가 넘김 표시(▽)와 겹치던 곳을 고쳤습니다.\n- 도입부의 잘못된 조사(소녀이, 소녀을 등)를 고쳤습니다.\n- 이름 확인, 정령 수첩, 속성 관계 화면에서 넘치거나 잘리던 글자를 고쳤습니다.\n- 전투 명령과 결과 창에 남던 찌꺼기를 없애고, 잘리던 공격 이름을 짧게 고쳤습니다.\n- 방어력 30배에서 피해뿐 아니라 독, 마비, 수면, 능력 저하 등 상태 이상도 걸리지 않습니다.\n- 회복 단축키가 전투 중에도 되고, 상태 이상과 기절도 풀립니다.\n\nHTML 패처(_패처.html)를 웹 브라우저로 열고 원본 GBA 또는 원본이 든 ZIP·7z 파일을 끌어 놓으면 패치됩니다. 인터넷 연결은 필요 없습니다.\n게임 안에서 저장한 이전 판 세이브는 이어서 쓸 수 있습니다. 이전 판에서 만든 스테이트 세이브는 쓰지 마세요.\n---\n__________________________________________________________\nv0.8.2_261229\n__________________________________________________________",
-          "createdAt": "2027-01-02T11:00:01.267Z",
           "files": [
             {
               "name": "(매지컬베케이션 KR v0.8.2_01) Magical Vacation (Japan).xdelta",
@@ -21914,12 +21905,161 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.8.2",
+          "date": "2026-12-29",
+          "path": "patch-library/games/gba-b06b313a/versions/v0.8.2",
+          "description": "",
+          "createdAt": "2027-01-02T11:00:01.267Z",
+          "revision": 1,
           "serial": 1,
+          "notes": "[패치별 적용 대상]\nfiles/(매지컬베케이션 KR v0.8.2_01) Magical Vacation (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(매지컬베케이션 KR v0.8.2_01) Magical Vacation (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n---\n[한글 패치 배포 안내 및 저작권 고지]\n\n1. 원작 저작권 관련 안내\n본 패치는 개인적 연구 및 비영리 팬 번역 목적으로 제작된 비공식 유저 패치입니다.\n게임 내 모든 그래픽, 사운드, 시나리오, 시스템 등 원작에 관한 일체의 지식재산권 및 저작권은 원 개발사 및 권리사([브라우니 브라운/닌텐도])에 있습니다.\n원작 권리사의 공식 요청 또는 권리 침해 관련 제재가 있을 경우, 본 패치의 배포는 사전 예고 없이 즉시 중단되거나 삭제될 수 있습니다.\n\n2. 롬 파일(ROM/ISO) 미제공 원칙\n본 패치는 원본 롬(ROM)이나 게임 실행 파일 자체를 포함하지 않으며, 오직 번역 데이터가 담긴 패치 파일([.xdelta / .html]) 형식으로만 배포됩니다.\n패치 적용을 위한 정품 원본 롬 파일은 반드시 이용자가 직접 소장 중인 정품 매체로부터 덤프하여 사용하여야 합니다. 원본 롬 파일의 공유 요청이나 불법 공유에는 일절 대응하지 않습니다.\n\n3. 상업적 이용 및 재가공/합본 제작 금지\n상업적 이용 절대 금지: 본 패치를 영리 목적으로 판매, 대여, 유료 스트리밍 리워드 제공 등 상업적인 일체의 행위에 이용하는 것을 엄격히 금지합니다.\n\n4. 면책 조항 (Disclaimer)\n본 패치의 사용으로 인해 발생하는 데이터 손상, 기기 오작동, 원작 권리사와의 분쟁 등 일체의 문제에 대해 제작자는 법적 책임을 지지 않습니다. 패치 적용 및 사용에 대한 책임은 전적으로 사용자 본인에게 있습니다.\n---\n** 이 패치는 완성된 버전이 아닙니다. 사용하시되 중간에 어떤 문제가 생길 지 알 수 없습니다.\n플레이 중 문제가 발생하면 댓글을 달지 마시고 검수게시판에 게시글로 작성해주세요.\n혹 게시물 작성 권한이 없으시면 본인 블로그에 작성하시고 링크를 달아주시면 수정해보도록 노력해보겠습니다.\n\n*** 검수게시물 작성 시 사용하시는 에뮬레이터 종류(코어), 버전, 사용하신 패치 버전,\n진행상태와 오류유형(리셋, 프리징, 대사문제 등), 세이브파일(SRM, SAV 등) 세이브스테이트 파일 등,\n문제 직전이나 직후의 스크린샷이 포함되면 가장 좋습니다.\n---\n원본롬 정보(일본어)\n용량   : 8,388,608 바이트 (8.00 MB)\nMD5    : 814CD6FB465041DA0C39C40D89993339\nCRC32  : 59CBE914\n\n내용 :\n치트·편의 메뉴 SELECT+START\n회복 R을 누른 채 START (전투 중에도 가능)\n\n마법학교 학생들이 캠프를 떠났다가 이세계로 끌려가 모험하는 게임보이 어드밴스용 RPG입니다.\n게임 속 대사와 메뉴를 한글로 옮겼고, 이름도 한글로 입력할 수 있습니다.\n\n이번 판(v0.8.2)에서 달라진 점\n- 메뉴 창 제목과 타이틀의 통신 안내에 남아 있던 일본어를 한글로 바꿨습니다.\n- 스태프롤에 한자로 남아 있던 이름 16명을 한글로 바꿨습니다.\n- 긴 대사의 끝 글자가 넘김 표시(▽)와 겹치던 곳을 고쳤습니다.\n- 도입부의 잘못된 조사(소녀이, 소녀을 등)를 고쳤습니다.\n- 이름 확인, 정령 수첩, 속성 관계 화면에서 넘치거나 잘리던 글자를 고쳤습니다.\n- 전투 명령과 결과 창에 남던 찌꺼기를 없애고, 잘리던 공격 이름을 짧게 고쳤습니다.\n- 방어력 30배에서 피해뿐 아니라 독, 마비, 수면, 능력 저하 등 상태 이상도 걸리지 않습니다.\n- 회복 단축키가 전투 중에도 되고, 상태 이상과 기절도 풀립니다.\n\nHTML 패처(_패처.html)를 웹 브라우저로 열고 원본 GBA 또는 원본이 든 ZIP·7z 파일을 끌어 놓으면 패치됩니다. 인터넷 연결은 필요 없습니다.\n게임 안에서 저장한 이전 판 세이브는 이어서 쓸 수 있습니다. 이전 판에서 만든 스테이트 세이브는 쓰지 마세요.\n---\n__________________________________________________________\nv0.8.2_261229\n__________________________________________________________",
           "fingerprint": "f6cdd7f1d7162122c6b4e3e0f1a9fa494c1781f2e6ec7065435f022a0db2ab6e"
         }
-      ]
+      ],
+      "latestVersion": "0.8.2",
+      "updatedAt": "2027-01-02T11:00:01.267Z"
+    },
+    {
+      "id": "md-8e982e10",
+      "title": "쉐도우댄서",
+      "platform": "MD",
+      "aliases": [],
+      "latestVersion": "1.0C",
+      "updatedAt": "2027-01-02T11:03:10.258Z",
+      "versions": [
+        {
+          "version": "1.0C",
+          "revisionId": "v1.0C",
+          "revision": 1,
+          "date": "2027-01-02",
+          "path": "patch-library/games/md-8e982e10/versions/v1.0C",
+          "description": "",
+          "notes": "이전 버전 스크린샷 · 1번 v1.0B, 2번 v1.0B, 3번 v1.0B, 4번 v1.0B, 5번 v1.0B\n\n[패치별 적용 대상]\nfiles/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World).xdelta   →   일반판(파일명 기준)\nfiles/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 패처.html   →   일반판(파일명 기준)\nfiles/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World)-2.xdelta   →   일반판(파일명 기준)\nfiles/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 패처-2.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  섀도우 댄서 - 더 시크릿 오브 시노비\n제작자 :  동글이아빠\n플랫폼 :  MD\n장르 :  액션\n패치버전 :  1.0C\n\n원본롬 정보(일본·북미·유럽 공통)\n용량   : 524,288 바이트 (0.50 MB)\nMD5    : 1F2A9F322E770BE0A3CC2AABDF8BC575\nCRC32  : EBE9AD10\n\n내용 :\n섀도우 댄서는 세가가 1990년에 낸 메가드라이브용 액션 게임입니다. 닌자가 충견 야마토와 함께 범죄 조직에 맞서 싸웁니다.\n\n달라진 점\n- 타이틀, 메뉴, 이야기 문구를 한글로 바꿨습니다.\n- 편의기능에서 12가지 항목을 바꿀 수 있습니다.\n\n편의기능 일시정지 중 A\n즉시 회복 일시정지 중 C\n\n\n__________________________________________________________\n\nv1.0C_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0C_270102\n- 편의기능 창 왼쪽 위의 깨진 조각과, 창을 닫을 때 화면이 잠깐 깨져 보이던 것을 고쳤습니다.\n\nv1.0B_261115\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
+          "createdAt": "2027-01-02T11:03:10.258Z",
+          "files": [
+            {
+              "name": "(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World).xdelta",
+              "path": "patch-library/games/md-8e982e10/versions/v1.0C/files/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World).xdelta",
+              "size": 33056,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 패처.html",
+              "path": "patch-library/games/md-8e982e10/versions/v1.0C/files/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 패처.html",
+              "size": 2344229,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World)-2.xdelta",
+              "path": "patch-library/games/md-8e982e10/versions/v1.0C/files/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World)-2.xdelta",
+              "size": 32431,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 패처-2.html",
+              "path": "patch-library/games/md-8e982e10/versions/v1.0C/files/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 패처-2.html",
+              "size": 2343388,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 배포문서.txt",
+              "path": "patch-library/games/md-8e982e10/versions/v1.0C/files/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 배포문서.txt",
+              "size": 1589,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  섀도우 댄서 - 더 시크릿 오브 시노비\n제작자 :  동글이아빠\n플랫폼 :  MD\n장르 :  액션\n패치버전 :  1.0C\n\n원본롬 정보(일본·북미·유럽 공통)\n용량   : 524,288 바이트 (0.50 MB)\nMD5    : 1F2A9F322E770BE0A3CC2AABDF8BC575\nCRC32  : EBE9AD10\n\n내용 :\n섀도우 댄서는 세가가 1990년에 낸 메가드라이브용 액션 게임입니다. 닌자가 충견 야마토와 함께 범죄 조직에 맞서 싸웁니다.\n\n달라진 점\n- 타이틀, 메뉴, 이야기 문구를 한글로 바꿨습니다.\n- 편의기능에서 12가지 항목을 바꿀 수 있습니다.\n\n편의기능 일시정지 중 A\n즉시 회복 일시정지 중 C\n\n\n__________________________________________________________\n\nv1.0C_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0C_270102\n- 편의기능 창 왼쪽 위의 깨진 조각과, 창을 닫을 때 화면이 잠깐 깨져 보이던 것을 고쳤습니다.\n\nv1.0B_261115\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.\n"
+            },
+            {
+              "name": "(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 전후비교.png",
+              "path": "patch-library/games/md-8e982e10/versions/v1.0C/files/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 전후비교.png",
+              "size": 62085,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 전후비교.gif",
+              "path": "patch-library/games/md-8e982e10/versions/v1.0C/files/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 전후비교.gif",
+              "size": 104967,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 스샷_01_출처v1.0B.png",
+              "path": "patch-library/games/md-8e982e10/versions/v1.0C/files/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 스샷_01_출처v1.0B.png",
+              "size": 4065285,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 스샷_02_출처v1.0B.png",
+              "path": "patch-library/games/md-8e982e10/versions/v1.0C/files/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 스샷_02_출처v1.0B.png",
+              "size": 1250590,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 스샷_03_출처v1.0B.png",
+              "path": "patch-library/games/md-8e982e10/versions/v1.0C/files/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 스샷_03_출처v1.0B.png",
+              "size": 5167827,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 스샷_04_출처v1.0B.png",
+              "path": "patch-library/games/md-8e982e10/versions/v1.0C/files/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 스샷_04_출처v1.0B.png",
+              "size": 4930646,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 스샷_05_출처v1.0B.png",
+              "path": "patch-library/games/md-8e982e10/versions/v1.0C/files/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 스샷_05_출처v1.0B.png",
+              "size": 4924636,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/md-8e982e10/versions/v1.0C/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/md-8e982e10/versions/v1.0C/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/md-8e982e10/versions/v1.0C/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 14,
+          "fingerprint": "21b3f47cdb05afe32ba19548fa8f3db0ad79d84e323e9c9c1d82e58f76639d07"
+        }
+      ],
+      "intro": "섀도우 댄서는 세가가 1990년에 낸 메가드라이브용 액션 게임입니다. 닌자가 충견 야마토와 함께 범죄 조직에 맞서 싸웁니다.",
+      "genre": "액션"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T11:00:01.267Z"
+  "updatedAt": "2027-01-02T11:03:10.258Z"
 }

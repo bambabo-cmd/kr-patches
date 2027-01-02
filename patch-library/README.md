@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 183개 · 배포 200개**
+**작품 184개 · 배포 201개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -48,6 +48,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | MD | [빅센357](games/md-5a5271ac/README.md) | v0.8.2A | 2027-01-01 |
 | MD | [샤이닝포스1](games/md-904c0104/README.md) | v1.0C | 2027-01-02 |
 | MD | [샤이닝포스2](games/md-934c05bd/README.md) | v1.0B | 2027-01-02 |
+| MD | [쉐도우댄서](games/md-8e982e10/README.md) | v1.0C | 2027-01-02 |
 | MD | [쉐도우런](games/md-986f82db/README.md) | v0.8.1A | 2026-12-28 |
 | MD | [슈퍼시노비 1](games/md-5744f2ec/README.md) | v1.0D | 2026-11-16 |
 | MD | [언데드라인](games/md-eb7bc0f3/README.md) | v0.8.5 | 2026-12-29 |
