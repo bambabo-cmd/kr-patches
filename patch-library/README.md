@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 130개 · 배포 147개**
+**작품 131개 · 배포 148개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -52,6 +52,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | NDS | [강마영부전 이즈나1](games/nds-d2ed46d8/README.md) | v0.8.6A | 2026-12-25 |
 | NDS | [강마영부전 이즈나2](games/nds-d5ed4b91/README.md) | v0.8.3B | 2026-12-26 |
 | NDS | [거짓의 윤무곡](games/nds-17613ecb/README.md) | v0.8.1 | 2026-12-28 |
+| NDS | [곤충워즈](games/nds-cbf3e48f/README.md) | v0.8.4 | 2026-12-29 |
 | NDS | [던전오브윈다리아](games/nds-6ab25839/README.md) | v0.8.1 | 2026-12-30 |
 | NDS | [매지컬 스타사인](games/nds-c7654717/README.md) | v0.8.6 | 2026-12-30 |
 | NDS | [메탈맥스2리로디드](games/nds-0b12421b/README.md) | v0.8.7D | 2026-12-26 |
