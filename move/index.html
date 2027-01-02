@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>쓰던 내용 가져오기</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f5f3ee;color:#222;font:16px/1.7 system-ui,sans-serif}main{max-width:34rem;padding:1.5rem}a{color:#1a56b0}@media(prefers-color-scheme:dark){body{background:#17181b;color:#eee}a{color:#8ab8ff}}</style></head>
+<body><main><p id="s" role="status">예전 주소에서 쓰던 내용을 가져오는 중입니다.</p><p><a id="a" href="../">한글패치 목록으로 가기</a></p></main><script>
+(()=>{
+const OLD='https://bambabo-cmd.github.io',s=document.getElementById('s'),DBS={'krqa-report':'kv','manictidy':'k','krbench':'k'};
+if(!window.opener){s.textContent='이 페이지는 예전 주소에서 "쓰던 내용 가져가기"를 눌렀을 때만 쓰입니다.';return}
+let q=Promise.resolve(),kept=0,bad=0,on=false;
+const put=(n,k,v)=>new Promise((r,j)=>{const o=indexedDB.open(n,1);o.onupgradeneeded=()=>o.result.createObjectStore(DBS[n]);o.onerror=()=>j(o.error);o.onsuccess=()=>{const d=o.result,t=d.transaction(DBS[n],'readwrite'),b=t.objectStore(DBS[n]),g=b.getKey(k);g.onsuccess=()=>{if(g.result===undefined)b.put(v,k);else kept++};t.oncomplete=()=>{d.close();r()};t.onerror=t.onabort=()=>{d.close();j(t.error)}}});
+// 새 주소에 이미 있는 내용은 덮어쓰지 않는다
+addEventListener('message',e=>{if(e.origin!==OLD||e.source!==window.opener||!e.data)return;const m=e.data;
+ if(m.t==='begin')on=true;if(!on)return;
+ if(m.t==='ls'&&typeof m.v==='string'&&/^(krqa\.|manictidy\.|kr:|kr-)/.test(m.k))q=q.then(()=>{if(localStorage.getItem(m.k)===null)localStorage.setItem(m.k,m.v);else kept++}).catch(()=>{bad++});
+ if(m.t==='db'&&Object.hasOwn(DBS,m.n))q=q.then(()=>put(m.n,m.k,m.v)).catch(()=>{bad++});
+ if(m.t==='end')q.then(()=>{const to=typeof m.to==='string'&&m.to.startsWith('/kr-patches/')?m.to:'/kr-patches/',a=document.getElementById('a');a.href=to;
+  window.opener.postMessage({t:bad?'fail':'done'},OLD);
+  if(bad){s.textContent='일부 내용을 저장하지 못했습니다. 브라우저 저장 공간을 확인해 주세요. 예전 주소의 내용은 그대로 있습니다.';return}
+  if(kept){s.textContent='가져왔습니다. 새 주소에 이미 있던 내용 '+kept+'개는 그대로 두었습니다.';a.textContent='계속하기';return}
+  location.replace(to)})
+});
+window.opener.postMessage({t:'ready'},OLD);
+})();
+</script></body></html>

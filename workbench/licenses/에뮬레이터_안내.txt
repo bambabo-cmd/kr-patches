@@ -10,6 +10,6 @@ Nestopia UE       패미컴            GPL 2                        https://gith
 각 에뮬레이터를 브라우저용(WebAssembly, emsdk 3.1.64)으로 만들었고 따로 떨어진 프로그램으로 들어 있습니다.
 GPL 2인 Gambatte와 Nestopia UE의 전체 소스, 다섯 에뮬레이터에 공통으로 쓴 연결 코드는
 emulator-source-gpl.tar.xz 로 함께 드립니다.
-https://bambabo-cmd.github.io/kr-patches/workbench/emulator-source-gpl.tar.xz
+https://grenholic.github.io/kr-patches/workbench/emulator-source-gpl.tar.xz
 
 Snes9x와 Genesis Plus GX의 조건 때문에 이 도구를 팔거나 돈을 받고 나눌 수 없습니다.
