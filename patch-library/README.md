@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 59개 · 배포 70개**
+**작품 59개 · 배포 71개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -24,7 +24,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | GG | [샤이닝포스외전3파이널컨플릭트](games/gg-0271924c/README.md) | v1.0B | 2027-01-02 |
 | MD | [빅센357](games/md-5a5271ac/README.md) | v0.8.2A | 2027-01-01 |
 | MD | [샤이닝포스1](games/md-904c0104/README.md) | v1.0B | 2026-12-31 |
-| MD | [샤이닝포스2](games/md-934c05bd/README.md) | v1.0A | 2026-12-31 |
+| MD | [샤이닝포스2](games/md-934c05bd/README.md) | v1.0B | 2027-01-02 |
 | MD | [피어솔라](games/md-7c1913eb/README.md) | v0.8.6A | 2026-12-30 |
 | MDCD | [샤이닝포스CD](games/mdcd-07d34da5/README.md) | v1.0C | 2027-01-02 |
 | MDCD | [VAY](games/mdcd-02655721/README.md) | v0.8.1A | 2026-12-30 |
