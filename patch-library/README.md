@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 198개 · 배포 233개**
+**작품 198개 · 배포 234개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -136,7 +136,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | SFC | [메탈맥스2](games/sfc-8841cd86/README.md) | v0.8.2 | 2027-01-02 |
 | SFC | [메탈워리어즈(U)](games/sfc-c0552512/README.md) | v0.9.3 | 2026-10-14 |
 | SFC | [몬스터메이커 키즈](games/sfc-6c8648f6/README.md) | v0.9.1A | 2027-01-02 |
-| SFC | [무사 청룡전](games/sfc-becc977e/README.md) | v0.8.1 | 2026-12-29 |
+| SFC | [무사 청룡전](games/sfc-becc977e/README.md) | v0.8.1A | 2027-01-02 |
 | SFC | [미란드라](games/sfc-9a1d898a/README.md) | v0.8.1 | 2026-12-30 |
 | SFC | [바하무트 라군](games/sfc-78ee7cc5/README.md) | v0.9.1C | 2026-12-28 |
 | SFC | [베른 월드](games/sfc-c4c375cb/README.md) | v0.9.2 | 2026-10-18 |

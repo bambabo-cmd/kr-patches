@@ -3883,6 +3883,130 @@
       "aliases": [],
       "versions": [
         {
+          "version": "0.8.1A",
+          "revisionId": "v0.8.1A",
+          "revision": 1,
+          "date": "2027-01-02",
+          "path": "patch-library/games/sfc-becc977e/versions/v0.8.1A",
+          "description": "",
+          "notes": "이전 버전 스크린샷 · 1번 v0.8.1, 2번 v0.8.1, 3번 v0.8.1, 4번 v0.8.1, 5번 v0.8.1\n\n[패치별 적용 대상]\nfiles/(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  무사 청룡전: 두 사람의 용사\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  액션 RPG\n패치버전 :  0.8.1A\n\n원본롬 정보(일본어)\n용량   : 3,145,728 바이트 (3.00 MB)\nMD5    : 672D15E2200A5CA176233FCB10139E92\nCRC32  : 62D31295\n\n내용 :\n1997년 T&E 소프트가 슈퍼패미컴으로 낸, 게임 프리크 개발의 액션 RPG입니다. 칼을 든 소년 진과 마물이 된 소녀 오쿠우가 바다의 신에게 맞섭니다. 내가 한 번 움직일 때마다 적도 한 번 움직이는 전투가 특징입니다.\n\n달라진 점\n- 게임 속 대사와 메뉴를 한글로 옮겼습니다.\n- SELECT+START (필드와 전투)로 여는 편의기능 메뉴를 넣었습니다.\n  전투 설정 : 공격 배수, 방어 배수, 경험치 배수, 보석 획득, 아이템 확률, 전투 후 회복\n  실행 기능 : 모두 회복, 현재 위치 저장, 지역 이동, 던전·전투 탈출, 기본 설정 복원, B대시 배율(1.0~2.0배)\n- 방어 무적에서는 피해를 받지 않고 마비 같은 상태 이상에도 걸리지 않습니다.\n- 메뉴의 현재 위치 저장은 지금 쓰는 기록에 덮어씁니다.\n- 이전 판의 게임 안 저장(SRM)은 그대로 이어서 쓸 수 있습니다. 세이브스테이트는 새로 만들어 주세요.\n\n편의기능 SELECT+START (필드와 전투)\n즉시 회복 START+Y (필드와 전투, 체력·기력·상태 이상)\n상태·전투 기록 SELECT (필드)\n\n\n__________________________________________________________\n\nv0.8.1A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.1A_270102\n- 아이템 창에서 커서를 움직인 뒤 SELECT 메뉴를 열면 전투 기록 글자가 깨지던 문제를 고쳤습니다.\n- START+Y로 회복한 뒤 START를 늦게 떼면 아이템 창이 열리던 문제를 고쳤습니다.\n- 아이템 설명과 이름 입력 칸의 글자가 순간순간 깜빡이던 문제를 고쳤습니다.\n\nv0.8.1_261229\n- 쓰러졌을 때 나오는 화면에 남아 있던 일본어를 한글로 바꿨습니다.\n- 뜻이 틀린 대사 두 곳을 바로잡았습니다.\n- 방어 무적에서 마비 같은 상태 이상에 걸리던 문제를 고쳤습니다.\n- START+Y로 회복할 때 상태 창이 함께 열리던 문제를 고쳤습니다.\n- 전투 기록의 모든 줄에 RECORD가 붙던 문제를 고치고, 제목 색을 원작에 맞췄습니다.\n- 이름을 여섯 글자까지 넣으면 오른쪽에 엉뚱한 글자가 남던 문제를 고쳤습니다.",
+          "createdAt": "2027-01-02T16:12:33.735Z",
+          "files": [
+            {
+              "name": "(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan).xdelta",
+              "path": "patch-library/games/sfc-becc977e/versions/v0.8.1A/files/(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan).xdelta",
+              "size": 199662,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 패처.html",
+              "path": "patch-library/games/sfc-becc977e/versions/v0.8.1A/files/(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 패처.html",
+              "size": 2670700,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 배포문서.txt",
+              "path": "patch-library/games/sfc-becc977e/versions/v0.8.1A/files/(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 배포문서.txt",
+              "size": 3060,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  무사 청룡전: 두 사람의 용사\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  액션 RPG\n패치버전 :  0.8.1A\n\n원본롬 정보(일본어)\n용량   : 3,145,728 바이트 (3.00 MB)\nMD5    : 672D15E2200A5CA176233FCB10139E92\nCRC32  : 62D31295\n\n내용 :\n1997년 T&E 소프트가 슈퍼패미컴으로 낸, 게임 프리크 개발의 액션 RPG입니다. 칼을 든 소년 진과 마물이 된 소녀 오쿠우가 바다의 신에게 맞섭니다. 내가 한 번 움직일 때마다 적도 한 번 움직이는 전투가 특징입니다.\n\n달라진 점\n- 게임 속 대사와 메뉴를 한글로 옮겼습니다.\n- SELECT+START (필드와 전투)로 여는 편의기능 메뉴를 넣었습니다.\n  전투 설정 : 공격 배수, 방어 배수, 경험치 배수, 보석 획득, 아이템 확률, 전투 후 회복\n  실행 기능 : 모두 회복, 현재 위치 저장, 지역 이동, 던전·전투 탈출, 기본 설정 복원, B대시 배율(1.0~2.0배)\n- 방어 무적에서는 피해를 받지 않고 마비 같은 상태 이상에도 걸리지 않습니다.\n- 메뉴의 현재 위치 저장은 지금 쓰는 기록에 덮어씁니다.\n- 이전 판의 게임 안 저장(SRM)은 그대로 이어서 쓸 수 있습니다. 세이브스테이트는 새로 만들어 주세요.\n\n편의기능 SELECT+START (필드와 전투)\n즉시 회복 START+Y (필드와 전투, 체력·기력·상태 이상)\n상태·전투 기록 SELECT (필드)\n\n\n__________________________________________________________\n\nv0.8.1A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.1A_270102\n- 아이템 창에서 커서를 움직인 뒤 SELECT 메뉴를 열면 전투 기록 글자가 깨지던 문제를 고쳤습니다.\n- START+Y로 회복한 뒤 START를 늦게 떼면 아이템 창이 열리던 문제를 고쳤습니다.\n- 아이템 설명과 이름 입력 칸의 글자가 순간순간 깜빡이던 문제를 고쳤습니다.\n\nv0.8.1_261229\n- 쓰러졌을 때 나오는 화면에 남아 있던 일본어를 한글로 바꿨습니다.\n- 뜻이 틀린 대사 두 곳을 바로잡았습니다.\n- 방어 무적에서 마비 같은 상태 이상에 걸리던 문제를 고쳤습니다.\n- START+Y로 회복할 때 상태 창이 함께 열리던 문제를 고쳤습니다.\n- 전투 기록의 모든 줄에 RECORD가 붙던 문제를 고치고, 제목 색을 원작에 맞췄습니다.\n- 이름을 여섯 글자까지 넣으면 오른쪽에 엉뚱한 글자가 남던 문제를 고쳤습니다.\n"
+            },
+            {
+              "name": "(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 전후비교.gif",
+              "path": "patch-library/games/sfc-becc977e/versions/v0.8.1A/files/(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 전후비교.gif",
+              "size": 1538635,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 전후비교-2.gif",
+              "path": "patch-library/games/sfc-becc977e/versions/v0.8.1A/files/(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 전후비교-2.gif",
+              "size": 62228,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 전후비교-3.gif",
+              "path": "patch-library/games/sfc-becc977e/versions/v0.8.1A/files/(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 전후비교-3.gif",
+              "size": 1664724,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 전후비교.png",
+              "path": "patch-library/games/sfc-becc977e/versions/v0.8.1A/files/(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 전후비교.png",
+              "size": 155385,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 스샷_바뀐화면.png",
+              "path": "patch-library/games/sfc-becc977e/versions/v0.8.1A/files/(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 스샷_바뀐화면.png",
+              "size": 94127,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 스샷_01_000-020_출처v0.8.1.png",
+              "path": "patch-library/games/sfc-becc977e/versions/v0.8.1A/files/(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 스샷_01_000-020_출처v0.8.1.png",
+              "size": 1170424,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 스샷_02_020-040_출처v0.8.1.png",
+              "path": "patch-library/games/sfc-becc977e/versions/v0.8.1A/files/(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 스샷_02_020-040_출처v0.8.1.png",
+              "size": 1862955,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 스샷_03_040-060_출처v0.8.1.png",
+              "path": "patch-library/games/sfc-becc977e/versions/v0.8.1A/files/(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 스샷_03_040-060_출처v0.8.1.png",
+              "size": 1566533,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 스샷_04_060-080_출처v0.8.1.png",
+              "path": "patch-library/games/sfc-becc977e/versions/v0.8.1A/files/(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 스샷_04_060-080_출처v0.8.1.png",
+              "size": 1668646,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 스샷_05_080-100_출처v0.8.1.png",
+              "path": "patch-library/games/sfc-becc977e/versions/v0.8.1A/files/(무사 청룡전 KR v0.8.1A_02) Bushi Seiryuuden - Futari no Yuusha (Japan) 스샷_05_080-100_출처v0.8.1.png",
+              "size": 1022665,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/sfc-becc977e/versions/v0.8.1A/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/sfc-becc977e/versions/v0.8.1A/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/sfc-becc977e/versions/v0.8.1A/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 2,
+          "fingerprint": "a8e531914e3ebf343c8637aafd065d3317d9033faf3f043af535364fd01ded61"
+        },
+        {
           "version": "0.8.1",
           "files": [
             {
@@ -3978,8 +4102,10 @@
           "fingerprint": "95c23a19086f0a4d9485366a797bb6b900e702dd1b2d8ae891ac037992001bd6"
         }
       ],
-      "latestVersion": "0.8.1",
-      "updatedAt": "2027-01-01T02:03:42.414Z"
+      "latestVersion": "0.8.1A",
+      "updatedAt": "2027-01-02T16:12:33.735Z",
+      "intro": "1997년 T&E 소프트가 슈퍼패미컴으로 낸, 게임 프리크 개발의 액션 RPG입니다. 칼을 든 소년 진과 마물이 된 소녀 오쿠우가 바다의 신에게 맞섭니다. 내가 한 번 움직일 때마다 적도 한 번 움직이는 전투가 특징입니다.",
+      "genre": "액션 RPG"
     },
     {
       "intro": "1994년 소프엘이 슈퍼패미컴으로 낸 보드게임입니다. 주사위를 굴려 나라를 돌며 임무를 해결하고 영지를 모아 다음 왕을 가립니다. 네 자리를 사람과 컴퓨터가 나눠 맡고, 전투는 카드와 명령을 골라 치릅니다.",
@@ -25337,6 +25463,11 @@
       "updatedAt": "2027-01-02T12:41:35.529Z"
     },
     {
+      "intro": "Time Trax is a 1994 action-platform video game developed by Malibu Interactive and published by Malibu Games for the Super Nintendo Entertainment System. The player controls Lambert across eight levels, apprehending enemies using a stunner weapon capable of sending them back to the future.",
+      "year": "1994",
+      "maker": "Malibu Interactive",
+      "genre": "액션 게임, 횡스크롤 게임",
+      "infoSource": "https://www.wikidata.org/wiki/Q61467449",
       "id": "sfc-1917bad2",
       "title": "타임트랙스",
       "platform": "SFC",
@@ -25344,18 +25475,9 @@
         "Time Trax",
         "タイムトラックス"
       ],
-      "latestVersion": "1.0A",
-      "updatedAt": "2027-01-02T13:25:09.981Z",
       "versions": [
         {
           "version": "1.0A",
-          "revisionId": "v1.0A",
-          "revision": 1,
-          "date": "2026-11-28",
-          "path": "patch-library/games/sfc-1917bad2/versions/v1.0A",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(타임트랙스 KR v1.0A_01) Time Trax (USA).xdelta   →   일반판(파일명 기준)\nfiles/(타임트랙스 KR v1.0A_01) Time Trax (USA) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n타임 트랙스 한글판 — 하단 안내문 잔흔 수정판\n배포명: 261128_TimeTrax_KO_02\n\n이번 수정\nSELMA 안내 패널의 한글 안내문 아래에 남아 있던 원문 PRESS ANY BUTTON의\n투명 자국74픽셀(y200)을 원래 패널 배경색으로 복원했습니다.\n한글 글꼴·번역 문장·그림자·팔레트와 게임 코드의 바이트는 이전판 그대로입니다.\n이전 ALL04와 달라진 ROM 바이트는 그래픽29, 타일맵19, 체크섬4로 총52바이트입니다.\n\n사용 방법\n1. 압축을 풀고 261128_TimeTrax_KO_02.sfc을 SFC 에뮬레이터에서 실행합니다.\n2. 원본에 직접 적용하려면 261128_TimeTrax_KO_02.xdelta을 xdelta 도구로 적용합니다.\n3. 오프라인 HTML을 쓰려면 TimeTrax_KO_Patcher.html을 로컬 브라우저에서 열고,\n   헤더 없는 미국판 원본과 동봉 xdelta를 선택합니다. 원본·패치·결과의 해시를 검사합니다.\n   HTML 내장 디코더의 Node 실행과 native xdelta 적용은 결과 전체 바이트가 일치했습니다.\n   브라우저 화면 조작·파일 선택·다운로드 완료는 별도로 검증되지 않았습니다.\n\n대상 원본: Time_Trax_USA.sfc / 1,048,576바이트 / 미국판, 헤더 없음.\n다른 지역판이나512바이트 헤더가 붙은 파일은 대상이 아닙니다.\n업데이트 전 세이브는 복사해 보관하세요. SRAM 크기는8,192바이트로 유지했습니다.\n제거하려면 이전에 보관한 ROM으로 되돌리면 됩니다. 원본 파일은 수정하지 않습니다.\n\n이번 실제 실행에서 확인한 범위\n공식 MesenCE 2.2.1 코어에서 수정 후보를 직접 실행했고 exit0,\n122.451초, 정상 Stop/Release로 종료했습니다.\n타이틀·권리 안내·옵션·SELMA 대화·단계 이동·최종 보스전·승리 이벤트·제작진·\n한글 마지막 카드와 최종 입력 대기 후120프레임까지 확인했습니다.\n제작진 진입F19064 → 끝 카드F25240 →\n입력 대기F25576 → 최종F25696입니다.\n진입에는 원작 LEVEL SKIP과 치트를 사용했고 실제 보스전은 컨트롤러 입력으로 진행했습니다.\n모든 맵을 일반적인 경로로 완주했다는 뜻은 아닙니다.\n\n폰트 수정의 실제 PNG/VRAM 판정은 reports/current/NATIVE_FONTFIX_QA.json,\n전체 배포 판정은 reports/current/RELEASE_RUNTIME_QA.json을 확인하세요.\n최종 상태: PASS_FONT_REPAIR_OFFICIAL_NATIVE_RUNTIME_BOUNDED\nscreenshots/에는 이번 수정 ROM의 서로 다른 실제 화면40장(256×224 원본)과\n4열×10행 모음1장이 있습니다. 원본 PNG는 바이트 그대로이며 모음만 표시 크기를 바꿨습니다.\n획 상태를 판단할 때는 개별 원본을1배 또는 정수배 nearest로 확인하세요.\n\n치트 조작\n일반 플레이에서 Select+Start를 약30 NMI 프레임 유지하면 메뉴가 열립니다.\n위/아래: 항목 선택 / 좌·우: 값 변경 / L·R: 페이지 전환 / B: 복귀.\n2쪽의 다음 구간·설정 저장·기본값 복원은 A로 실행합니다.\n변경값을 영구 저장하려면 설정 저장에서 A를 눌러야 합니다.\nStart+Y를 새로 누르면 체력과 시간 능력을 회복합니다.\n특수 차량 단계4/6과 비플레이 전환에서는 메뉴 진입을 막습니다.\n낙사 면역, 모든 게임오버 방지, 즉시 엔딩 기능을 보장하지 않습니다.\n\n번역 범위와 남아 있는 한계\n기존 확인된 텍스트282행과 이미지8종의 한글화를 유지합니다.\n수집 슬롯 기호 SELMA/EXTRA, 회사명·상표·권리 연도 등 보호 요소는 원문을 유지합니다.\n모든 맵의 일반 완주, 실기 호환성, 모든 적·배율·전투 조건은 미확인입니다.\nSELMA page15는 데이터/폰트 검사에 포함되지만 원본 호출 경로는 미확인입니다.\n원작 미국판의 조사된 메뉴·코드 범위에서 문자 패스워드 입력/검증은 N/A입니다.\n브라우저 UI와 실제 다운로드는 미확인이며, 이전 환경의 정책 제한을 우회하지 않았습니다.\n\n과거 증거와 이번 증거\nreports/prior_ALL03 및 reports/historical_ALL04는 해당 당시 ROM 해시를 그대로\n유지한 자료입니다. 이번 실행으로 바꿔 부르지 않았습니다.\n과거 크레딧42행 각각의 가시 픽셀 일치와, 원인 미확인으로 PASS에서 제외한\n추가37캡처의 제한도 그대로 보존합니다. 이전 인트로 추가 실행은 역사적 근거입니다.\n새 실행과 이전판 사이의 정확한 차이는 FONTFIX_TO_ALL04_IDENTITY.json에 있습니다.\ncore 생성 당시 pending 안내/QA는 reports/historical/core_creation에 보존했습니다.\n이번 설명서와 PACKAGE_QA의 변경에 맞춰 CORE_FILE_HASHES.json을 갱신했고,\nFINAL_RELEASE_MANIFEST.json 및 SHA256SUMS.txt도 최종 파일과 함께 맞췄습니다.\n\n도구와 라이선스\ntools/rebuild/에는 변경 소스와 기존 빌드 소스·폰트·어셈블러·압축/패치 도구를 제공합니다.\n전체 프로젝트 재현은 함께 보관되는 복구 체크포인트의 추출·번역 자산과 원본이 필요합니다.\n이 배포 ZIP만으로 원본 게임을 추출하거나 전체 개발 프로젝트가 만들어지는 것은 아닙니다.\n일반 실행/패치 적용에는 재현 소스를 실행할 필요가 없습니다. 폰트·도구 라이선스는 licenses/입니다.\n\nSHA-256\n원본: fa7e2b40093f0cc7233cc77e95bbbea2144c8183dec10446590396fffd7cda37\n결과: e1ce6e376c295336f43b4cc3b2d1ca2957f203063f53bc3a3f3558e15fc930a2\n패치: e43b4442614c0bb1a8a004b109f6bf14dedf861fcabed5d47599ad10c6d7448c\nSHA256SUMS.txt는 자신을 제외한 모든 파일을 기록합니다.\nFINAL_RELEASE_MANIFEST.json은 순환 해시를 피하도록 자신과 SHA256SUMS를 제외합니다.",
-          "createdAt": "2027-01-02T13:25:09.981Z",
           "files": [
             {
               "name": "(타임트랙스 KR v1.0A_01) Time Trax (USA) 배포문서.txt",
@@ -25433,17 +25555,21 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v1.0A",
+          "date": "2026-11-28",
+          "path": "patch-library/games/sfc-1917bad2/versions/v1.0A",
+          "description": "",
+          "createdAt": "2027-01-02T13:25:09.981Z",
+          "revision": 1,
           "serial": 1,
+          "notes": "[패치별 적용 대상]\nfiles/(타임트랙스 KR v1.0A_01) Time Trax (USA).xdelta   →   일반판(파일명 기준)\nfiles/(타임트랙스 KR v1.0A_01) Time Trax (USA) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n타임 트랙스 한글판 — 하단 안내문 잔흔 수정판\n배포명: 261128_TimeTrax_KO_02\n\n이번 수정\nSELMA 안내 패널의 한글 안내문 아래에 남아 있던 원문 PRESS ANY BUTTON의\n투명 자국74픽셀(y200)을 원래 패널 배경색으로 복원했습니다.\n한글 글꼴·번역 문장·그림자·팔레트와 게임 코드의 바이트는 이전판 그대로입니다.\n이전 ALL04와 달라진 ROM 바이트는 그래픽29, 타일맵19, 체크섬4로 총52바이트입니다.\n\n사용 방법\n1. 압축을 풀고 261128_TimeTrax_KO_02.sfc을 SFC 에뮬레이터에서 실행합니다.\n2. 원본에 직접 적용하려면 261128_TimeTrax_KO_02.xdelta을 xdelta 도구로 적용합니다.\n3. 오프라인 HTML을 쓰려면 TimeTrax_KO_Patcher.html을 로컬 브라우저에서 열고,\n   헤더 없는 미국판 원본과 동봉 xdelta를 선택합니다. 원본·패치·결과의 해시를 검사합니다.\n   HTML 내장 디코더의 Node 실행과 native xdelta 적용은 결과 전체 바이트가 일치했습니다.\n   브라우저 화면 조작·파일 선택·다운로드 완료는 별도로 검증되지 않았습니다.\n\n대상 원본: Time_Trax_USA.sfc / 1,048,576바이트 / 미국판, 헤더 없음.\n다른 지역판이나512바이트 헤더가 붙은 파일은 대상이 아닙니다.\n업데이트 전 세이브는 복사해 보관하세요. SRAM 크기는8,192바이트로 유지했습니다.\n제거하려면 이전에 보관한 ROM으로 되돌리면 됩니다. 원본 파일은 수정하지 않습니다.\n\n이번 실제 실행에서 확인한 범위\n공식 MesenCE 2.2.1 코어에서 수정 후보를 직접 실행했고 exit0,\n122.451초, 정상 Stop/Release로 종료했습니다.\n타이틀·권리 안내·옵션·SELMA 대화·단계 이동·최종 보스전·승리 이벤트·제작진·\n한글 마지막 카드와 최종 입력 대기 후120프레임까지 확인했습니다.\n제작진 진입F19064 → 끝 카드F25240 →\n입력 대기F25576 → 최종F25696입니다.\n진입에는 원작 LEVEL SKIP과 치트를 사용했고 실제 보스전은 컨트롤러 입력으로 진행했습니다.\n모든 맵을 일반적인 경로로 완주했다는 뜻은 아닙니다.\n\n폰트 수정의 실제 PNG/VRAM 판정은 reports/current/NATIVE_FONTFIX_QA.json,\n전체 배포 판정은 reports/current/RELEASE_RUNTIME_QA.json을 확인하세요.\n최종 상태: PASS_FONT_REPAIR_OFFICIAL_NATIVE_RUNTIME_BOUNDED\nscreenshots/에는 이번 수정 ROM의 서로 다른 실제 화면40장(256×224 원본)과\n4열×10행 모음1장이 있습니다. 원본 PNG는 바이트 그대로이며 모음만 표시 크기를 바꿨습니다.\n획 상태를 판단할 때는 개별 원본을1배 또는 정수배 nearest로 확인하세요.\n\n치트 조작\n일반 플레이에서 Select+Start를 약30 NMI 프레임 유지하면 메뉴가 열립니다.\n위/아래: 항목 선택 / 좌·우: 값 변경 / L·R: 페이지 전환 / B: 복귀.\n2쪽의 다음 구간·설정 저장·기본값 복원은 A로 실행합니다.\n변경값을 영구 저장하려면 설정 저장에서 A를 눌러야 합니다.\nStart+Y를 새로 누르면 체력과 시간 능력을 회복합니다.\n특수 차량 단계4/6과 비플레이 전환에서는 메뉴 진입을 막습니다.\n낙사 면역, 모든 게임오버 방지, 즉시 엔딩 기능을 보장하지 않습니다.\n\n번역 범위와 남아 있는 한계\n기존 확인된 텍스트282행과 이미지8종의 한글화를 유지합니다.\n수집 슬롯 기호 SELMA/EXTRA, 회사명·상표·권리 연도 등 보호 요소는 원문을 유지합니다.\n모든 맵의 일반 완주, 실기 호환성, 모든 적·배율·전투 조건은 미확인입니다.\nSELMA page15는 데이터/폰트 검사에 포함되지만 원본 호출 경로는 미확인입니다.\n원작 미국판의 조사된 메뉴·코드 범위에서 문자 패스워드 입력/검증은 N/A입니다.\n브라우저 UI와 실제 다운로드는 미확인이며, 이전 환경의 정책 제한을 우회하지 않았습니다.\n\n과거 증거와 이번 증거\nreports/prior_ALL03 및 reports/historical_ALL04는 해당 당시 ROM 해시를 그대로\n유지한 자료입니다. 이번 실행으로 바꿔 부르지 않았습니다.\n과거 크레딧42행 각각의 가시 픽셀 일치와, 원인 미확인으로 PASS에서 제외한\n추가37캡처의 제한도 그대로 보존합니다. 이전 인트로 추가 실행은 역사적 근거입니다.\n새 실행과 이전판 사이의 정확한 차이는 FONTFIX_TO_ALL04_IDENTITY.json에 있습니다.\ncore 생성 당시 pending 안내/QA는 reports/historical/core_creation에 보존했습니다.\n이번 설명서와 PACKAGE_QA의 변경에 맞춰 CORE_FILE_HASHES.json을 갱신했고,\nFINAL_RELEASE_MANIFEST.json 및 SHA256SUMS.txt도 최종 파일과 함께 맞췄습니다.\n\n도구와 라이선스\ntools/rebuild/에는 변경 소스와 기존 빌드 소스·폰트·어셈블러·압축/패치 도구를 제공합니다.\n전체 프로젝트 재현은 함께 보관되는 복구 체크포인트의 추출·번역 자산과 원본이 필요합니다.\n이 배포 ZIP만으로 원본 게임을 추출하거나 전체 개발 프로젝트가 만들어지는 것은 아닙니다.\n일반 실행/패치 적용에는 재현 소스를 실행할 필요가 없습니다. 폰트·도구 라이선스는 licenses/입니다.\n\nSHA-256\n원본: fa7e2b40093f0cc7233cc77e95bbbea2144c8183dec10446590396fffd7cda37\n결과: e1ce6e376c295336f43b4cc3b2d1ca2957f203063f53bc3a3f3558e15fc930a2\n패치: e43b4442614c0bb1a8a004b109f6bf14dedf861fcabed5d47599ad10c6d7448c\nSHA256SUMS.txt는 자신을 제외한 모든 파일을 기록합니다.\nFINAL_RELEASE_MANIFEST.json은 순환 해시를 피하도록 자신과 SHA256SUMS를 제외합니다.",
           "fingerprint": "330c41d3eebf158a7bf81f4215b9940e0f0f6f6cda85d4e0778f18b471ff95dc"
         }
       ],
-      "intro": "Time Trax is a 1994 action-platform video game developed by Malibu Interactive and published by Malibu Games for the Super Nintendo Entertainment System. The player controls Lambert across eight levels, apprehending enemies using a stunner weapon capable of sending them back to the future.",
-      "year": "1994",
-      "maker": "Malibu Interactive",
-      "genre": "액션 게임, 횡스크롤 게임",
-      "infoSource": "https://www.wikidata.org/wiki/Q61467449"
+      "latestVersion": "1.0A",
+      "updatedAt": "2027-01-02T13:25:09.981Z"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T13:25:09.981Z"
+  "updatedAt": "2027-01-02T16:12:33.735Z"
 }
