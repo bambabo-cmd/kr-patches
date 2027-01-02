@@ -1,15 +1,14 @@
 # 마신전생2
 
-> **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+**기종:** SFC · **최신:** v0.9.2L
 
-**기종:** SFC · **최신:** v0.9.2K
+![플레이 화면 미리보기](versions/v0.9.2L/preview/scroll-preview.gif)
 
-![플레이 화면 미리보기](versions/v0.9.2K/preview/scroll-preview.gif)
-
-[40장 모아보기 · 4×10](versions/v0.9.2K/preview/contact-sheet-4x10.png)
+[40장 모아보기 · 4×10](versions/v0.9.2L/preview/contact-sheet-4x10.png)
 
 ## 게임 소개
+
+악마와 동료가 되고 합체시키며 싸우는 슈퍼패미컴용 전략 시뮬레이션 RPG의 2편입니다.
 
 | 항목 | 내용 |
 | --- | --- |
@@ -24,11 +23,132 @@
 
 | 버전 | 배포일 | 파일 수 | 전후 비교 |
 | --- | --- | --- | --- |
+| v0.9.2L | 2027-01-02 | 10 | [비교 1](versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%8A%A4%EC%83%B7_%EB%B0%94%EB%80%90%ED%99%94%EB%A9%B4.png) · [비교 2](versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png) |
 | v0.9.2K | 2026-12-28 | 10 | [비교 1](versions/v0.9.2K/files/%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2_KR_v0.9.2K_12_SFC_261228_%EC%8A%A4%EC%83%B7_%EB%B0%94%EB%80%90%ED%99%94%EB%A9%B4.png) · [비교 2](versions/v0.9.2K/files/%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2_KR_v0.9.2K_12_SFC_261228_%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png) |
+
+## v0.9.2L
+
+**배포일:** 2027-01-02
+
+### 배포 내용
+
+    [패치별 적용 대상]
+    files/(마신전생2 KR v0.9.2L_13) Majin Tensei II - Spiral Nemesis (Japan).xdelta   →   일반판(파일명 기준)
+    files/(마신전생2 KR v0.9.2L_13) Majin Tensei II - Spiral Nemesis (Japan) 패처.html   →   일반판(파일명 기준)
+    [/적용 대상]
+    
+    *출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. 
+    *패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. 
+    
+    아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. 
+    
+    1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] 
+    2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] 
+    
+    게임명 :  마신전생 2 스파이럴 네메시스
+    제작자 :  동글이아빠
+    플랫폼 :  SFC
+    장르 :  시뮬레이션 RPG
+    패치버전 :  0.9.2L
+    
+    원본롬 정보(일본어)
+    용량   : 3,145,728 바이트 (3.00 MB)
+    MD5    : 8E21174AFB7FDCC060B71BFB7F1FEB1E
+    CRC32  : 31B2B1B4
+    
+    내용 :
+    악마와 동료가 되고 합체시키며 싸우는 슈퍼패미컴용 전략 시뮬레이션 RPG의 2편입니다.
+    
+    달라진 점
+    - 게임 속 대사와 메뉴를 한글로 옮겼습니다.
+    - 전투 후 영입 : 치트 메뉴 4쪽 마지막 항목에서 켭니다. 악마 설득 설정과는 별개입니다.
+    - 레벨업 포인트 : 나중으로 미루면 시나리오가 끝날 때 분배합니다.
+    - 이 버전에서 만든 강제 세이브(세이브스테이트)는 이전 버전에서 불러오지 마세요.
+    - 이전 버전의 강제 세이브를 이 버전에서 불러오면 그 화면의 글자가 잠시 깨져 보일 수 있으니 SRM을 써 주세요.
+    - 기존 저장 파일(SRM)은 그대로 쓸 수 있습니다. 적용 전에 따로 보관해 주세요.
+    
+    치트 메뉴 SELECT+START (전략 맵에서 길게)
+    
+    
+    __________________________________________________________
+    
+    v0.9.2L_270102
+    
+    __________________________________________________________
+    
+    아래는 버전 이력
+    
+    v0.9.2L_270102
+    - 특기, 마법, 도구 목록에서 Y로 설명을 열었을 때 목록 글자가 깨지던 문제를 고쳤습니다. (카페 제보)
+    - 보스를 이기고 지도로 돌아올 때 왼쪽에 검은 상자와 깨진 글자가 잠깐 보이던 문제를 고쳤습니다. (카페 제보) 일본판에도 있는 현상입니다.
+    
+    v0.9.2K_261228
+    - 합체 화면에서 '타천사', '지천사' 바로 뒤에 이름이 붙어 보이던 것을 띄웠습니다.
+    
+    v0.9.2J_261228
+    - 소지품 판매 목록을 위아래로 넘길 때 화면이 한순간 깨지던 문제를 고쳤습니다. (카페 제보)
+    - 적 턴이 끝나고 'PLAYER TURN'이 나올 때 글자 윗부분이 지워지던 문제를 고쳤습니다. (카페 제보)
+    - 합체에서 동료를 고르는 화면의 제목이 겹쳐 보이던 문제를 고쳤습니다. (카페 제보)
+    - 일본판도 Snes9x에서 똑같이 깨지며, 한글판에서는 나오지 않게 했습니다.
+    
+    v0.9.2I
+    - 도구 화면에서 Y를 눌렀을 때 동료 이름과 설명이 깨지던 문제를 고쳤습니다.
+    - 지도에서 이름 옆에 나오는 체력 표식과 마력·경험·레벨 등의 표식이 뭉개지던 문제를 고쳤습니다.
+    - 합체 상태창의 종족명과 성향이 깨지던 문제를 고쳤습니다.
+    - 전투 중 피해 숫자와 비명 아래에 파란 조각이 보이던 문제를 고쳤습니다.
+    - 이름 입력에서 '카렌'과 '로즈'가 멀리 떨어져 있던 것을 붙였습니다.
+    - 지형창의 글자가 다른 글자로 바뀌거나 월드맵 지명과 안내문이 섞일 수 있던 문제를 고쳤습니다.
+
+### 전후 비교
+
+<p>
+<a href="versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%8A%A4%EC%83%B7_%EB%B0%94%EB%80%90%ED%99%94%EB%A9%B4.png"><img src="versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%8A%A4%EC%83%B7_%EB%B0%94%EB%80%90%ED%99%94%EB%A9%B4.png" width="320" alt="v0.9.2L 전후 비교 1" title="(마신전생2 KR v0.9.2L_13) Majin Tensei II - Spiral Nemesis (Japan) 스샷_바뀐화면.png"></a>
+<a href="versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png"><img src="versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png" width="320" alt="v0.9.2L 전후 비교 2" title="(마신전생2 KR v0.9.2L_13) Majin Tensei II - Spiral Nemesis (Japan) 전후비교.png"></a>
+</p>
+
+### 다운로드
+
+| 종류 | 파일 | 크기 |
+| --- | --- | --- |
+| 패치 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29.xdelta) | 618.8 KiB |
+| 배포문서 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 3.3 KiB |
+| 스크린샷 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan) 스샷\_01.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01.png) | 583.7 KiB |
+| 스크린샷 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan) 스샷\_02.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02.png) | 646.3 KiB |
+| 스크린샷 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan) 스샷\_03.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03.png) | 701.4 KiB |
+| 스크린샷 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan) 스샷\_04.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04.png) | 696.5 KiB |
+| 스크린샷 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan) 스샷\_05.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05.png) | 734.8 KiB |
+| HTML 패처 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 3.0 MiB |
+
+### 스크린샷
+
+#### 스크린샷 1
+
+![스크린샷 1](versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01.png)
+
+#### 스크린샷 2
+
+![스크린샷 2](versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02.png)
+
+#### 스크린샷 3
+
+![스크린샷 3](versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03.png)
+
+#### 스크린샷 4
+
+![스크린샷 4](versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04.png)
+
+#### 스크린샷 5
+
+![스크린샷 5](versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05.png)
+
 
 ## v0.9.2K
 
 **배포일:** 2026-12-28
+
+![플레이 화면 미리보기](versions/v0.9.2K/preview/scroll-preview.gif)
+
+[40장 모아보기 · 4×10](versions/v0.9.2K/preview/contact-sheet-4x10.png)
 
 ### 배포 내용
 
