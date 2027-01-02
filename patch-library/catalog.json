@@ -21920,22 +21920,15 @@
       "updatedAt": "2027-01-02T11:00:01.267Z"
     },
     {
+      "intro": "섀도우 댄서는 세가가 1990년에 낸 메가드라이브용 액션 게임입니다. 닌자가 충견 야마토와 함께 범죄 조직에 맞서 싸웁니다.",
+      "genre": "액션",
       "id": "md-8e982e10",
       "title": "쉐도우댄서",
       "platform": "MD",
       "aliases": [],
-      "latestVersion": "1.0C",
-      "updatedAt": "2027-01-02T11:03:10.258Z",
       "versions": [
         {
           "version": "1.0C",
-          "revisionId": "v1.0C",
-          "revision": 1,
-          "date": "2027-01-02",
-          "path": "patch-library/games/md-8e982e10/versions/v1.0C",
-          "description": "",
-          "notes": "이전 버전 스크린샷 · 1번 v1.0B, 2번 v1.0B, 3번 v1.0B, 4번 v1.0B, 5번 v1.0B\n\n[패치별 적용 대상]\nfiles/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World).xdelta   →   일반판(파일명 기준)\nfiles/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 패처.html   →   일반판(파일명 기준)\nfiles/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World)-2.xdelta   →   일반판(파일명 기준)\nfiles/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 패처-2.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  섀도우 댄서 - 더 시크릿 오브 시노비\n제작자 :  동글이아빠\n플랫폼 :  MD\n장르 :  액션\n패치버전 :  1.0C\n\n원본롬 정보(일본·북미·유럽 공통)\n용량   : 524,288 바이트 (0.50 MB)\nMD5    : 1F2A9F322E770BE0A3CC2AABDF8BC575\nCRC32  : EBE9AD10\n\n내용 :\n섀도우 댄서는 세가가 1990년에 낸 메가드라이브용 액션 게임입니다. 닌자가 충견 야마토와 함께 범죄 조직에 맞서 싸웁니다.\n\n달라진 점\n- 타이틀, 메뉴, 이야기 문구를 한글로 바꿨습니다.\n- 편의기능에서 12가지 항목을 바꿀 수 있습니다.\n\n편의기능 일시정지 중 A\n즉시 회복 일시정지 중 C\n\n\n__________________________________________________________\n\nv1.0C_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0C_270102\n- 편의기능 창 왼쪽 위의 깨진 조각과, 창을 닫을 때 화면이 잠깐 깨져 보이던 것을 고쳤습니다.\n\nv1.0B_261115\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
-          "createdAt": "2027-01-02T11:03:10.258Z",
           "files": [
             {
               "name": "(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World).xdelta",
@@ -22052,14 +22045,136 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v1.0C",
+          "date": "2027-01-02",
+          "path": "patch-library/games/md-8e982e10/versions/v1.0C",
+          "description": "",
+          "createdAt": "2027-01-02T11:03:10.258Z",
+          "revision": 1,
           "serial": 14,
+          "notes": "이전 버전 스크린샷 · 1번 v1.0B, 2번 v1.0B, 3번 v1.0B, 4번 v1.0B, 5번 v1.0B\n\n[패치별 적용 대상]\nfiles/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World).xdelta   →   일반판(파일명 기준)\nfiles/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 패처.html   →   일반판(파일명 기준)\nfiles/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World)-2.xdelta   →   일반판(파일명 기준)\nfiles/(쉐도우댄서 KR v1.0C_14) Shadow Dancer - The Secret of Shinobi (World) 패처-2.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  섀도우 댄서 - 더 시크릿 오브 시노비\n제작자 :  동글이아빠\n플랫폼 :  MD\n장르 :  액션\n패치버전 :  1.0C\n\n원본롬 정보(일본·북미·유럽 공통)\n용량   : 524,288 바이트 (0.50 MB)\nMD5    : 1F2A9F322E770BE0A3CC2AABDF8BC575\nCRC32  : EBE9AD10\n\n내용 :\n섀도우 댄서는 세가가 1990년에 낸 메가드라이브용 액션 게임입니다. 닌자가 충견 야마토와 함께 범죄 조직에 맞서 싸웁니다.\n\n달라진 점\n- 타이틀, 메뉴, 이야기 문구를 한글로 바꿨습니다.\n- 편의기능에서 12가지 항목을 바꿀 수 있습니다.\n\n편의기능 일시정지 중 A\n즉시 회복 일시정지 중 C\n\n\n__________________________________________________________\n\nv1.0C_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0C_270102\n- 편의기능 창 왼쪽 위의 깨진 조각과, 창을 닫을 때 화면이 잠깐 깨져 보이던 것을 고쳤습니다.\n\nv1.0B_261115\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
           "fingerprint": "21b3f47cdb05afe32ba19548fa8f3db0ad79d84e323e9c9c1d82e58f76639d07"
         }
       ],
-      "intro": "섀도우 댄서는 세가가 1990년에 낸 메가드라이브용 액션 게임입니다. 닌자가 충견 야마토와 함께 범죄 조직에 맞서 싸웁니다.",
-      "genre": "액션"
+      "latestVersion": "1.0C",
+      "updatedAt": "2027-01-02T11:03:10.258Z"
+    },
+    {
+      "id": "nds-b007e597",
+      "title": "다마고치 푸치푸치상점2 단골대환영",
+      "platform": "NDS",
+      "aliases": [],
+      "latestVersion": "0.8.6A",
+      "updatedAt": "2027-01-02T11:04:12.464Z",
+      "versions": [
+        {
+          "version": "0.8.6A",
+          "revisionId": "v0.8.6A",
+          "revision": 1,
+          "date": "2027-01-02",
+          "path": "patch-library/games/nds-b007e597/versions/v0.8.6A",
+          "description": "",
+          "notes": "이전 버전 스크린샷 · 1번 v0.8.6, 2번 v0.8.6, 3번 v0.8.6, 4번 v0.8.6, 5번 v0.8.6\n\n[패치별 적용 대상]\nfiles/(다마고치 푸치푸치상점 2 KR v0.8.6A_14) Tamagotch no Puchi Puchi Omisetchi - Gohiiki Ni (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(다마고치 푸치푸치상점 2 KR v0.8.6A_14) Tamagotch no Puchi Puchi Omisetchi - Gohiiki Ni (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  다마고치 푸치푸치 상점 2\n제작자 :  동글이아빠\n플랫폼 :  NDS\n장르 :  시뮬레이션\n패치버전 :  0.8.6A\n\n원본롬 정보(일본어)\n용량   : 67,108,864 바이트 (64.00 MB)\nMD5    : 51AACA7CB24340CEB30C09ABD1899338\nCRC32  : 7FA09738\n\n내용 :\n다마고치 친구들과 함께 푸치푸치 몰에서 열두 가지 가게를 꾸려 가는 터치 조작 게임입니다.\n\n달라진 점\n- 손님 주문을 받아 케이크, 꽃다발, 햄버거 등을 만들고, 가게를 로열로 키우면 엔딩이 나옵니다.\n- 대사, 메뉴, 도구 설명, 그림 글자까지 한글로 나옵니다.\n- 편의기능에서 소지금 최대 고정과 수입 배수(1배에서 30배)를 고를 수 있습니다.\n- 원작에는 스태프롤과 끝 화면이 없습니다. 엔딩이 끝나면 타이틀로 돌아갑니다.\n- 이전 한글판(v0.8.5, R11)의 게임 내 저장 파일을 그대로 쓸 수 있습니다. 강제 저장(세이브스테이트)은 이어 쓰지 말고 게임 내 저장으로 불러오세요.\n\n편의기능 SELECT+START\n연결 없는 선물·사진 복사 SELECT (앨범, 선물 화면)\n\n\n__________________________________________________________\n\nv0.8.6A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.6A_270102\n- 말풍선이 떠 있을 때 편의 기능 창을 열었다 닫으면 말풍선 모양이 깨지던 것을 고쳤습니다.\n\nv0.8.6_261229\n- 돌봄방의 비밀 탭에 \"연주\"라고 잘못 적힌 \"암호\"를 바로잡았습니다.\n- 타이틀의 \"마에치\", \"메에치\"를 \"마메치\", \"메메치\"로 고쳤습니다.\n- 케이크 가게 크림 봉지의 \"우유\"를 \"민트\"로 고치고, 다른 봉지 이름 옆에 남은 일본어 획을 지웠습니다.\n- 병원 공연장의 \"몸조심하세요\" 아래에 남아 있던 일본어 획을 지우고 글자를 크게 다시 그렸습니다.\n- 가게 평가의 조언 글이 상자 왼쪽 밖으로 넘치던 것을 고쳤습니다.\n- 잘려 있던 \"완성♡\"의 하트와 \"단골 카드\" 제목을 고쳤습니다.\n- 버튼과 안내창에서 왼쪽으로 치우쳐 있던 글자를 가운데로 맞췄습니다.\n- SELECT 메뉴와 편의기능 창을 닫을 때 화면의 그림이 잠깐 사라지던 것을 고쳤습니다.\n- 저장 칸 안내의 벌어진 간격과 어색한 줄바꿈을 다듬었습니다.",
+          "createdAt": "2027-01-02T11:04:12.464Z",
+          "files": [
+            {
+              "name": "(다마고치 푸치푸치상점 2 KR v0.8.6A_14) Tamagotch no Puchi Puchi Omisetchi - Gohiiki Ni (Japan).xdelta",
+              "path": "patch-library/games/nds-b007e597/versions/v0.8.6A/files/(다마고치 푸치푸치상점 2 KR v0.8.6A_14) Tamagotch no Puchi Puchi Omisetchi - Gohiiki Ni (Japan).xdelta",
+              "size": 1052784,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(다마고치 푸치푸치상점 2 KR v0.8.6A_14) Tamagotch no Puchi Puchi Omisetchi - Gohiiki Ni (Japan) 패처.html",
+              "path": "patch-library/games/nds-b007e597/versions/v0.8.6A/files/(다마고치 푸치푸치상점 2 KR v0.8.6A_14) Tamagotch no Puchi Puchi Omisetchi - Gohiiki Ni (Japan) 패처.html",
+              "size": 3703961,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(다마고치 푸치푸치상점 2 KR v0.8.6A_14) Tamagotch no Puchi Puchi Omisetchi - Gohiiki Ni (Japan)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(다마고치 푸치푸치상점 2 KR v0.8.6A_14) Tamagotch no Puchi Puchi Omisetchi - Gohiiki Ni (Japan) 배포문서.txt",
+              "path": "patch-library/games/nds-b007e597/versions/v0.8.6A/files/(다마고치 푸치푸치상점 2 KR v0.8.6A_14) Tamagotch no Puchi Puchi Omisetchi - Gohiiki Ni (Japan) 배포문서.txt",
+              "size": 2907,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  다마고치 푸치푸치 상점 2\n제작자 :  동글이아빠\n플랫폼 :  NDS\n장르 :  시뮬레이션\n패치버전 :  0.8.6A\n\n원본롬 정보(일본어)\n용량   : 67,108,864 바이트 (64.00 MB)\nMD5    : 51AACA7CB24340CEB30C09ABD1899338\nCRC32  : 7FA09738\n\n내용 :\n다마고치 친구들과 함께 푸치푸치 몰에서 열두 가지 가게를 꾸려 가는 터치 조작 게임입니다.\n\n달라진 점\n- 손님 주문을 받아 케이크, 꽃다발, 햄버거 등을 만들고, 가게를 로열로 키우면 엔딩이 나옵니다.\n- 대사, 메뉴, 도구 설명, 그림 글자까지 한글로 나옵니다.\n- 편의기능에서 소지금 최대 고정과 수입 배수(1배에서 30배)를 고를 수 있습니다.\n- 원작에는 스태프롤과 끝 화면이 없습니다. 엔딩이 끝나면 타이틀로 돌아갑니다.\n- 이전 한글판(v0.8.5, R11)의 게임 내 저장 파일을 그대로 쓸 수 있습니다. 강제 저장(세이브스테이트)은 이어 쓰지 말고 게임 내 저장으로 불러오세요.\n\n편의기능 SELECT+START\n연결 없는 선물·사진 복사 SELECT (앨범, 선물 화면)\n\n\n__________________________________________________________\n\nv0.8.6A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.6A_270102\n- 말풍선이 떠 있을 때 편의 기능 창을 열었다 닫으면 말풍선 모양이 깨지던 것을 고쳤습니다.\n\nv0.8.6_261229\n- 돌봄방의 비밀 탭에 \"연주\"라고 잘못 적힌 \"암호\"를 바로잡았습니다.\n- 타이틀의 \"마에치\", \"메에치\"를 \"마메치\", \"메메치\"로 고쳤습니다.\n- 케이크 가게 크림 봉지의 \"우유\"를 \"민트\"로 고치고, 다른 봉지 이름 옆에 남은 일본어 획을 지웠습니다.\n- 병원 공연장의 \"몸조심하세요\" 아래에 남아 있던 일본어 획을 지우고 글자를 크게 다시 그렸습니다.\n- 가게 평가의 조언 글이 상자 왼쪽 밖으로 넘치던 것을 고쳤습니다.\n- 잘려 있던 \"완성♡\"의 하트와 \"단골 카드\" 제목을 고쳤습니다.\n- 버튼과 안내창에서 왼쪽으로 치우쳐 있던 글자를 가운데로 맞췄습니다.\n- SELECT 메뉴와 편의기능 창을 닫을 때 화면의 그림이 잠깐 사라지던 것을 고쳤습니다.\n- 저장 칸 안내의 벌어진 간격과 어색한 줄바꿈을 다듬었습니다.\n"
+            },
+            {
+              "name": "(다마고치 푸치푸치상점 2 KR v0.8.6A_14) Tamagotch no Puchi Puchi Omisetchi - Gohiiki Ni (Japan) 전후비교.png",
+              "path": "patch-library/games/nds-b007e597/versions/v0.8.6A/files/(다마고치 푸치푸치상점 2 KR v0.8.6A_14) Tamagotch no Puchi Puchi Omisetchi - Gohiiki Ni (Japan) 전후비교.png",
+              "size": 72499,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(다마고치 푸치푸치상점 2 KR v0.8.6A_14) Tamagotch no Puchi Puchi Omisetchi - Gohiiki Ni (Japan) 전후비교.gif",
+              "path": "patch-library/games/nds-b007e597/versions/v0.8.6A/files/(다마고치 푸치푸치상점 2 KR v0.8.6A_14) Tamagotch no Puchi Puchi Omisetchi - Gohiiki Ni (Japan) 전후비교.gif",
+              "size": 121093,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(다마고치 푸치푸치상점 2 KR v0.8.6A_14) Tamagotch no Puchi Puchi Omisetchi - Gohiiki Ni (Japan) 스샷_01_000-020_출처v0.8.6.png",
+              "path": "patch-library/games/nds-b007e597/versions/v0.8.6A/files/(다마고치 푸치푸치상점 2 KR v0.8.6A_14) Tamagotch no Puchi Puchi Omisetchi - Gohiiki Ni (Japan) 스샷_01_000-020_출처v0.8.6.png",
+              "size": 821904,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "(다마고치 푸치푸치상점 2 KR v0.8.6A_14) Tamagotch no Puchi Puchi Omisetchi - Gohiiki Ni (Japan) 스샷_02_020-040_출처v0.8.6.png",
+              "path": "patch-library/games/nds-b007e597/versions/v0.8.6A/files/(다마고치 푸치푸치상점 2 KR v0.8.6A_14) Tamagotch no Puchi Puchi Omisetchi - Gohiiki Ni (Japan) 스샷_02_020-040_출처v0.8.6.png",
+              "size": 740671,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(다마고치 푸치푸치상점 2 KR v0.8.6A_14) Tamagotch no Puchi Puchi Omisetchi - Gohiiki Ni (Japan) 스샷_03_040-060_출처v0.8.6.png",
+              "path": "patch-library/games/nds-b007e597/versions/v0.8.6A/files/(다마고치 푸치푸치상점 2 KR v0.8.6A_14) Tamagotch no Puchi Puchi Omisetchi - Gohiiki Ni (Japan) 스샷_03_040-060_출처v0.8.6.png",
+              "size": 787926,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(다마고치 푸치푸치상점 2 KR v0.8.6A_14) Tamagotch no Puchi Puchi Omisetchi - Gohiiki Ni (Japan) 스샷_04_060-080_출처v0.8.6.png",
+              "path": "patch-library/games/nds-b007e597/versions/v0.8.6A/files/(다마고치 푸치푸치상점 2 KR v0.8.6A_14) Tamagotch no Puchi Puchi Omisetchi - Gohiiki Ni (Japan) 스샷_04_060-080_출처v0.8.6.png",
+              "size": 992109,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(다마고치 푸치푸치상점 2 KR v0.8.6A_14) Tamagotch no Puchi Puchi Omisetchi - Gohiiki Ni (Japan) 스샷_05_080-100_출처v0.8.6.png",
+              "path": "patch-library/games/nds-b007e597/versions/v0.8.6A/files/(다마고치 푸치푸치상점 2 KR v0.8.6A_14) Tamagotch no Puchi Puchi Omisetchi - Gohiiki Ni (Japan) 스샷_05_080-100_출처v0.8.6.png",
+              "size": 892054,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/nds-b007e597/versions/v0.8.6A/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/nds-b007e597/versions/v0.8.6A/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/nds-b007e597/versions/v0.8.6A/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 14,
+          "fingerprint": "dfe63c2810cebc92dcc1de0ce47fd54c15b32b30236abb19d45759686140fbea"
+        }
+      ],
+      "intro": "다마고치 친구들과 함께 푸치푸치 몰에서 열두 가지 가게를 꾸려 가는 터치 조작 게임입니다.",
+      "genre": "시뮬레이션"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T11:03:10.258Z"
+  "updatedAt": "2027-01-02T11:04:12.464Z"
 }

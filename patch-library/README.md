@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 184개 · 배포 201개**
+**작품 185개 · 배포 202개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -66,6 +66,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | NDS | [곤충워즈](games/nds-cbf3e48f/README.md) | v0.8.4 | 2026-12-29 |
 | NDS | [너의 용사](games/nds-583ab5fd/README.md) | v0.8.9B | 2026-12-28 |
 | NDS | [다마고치 앗파레 무지게 모험](games/nds-adee5369/README.md) | v0.8.1 | 2026-12-28 |
+| NDS | [다마고치 푸치푸치상점2 단골대환영](games/nds-b007e597/README.md) | v0.8.6A | 2027-01-02 |
 | NDS | [던전오브윈다리아](games/nds-6ab25839/README.md) | v0.8.1 | 2026-12-30 |
 | NDS | [매지컬 스타사인](games/nds-c7654717/README.md) | v0.8.6 | 2026-12-30 |
 | NDS | [메탈맥스2리로디드](games/nds-0b12421b/README.md) | v0.8.7D | 2026-12-26 |
