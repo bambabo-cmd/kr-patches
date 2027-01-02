@@ -1,13 +1,18 @@
 # 헤라클레스의 모험
 
-> **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+**기종:** PS1 · **최신:** v0.8.6C
 
-**기종:** PS1 · **최신:** v0.8.6
+![플레이 화면 미리보기](versions/v0.8.6C/preview/scroll-preview.gif)
 
-![플레이 화면 미리보기](versions/v0.8.6/preview/scroll-preview.gif)
+[40장 모아보기 · 4×10](versions/v0.8.6C/preview/contact-sheet-4x10.png)
 
-[40장 모아보기 · 4×10](versions/v0.8.6/preview/contact-sheet-4x10.png)
+## 게임 소개
+
+1997년에 나온 액션 어드벤처 게임의 일본판입니다. 헤라클레스, 이아손, 아탈란테 가운데 한 명을 골라 하데스에게 잡혀간 페르세포네를 구하러 고대 그리스를 여행합니다. 두 사람이 함께 할 수 있습니다.
+
+| 항목 | 내용 |
+| --- | --- |
+| 장르 | 액션 어드벤처 |
 
 [전체 작품 목록](../../README.md)
 
@@ -15,11 +20,130 @@
 
 | 버전 | 배포일 | 파일 수 | 전후 비교 |
 | --- | --- | --- | --- |
+| v0.8.6C | 2027-01-02 | 10 | [비교 1](versions/v0.8.6C/files/%28%ED%97%A4%EB%9D%BC%ED%81%B4%EB%A0%88%EC%8A%A4%EC%9D%98%20%EB%AA%A8%ED%97%98%20KR%20v0.8.6C_15%29%20Herc%27s%20Adventures%20%28USA%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png) · [비교 2](versions/v0.8.6C/files/%28%ED%97%A4%EB%9D%BC%ED%81%B4%EB%A0%88%EC%8A%A4%EC%9D%98%20%EB%AA%A8%ED%97%98%20KR%20v0.8.6C_15%29%20Herc%27s%20Adventures%20%28USA%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.gif) |
 | v0.8.6 | 2026-12-29 | 10 | [비교 1](versions/v0.8.6/files/%ED%97%A4%EB%9D%BC%ED%81%B4%EB%A0%88%EC%8A%A4%EC%9D%98%EB%AA%A8%ED%97%98_KR_v0.8.6_12_PS1_261229_%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png) |
+
+## v0.8.6C
+
+**배포일:** 2027-01-02
+
+### 배포 내용
+
+    이전 버전 스크린샷 · 1번 v0.8.6, 2번 v0.8.6, 3번 v0.8.6, 4번 v0.8.6, 5번 v0.8.6
+    
+    [패치별 적용 대상]
+    files/(헤라클레스의 모험 KR v0.8.6C_15) Herc's Adventures (USA).xdelta   →   일반판(파일명 기준)
+    files/(헤라클레스의 모험 KR v0.8.6C_15) Herc's Adventures (USA) 패처.html   →   일반판(파일명 기준)
+    [/적용 대상]
+    
+    *출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. 
+    *패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. 
+    
+    아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. 
+    
+    1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] 
+    2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] 
+    
+    게임명 :  헤라클레스의 모험
+    제작자 :  동글이아빠
+    플랫폼 :  PS1
+    장르 :  액션 어드벤처
+    패치버전 :  0.8.6C
+    
+    원본롬 정보(일본어)
+    Herc's Adventures - Hercules no Daibouken (Japan).bin (SLPS-01061)
+    용량   : 356,713,728 바이트 (340.19 MB)
+    MD5    : 88AE9F9D589A1F37BEE1E4172EE832C4
+    CRC32  : 620A93D2
+    
+    내용 :
+    1997년에 나온 액션 어드벤처 게임의 일본판입니다. 헤라클레스, 이아손, 아탈란테 가운데 한 명을 골라 하데스에게 잡혀간 페르세포네를 구하러 고대 그리스를 여행합니다. 두 사람이 함께 할 수 있습니다.
+    
+    달라진 점
+    - SELECT+START 치트·편의 메뉴
+      자막 방향, 기력·금화·소모품 무한, 체력·기력 회복, 지역 이동, 공격·방어·금화 배수, 대사·전투·이동 속도
+    - 메뉴와 대사, 영상 자막, 지도, 간판까지 한글로 나옵니다.
+    - 이전 한글판에서 저장한 메모리 카드는 그대로 쓸 수 있습니다. 강제 저장(세이브스테이트)은 이어 쓰지 말고 게임 안의 저장으로 불러오세요.
+    
+    치트·편의 메뉴 SELECT+START (L1/R1로 쪽 전환)
+    즉시 회복 START+□
+    
+    
+    __________________________________________________________
+    
+    v0.8.6C_270102
+    
+    __________________________________________________________
+    
+    아래는 버전 이력
+    
+    v0.8.6C_270102
+    - START를 누른 채 □를 눌러 회복하면 그림이 많은 넓은 구역에서 게임이 멈추던 문제를 고쳤습니다.
+    
+    v0.8.6B_270102
+    - 메두사로 가는 물길을 헤엄칠 때 게임이 멈추던 문제를 막았습니다.
+    - 물체가 많이 나와 메모리가 꽉 차면 게임이 멈출 수 있던 문제를 고쳤습니다.
+    
+    v0.8.6A_270101
+    - 그림 조각이 깨져 읽히면 화면이 어두워지고 오프닝으로 돌아가던 문제를 막았습니다.
+    
+    v0.8.6_261229
+    - 영어로 남아 있던 간판과 그림 글자(저승, 갈림길 표지판, 가게 간판, 제작진 방 등)를 한글로 바꾸고 글자 모양을 다듬었습니다.
+    - 일부 구역에서 오래 돌아다니면 게임이 멈추던 문제를 고쳤습니다.
+    - 방어 30배에서 피해와 상태 이상을 받지 않게 고쳤습니다.
+    - 회복 조합키로 전투 중에도 상태 이상까지 풀리게 고쳤습니다.
+    - 말풍선 위치가 어긋나던 문제를 고쳤습니다.
+
+### 전후 비교
+
+<p>
+<a href="versions/v0.8.6C/files/%28%ED%97%A4%EB%9D%BC%ED%81%B4%EB%A0%88%EC%8A%A4%EC%9D%98%20%EB%AA%A8%ED%97%98%20KR%20v0.8.6C_15%29%20Herc%27s%20Adventures%20%28USA%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png"><img src="versions/v0.8.6C/files/%28%ED%97%A4%EB%9D%BC%ED%81%B4%EB%A0%88%EC%8A%A4%EC%9D%98%20%EB%AA%A8%ED%97%98%20KR%20v0.8.6C_15%29%20Herc%27s%20Adventures%20%28USA%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.png" width="320" alt="v0.8.6C 전후 비교 1" title="(헤라클레스의 모험 KR v0.8.6C_15) Herc&#39;s Adventures (USA) 전후비교.png"></a>
+<a href="versions/v0.8.6C/files/%28%ED%97%A4%EB%9D%BC%ED%81%B4%EB%A0%88%EC%8A%A4%EC%9D%98%20%EB%AA%A8%ED%97%98%20KR%20v0.8.6C_15%29%20Herc%27s%20Adventures%20%28USA%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.gif"><img src="versions/v0.8.6C/files/%28%ED%97%A4%EB%9D%BC%ED%81%B4%EB%A0%88%EC%8A%A4%EC%9D%98%20%EB%AA%A8%ED%97%98%20KR%20v0.8.6C_15%29%20Herc%27s%20Adventures%20%28USA%29%20%EC%A0%84%ED%9B%84%EB%B9%84%EA%B5%90.gif" width="320" alt="v0.8.6C 전후 비교 2" title="(헤라클레스의 모험 KR v0.8.6C_15) Herc&#39;s Adventures (USA) 전후비교.gif"></a>
+</p>
+
+### 다운로드
+
+| 종류 | 파일 | 크기 |
+| --- | --- | --- |
+| 패치 | [(헤라클레스의 모험 KR v0.8.6C\_15) Herc's Adventures (USA).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-a4c2cc92/versions/v0.8.6C/files/%28%ED%97%A4%EB%9D%BC%ED%81%B4%EB%A0%88%EC%8A%A4%EC%9D%98%20%EB%AA%A8%ED%97%98%20KR%20v0.8.6C_15%29%20Herc%27s%20Adventures%20%28USA%29.xdelta) | 5.4 MiB |
+| HTML 패처 | [(헤라클레스의 모험 KR v0.8.6C\_15) Herc's Adventures (USA) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-a4c2cc92/versions/v0.8.6C/files/%28%ED%97%A4%EB%9D%BC%ED%81%B4%EB%A0%88%EC%8A%A4%EC%9D%98%20%EB%AA%A8%ED%97%98%20KR%20v0.8.6C_15%29%20Herc%27s%20Adventures%20%28USA%29%20%ED%8C%A8%EC%B2%98.html) | 10.3 MiB |
+| 배포문서 | [(헤라클레스의 모험 KR v0.8.6C\_15) Herc's Adventures (USA) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-a4c2cc92/versions/v0.8.6C/files/%28%ED%97%A4%EB%9D%BC%ED%81%B4%EB%A0%88%EC%8A%A4%EC%9D%98%20%EB%AA%A8%ED%97%98%20KR%20v0.8.6C_15%29%20Herc%27s%20Adventures%20%28USA%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 2.8 KiB |
+| 스크린샷 | [(헤라클레스의 모험 KR v0.8.6C\_15) Herc's Adventures (USA) 스샷\_01\_000-020\_출처v0.8.6.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-a4c2cc92/versions/v0.8.6C/files/%28%ED%97%A4%EB%9D%BC%ED%81%B4%EB%A0%88%EC%8A%A4%EC%9D%98%20%EB%AA%A8%ED%97%98%20KR%20v0.8.6C_15%29%20Herc%27s%20Adventures%20%28USA%29%20%EC%8A%A4%EC%83%B7_01_000-020_%EC%B6%9C%EC%B2%98v0.8.6.png) | 4.9 MiB |
+| 스크린샷 | [(헤라클레스의 모험 KR v0.8.6C\_15) Herc's Adventures (USA) 스샷\_02\_020-040\_출처v0.8.6.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-a4c2cc92/versions/v0.8.6C/files/%28%ED%97%A4%EB%9D%BC%ED%81%B4%EB%A0%88%EC%8A%A4%EC%9D%98%20%EB%AA%A8%ED%97%98%20KR%20v0.8.6C_15%29%20Herc%27s%20Adventures%20%28USA%29%20%EC%8A%A4%EC%83%B7_02_020-040_%EC%B6%9C%EC%B2%98v0.8.6.png) | 7.2 MiB |
+| 스크린샷 | [(헤라클레스의 모험 KR v0.8.6C\_15) Herc's Adventures (USA) 스샷\_03\_040-060\_출처v0.8.6.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-a4c2cc92/versions/v0.8.6C/files/%28%ED%97%A4%EB%9D%BC%ED%81%B4%EB%A0%88%EC%8A%A4%EC%9D%98%20%EB%AA%A8%ED%97%98%20KR%20v0.8.6C_15%29%20Herc%27s%20Adventures%20%28USA%29%20%EC%8A%A4%EC%83%B7_03_040-060_%EC%B6%9C%EC%B2%98v0.8.6.png) | 7.2 MiB |
+| 스크린샷 | [(헤라클레스의 모험 KR v0.8.6C\_15) Herc's Adventures (USA) 스샷\_04\_060-080\_출처v0.8.6.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-a4c2cc92/versions/v0.8.6C/files/%28%ED%97%A4%EB%9D%BC%ED%81%B4%EB%A0%88%EC%8A%A4%EC%9D%98%20%EB%AA%A8%ED%97%98%20KR%20v0.8.6C_15%29%20Herc%27s%20Adventures%20%28USA%29%20%EC%8A%A4%EC%83%B7_04_060-080_%EC%B6%9C%EC%B2%98v0.8.6.png) | 6.7 MiB |
+| 스크린샷 | [(헤라클레스의 모험 KR v0.8.6C\_15) Herc's Adventures (USA) 스샷\_05\_080-100\_출처v0.8.6.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-a4c2cc92/versions/v0.8.6C/files/%28%ED%97%A4%EB%9D%BC%ED%81%B4%EB%A0%88%EC%8A%A4%EC%9D%98%20%EB%AA%A8%ED%97%98%20KR%20v0.8.6C_15%29%20Herc%27s%20Adventures%20%28USA%29%20%EC%8A%A4%EC%83%B7_05_080-100_%EC%B6%9C%EC%B2%98v0.8.6.png) | 5.0 MiB |
+
+### 스크린샷
+
+#### 스크린샷 1
+
+![스크린샷 1](versions/v0.8.6C/files/%28%ED%97%A4%EB%9D%BC%ED%81%B4%EB%A0%88%EC%8A%A4%EC%9D%98%20%EB%AA%A8%ED%97%98%20KR%20v0.8.6C_15%29%20Herc%27s%20Adventures%20%28USA%29%20%EC%8A%A4%EC%83%B7_01_000-020_%EC%B6%9C%EC%B2%98v0.8.6.png)
+
+#### 스크린샷 2
+
+![스크린샷 2](versions/v0.8.6C/files/%28%ED%97%A4%EB%9D%BC%ED%81%B4%EB%A0%88%EC%8A%A4%EC%9D%98%20%EB%AA%A8%ED%97%98%20KR%20v0.8.6C_15%29%20Herc%27s%20Adventures%20%28USA%29%20%EC%8A%A4%EC%83%B7_02_020-040_%EC%B6%9C%EC%B2%98v0.8.6.png)
+
+#### 스크린샷 3
+
+![스크린샷 3](versions/v0.8.6C/files/%28%ED%97%A4%EB%9D%BC%ED%81%B4%EB%A0%88%EC%8A%A4%EC%9D%98%20%EB%AA%A8%ED%97%98%20KR%20v0.8.6C_15%29%20Herc%27s%20Adventures%20%28USA%29%20%EC%8A%A4%EC%83%B7_03_040-060_%EC%B6%9C%EC%B2%98v0.8.6.png)
+
+#### 스크린샷 4
+
+![스크린샷 4](versions/v0.8.6C/files/%28%ED%97%A4%EB%9D%BC%ED%81%B4%EB%A0%88%EC%8A%A4%EC%9D%98%20%EB%AA%A8%ED%97%98%20KR%20v0.8.6C_15%29%20Herc%27s%20Adventures%20%28USA%29%20%EC%8A%A4%EC%83%B7_04_060-080_%EC%B6%9C%EC%B2%98v0.8.6.png)
+
+#### 스크린샷 5
+
+![스크린샷 5](versions/v0.8.6C/files/%28%ED%97%A4%EB%9D%BC%ED%81%B4%EB%A0%88%EC%8A%A4%EC%9D%98%20%EB%AA%A8%ED%97%98%20KR%20v0.8.6C_15%29%20Herc%27s%20Adventures%20%28USA%29%20%EC%8A%A4%EC%83%B7_05_080-100_%EC%B6%9C%EC%B2%98v0.8.6.png)
+
 
 ## v0.8.6
 
 **배포일:** 2026-12-29
+
+![플레이 화면 미리보기](versions/v0.8.6/preview/scroll-preview.gif)
+
+[40장 모아보기 · 4×10](versions/v0.8.6/preview/contact-sheet-4x10.png)
 
 ### 배포 내용
 
