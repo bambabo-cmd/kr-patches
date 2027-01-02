@@ -1287,13 +1287,6 @@
       "versions": [
         {
           "version": "0.8.1C",
-          "revisionId": "v0.8.1C",
-          "revision": 1,
-          "date": "2027-01-02",
-          "path": "patch-library/games/sfc-12d9f8a1/versions/v0.8.1C",
-          "description": "",
-          "notes": "이전 버전 스크린샷 · 1번 v0.8r4, 2번 v0.8r4, 3번 v0.8r4, 4번 v0.8r4, 5번 v0.8r4\n\n[패치별 적용 대상]\nfiles/(기동전사 Z건담 KR v0.8.1C_08) Kidou Senshi Z Gundam - Away to the Newtype (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(기동전사 Z건담 KR v0.8.1C_08) Kidou Senshi Z Gundam - Away to the Newtype (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  기동전사 Z 건담 어웨이 투 더 뉴타입\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  시뮬레이션\n패치버전 :  0.8.1C\n\n원본롬 정보(일본어)\n용량   : 3,145,728 바이트 (3.00 MB)\nMD5    : 8DD0B3F2C3DA8A8B0FEDF9ACD03BB80E\nCRC32  : 61ABD015\n\n내용 :\n애니메이션 \"기동전사 Z 건담\"을 바탕으로 한 슈퍼패미컴용 게임입니다. 전술 지도에서 모빌슈트를 움직이고, 장거리 사격과 근접전으로 적과 싸웁니다.\n\n달라진 점\n- 게임 속 대사와 메뉴를 한글로 옮겼습니다.\n- SELECT+START 편의기능 메뉴(아군 차례의 전술 지도에서 열림)\n  1쪽 : 공격 배수, 방어 배수, 경험치 배수, 소모품 유지, 이동 비용 없음\n  2쪽 : 이동력, 공격 사거리, 이동 속도, 근접전 속도, 대사 속도\n- 공격 배수 20은 적의 에너지를 1만 남기고, 30은 유효타로 바로 격추합니다.\n- 방어 배수 30은 전투 피해를 모두 무효로 만듭니다.\n- START+Y를 누르면 선택한 기체나 커서 아래의 아군 기체 한 대, 또는 장거리 전투 중인 기체의 에너지가 가득 찹니다. 격추된 기체는 되살리지 않습니다.\n- 처음에는 모든 배수가 1이고 유지와 비용 면제는 꺼져 있습니다. 설정은 세 저장 슬롯이 함께 씁니다.\n- 기존 저장 파일(.srm)은 이름을 새 롬에 맞춰 이어 쓰고, 이전 판의 강제 저장은 쓰지 마세요.\n\n편의기능 SELECT+START (전술 지도에서 약 0.33초)\n즉시 회복 START+Y (기체 한 대)\n\n\n__________________________________________________________\n\nv0.8.1C_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.1C_270102\n- 장거리 전투의 공격 차례와 무기를 고르는 창에서 Start+Y 회복이 듣지 않던 문제를 고쳤습니다. 이제 공격과 방어 차례 모두 회복합니다.\n- 방향키를 누르고 있으면 Start+Y 회복이 듣지 않던 문제를 고쳤습니다.\n- 에너지가 000으로 보이지만 아직 움직일 수 있는 기체도 Start+Y로 회복합니다.\n- 치트 메뉴가 열리는 순간 아래쪽 에너지 줄이 잠깐 깨져 보이던 문제를 고쳤습니다.\n\nv0.8.1B_270101\n- 치트 메뉴에서 공격 배수를 30배에 맞추고 A를 누르면 1배로 돌아가, 적이 한 번에 격추되지 않던 문제를 고쳤습니다. 이제 배수와 속도 줄에서 A를 누르면 고른 값 그대로 메뉴가 닫힙니다.\n\nv0.8.1A_261229\n- 장거리 전투에서 이탈한 뒤 나오는 화면의 제목 끝에 원문 글자 \"Y\"가 남던 것을 지우고 제목을 가운데로 맞췄습니다.\n\nv0.8.1_261229\n- Start+Y 회복이 건담 Mk2에는 듣지 않던 문제를 고쳤습니다. 이제 지도 커서 아래의 아군과 장거리 전투 중에도 회복합니다.\n- 대사와 내레이션 39건의 줄 나눔을 다듬었습니다. 글은 그대로입니다.\n- 저장 화면, 경고 화면, 장거리 전투의 무기 창, 특수 공격 창, 지도 명령 창의 정렬과 끊긴 선, 숫자 모양을 원본에 맞췄습니다.",
-          "createdAt": "2027-01-02T13:18:32.706Z",
           "files": [
             {
               "name": "(기동전사 Z건담 KR v0.8.1C_08) Kidou Senshi Z Gundam - Away to the Newtype (Japan).xdelta",
@@ -1385,7 +1378,14 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.8.1C",
+          "date": "2027-01-02",
+          "path": "patch-library/games/sfc-12d9f8a1/versions/v0.8.1C",
+          "description": "",
+          "createdAt": "2027-01-02T13:18:32.706Z",
+          "revision": 1,
           "serial": 8,
+          "notes": "이전 버전 스크린샷 · 1번 v0.8r4, 2번 v0.8r4, 3번 v0.8r4, 4번 v0.8r4, 5번 v0.8r4\n\n[패치별 적용 대상]\nfiles/(기동전사 Z건담 KR v0.8.1C_08) Kidou Senshi Z Gundam - Away to the Newtype (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(기동전사 Z건담 KR v0.8.1C_08) Kidou Senshi Z Gundam - Away to the Newtype (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  기동전사 Z 건담 어웨이 투 더 뉴타입\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  시뮬레이션\n패치버전 :  0.8.1C\n\n원본롬 정보(일본어)\n용량   : 3,145,728 바이트 (3.00 MB)\nMD5    : 8DD0B3F2C3DA8A8B0FEDF9ACD03BB80E\nCRC32  : 61ABD015\n\n내용 :\n애니메이션 \"기동전사 Z 건담\"을 바탕으로 한 슈퍼패미컴용 게임입니다. 전술 지도에서 모빌슈트를 움직이고, 장거리 사격과 근접전으로 적과 싸웁니다.\n\n달라진 점\n- 게임 속 대사와 메뉴를 한글로 옮겼습니다.\n- SELECT+START 편의기능 메뉴(아군 차례의 전술 지도에서 열림)\n  1쪽 : 공격 배수, 방어 배수, 경험치 배수, 소모품 유지, 이동 비용 없음\n  2쪽 : 이동력, 공격 사거리, 이동 속도, 근접전 속도, 대사 속도\n- 공격 배수 20은 적의 에너지를 1만 남기고, 30은 유효타로 바로 격추합니다.\n- 방어 배수 30은 전투 피해를 모두 무효로 만듭니다.\n- START+Y를 누르면 선택한 기체나 커서 아래의 아군 기체 한 대, 또는 장거리 전투 중인 기체의 에너지가 가득 찹니다. 격추된 기체는 되살리지 않습니다.\n- 처음에는 모든 배수가 1이고 유지와 비용 면제는 꺼져 있습니다. 설정은 세 저장 슬롯이 함께 씁니다.\n- 기존 저장 파일(.srm)은 이름을 새 롬에 맞춰 이어 쓰고, 이전 판의 강제 저장은 쓰지 마세요.\n\n편의기능 SELECT+START (전술 지도에서 약 0.33초)\n즉시 회복 START+Y (기체 한 대)\n\n\n__________________________________________________________\n\nv0.8.1C_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.1C_270102\n- 장거리 전투의 공격 차례와 무기를 고르는 창에서 Start+Y 회복이 듣지 않던 문제를 고쳤습니다. 이제 공격과 방어 차례 모두 회복합니다.\n- 방향키를 누르고 있으면 Start+Y 회복이 듣지 않던 문제를 고쳤습니다.\n- 에너지가 000으로 보이지만 아직 움직일 수 있는 기체도 Start+Y로 회복합니다.\n- 치트 메뉴가 열리는 순간 아래쪽 에너지 줄이 잠깐 깨져 보이던 문제를 고쳤습니다.\n\nv0.8.1B_270101\n- 치트 메뉴에서 공격 배수를 30배에 맞추고 A를 누르면 1배로 돌아가, 적이 한 번에 격추되지 않던 문제를 고쳤습니다. 이제 배수와 속도 줄에서 A를 누르면 고른 값 그대로 메뉴가 닫힙니다.\n\nv0.8.1A_261229\n- 장거리 전투에서 이탈한 뒤 나오는 화면의 제목 끝에 원문 글자 \"Y\"가 남던 것을 지우고 제목을 가운데로 맞췄습니다.\n\nv0.8.1_261229\n- Start+Y 회복이 건담 Mk2에는 듣지 않던 문제를 고쳤습니다. 이제 지도 커서 아래의 아군과 장거리 전투 중에도 회복합니다.\n- 대사와 내레이션 39건의 줄 나눔을 다듬었습니다. 글은 그대로입니다.\n- 저장 화면, 경고 화면, 장거리 전투의 무기 창, 특수 공격 창, 지도 명령 창의 정렬과 끊긴 선, 숫자 모양을 원본에 맞췄습니다.",
           "fingerprint": "ecbc0f47f843ab2b06e26169c3bfd4133b4b256200e3163bb5efe3148d37444b"
         },
         {
@@ -22440,6 +22440,109 @@
       "aliases": [],
       "versions": [
         {
+          "version": "0.8.1A",
+          "revisionId": "v0.8.1A",
+          "revision": 1,
+          "date": "2027-01-02",
+          "path": "patch-library/games/nds-9f24ea36/versions/v0.8.1A",
+          "description": "",
+          "notes": "이전 버전 스크린샷 · 2번 v0.8.1, 3번 v0.8.1, 4번 v0.8.1, 5번 v0.8.1\n\n[패치별 적용 대상]\nfiles/(힘내라 고에몽 KR v0.8.1A_03) Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(힘내라 고에몽 KR v0.8.1A_03) Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  힘내라 고에몽 토카이도츄 오에도 텐구리가에시의 권\n제작자 :  동글이아빠\n플랫폼 :  NDS\n장르 :  액션 어드벤처\n패치버전 :  0.8.1A\n\n원본롬 정보(일본어)\n용량   : 67,108,864 바이트 (64.00 MB)\nMD5    : 0408F68BBDA4144673C54C550F76F4E2\nCRC32  : 0491521F\n\n내용 :\n고에몽 일행이 도카이도를 따라 여행하며 텐구교의 음모에 맞서는 액션 어드벤처 게임입니다.\n\n달라진 점\n- 게임 속 대사와 메뉴를 한글로 옮겼습니다.\n- SELECT+START를 함께 누르면 여행 도우미(공격력, 방어력, 이동 등)가 열립니다.\n- v0.8과 v0.8.1의 게임 안 저장(.sav)은 저장 형식을 바꾸지 않아 이어서 쓸 수 있습니다. 에뮬레이터의 상태 저장은 이어서 쓰지 마세요.\n\n여행 도우미(편의기능) SELECT+START\n\n\n__________________________________________________________\n\nv0.8.1A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.1A_270102\n- 여행 도우미를 B로 닫을 때 위 화면의 지도가 잠깐 깨져 보이던 것을 고쳤습니다.\n\nv0.8.1_261228\n- 안내 화면에 남아 있던 일본어(미니게임 하기, 보스전 하기, 임팩트전 하기 등)와 상점 가격표의 両를 한글로 바꿨습니다.\n- 타이틀 로고와 장 제목의 색을 원작과 맞추고, 2장 제목 \"텐구 축제\"를 \"텐구교\"로 바로잡았습니다.\n- 일시정지의 \"줄거리\"를 \"지도\"로 바로잡고, 소리 설정에서 고른 줄의 글자가 잘리던 것을 고쳤습니다.\n- 게임 오버, 소리 시험, 캐릭터 선택, 도자기 빚기, 조작 안내 화면의 글자와 배경을 다듬었습니다.\n- 여행 도우미의 이동 목록에서 마지막 줄이 안내 문구와 겹치던 것을 고쳤습니다.",
+          "createdAt": "2027-01-02T13:19:00.423Z",
+          "files": [
+            {
+              "name": "(힘내라 고에몽 KR v0.8.1A_03) Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan).xdelta",
+              "path": "patch-library/games/nds-9f24ea36/versions/v0.8.1A/files/(힘내라 고에몽 KR v0.8.1A_03) Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan).xdelta",
+              "size": 3050542,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(힘내라 고에몽 KR v0.8.1A_03) Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan) 패처.html",
+              "path": "patch-library/games/nds-9f24ea36/versions/v0.8.1A/files/(힘내라 고에몽 KR v0.8.1A_03) Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan) 패처.html",
+              "size": 6367586,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(힘내라 고에몽 KR v0.8.1A_03) Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(힘내라 고에몽 KR v0.8.1A_03) Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan) 배포문서.txt",
+              "path": "patch-library/games/nds-9f24ea36/versions/v0.8.1A/files/(힘내라 고에몽 KR v0.8.1A_03) Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan) 배포문서.txt",
+              "size": 2351,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  힘내라 고에몽 토카이도츄 오에도 텐구리가에시의 권\n제작자 :  동글이아빠\n플랫폼 :  NDS\n장르 :  액션 어드벤처\n패치버전 :  0.8.1A\n\n원본롬 정보(일본어)\n용량   : 67,108,864 바이트 (64.00 MB)\nMD5    : 0408F68BBDA4144673C54C550F76F4E2\nCRC32  : 0491521F\n\n내용 :\n고에몽 일행이 도카이도를 따라 여행하며 텐구교의 음모에 맞서는 액션 어드벤처 게임입니다.\n\n달라진 점\n- 게임 속 대사와 메뉴를 한글로 옮겼습니다.\n- SELECT+START를 함께 누르면 여행 도우미(공격력, 방어력, 이동 등)가 열립니다.\n- v0.8과 v0.8.1의 게임 안 저장(.sav)은 저장 형식을 바꾸지 않아 이어서 쓸 수 있습니다. 에뮬레이터의 상태 저장은 이어서 쓰지 마세요.\n\n여행 도우미(편의기능) SELECT+START\n\n\n__________________________________________________________\n\nv0.8.1A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.1A_270102\n- 여행 도우미를 B로 닫을 때 위 화면의 지도가 잠깐 깨져 보이던 것을 고쳤습니다.\n\nv0.8.1_261228\n- 안내 화면에 남아 있던 일본어(미니게임 하기, 보스전 하기, 임팩트전 하기 등)와 상점 가격표의 両를 한글로 바꿨습니다.\n- 타이틀 로고와 장 제목의 색을 원작과 맞추고, 2장 제목 \"텐구 축제\"를 \"텐구교\"로 바로잡았습니다.\n- 일시정지의 \"줄거리\"를 \"지도\"로 바로잡고, 소리 설정에서 고른 줄의 글자가 잘리던 것을 고쳤습니다.\n- 게임 오버, 소리 시험, 캐릭터 선택, 도자기 빚기, 조작 안내 화면의 글자와 배경을 다듬었습니다.\n- 여행 도우미의 이동 목록에서 마지막 줄이 안내 문구와 겹치던 것을 고쳤습니다.\n"
+            },
+            {
+              "name": "(힘내라 고에몽 KR v0.8.1A_03) Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan) 전후비교.png",
+              "path": "patch-library/games/nds-9f24ea36/versions/v0.8.1A/files/(힘내라 고에몽 KR v0.8.1A_03) Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan) 전후비교.png",
+              "size": 123891,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(힘내라 고에몽 KR v0.8.1A_03) Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan) 전후비교.gif",
+              "path": "patch-library/games/nds-9f24ea36/versions/v0.8.1A/files/(힘내라 고에몽 KR v0.8.1A_03) Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan) 전후비교.gif",
+              "size": 137755,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(힘내라 고에몽 KR v0.8.1A_03) Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan) 스샷_전체합본_3x6.png",
+              "path": "patch-library/games/nds-9f24ea36/versions/v0.8.1A/files/(힘내라 고에몽 KR v0.8.1A_03) Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan) 스샷_전체합본_3x6.png",
+              "size": 1262130,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "(힘내라 고에몽 KR v0.8.1A_03) Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan) 스샷_02_020-040_출처v0.8.1.png",
+              "path": "patch-library/games/nds-9f24ea36/versions/v0.8.1A/files/(힘내라 고에몽 KR v0.8.1A_03) Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan) 스샷_02_020-040_출처v0.8.1.png",
+              "size": 4461824,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(힘내라 고에몽 KR v0.8.1A_03) Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan) 스샷_03_040-060_출처v0.8.1.png",
+              "path": "patch-library/games/nds-9f24ea36/versions/v0.8.1A/files/(힘내라 고에몽 KR v0.8.1A_03) Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan) 스샷_03_040-060_출처v0.8.1.png",
+              "size": 4308200,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(힘내라 고에몽 KR v0.8.1A_03) Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan) 스샷_04_060-080_출처v0.8.1.png",
+              "path": "patch-library/games/nds-9f24ea36/versions/v0.8.1A/files/(힘내라 고에몽 KR v0.8.1A_03) Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan) 스샷_04_060-080_출처v0.8.1.png",
+              "size": 2953437,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(힘내라 고에몽 KR v0.8.1A_03) Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan) 스샷_05_080-100_출처v0.8.1.png",
+              "path": "patch-library/games/nds-9f24ea36/versions/v0.8.1A/files/(힘내라 고에몽 KR v0.8.1A_03) Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan) 스샷_05_080-100_출처v0.8.1.png",
+              "size": 2700161,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/nds-9f24ea36/versions/v0.8.1A/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/nds-9f24ea36/versions/v0.8.1A/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/nds-9f24ea36/versions/v0.8.1A/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 3,
+          "fingerprint": "ca4ccf3a10f7f431beb58f5bb0c240de0e699e6b35cd96209fe08981eeadc511"
+        },
+        {
           "version": "0.8.1",
           "files": [
             {
@@ -22536,8 +22639,10 @@
           "fingerprint": "7887bf72e5352a8ec0a38d52dcec0f9905263a64017b37e0e07356969d3085df"
         }
       ],
-      "latestVersion": "0.8.1",
-      "updatedAt": "2027-01-02T10:56:52.951Z"
+      "latestVersion": "0.8.1A",
+      "updatedAt": "2027-01-02T13:19:00.423Z",
+      "intro": "고에몽 일행이 도카이도를 따라 여행하며 텐구교의 음모에 맞서는 액션 어드벤처 게임입니다.",
+      "genre": "액션 어드벤처"
     },
     {
       "intro": "『アンデッドライン』 (UNDEADLINE) は、1989年7月22日に日本のT&E SOFTから発売されたMSX2用縦スクロールシューティングゲーム。 主人公のFighter、Wizard、Ninjaのいずれかを選択し、ジタン王国を舞台に破られそうになったモンスターの封印を阻止する事を目的としている。",
@@ -24658,5 +24763,5 @@
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T13:18:32.706Z"
+  "updatedAt": "2027-01-02T13:19:00.423Z"
 }
