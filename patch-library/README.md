@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 197개 · 배포 224개**
+**작품 197개 · 배포 225개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -106,7 +106,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | SFC | [고대마법 바즈](games/sfc-1a917be8/README.md) | v0.8.1 | 2026-12-29 |
 | SFC | [그란히스토리아](games/sfc-d3a70081/README.md) | v0.8.1 | 2026-12-29 |
 | SFC | [기동전사건담 크로스디멘션0079](games/sfc-2387e3db/README.md) | v0.8.5A | 2026-12-29 |
-| SFC | [기동전사Z건담](games/sfc-12d9f8a1/README.md) | v0.8.1B | 2027-01-01 |
+| SFC | [기동전사Z건담](games/sfc-12d9f8a1/README.md) | v0.8.1C | 2027-01-02 |
 | SFC | [나주 리브르 - Nage libre](games/sfc-e6f3cb56/README.md) | v0.8.1 | 2026-12-29 |
 | SFC | [다이나미 트레이스](games/sfc-cfc1e992/README.md) | v0.8.1 | 2026-12-29 |
 | SFC | [데몬즈블레이즌](games/sfc-00082b93/README.md) | v0.8.1A | 2026-12-29 |
