@@ -11615,6 +11615,11 @@
       "updatedAt": "2027-01-02T09:48:50.226Z"
     },
     {
+      "intro": "『エメラルドドラゴン』 (EMERALD DRAGON) は、バショウハウスとグローディアが開発したコンピュータRPG。 まず、パソコン用として1989年にPC-8801mkIISR (PC88) 版とPC-9801VM/UV以降 (PC98) 版が、後年にはX68000 (X68k) 版やMSX2版、そしてFM TOWNS (TOWNS) 版が発売された。",
+      "year": "1995",
+      "maker": "알파 시스템",
+      "genre": "롤플레잉 게임 (RPG)",
+      "infoSource": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%A1%E3%83%A9%E3%83%AB%E3%83%89%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3",
       "id": "sfc-8b4db37b",
       "title": "에메랄드드래곤",
       "platform": "SFC",
@@ -11622,18 +11627,9 @@
         "Emerald Dragon",
         "エメラルドドラゴン"
       ],
-      "latestVersion": "0.8.2A",
-      "updatedAt": "2027-01-02T09:49:09.928Z",
       "versions": [
         {
           "version": "0.8.2A",
-          "revisionId": "v0.8.2A",
-          "revision": 1,
-          "date": "2026-11-29",
-          "path": "patch-library/games/sfc-8b4db37b/versions/v0.8.2A",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n에메랄드 드래곤 한글판 v0114 · 2026년 11월 29일\n\n실행\nZIP 파일을 풉니다. 포함된 .sfc를 에뮬레이터에서 여세요.\n기존 게임 내 세이브를 쓰려면 .srm을 백업하고 새 ROM과 같은 이름으로 복사하세요. 게임을 새로 부팅한 뒤 이어하기로 불러오세요.\n\n직접 패치\n.html을 브라우저에서 열고 일본어 원본 .sfc 또는 .smc 파일을 끌어 놓거나 파일 선택 버튼으로 엽니다. 패치 적용하기를 눌러 결과를 저장하세요. HTML 적용기는 512바이트 복사기 헤더를 자동으로 제거합니다.\nxdelta3 사용 시 헤더 없는 원본으로 다음 명령을 실행하세요.\nxdelta3 -d -s \"Emerald Dragon (Japan).sfc\" \"SFC_에메랄드드래곤_19_261129_v0114.xdelta\" \"에메랄드드래곤_v0114.sfc\"\n\n수정 및 확인 내용\n· 전투 명령창의 두 줄과 연출 켬·끔을 한 번에 표시하고 이동 범위가 사라질 때 바닥이 잠시 회색으로 보이던 현상을 수정했습니다.\n· 검증내용.txt와 스크린샷 폴더에서 재현 조건과 버전별 프레임 비교를 확인할 수 있습니다.\n\n지원 원본\n크기 2,097,152바이트\nCRC32 9D0F5F98\nMD5 79fd387b6210c4f4796e01c412083596\nSHA-256 a6eec3329d956e1ddc4acfe3c738387622c10fc95fb9ab63dd5f45be8bec0b16\n\n결과 ROM\n크기 3,145,728바이트\nCRC32 3E676905\nSHA-256 0e6dca44478e801d73515b3e860fa9b2db09ba8d636998a645eb7d79097e0f44",
-          "createdAt": "2027-01-02T09:49:09.928Z",
           "files": [
             {
               "name": "(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan).xdelta",
@@ -11725,17 +11721,128 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.8.2A",
+          "date": "2026-11-29",
+          "path": "patch-library/games/sfc-8b4db37b/versions/v0.8.2A",
+          "description": "",
+          "createdAt": "2027-01-02T09:49:09.928Z",
+          "revision": 1,
           "serial": 1,
+          "notes": "[패치별 적용 대상]\nfiles/(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(에메랄드 드래곤 KR v0.8.2A_01) Emerald Dragon (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n에메랄드 드래곤 한글판 v0114 · 2026년 11월 29일\n\n실행\nZIP 파일을 풉니다. 포함된 .sfc를 에뮬레이터에서 여세요.\n기존 게임 내 세이브를 쓰려면 .srm을 백업하고 새 ROM과 같은 이름으로 복사하세요. 게임을 새로 부팅한 뒤 이어하기로 불러오세요.\n\n직접 패치\n.html을 브라우저에서 열고 일본어 원본 .sfc 또는 .smc 파일을 끌어 놓거나 파일 선택 버튼으로 엽니다. 패치 적용하기를 눌러 결과를 저장하세요. HTML 적용기는 512바이트 복사기 헤더를 자동으로 제거합니다.\nxdelta3 사용 시 헤더 없는 원본으로 다음 명령을 실행하세요.\nxdelta3 -d -s \"Emerald Dragon (Japan).sfc\" \"SFC_에메랄드드래곤_19_261129_v0114.xdelta\" \"에메랄드드래곤_v0114.sfc\"\n\n수정 및 확인 내용\n· 전투 명령창의 두 줄과 연출 켬·끔을 한 번에 표시하고 이동 범위가 사라질 때 바닥이 잠시 회색으로 보이던 현상을 수정했습니다.\n· 검증내용.txt와 스크린샷 폴더에서 재현 조건과 버전별 프레임 비교를 확인할 수 있습니다.\n\n지원 원본\n크기 2,097,152바이트\nCRC32 9D0F5F98\nMD5 79fd387b6210c4f4796e01c412083596\nSHA-256 a6eec3329d956e1ddc4acfe3c738387622c10fc95fb9ab63dd5f45be8bec0b16\n\n결과 ROM\n크기 3,145,728바이트\nCRC32 3E676905\nSHA-256 0e6dca44478e801d73515b3e860fa9b2db09ba8d636998a645eb7d79097e0f44",
           "fingerprint": "e54de6f19a99a787c6927591f1ae67cfe35d935af8d138cbd922a73ef4babdcf"
         }
       ],
-      "intro": "『エメラルドドラゴン』 (EMERALD DRAGON) は、バショウハウスとグローディアが開発したコンピュータRPG。 まず、パソコン用として1989年にPC-8801mkIISR (PC88) 版とPC-9801VM/UV以降 (PC98) 版が、後年にはX68000 (X68k) 版やMSX2版、そしてFM TOWNS (TOWNS) 版が発売された。",
-      "year": "1995",
-      "maker": "알파 시스템",
-      "genre": "롤플레잉 게임 (RPG)",
-      "infoSource": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%A1%E3%83%A9%E3%83%AB%E3%83%89%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3"
+      "latestVersion": "0.8.2A",
+      "updatedAt": "2027-01-02T09:49:09.928Z"
+    },
+    {
+      "id": "sfc-cc7fb7c7",
+      "title": "에일리언3",
+      "platform": "SFC",
+      "aliases": [
+        "에이리언 3",
+        "Alien 3"
+      ],
+      "latestVersion": "1.0",
+      "updatedAt": "2027-01-02T09:49:38.882Z",
+      "versions": [
+        {
+          "version": "1.0",
+          "revisionId": "v1.0",
+          "revision": 1,
+          "date": "2026-11-28",
+          "path": "patch-library/games/sfc-cc7fb7c7/versions/v1.0",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/(에일리언 3 KR v1.0_01) Alien 3 (USA).xdelta   →   일반판(파일명 기준)\nfiles/(에일리언 3 KR v1.0_01) Alien 3 (USA) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  에이리언 3\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  액션\n패치버전 :  1.0\n\n원본롬 정보(북미판)\n용량   : 1,048,576 바이트 (1.00 MB)\nMD5    : 09120BA8C0052997481117683B4E70DB\nCRC32  : 98E2AC15\n\n내용 :\n에이리언 3은 1993년에 나온 슈퍼패미컴용 액션 게임입니다. 리플리가 되어 교도소 행성을 돌며 임무를 수행하고 에이리언과 싸웁니다.\n\n달라진 점\n- 단말기, 임무 설명, 메뉴를 한글로 바꿨습니다.\n- 편의기능은 L/R로 쪽을 넘기고 Y로 저장합니다.\n\n편의기능 SELECT+START 약 0.5초\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv1.0_261128\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0_261128\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
+          "createdAt": "2027-01-02T09:49:38.882Z",
+          "files": [
+            {
+              "name": "(에일리언 3 KR v1.0_01) Alien 3 (USA).xdelta",
+              "path": "patch-library/games/sfc-cc7fb7c7/versions/v1.0/files/(에일리언 3 KR v1.0_01) Alien 3 (USA).xdelta",
+              "size": 57466,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(에일리언 3 KR v1.0_01) Alien 3 (USA) 패처.html",
+              "path": "patch-library/games/sfc-cc7fb7c7/versions/v1.0/files/(에일리언 3 KR v1.0_01) Alien 3 (USA) 패처.html",
+              "size": 23807,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(에일리언 3 KR v1.0_01) Alien 3 (USA)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(에일리언 3 KR v1.0_01) Alien 3 (USA) 배포문서.txt",
+              "path": "patch-library/games/sfc-cc7fb7c7/versions/v1.0/files/(에일리언 3 KR v1.0_01) Alien 3 (USA) 배포문서.txt",
+              "size": 1396,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  에이리언 3\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  액션\n패치버전 :  1.0\n\n원본롬 정보(북미판)\n용량   : 1,048,576 바이트 (1.00 MB)\nMD5    : 09120BA8C0052997481117683B4E70DB\nCRC32  : 98E2AC15\n\n내용 :\n에이리언 3은 1993년에 나온 슈퍼패미컴용 액션 게임입니다. 리플리가 되어 교도소 행성을 돌며 임무를 수행하고 에이리언과 싸웁니다.\n\n달라진 점\n- 단말기, 임무 설명, 메뉴를 한글로 바꿨습니다.\n- 편의기능은 L/R로 쪽을 넘기고 Y로 저장합니다.\n\n편의기능 SELECT+START 약 0.5초\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv1.0_261128\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0_261128\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.\n"
+            },
+            {
+              "name": "(에일리언 3 KR v1.0_01) Alien 3 (USA) 스샷_05.png",
+              "path": "patch-library/games/sfc-cc7fb7c7/versions/v1.0/files/(에일리언 3 KR v1.0_01) Alien 3 (USA) 스샷_05.png",
+              "size": 3692483,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(에일리언 3 KR v1.0_01) Alien 3 (USA) 스샷_04.png",
+              "path": "patch-library/games/sfc-cc7fb7c7/versions/v1.0/files/(에일리언 3 KR v1.0_01) Alien 3 (USA) 스샷_04.png",
+              "size": 4403891,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(에일리언 3 KR v1.0_01) Alien 3 (USA) 스샷_03.png",
+              "path": "patch-library/games/sfc-cc7fb7c7/versions/v1.0/files/(에일리언 3 KR v1.0_01) Alien 3 (USA) 스샷_03.png",
+              "size": 3770941,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(에일리언 3 KR v1.0_01) Alien 3 (USA) 스샷_02.png",
+              "path": "patch-library/games/sfc-cc7fb7c7/versions/v1.0/files/(에일리언 3 KR v1.0_01) Alien 3 (USA) 스샷_02.png",
+              "size": 1345435,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(에일리언 3 KR v1.0_01) Alien 3 (USA) 스샷_01.png",
+              "path": "patch-library/games/sfc-cc7fb7c7/versions/v1.0/files/(에일리언 3 KR v1.0_01) Alien 3 (USA) 스샷_01.png",
+              "size": 4167547,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/sfc-cc7fb7c7/versions/v1.0/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/sfc-cc7fb7c7/versions/v1.0/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/sfc-cc7fb7c7/versions/v1.0/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 1,
+          "fingerprint": "ca6ad4f52eec4563c8c257904d5e8ba21c152a7bad198ae148cff9b2176109c4"
+        }
+      ],
+      "intro": "에이리언 3은 1993년에 나온 슈퍼패미컴용 액션 게임입니다. 리플리가 되어 교도소 행성을 돌며 임무를 수행하고 에이리언과 싸웁니다.",
+      "year": "1992",
+      "maker": "어클레임 스튜디오 런던, Bits Studios",
+      "genre": "액션",
+      "infoSource": "https://en.wikipedia.org/wiki/Alien_3_(video_game)"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T09:49:09.928Z"
+  "updatedAt": "2027-01-02T09:49:38.882Z"
 }
