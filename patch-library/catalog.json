@@ -10158,6 +10158,11 @@
       "updatedAt": "2027-01-02T09:32:02.654Z"
     },
     {
+      "intro": "도레미 판타지는 허드슨이 1996년에 낸 슈퍼패미컴용 액션 게임입니다. 소년 미론이 비눗방울로 적을 가두며 붙잡힌 요정 아리스를 구하러 갑니다.",
+      "year": "1996",
+      "maker": "허드슨 소프트",
+      "genre": "액션",
+      "infoSource": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%AC%E3%83%9F%E3%83%95%E3%82%A1%E3%83%B3%E3%82%BF%E3%82%B8%E3%83%BC_%E3%83%9F%E3%83%AD%E3%83%B3%E3%81%AE%E3%83%89%E3%82%AD%E3%83%89%E3%82%AD%E5%A4%A7%E5%86%92%E9%99%BA",
       "id": "sfc-2206dda0",
       "title": "도레미 판타지",
       "platform": "SFC",
@@ -10165,18 +10170,9 @@
         "DoReMi Fantasy",
         "ドレミファンタジー ミロンのドキドキ大冒険"
       ],
-      "latestVersion": "1.0A",
-      "updatedAt": "2027-01-02T09:32:55.394Z",
       "versions": [
         {
           "version": "1.0A",
-          "revisionId": "v1.0A",
-          "revision": 1,
-          "date": "2026-11-30",
-          "path": "patch-library/games/sfc-2206dda0/versions/v1.0A",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(도레미 판타지 KR v1.0A_R6) DoReMi Fantasy - Milon no Dokidoki Daibouken (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(도레미 판타지 KR v1.0A_R6) DoReMi Fantasy - Milon no Dokidoki Daibouken (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  도레미 판타지 - 미론의 두근두근 대모험\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  액션\n패치버전 :  1.0A\n\n원본롬 정보(일본어)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : 19B64F594FFD4C312FFEE6AF1102EC7D\nCRC32  : 9F2C2633\n\n내용 :\n도레미 판타지는 허드슨이 1996년에 낸 슈퍼패미컴용 액션 게임입니다. 소년 미론이 비눗방울로 적을 가두며 붙잡힌 요정 아리스를 구하러 갑니다.\n\n달라진 점\n- 대사, 메뉴, 상태창, 지역 이름을 한글로 바꿨습니다.\n- 편의기능은 L/R로 쪽을 넘깁니다. 대사·전투·이동 속도(1.0~2.0배), 공격, 방어를 정합니다.\n- 비밀번호 창에서 X를 누르면 목록이 나옵니다.\n\n편의기능 SELECT+START 약 0.5초\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv1.0A_261130\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0A_261130\n- 상태창의 ‘슈퍼 파워’를 원문에 맞게 ‘슈트 파워’로 고쳤습니다.",
-          "createdAt": "2027-01-02T09:32:55.394Z",
           "files": [
             {
               "name": "(도레미 판타지 KR v1.0A_R6) DoReMi Fantasy - Milon no Dokidoki Daibouken (Japan).xdelta",
@@ -10254,17 +10250,109 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v1.0A",
+          "date": "2026-11-30",
+          "path": "patch-library/games/sfc-2206dda0/versions/v1.0A",
+          "description": "",
+          "createdAt": "2027-01-02T09:32:55.394Z",
+          "revision": 1,
           "serial": 1,
+          "notes": "[패치별 적용 대상]\nfiles/(도레미 판타지 KR v1.0A_R6) DoReMi Fantasy - Milon no Dokidoki Daibouken (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(도레미 판타지 KR v1.0A_R6) DoReMi Fantasy - Milon no Dokidoki Daibouken (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  도레미 판타지 - 미론의 두근두근 대모험\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  액션\n패치버전 :  1.0A\n\n원본롬 정보(일본어)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : 19B64F594FFD4C312FFEE6AF1102EC7D\nCRC32  : 9F2C2633\n\n내용 :\n도레미 판타지는 허드슨이 1996년에 낸 슈퍼패미컴용 액션 게임입니다. 소년 미론이 비눗방울로 적을 가두며 붙잡힌 요정 아리스를 구하러 갑니다.\n\n달라진 점\n- 대사, 메뉴, 상태창, 지역 이름을 한글로 바꿨습니다.\n- 편의기능은 L/R로 쪽을 넘깁니다. 대사·전투·이동 속도(1.0~2.0배), 공격, 방어를 정합니다.\n- 비밀번호 창에서 X를 누르면 목록이 나옵니다.\n\n편의기능 SELECT+START 약 0.5초\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv1.0A_261130\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0A_261130\n- 상태창의 ‘슈퍼 파워’를 원문에 맞게 ‘슈트 파워’로 고쳤습니다.",
           "fingerprint": "c309c7b2441408e1f92a65d34219ee9cbe58b56966dbdc6fa5c8db58e55bd876"
         }
       ],
-      "intro": "도레미 판타지는 허드슨이 1996년에 낸 슈퍼패미컴용 액션 게임입니다. 소년 미론이 비눗방울로 적을 가두며 붙잡힌 요정 아리스를 구하러 갑니다.",
-      "year": "1996",
-      "maker": "허드슨 소프트",
-      "genre": "액션",
-      "infoSource": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%AC%E3%83%9F%E3%83%95%E3%82%A1%E3%83%B3%E3%82%BF%E3%82%B8%E3%83%BC_%E3%83%9F%E3%83%AD%E3%83%B3%E3%81%AE%E3%83%89%E3%82%AD%E3%83%89%E3%82%AD%E5%A4%A7%E5%86%92%E9%99%BA"
+      "latestVersion": "1.0A",
+      "updatedAt": "2027-01-02T09:32:55.394Z"
+    },
+    {
+      "id": "sfc-b1a70597",
+      "title": "초마법대륙 WOZZ",
+      "platform": "SFC",
+      "aliases": [],
+      "latestVersion": "0.9.3",
+      "updatedAt": "2027-01-02T09:42:34.275Z",
+      "versions": [
+        {
+          "version": "0.9.3",
+          "revisionId": "v0.9.3",
+          "revision": 1,
+          "date": "2026-09-15",
+          "path": "patch-library/games/sfc-b1a70597/versions/v0.9.3",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/(초마법대륙 WOZZ KR v0.9.3_WIP135) Chou Mahou Tairiku WOZZ (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  초마법대륙 WOZZ\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  0.9.3\n\n원본롬 정보(일본어)\n용량   : 3,145,728 바이트 (3.00 MB)\nMD5    : E60EAC0054CCED7247F067AEF6F7494F\nCRC32  : B3258F38\n\n내용 :\n초마법대륙 WOZZ는 1995년에 나온 슈퍼패미컴용 RPG입니다. 마법 세계 워즈로 불려 간 일본, 미국, 중국의 세 젊은이 중 한 명을 골라 모험합니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 편의기능에서 경험치·돈 배수(1~30배), 일격필살, 방어 30배, 적 출현, 벽 통과를 정합니다.\n- 어디서나 저장할 수 있습니다.\n\n편의기능 X 메뉴에서 L+R\n즉시 회복 SELECT+Y\n\n\n__________________________________________________________\n\nv0.9.3_260915\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.3_260915\n- 마디스트가 동료일 때 전투 상태창의 이름이 창 밖으로 넘치던 문제를 고쳤습니다.",
+          "createdAt": "2027-01-02T09:42:34.275Z",
+          "files": [
+            {
+              "name": "(초마법대륙 WOZZ KR v0.9.3_WIP135) Chou Mahou Tairiku WOZZ (Japan).xdelta",
+              "path": "patch-library/games/sfc-b1a70597/versions/v0.9.3/files/(초마법대륙 WOZZ KR v0.9.3_WIP135) Chou Mahou Tairiku WOZZ (Japan).xdelta",
+              "size": 215279,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(초마법대륙 WOZZ KR v0.9.3_WIP135) Chou Mahou Tairiku WOZZ (Japan) 배포문서.txt",
+              "path": "patch-library/games/sfc-b1a70597/versions/v0.9.3/files/(초마법대륙 WOZZ KR v0.9.3_WIP135) Chou Mahou Tairiku WOZZ (Japan) 배포문서.txt",
+              "size": 1543,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  초마법대륙 WOZZ\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  0.9.3\n\n원본롬 정보(일본어)\n용량   : 3,145,728 바이트 (3.00 MB)\nMD5    : E60EAC0054CCED7247F067AEF6F7494F\nCRC32  : B3258F38\n\n내용 :\n초마법대륙 WOZZ는 1995년에 나온 슈퍼패미컴용 RPG입니다. 마법 세계 워즈로 불려 간 일본, 미국, 중국의 세 젊은이 중 한 명을 골라 모험합니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 편의기능에서 경험치·돈 배수(1~30배), 일격필살, 방어 30배, 적 출현, 벽 통과를 정합니다.\n- 어디서나 저장할 수 있습니다.\n\n편의기능 X 메뉴에서 L+R\n즉시 회복 SELECT+Y\n\n\n__________________________________________________________\n\nv0.9.3_260915\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.3_260915\n- 마디스트가 동료일 때 전투 상태창의 이름이 창 밖으로 넘치던 문제를 고쳤습니다.\n"
+            },
+            {
+              "name": "(초마법대륙 WOZZ KR v0.9.3_WIP135) Chou Mahou Tairiku WOZZ (Japan) 스샷_05.png",
+              "path": "patch-library/games/sfc-b1a70597/versions/v0.9.3/files/(초마법대륙 WOZZ KR v0.9.3_WIP135) Chou Mahou Tairiku WOZZ (Japan) 스샷_05.png",
+              "size": 2368913,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(초마법대륙 WOZZ KR v0.9.3_WIP135) Chou Mahou Tairiku WOZZ (Japan) 스샷_04.png",
+              "path": "patch-library/games/sfc-b1a70597/versions/v0.9.3/files/(초마법대륙 WOZZ KR v0.9.3_WIP135) Chou Mahou Tairiku WOZZ (Japan) 스샷_04.png",
+              "size": 1617719,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(초마법대륙 WOZZ KR v0.9.3_WIP135) Chou Mahou Tairiku WOZZ (Japan) 스샷_03.png",
+              "path": "patch-library/games/sfc-b1a70597/versions/v0.9.3/files/(초마법대륙 WOZZ KR v0.9.3_WIP135) Chou Mahou Tairiku WOZZ (Japan) 스샷_03.png",
+              "size": 1129596,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(초마법대륙 WOZZ KR v0.9.3_WIP135) Chou Mahou Tairiku WOZZ (Japan) 스샷_02.png",
+              "path": "patch-library/games/sfc-b1a70597/versions/v0.9.3/files/(초마법대륙 WOZZ KR v0.9.3_WIP135) Chou Mahou Tairiku WOZZ (Japan) 스샷_02.png",
+              "size": 1325476,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(초마법대륙 WOZZ KR v0.9.3_WIP135) Chou Mahou Tairiku WOZZ (Japan) 스샷_01.png",
+              "path": "patch-library/games/sfc-b1a70597/versions/v0.9.3/files/(초마법대륙 WOZZ KR v0.9.3_WIP135) Chou Mahou Tairiku WOZZ (Japan) 스샷_01.png",
+              "size": 6355253,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/sfc-b1a70597/versions/v0.9.3/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/sfc-b1a70597/versions/v0.9.3/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/sfc-b1a70597/versions/v0.9.3/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 1,
+          "fingerprint": "d9804be2a6a2500effe61c8e6fdae12c15b6759cfa845a2e75f94d8a44f2c52a"
+        }
+      ],
+      "intro": "초마법대륙 WOZZ는 1995년에 나온 슈퍼패미컴용 RPG입니다. 마법 세계 워즈로 불려 간 일본, 미국, 중국의 세 젊은이 중 한 명을 골라 모험합니다.",
+      "genre": "RPG"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T09:32:55.394Z"
+  "updatedAt": "2027-01-02T09:42:34.275Z"
 }
