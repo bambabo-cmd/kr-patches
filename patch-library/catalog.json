@@ -13865,6 +13865,11 @@
       "updatedAt": "2027-01-02T09:59:30.521Z"
     },
     {
+      "intro": "파워프로군 포켓은 코나미가 1999년에 낸 게임보이 컬러용 야구 게임입니다. 선수를 키우는 석세스 모드와 짧게 즐기는 야구 경기를 담았습니다.",
+      "year": "1999",
+      "maker": "Konami Computer Entertainment Studio, Pawapuro Production",
+      "genre": "야구·육성",
+      "infoSource": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%AF%E3%83%97%E3%83%AD%E3%82%AF%E3%83%B3%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88",
       "id": "gbc-3ab9e357",
       "title": "파워프로군 포켓1",
       "platform": "GBC",
@@ -13872,18 +13877,9 @@
         "Power Pro Kun Pocket",
         "パワプロクンポケット"
       ],
-      "latestVersion": "0.9.8",
-      "updatedAt": "2027-01-02T09:59:59.895Z",
       "versions": [
         {
           "version": "0.9.8",
-          "revisionId": "v0.9.8",
-          "revision": 1,
-          "date": "2026-10-25",
-          "path": "patch-library/games/gbc-3ab9e357/versions/v0.9.8",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(파워프로군 포켓 1 KR v0.9.8_R288) Power Pro Kun Pocket (Japan) (SGB Enhanced) (GB Compatible).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  파워프로군 포켓\n제작자 :  동글이아빠\n플랫폼 :  GBC\n장르 :  야구·육성\n패치버전 :  0.9.8\n\n원본롬 정보(일본어)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : 5AB6B2A6F4C48AA8A1E77E31370CDCB3\nCRC32  : 145540D8\n일본판은 초판과 Rev 1이 있습니다. 위 값은 초판입니다.\n\n내용 :\n파워프로군 포켓은 코나미가 1999년에 낸 게임보이 컬러용 야구 게임입니다. 선수를 키우는 석세스 모드와 짧게 즐기는 야구 경기를 담았습니다.\n\n달라진 점\n- 메뉴, 대사, 팀과 선수 화면을 한글로 바꿨습니다.\n- 편의기능 1쪽: 아군 수비와 상대 수비의 수준, 훈련 배수를 정합니다.\n- 편의기능 2, 3쪽: 체력·의욕·투구 유지, 부상 방지, 포인트 유지, 동료관계 최대, 열기 유지를 켜고 끕니다.\n- SELECT로 다음 쪽, A로 저장, B로 취소합니다.\n\n편의기능 SELECT+START\n\n\n__________________________________________________________\n\nv0.9.8_261025\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.8_261025\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
-          "createdAt": "2027-01-02T09:59:59.895Z",
           "files": [
             {
               "name": "(파워프로군 포켓 1 KR v0.9.8_R288) Power Pro Kun Pocket (Japan) (SGB Enhanced) (GB Compatible).xdelta",
@@ -13948,17 +13944,109 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.9.8",
+          "date": "2026-10-25",
+          "path": "patch-library/games/gbc-3ab9e357/versions/v0.9.8",
+          "description": "",
+          "createdAt": "2027-01-02T09:59:59.895Z",
+          "revision": 1,
           "serial": 107,
+          "notes": "[패치별 적용 대상]\nfiles/(파워프로군 포켓 1 KR v0.9.8_R288) Power Pro Kun Pocket (Japan) (SGB Enhanced) (GB Compatible).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  파워프로군 포켓\n제작자 :  동글이아빠\n플랫폼 :  GBC\n장르 :  야구·육성\n패치버전 :  0.9.8\n\n원본롬 정보(일본어)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : 5AB6B2A6F4C48AA8A1E77E31370CDCB3\nCRC32  : 145540D8\n일본판은 초판과 Rev 1이 있습니다. 위 값은 초판입니다.\n\n내용 :\n파워프로군 포켓은 코나미가 1999년에 낸 게임보이 컬러용 야구 게임입니다. 선수를 키우는 석세스 모드와 짧게 즐기는 야구 경기를 담았습니다.\n\n달라진 점\n- 메뉴, 대사, 팀과 선수 화면을 한글로 바꿨습니다.\n- 편의기능 1쪽: 아군 수비와 상대 수비의 수준, 훈련 배수를 정합니다.\n- 편의기능 2, 3쪽: 체력·의욕·투구 유지, 부상 방지, 포인트 유지, 동료관계 최대, 열기 유지를 켜고 끕니다.\n- SELECT로 다음 쪽, A로 저장, B로 취소합니다.\n\n편의기능 SELECT+START\n\n\n__________________________________________________________\n\nv0.9.8_261025\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.8_261025\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
           "fingerprint": "8dfaf1b9ed3280fa56cddd7655f5556e49a3b195df709e666c31903d24f1f682"
         }
       ],
-      "intro": "파워프로군 포켓은 코나미가 1999년에 낸 게임보이 컬러용 야구 게임입니다. 선수를 키우는 석세스 모드와 짧게 즐기는 야구 경기를 담았습니다.",
-      "year": "1999",
-      "maker": "Konami Computer Entertainment Studio, Pawapuro Production",
-      "genre": "야구·육성",
-      "infoSource": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%AF%E3%83%97%E3%83%AD%E3%82%AF%E3%83%B3%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88"
+      "latestVersion": "0.9.8",
+      "updatedAt": "2027-01-02T09:59:59.895Z"
+    },
+    {
+      "id": "gba-a01de80b",
+      "title": "에스트폴리스 외전",
+      "platform": "GBA",
+      "aliases": [],
+      "latestVersion": "0.9.1A",
+      "updatedAt": "2027-01-02T10:00:28.587Z",
+      "versions": [
+        {
+          "version": "0.9.1A",
+          "revisionId": "v0.9.1A",
+          "revision": 1,
+          "date": "2026-12-12",
+          "path": "patch-library/games/gba-a01de80b/versions/v0.9.1A",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/(에스트폴리스 외전 KR v0.9.1A_WIP132) Chinmoku no Iseki - Estpolis Gaiden (Japan).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  침묵의 유적 - 에스트폴리스 외전\n제작자 :  동글이아빠\n플랫폼 :  GBA\n장르 :  RPG\n패치버전 :  0.9.1A\n\n원본롬 정보(일본어)\n용량   : 8,388,608 바이트 (8.00 MB)\nMD5    : DE794CA5B1D1892FBC8BFAE8C6F2441B\nCRC32  : 2C00B4E6\n\n내용 :\n침묵의 유적은 타이토가 2002년에 낸 게임보이 어드밴스용 RPG입니다. 에스트폴리스 전기의 세계를 배경으로 한 외전입니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n\n편의기능 SELECT+START\n즉시 회복 L+R\n\n\n__________________________________________________________\n\nv0.9.1A_261212\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.1A_261212\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
+          "createdAt": "2027-01-02T10:00:28.587Z",
+          "files": [
+            {
+              "name": "(에스트폴리스 외전 KR v0.9.1A_WIP132) Chinmoku no Iseki - Estpolis Gaiden (Japan).xdelta",
+              "path": "patch-library/games/gba-a01de80b/versions/v0.9.1A/files/(에스트폴리스 외전 KR v0.9.1A_WIP132) Chinmoku no Iseki - Estpolis Gaiden (Japan).xdelta",
+              "size": 563864,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(에스트폴리스 외전 KR v0.9.1A_WIP132) Chinmoku no Iseki - Estpolis Gaiden (Japan) 배포문서.txt",
+              "path": "patch-library/games/gba-a01de80b/versions/v0.9.1A/files/(에스트폴리스 외전 KR v0.9.1A_WIP132) Chinmoku no Iseki - Estpolis Gaiden (Japan) 배포문서.txt",
+              "size": 1328,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  침묵의 유적 - 에스트폴리스 외전\n제작자 :  동글이아빠\n플랫폼 :  GBA\n장르 :  RPG\n패치버전 :  0.9.1A\n\n원본롬 정보(일본어)\n용량   : 8,388,608 바이트 (8.00 MB)\nMD5    : DE794CA5B1D1892FBC8BFAE8C6F2441B\nCRC32  : 2C00B4E6\n\n내용 :\n침묵의 유적은 타이토가 2002년에 낸 게임보이 어드밴스용 RPG입니다. 에스트폴리스 전기의 세계를 배경으로 한 외전입니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n\n편의기능 SELECT+START\n즉시 회복 L+R\n\n\n__________________________________________________________\n\nv0.9.1A_261212\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.1A_261212\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.\n"
+            },
+            {
+              "name": "(에스트폴리스 외전 KR v0.9.1A_WIP132) Chinmoku no Iseki - Estpolis Gaiden (Japan) 스샷_05.png",
+              "path": "patch-library/games/gba-a01de80b/versions/v0.9.1A/files/(에스트폴리스 외전 KR v0.9.1A_WIP132) Chinmoku no Iseki - Estpolis Gaiden (Japan) 스샷_05.png",
+              "size": 4915932,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(에스트폴리스 외전 KR v0.9.1A_WIP132) Chinmoku no Iseki - Estpolis Gaiden (Japan) 스샷_04.png",
+              "path": "patch-library/games/gba-a01de80b/versions/v0.9.1A/files/(에스트폴리스 외전 KR v0.9.1A_WIP132) Chinmoku no Iseki - Estpolis Gaiden (Japan) 스샷_04.png",
+              "size": 6287989,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(에스트폴리스 외전 KR v0.9.1A_WIP132) Chinmoku no Iseki - Estpolis Gaiden (Japan) 스샷_03.png",
+              "path": "patch-library/games/gba-a01de80b/versions/v0.9.1A/files/(에스트폴리스 외전 KR v0.9.1A_WIP132) Chinmoku no Iseki - Estpolis Gaiden (Japan) 스샷_03.png",
+              "size": 6295887,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(에스트폴리스 외전 KR v0.9.1A_WIP132) Chinmoku no Iseki - Estpolis Gaiden (Japan) 스샷_02.png",
+              "path": "patch-library/games/gba-a01de80b/versions/v0.9.1A/files/(에스트폴리스 외전 KR v0.9.1A_WIP132) Chinmoku no Iseki - Estpolis Gaiden (Japan) 스샷_02.png",
+              "size": 4912839,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(에스트폴리스 외전 KR v0.9.1A_WIP132) Chinmoku no Iseki - Estpolis Gaiden (Japan) 스샷_01.png",
+              "path": "patch-library/games/gba-a01de80b/versions/v0.9.1A/files/(에스트폴리스 외전 KR v0.9.1A_WIP132) Chinmoku no Iseki - Estpolis Gaiden (Japan) 스샷_01.png",
+              "size": 4397036,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/gba-a01de80b/versions/v0.9.1A/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/gba-a01de80b/versions/v0.9.1A/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/gba-a01de80b/versions/v0.9.1A/preview/contact-sheet-4x10.png",
+            "width": 384,
+            "height": 288
+          },
+          "serial": 1,
+          "fingerprint": "0416604f09e2b7f975221e5cea831430dd16cc2cc7c574c8c57dd527c1b6495d"
+        }
+      ],
+      "intro": "침묵의 유적은 타이토가 2002년에 낸 게임보이 어드밴스용 RPG입니다. 에스트폴리스 전기의 세계를 배경으로 한 외전입니다.",
+      "genre": "RPG"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T09:59:59.895Z"
+  "updatedAt": "2027-01-02T10:00:28.587Z"
 }

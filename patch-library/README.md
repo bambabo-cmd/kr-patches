@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 114개 · 배포 127개**
+**작품 115개 · 배포 128개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -14,6 +14,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | GBA | [무적코털보보보오의87.5폭렬코털진권](games/gba-8b598f67/README.md) | v0.8.7A | 2026-12-28 |
 | GBA | [무적코털보보보진짜로진권승부](games/gba-7113023e/README.md) | v0.8.8 | 2026-12-28 |
 | GBA | [무적코털보보보폭투엽기대전](games/gba-9b3590b4/README.md) | v0.8.8 | 2026-12-28 |
+| GBA | [에스트폴리스 외전](games/gba-a01de80b/README.md) | v0.9.1A | 2026-12-12 |
 | GBA | [오리엔탈 블루 - 청의 천외](games/gba-95ad8c51/README.md) | v0.9.1A | 2027-01-02 |
 | GBA | [요괴도](games/gba-037aeef7/README.md) | v0.8A | 2026-12-30 |
 | GBA | [우주대작전 초코베이더](games/gba-867222c7/README.md) | v0.8.2 | 2026-12-30 |
