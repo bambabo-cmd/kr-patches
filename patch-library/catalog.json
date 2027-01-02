@@ -2325,13 +2325,6 @@
       "versions": [
         {
           "version": "0.8.8B",
-          "revisionId": "v0.8.8B",
-          "revision": 1,
-          "date": "2027-01-02",
-          "path": "patch-library/games/sfc-fecade4e/versions/v0.8.8B",
-          "description": "",
-          "notes": "이전 버전 스크린샷 · 4번 v0.8.6, 5번 v0.8.6, 1번 v0.8.6, 2번 v0.8.6, 3번 v0.8.6\n\n[패치별 적용 대상]\nfiles/(로맨싱사가 3 KR v0.8.8B_12) Romancing Sa-Ga 3 (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(로맨싱사가 3 KR v0.8.8B_12) Romancing Sa-Ga 3 (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \r\n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \r\n\r\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \r\n\r\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \r\n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \r\n\r\n게임명 :  로맨싱 사가 3 보쿠노 (Romancing SaGa 3 Bokuno)\r\n제작자 :  동글이아빠\r\n플랫폼 :  SFC\r\n장르 :  RPG\r\n패치버전 :  0.8.8B\r\n\r\n원본롬 정보(일본어, Romancing SaGa 3 (Japan) (Rev 1))\r\n용량   : 4,194,304 바이트 (4.00 MB)\r\nMD5    : 54C1454F8067EC39BD6D97F197E09816\r\nCRC32  : 6C50C2CF\r\n\r\n원본롬 정보(보쿠노 Proto 1.123 일본어판)\r\n용량   : 8,388,608 바이트 (8.00 MB)\r\nMD5    : B8B5673CE5EF007765663DB7F76CDD6B\r\nCRC32  : 7E165025\r\n\r\n두 원본 중 하나만 있으면 됩니다.\r\n\r\n내용 :\r\n1995년 슈퍼패미컴으로 나온 로맨싱 사가 3를 바탕으로 만든 개조판 보쿠노(Proto 1.123)의 비공식 한글판입니다.\r\n여덟 주인공 중 한 명을 골라 사식 이후의 세계를 여행하는 프리 시나리오 RPG이며, 보쿠노판에서 추가된 인물과 이벤트, 전투를 포함합니다.\r\n\r\n달라진 점\r\n- 편의기능 메뉴(필드에서 SELECT+START를 약 0.4초간 누르기, L/R로 쪽 전환)\r\n  배율 : 공격, 방어, 성장 확률, 획득 금액, 드롭률(각각 1~30배)\r\n  전투 : 적과 조우(켬·1/2~1/10·끔), 전투 후 회복, 전투 표시(피격·데미지·둘다·없음), 전투 연출 속도\r\n  무한·방지 : 죽지 않음, HP LP WP JP 무한, WP JP 무한, 상태 이상 회복, LP 감소 방지\r\n  성장 : 무기술 성장, 번뜩임, HP 성장\r\n  기타 : 소지금 최대, 힌트, 벽 통과, 이동 속도, 대사 속도\r\n- 방어 30배는 피해와 상태 이상, 즉사, 능력 저하를 모두 막습니다.\r\n- 소지품, 장비, 상점, 기술, 술법, 진형에 커서를 놓으면 아래에 설명이 나옵니다.\r\n- 보쿠노 원작에서 장비를 바꿀 때 화면색이 깨지던 오류와, 소지품을 정렬할 때 화면과 소지품이 망가지던 오류를 고쳤습니다.\r\n- 이전 한글판 롬에는 덧씌우지 마세요. 다른 버전에서 만든 세이브스테이트는 쓰지 마세요.\r\n\r\n편의기능 SELECT+START\r\n즉시 회복 START+Y\r\n\r\n\r\n__________________________________________________________\r\n\r\nv0.8.8B_270102\r\n\r\n__________________________________________________________\r\n\r\n아래는 버전 이력\r\n\r\nv0.8.8B_270102\r\n- START와 Y로 회복할 때 Y를 먼저 떼면 일시 정지가 걸리던 문제를 고쳤습니다.\r\n- START를 조금 먼저 누르면 필드에서 회복되지 않던 문제를 고쳤습니다.\r\n- SELECT와 START를 짧게 눌렀다 뗄 때 메뉴나 일시 정지가 잘못 열리던 문제를 고쳤습니다.\r\n\r\nv0.8.8A_270102\r\n- 소지품에서 X로 정렬할 때 드물게 화면이 깨지던 문제를 고쳤습니다.\r\n- 정렬하자마자 쪽을 넘기면 드물게 소지품과 동료 정보가 망가지던 문제를 고쳤습니다.\r\n- 두 가지 모두 원작 보쿠노판에 있던 오류입니다.\r\n\r\nv0.8.8_261230\r\n- 메뉴에서 장비를 바꾸거나 벗을 때 화면색이 이상하게 변하던 문제를 고쳤습니다. Mesen2 등 일부 에뮬레이터에서 나타나던 원작 보쿠노판의 오류입니다.\r\n- 뱅가드 지하에서 방을 나오는 순간 적이 문 앞을 막아 조작이 멈추던 문제를 고쳤습니다.\r\n- '적과 조우'를 꺼도 일부 장소에서 적과 닿으면 전투가 시작되던 문제를 고쳤습니다. 끔일 때 닿은 적은 사라집니다. 이야기 전투와 제자리에 서 있는 보스는 그대로 싸웁니다.\r\n- 주점 의뢰에 남아 있던 일본어 대사 약 530곳을 한글로 옮겼습니다.\r\n- 동료 영입 등 한 줄로 이어 붙던 선택지와 뱅가드 행선지에 남은 일본어를 고쳤습니다.\r\n- 전투 중 머리 위 문구와 숫자가 위쪽 동료와 겹치면 왼쪽에 표시합니다.\r\n- 전투에서만 나오는 진형 이름(흐트러진 진형 등)을 한글로 바꿨습니다.\r\n\r\nv0.8.7_261229\r\n- 보쿠노판에서 새로 넣은 이벤트와 전투의 일본어 대사 약 4,200문장을 한글로 옮겼습니다.\r\n- 내정, 외교, 주점, 배편, 군단전에서 한 줄로 엉키거나 첫 줄이 상자 밖으로 밀리던 선택지를 고쳤습니다.\r\n- 군단전의 '전투 준비'와 '연습 준비'에서 지도 연출이 나오던 것을 고쳐 전술 화면이 열립니다.\r\n- 방어 30배를 켜면 피해와 함께 독·석화 같은 상태 이상, 즉사, 능력 저하도 막습니다. 최종 보스전과 차량 추격전에서도 치트와 START+Y 회복이 동작합니다.\r\n- 전투 중에 듣지 않던 무한, 상태 이상 회복 치트를 고쳤습니다.\r\n- 트레이드의 '상장'을 '시세'로, 가방의 '버린다'를 '창고로'로 고치는 등 잘못된 문구와 말투를 바로잡았습니다.\r\n\r\nv0.8.6_261216\r\n- 화면 가장자리에서 말풍선이 갈라지거나 아래쪽 대사가 잘리던 문제를 고쳤습니다.\r\n- 마을 주민의 대사와 소문, 주점과 배편 안내, 간판을 한글로 옮겼습니다.\r\n- 진형 설명을 넣고, 인물마다 공격 구호와 피격 시 외침을 다르게 정했습니다.",
-          "createdAt": "2027-01-02T08:59:33.299Z",
           "files": [
             {
               "name": "(로맨싱사가 3 KR v0.8.8B_12) Romancing Sa-Ga 3 (Japan).xdelta",
@@ -2430,7 +2423,14 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.8.8B",
+          "date": "2027-01-02",
+          "path": "patch-library/games/sfc-fecade4e/versions/v0.8.8B",
+          "description": "",
+          "createdAt": "2027-01-02T08:59:33.299Z",
+          "revision": 1,
           "serial": 12,
+          "notes": "이전 버전 스크린샷 · 4번 v0.8.6, 5번 v0.8.6, 1번 v0.8.6, 2번 v0.8.6, 3번 v0.8.6\n\n[패치별 적용 대상]\nfiles/(로맨싱사가 3 KR v0.8.8B_12) Romancing Sa-Ga 3 (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(로맨싱사가 3 KR v0.8.8B_12) Romancing Sa-Ga 3 (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \r\n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \r\n\r\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \r\n\r\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \r\n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \r\n\r\n게임명 :  로맨싱 사가 3 보쿠노 (Romancing SaGa 3 Bokuno)\r\n제작자 :  동글이아빠\r\n플랫폼 :  SFC\r\n장르 :  RPG\r\n패치버전 :  0.8.8B\r\n\r\n원본롬 정보(일본어, Romancing SaGa 3 (Japan) (Rev 1))\r\n용량   : 4,194,304 바이트 (4.00 MB)\r\nMD5    : 54C1454F8067EC39BD6D97F197E09816\r\nCRC32  : 6C50C2CF\r\n\r\n원본롬 정보(보쿠노 Proto 1.123 일본어판)\r\n용량   : 8,388,608 바이트 (8.00 MB)\r\nMD5    : B8B5673CE5EF007765663DB7F76CDD6B\r\nCRC32  : 7E165025\r\n\r\n두 원본 중 하나만 있으면 됩니다.\r\n\r\n내용 :\r\n1995년 슈퍼패미컴으로 나온 로맨싱 사가 3를 바탕으로 만든 개조판 보쿠노(Proto 1.123)의 비공식 한글판입니다.\r\n여덟 주인공 중 한 명을 골라 사식 이후의 세계를 여행하는 프리 시나리오 RPG이며, 보쿠노판에서 추가된 인물과 이벤트, 전투를 포함합니다.\r\n\r\n달라진 점\r\n- 편의기능 메뉴(필드에서 SELECT+START를 약 0.4초간 누르기, L/R로 쪽 전환)\r\n  배율 : 공격, 방어, 성장 확률, 획득 금액, 드롭률(각각 1~30배)\r\n  전투 : 적과 조우(켬·1/2~1/10·끔), 전투 후 회복, 전투 표시(피격·데미지·둘다·없음), 전투 연출 속도\r\n  무한·방지 : 죽지 않음, HP LP WP JP 무한, WP JP 무한, 상태 이상 회복, LP 감소 방지\r\n  성장 : 무기술 성장, 번뜩임, HP 성장\r\n  기타 : 소지금 최대, 힌트, 벽 통과, 이동 속도, 대사 속도\r\n- 방어 30배는 피해와 상태 이상, 즉사, 능력 저하를 모두 막습니다.\r\n- 소지품, 장비, 상점, 기술, 술법, 진형에 커서를 놓으면 아래에 설명이 나옵니다.\r\n- 보쿠노 원작에서 장비를 바꿀 때 화면색이 깨지던 오류와, 소지품을 정렬할 때 화면과 소지품이 망가지던 오류를 고쳤습니다.\r\n- 이전 한글판 롬에는 덧씌우지 마세요. 다른 버전에서 만든 세이브스테이트는 쓰지 마세요.\r\n\r\n편의기능 SELECT+START\r\n즉시 회복 START+Y\r\n\r\n\r\n__________________________________________________________\r\n\r\nv0.8.8B_270102\r\n\r\n__________________________________________________________\r\n\r\n아래는 버전 이력\r\n\r\nv0.8.8B_270102\r\n- START와 Y로 회복할 때 Y를 먼저 떼면 일시 정지가 걸리던 문제를 고쳤습니다.\r\n- START를 조금 먼저 누르면 필드에서 회복되지 않던 문제를 고쳤습니다.\r\n- SELECT와 START를 짧게 눌렀다 뗄 때 메뉴나 일시 정지가 잘못 열리던 문제를 고쳤습니다.\r\n\r\nv0.8.8A_270102\r\n- 소지품에서 X로 정렬할 때 드물게 화면이 깨지던 문제를 고쳤습니다.\r\n- 정렬하자마자 쪽을 넘기면 드물게 소지품과 동료 정보가 망가지던 문제를 고쳤습니다.\r\n- 두 가지 모두 원작 보쿠노판에 있던 오류입니다.\r\n\r\nv0.8.8_261230\r\n- 메뉴에서 장비를 바꾸거나 벗을 때 화면색이 이상하게 변하던 문제를 고쳤습니다. Mesen2 등 일부 에뮬레이터에서 나타나던 원작 보쿠노판의 오류입니다.\r\n- 뱅가드 지하에서 방을 나오는 순간 적이 문 앞을 막아 조작이 멈추던 문제를 고쳤습니다.\r\n- '적과 조우'를 꺼도 일부 장소에서 적과 닿으면 전투가 시작되던 문제를 고쳤습니다. 끔일 때 닿은 적은 사라집니다. 이야기 전투와 제자리에 서 있는 보스는 그대로 싸웁니다.\r\n- 주점 의뢰에 남아 있던 일본어 대사 약 530곳을 한글로 옮겼습니다.\r\n- 동료 영입 등 한 줄로 이어 붙던 선택지와 뱅가드 행선지에 남은 일본어를 고쳤습니다.\r\n- 전투 중 머리 위 문구와 숫자가 위쪽 동료와 겹치면 왼쪽에 표시합니다.\r\n- 전투에서만 나오는 진형 이름(흐트러진 진형 등)을 한글로 바꿨습니다.\r\n\r\nv0.8.7_261229\r\n- 보쿠노판에서 새로 넣은 이벤트와 전투의 일본어 대사 약 4,200문장을 한글로 옮겼습니다.\r\n- 내정, 외교, 주점, 배편, 군단전에서 한 줄로 엉키거나 첫 줄이 상자 밖으로 밀리던 선택지를 고쳤습니다.\r\n- 군단전의 '전투 준비'와 '연습 준비'에서 지도 연출이 나오던 것을 고쳐 전술 화면이 열립니다.\r\n- 방어 30배를 켜면 피해와 함께 독·석화 같은 상태 이상, 즉사, 능력 저하도 막습니다. 최종 보스전과 차량 추격전에서도 치트와 START+Y 회복이 동작합니다.\r\n- 전투 중에 듣지 않던 무한, 상태 이상 회복 치트를 고쳤습니다.\r\n- 트레이드의 '상장'을 '시세'로, 가방의 '버린다'를 '창고로'로 고치는 등 잘못된 문구와 말투를 바로잡았습니다.\r\n\r\nv0.8.6_261216\r\n- 화면 가장자리에서 말풍선이 갈라지거나 아래쪽 대사가 잘리던 문제를 고쳤습니다.\r\n- 마을 주민의 대사와 소문, 주점과 배편 안내, 간판을 한글로 옮겼습니다.\r\n- 진형 설명을 넣고, 인물마다 공격 구호와 피격 시 외침을 다르게 정했습니다.",
           "fingerprint": "d8d1473cd4b81f87d81f96964bce8a1c52f3309614d4b4ab55db9d0da24ae72b"
         },
         {
@@ -6133,8 +6133,129 @@
       ],
       "latestVersion": "0.9A",
       "updatedAt": "2027-01-02T08:58:58.217Z"
+    },
+    {
+      "id": "sfc-84c3f3a2",
+      "title": "Daikaiju Monogatari 2",
+      "platform": "SFC",
+      "aliases": [
+        "Daikaijū Monogatari II",
+        "大貝獣物語II"
+      ],
+      "latestVersion": "0.9.8A",
+      "updatedAt": "2027-01-02T08:59:52.588Z",
+      "versions": [
+        {
+          "version": "0.9.8A",
+          "revisionId": "v0.9.8A",
+          "revision": 1,
+          "date": "2027-01-02",
+          "path": "patch-library/games/sfc-84c3f3a2/versions/v0.9.8A",
+          "description": "",
+          "notes": "이전 버전 스크린샷 · 1번 v0.9.8, 2번 v0.9.8, 3번 v0.9.8, 4번 v0.9.8, 5번 v0.9.8\n\n[패치별 적용 대상]\nfiles/(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  대패수물어 2\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  0.9.8A\n\n원본롬 정보(일본어)\n용량   : 5,242,880 바이트 (5.00 MB)\nMD5    : A356461694F781EB64EE75A29AA984FF\nCRC32  : A6C98FFE\n\n내용 :\n대패수물어 2는 허드슨이 1996년에 낸 슈퍼패미컴용 RPG입니다. 불의 조개의 용사가 개성 있는 패수 동료들과 세계를 구하는 이야기입니다.\n\n달라진 점\n- 대사를 모두 한글로 번역하고 메뉴와 이름을 한글로 바꿨습니다.\n\n편의기능 SELECT+START\n즉시 회복 SELECT+Y\n\n\n__________________________________________________________\n\nv0.9.8A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.8A_270102\n- 메뉴, 전투 창, 저장 창에 글자가 나올 때 화면 맨 위가 순간 검게 번쩍이던 것을 고쳤습니다.\n\nv0.9.8_260908\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
+          "createdAt": "2027-01-02T08:59:52.588Z",
+          "files": [
+            {
+              "name": "(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan).xdelta",
+              "path": "patch-library/games/sfc-84c3f3a2/versions/v0.9.8A/files/(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan).xdelta",
+              "size": 255414,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan) 패처.html",
+              "path": "patch-library/games/sfc-84c3f3a2/versions/v0.9.8A/files/(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan) 패처.html",
+              "size": 2640701,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan) 배포문서.txt",
+              "path": "patch-library/games/sfc-84c3f3a2/versions/v0.9.8A/files/(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan) 배포문서.txt",
+              "size": 1500,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  대패수물어 2\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  0.9.8A\n\n원본롬 정보(일본어)\n용량   : 5,242,880 바이트 (5.00 MB)\nMD5    : A356461694F781EB64EE75A29AA984FF\nCRC32  : A6C98FFE\n\n내용 :\n대패수물어 2는 허드슨이 1996년에 낸 슈퍼패미컴용 RPG입니다. 불의 조개의 용사가 개성 있는 패수 동료들과 세계를 구하는 이야기입니다.\n\n달라진 점\n- 대사를 모두 한글로 번역하고 메뉴와 이름을 한글로 바꿨습니다.\n\n편의기능 SELECT+START\n즉시 회복 SELECT+Y\n\n\n__________________________________________________________\n\nv0.9.8A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.8A_270102\n- 메뉴, 전투 창, 저장 창에 글자가 나올 때 화면 맨 위가 순간 검게 번쩍이던 것을 고쳤습니다.\n\nv0.9.8_260908\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.\n"
+            },
+            {
+              "name": "(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan) 전후비교.png",
+              "path": "patch-library/games/sfc-84c3f3a2/versions/v0.9.8A/files/(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan) 전후비교.png",
+              "size": 34022,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan) 전후비교.gif",
+              "path": "patch-library/games/sfc-84c3f3a2/versions/v0.9.8A/files/(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan) 전후비교.gif",
+              "size": 276742,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan) 스샷_01_출처v0.9.8.png",
+              "path": "patch-library/games/sfc-84c3f3a2/versions/v0.9.8A/files/(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan) 스샷_01_출처v0.9.8.png",
+              "size": 6410217,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan) 스샷_02_출처v0.9.8.png",
+              "path": "patch-library/games/sfc-84c3f3a2/versions/v0.9.8A/files/(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan) 스샷_02_출처v0.9.8.png",
+              "size": 1451839,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan) 스샷_03_출처v0.9.8.png",
+              "path": "patch-library/games/sfc-84c3f3a2/versions/v0.9.8A/files/(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan) 스샷_03_출처v0.9.8.png",
+              "size": 1802283,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan) 스샷_04_출처v0.9.8.png",
+              "path": "patch-library/games/sfc-84c3f3a2/versions/v0.9.8A/files/(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan) 스샷_04_출처v0.9.8.png",
+              "size": 2013675,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan) 스샷_05_출처v0.9.8.png",
+              "path": "patch-library/games/sfc-84c3f3a2/versions/v0.9.8A/files/(대패수물어 2 KR v0.9.8A_122) Daikaijuu Monogatari II (Japan) 스샷_05_출처v0.9.8.png",
+              "size": 1760136,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/sfc-84c3f3a2/versions/v0.9.8A/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/sfc-84c3f3a2/versions/v0.9.8A/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/sfc-84c3f3a2/versions/v0.9.8A/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 122,
+          "fingerprint": "b59377d386834d24c7d0c5d222a66c2d5f615d29f6878a2efa34cbbc9f023cdd"
+        }
+      ],
+      "intro": "대패수물어 2는 허드슨이 1996년에 낸 슈퍼패미컴용 RPG입니다. 불의 조개의 용사가 개성 있는 패수 동료들과 세계를 구하는 이야기입니다.",
+      "year": "1996",
+      "maker": "Birthday",
+      "genre": "RPG",
+      "infoSource": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%B2%9D%E7%8D%A3%E7%89%A9%E8%AA%9EII"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T08:59:33.299Z"
+  "updatedAt": "2027-01-02T08:59:52.588Z"
 }
