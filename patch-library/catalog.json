@@ -7022,22 +7022,15 @@
       "updatedAt": "2027-01-02T09:01:28.886Z"
     },
     {
+      "intro": "1996년 위성방송(사테라뷰)으로 나온 비행 슈팅 어드벤처입니다. 트레저 헌터 보이스가 되어 비공정을 타고 보물을 찾아다니며, 구름의 문을 둘러싼 사건을 쫓습니다.",
+      "genre": "슈팅 어드벤처",
       "id": "sfc-9fc21471",
       "title": "트레져 컨플릭스",
       "platform": "SFC",
       "aliases": [],
-      "latestVersion": "0.8.1A",
-      "updatedAt": "2027-01-02T09:03:43.835Z",
       "versions": [
         {
           "version": "0.8.1A",
-          "revisionId": "v0.8.1A",
-          "revision": 1,
-          "date": "2027-01-02",
-          "path": "patch-library/games/sfc-9fc21471/versions/v0.8.1A",
-          "description": "",
-          "notes": "이전 버전 스크린샷 · 1번 v0.8.1, 2번 v0.8.1, 3번 v0.8.1, 4번 v0.8.1, 5번 v0.8.1\n\n[패치별 적용 대상]\nfiles/(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  트레져 컨플릭스\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  슈팅 어드벤처\n패치버전 :  0.8.1A\n\n원본롬 정보(일본어)\n용량   : 1,048,576 바이트 (1.00 MB)\nMD5    : B98F45ED397C09FF4D6E51DAEB11C1BE\nCRC32  : 57A070E2\n\n내용 :\n1996년 위성방송(사테라뷰)으로 나온 비행 슈팅 어드벤처입니다. 트레저 헌터 보이스가 되어 비공정을 타고 보물을 찾아다니며, 구름의 문을 둘러싼 사건을 쫓습니다.\n\n달라진 점\n- 게임 속 대사와 메뉴를 한글로 옮겼습니다.\n- 편의기능 SELECT+START (공격력, 방어력, 전투 보상금, 전투 후 수리, 소지금 무제한)\n- 위성방송 장치 없이 일반 슈퍼패미컴 게임처럼 실행하고 게임 안에서 네 곳에 저장할 수 있습니다.\n- v0.8에서 게임 안에 저장한 파일은 그대로 쓸 수 있습니다. 순간저장(스테이트)은 새로 만들어 쓰세요.\n\n편의기능 SELECT+START\n내구도 회복 START+Y (전투 중)\n마을 이동 L, 보물 이동 R (비행 중 메뉴)\n\n\n__________________________________________________________\n\nv0.8.1A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.1A_270102\n- 오프닝 이야기 화면에서 SELECT+START를 누르면 편의 메뉴가 열리면서 흰 줄무늬가 화면을 덮던 것을 고쳤습니다.\nv0.8.1_261229\n- 컴퓨터 화면과 가게에서 편의 메뉴를 열면 글자가 겹치거나 색이 흐려지던 것을 고쳤습니다.\n- 전투 중 방향키나 B를 누른 채 START+Y를 누르면 회복되지 않던 것을 고쳤습니다.\n- 전투 정산 화면의 뭉개진 글자를 크고 또렷하게 바꿨습니다.\n- 장소 이름, 안내 문구, 조작법, 저장, 현재 장비 화면의 글자 위치를 원작처럼 맞췄습니다.\n- 가게 설명에 \"가격\"을 넣고, 헌터 사무소와 경매 대사의 빠진 따옴표를 채웠습니다.",
-          "createdAt": "2027-01-02T09:03:43.835Z",
           "files": [
             {
               "name": "(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan).xdelta",
@@ -7129,14 +7122,136 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.8.1A",
+          "date": "2027-01-02",
+          "path": "patch-library/games/sfc-9fc21471/versions/v0.8.1A",
+          "description": "",
+          "createdAt": "2027-01-02T09:03:43.835Z",
+          "revision": 1,
           "serial": 13,
+          "notes": "이전 버전 스크린샷 · 1번 v0.8.1, 2번 v0.8.1, 3번 v0.8.1, 4번 v0.8.1, 5번 v0.8.1\n\n[패치별 적용 대상]\nfiles/(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(트레져 컨플릭스 KR v0.8.1A_13) Treasure Conflix (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  트레져 컨플릭스\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  슈팅 어드벤처\n패치버전 :  0.8.1A\n\n원본롬 정보(일본어)\n용량   : 1,048,576 바이트 (1.00 MB)\nMD5    : B98F45ED397C09FF4D6E51DAEB11C1BE\nCRC32  : 57A070E2\n\n내용 :\n1996년 위성방송(사테라뷰)으로 나온 비행 슈팅 어드벤처입니다. 트레저 헌터 보이스가 되어 비공정을 타고 보물을 찾아다니며, 구름의 문을 둘러싼 사건을 쫓습니다.\n\n달라진 점\n- 게임 속 대사와 메뉴를 한글로 옮겼습니다.\n- 편의기능 SELECT+START (공격력, 방어력, 전투 보상금, 전투 후 수리, 소지금 무제한)\n- 위성방송 장치 없이 일반 슈퍼패미컴 게임처럼 실행하고 게임 안에서 네 곳에 저장할 수 있습니다.\n- v0.8에서 게임 안에 저장한 파일은 그대로 쓸 수 있습니다. 순간저장(스테이트)은 새로 만들어 쓰세요.\n\n편의기능 SELECT+START\n내구도 회복 START+Y (전투 중)\n마을 이동 L, 보물 이동 R (비행 중 메뉴)\n\n\n__________________________________________________________\n\nv0.8.1A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.1A_270102\n- 오프닝 이야기 화면에서 SELECT+START를 누르면 편의 메뉴가 열리면서 흰 줄무늬가 화면을 덮던 것을 고쳤습니다.\nv0.8.1_261229\n- 컴퓨터 화면과 가게에서 편의 메뉴를 열면 글자가 겹치거나 색이 흐려지던 것을 고쳤습니다.\n- 전투 중 방향키나 B를 누른 채 START+Y를 누르면 회복되지 않던 것을 고쳤습니다.\n- 전투 정산 화면의 뭉개진 글자를 크고 또렷하게 바꿨습니다.\n- 장소 이름, 안내 문구, 조작법, 저장, 현재 장비 화면의 글자 위치를 원작처럼 맞췄습니다.\n- 가게 설명에 \"가격\"을 넣고, 헌터 사무소와 경매 대사의 빠진 따옴표를 채웠습니다.",
           "fingerprint": "535f00d75a7f8419782facad4ea5d54ff160d72ca168dfb0c2b6009649ba3528"
         }
       ],
-      "intro": "1996년 위성방송(사테라뷰)으로 나온 비행 슈팅 어드벤처입니다. 트레저 헌터 보이스가 되어 비공정을 타고 보물을 찾아다니며, 구름의 문을 둘러싼 사건을 쫓습니다.",
-      "genre": "슈팅 어드벤처"
+      "latestVersion": "0.8.1A",
+      "updatedAt": "2027-01-02T09:03:43.835Z"
+    },
+    {
+      "id": "sfc-c802b172",
+      "title": "강철 기사2",
+      "platform": "SFC",
+      "aliases": [],
+      "latestVersion": "0.8.1A",
+      "updatedAt": "2027-01-02T09:04:11.723Z",
+      "versions": [
+        {
+          "version": "0.8.1A",
+          "revisionId": "v0.8.1A",
+          "revision": 1,
+          "date": "2027-01-02",
+          "path": "patch-library/games/sfc-c802b172/versions/v0.8.1A",
+          "description": "",
+          "notes": "이전 버전 스크린샷 · 1번 v0.8.1, 2번 v0.8.1, 3번 v0.8.1, 4번 v0.8.1, 5번 v0.8.1\n\n[패치별 적용 대상]\nfiles/(강철의 기사 2 KR v0.8.1A_09) Koutetsu no Kishi 2 - Sabaku no Rommel Gundan (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(강철의 기사 2 KR v0.8.1A_09) Koutetsu no Kishi 2 - Sabaku no Rommel Gundan (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  강철의 기사 2 사막의 롬멜 군단\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  시뮬레이션\n패치버전 :  0.8.1A\n\n원본롬 정보(일본어)\n용량   : 1,572,864 바이트 (1.50 MB)\nMD5    : 44857900902F13396553185D2641237D\nCRC32  : 9D5EA7F5\n\n내용 :\n강철의 기사 2 사막의 롬멜 군단은 제2차 세계 대전의 북아프리카 전선에서 독일군 전차 부대를 이끄는 슈퍼 패미컴용 전략 게임입니다. 튀니스에서 카이로까지 도시를 차례로 차지하며 승무원을 키웁니다.\n\n달라진 점\n- SELECT+START: 전술 지도에서 두 버튼을 함께 누르고 있으면 치트 메뉴가 열립니다. 이동 차례와 공격 차례 모두에서 쓸 수 있습니다.\n- START+Y: 전술 지도에서 다친 승무원을 바로 회복합니다.\n- 치트 메뉴 조작: 위·아래로 항목을 고르고 왼쪽·오른쪽으로 값을 바꿉니다. L/R로 쪽을 넘기고 Y나 B로 닫습니다. 설정은 저장됩니다.\n- 치트 항목: 영구 사망 방지, 탈출 실패 방지, 아군 명중률, 전투 연출 속도, 이동 범위, 공격 범위, 관통 판정, 장갑 판정, 격파 후 능력 성장, 전투 후 승무원 회복. 장갑 판정을 30배로 하면 피해와 부상을 전혀 받지 않습니다.\n- 지도 조작: Y로 고르고 B로 취소합니다. X는 전차나 명령을 차례로 옮기고, A+방향은 커서를 빠르게 움직입니다.\n- 이름 입력: A나 Y로 입력, B로 삭제, L/R로 글자판 전환, START로 완료합니다. 한글은 자음과 모음을 차례로 넣습니다.\n- 특수 이름: 명사수, 속사명수, 강철의기사, SS사단, 소련전차를 띄어쓰기 없이 넣으면 효과가 적용되고 이름 칸이 비워집니다. 이어서 쓰고 싶은 이름을 넣으세요. 사운드시험, 대사시험도 넣을 수 있습니다.\n- v0.8E에서 게임 안의 저장 기능으로 저장한 파일은 그대로 이어집니다. 이전 버전의 강제저장(세이브스테이트)은 화면이 깨질 수 있으니 쓰지 마세요.\n\n치트 메뉴 SELECT+START (전술 지도)\n승무원 회복 START+Y (전술 지도)\n\n\n__________________________________________________________\n\nv0.8.1A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.1A_270102\n- 전차 배치, 진지 구축처럼 치트 메뉴를 쓸 수 없는 화면에서 SELECT+START를 누르면 게임이 멈추던 것을 고쳤습니다.\nv0.8.1_261229\n- 이동 지점을 정할 때 버튼 목록이 어긋나던 현상, 이름 입력창이 열릴 때 일본어 버튼이 잠깐 보이던 현상, 중단 확인 문장이 창 밖으로 나가고 글자가 남던 현상을 고쳤습니다.\n- 공격 차례에도 치트 메뉴가 열리고 START+Y 회복이 듣습니다.\n- 이동 명령의 '순항'을 '경계'로 바로잡고, 엔딩과 작전 선택의 따옴표 모양, 특수 이름을 넣은 뒤 남던 글자 조각, 이름 입력판의 [ 기호, 지형 정보의 글자 간격을 고쳤습니다.",
+          "createdAt": "2027-01-02T09:04:11.723Z",
+          "files": [
+            {
+              "name": "(강철의 기사 2 KR v0.8.1A_09) Koutetsu no Kishi 2 - Sabaku no Rommel Gundan (Japan).xdelta",
+              "path": "patch-library/games/sfc-c802b172/versions/v0.8.1A/files/(강철의 기사 2 KR v0.8.1A_09) Koutetsu no Kishi 2 - Sabaku no Rommel Gundan (Japan).xdelta",
+              "size": 123676,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(강철의 기사 2 KR v0.8.1A_09) Koutetsu no Kishi 2 - Sabaku no Rommel Gundan (Japan) 패처.html",
+              "path": "patch-library/games/sfc-c802b172/versions/v0.8.1A/files/(강철의 기사 2 KR v0.8.1A_09) Koutetsu no Kishi 2 - Sabaku no Rommel Gundan (Japan) 패처.html",
+              "size": 2465152,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(강철의 기사 2 KR v0.8.1A_09) Koutetsu no Kishi 2 - Sabaku no Rommel Gundan (Japan)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(강철의 기사 2 KR v0.8.1A_09) Koutetsu no Kishi 2 - Sabaku no Rommel Gundan (Japan) 배포문서.txt",
+              "path": "patch-library/games/sfc-c802b172/versions/v0.8.1A/files/(강철의 기사 2 KR v0.8.1A_09) Koutetsu no Kishi 2 - Sabaku no Rommel Gundan (Japan) 배포문서.txt",
+              "size": 3580,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식] \n\n게임명 :  강철의 기사 2 사막의 롬멜 군단\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  시뮬레이션\n패치버전 :  0.8.1A\n\n원본롬 정보(일본어)\n용량   : 1,572,864 바이트 (1.50 MB)\nMD5    : 44857900902F13396553185D2641237D\nCRC32  : 9D5EA7F5\n\n내용 :\n강철의 기사 2 사막의 롬멜 군단은 제2차 세계 대전의 북아프리카 전선에서 독일군 전차 부대를 이끄는 슈퍼 패미컴용 전략 게임입니다. 튀니스에서 카이로까지 도시를 차례로 차지하며 승무원을 키웁니다.\n\n달라진 점\n- SELECT+START: 전술 지도에서 두 버튼을 함께 누르고 있으면 치트 메뉴가 열립니다. 이동 차례와 공격 차례 모두에서 쓸 수 있습니다.\n- START+Y: 전술 지도에서 다친 승무원을 바로 회복합니다.\n- 치트 메뉴 조작: 위·아래로 항목을 고르고 왼쪽·오른쪽으로 값을 바꿉니다. L/R로 쪽을 넘기고 Y나 B로 닫습니다. 설정은 저장됩니다.\n- 치트 항목: 영구 사망 방지, 탈출 실패 방지, 아군 명중률, 전투 연출 속도, 이동 범위, 공격 범위, 관통 판정, 장갑 판정, 격파 후 능력 성장, 전투 후 승무원 회복. 장갑 판정을 30배로 하면 피해와 부상을 전혀 받지 않습니다.\n- 지도 조작: Y로 고르고 B로 취소합니다. X는 전차나 명령을 차례로 옮기고, A+방향은 커서를 빠르게 움직입니다.\n- 이름 입력: A나 Y로 입력, B로 삭제, L/R로 글자판 전환, START로 완료합니다. 한글은 자음과 모음을 차례로 넣습니다.\n- 특수 이름: 명사수, 속사명수, 강철의기사, SS사단, 소련전차를 띄어쓰기 없이 넣으면 효과가 적용되고 이름 칸이 비워집니다. 이어서 쓰고 싶은 이름을 넣으세요. 사운드시험, 대사시험도 넣을 수 있습니다.\n- v0.8E에서 게임 안의 저장 기능으로 저장한 파일은 그대로 이어집니다. 이전 버전의 강제저장(세이브스테이트)은 화면이 깨질 수 있으니 쓰지 마세요.\n\n치트 메뉴 SELECT+START (전술 지도)\n승무원 회복 START+Y (전술 지도)\n\n\n__________________________________________________________\n\nv0.8.1A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.8.1A_270102\n- 전차 배치, 진지 구축처럼 치트 메뉴를 쓸 수 없는 화면에서 SELECT+START를 누르면 게임이 멈추던 것을 고쳤습니다.\nv0.8.1_261229\n- 이동 지점을 정할 때 버튼 목록이 어긋나던 현상, 이름 입력창이 열릴 때 일본어 버튼이 잠깐 보이던 현상, 중단 확인 문장이 창 밖으로 나가고 글자가 남던 현상을 고쳤습니다.\n- 공격 차례에도 치트 메뉴가 열리고 START+Y 회복이 듣습니다.\n- 이동 명령의 '순항'을 '경계'로 바로잡고, 엔딩과 작전 선택의 따옴표 모양, 특수 이름을 넣은 뒤 남던 글자 조각, 이름 입력판의 [ 기호, 지형 정보의 글자 간격을 고쳤습니다.\n"
+            },
+            {
+              "name": "(강철의 기사 2 KR v0.8.1A_09) Koutetsu no Kishi 2 - Sabaku no Rommel Gundan (Japan) 전후비교.png",
+              "path": "patch-library/games/sfc-c802b172/versions/v0.8.1A/files/(강철의 기사 2 KR v0.8.1A_09) Koutetsu no Kishi 2 - Sabaku no Rommel Gundan (Japan) 전후비교.png",
+              "size": 31089,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(강철의 기사 2 KR v0.8.1A_09) Koutetsu no Kishi 2 - Sabaku no Rommel Gundan (Japan) 전후비교.gif",
+              "path": "patch-library/games/sfc-c802b172/versions/v0.8.1A/files/(강철의 기사 2 KR v0.8.1A_09) Koutetsu no Kishi 2 - Sabaku no Rommel Gundan (Japan) 전후비교.gif",
+              "size": 135848,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(강철의 기사 2 KR v0.8.1A_09) Koutetsu no Kishi 2 - Sabaku no Rommel Gundan (Japan) 스샷_01_000-020_출처v0.8.1.png",
+              "path": "patch-library/games/sfc-c802b172/versions/v0.8.1A/files/(강철의 기사 2 KR v0.8.1A_09) Koutetsu no Kishi 2 - Sabaku no Rommel Gundan (Japan) 스샷_01_000-020_출처v0.8.1.png",
+              "size": 1623459,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "(강철의 기사 2 KR v0.8.1A_09) Koutetsu no Kishi 2 - Sabaku no Rommel Gundan (Japan) 스샷_02_020-040_출처v0.8.1.png",
+              "path": "patch-library/games/sfc-c802b172/versions/v0.8.1A/files/(강철의 기사 2 KR v0.8.1A_09) Koutetsu no Kishi 2 - Sabaku no Rommel Gundan (Japan) 스샷_02_020-040_출처v0.8.1.png",
+              "size": 1684472,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(강철의 기사 2 KR v0.8.1A_09) Koutetsu no Kishi 2 - Sabaku no Rommel Gundan (Japan) 스샷_03_040-060_출처v0.8.1.png",
+              "path": "patch-library/games/sfc-c802b172/versions/v0.8.1A/files/(강철의 기사 2 KR v0.8.1A_09) Koutetsu no Kishi 2 - Sabaku no Rommel Gundan (Japan) 스샷_03_040-060_출처v0.8.1.png",
+              "size": 2305753,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(강철의 기사 2 KR v0.8.1A_09) Koutetsu no Kishi 2 - Sabaku no Rommel Gundan (Japan) 스샷_04_060-080_출처v0.8.1.png",
+              "path": "patch-library/games/sfc-c802b172/versions/v0.8.1A/files/(강철의 기사 2 KR v0.8.1A_09) Koutetsu no Kishi 2 - Sabaku no Rommel Gundan (Japan) 스샷_04_060-080_출처v0.8.1.png",
+              "size": 1936211,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(강철의 기사 2 KR v0.8.1A_09) Koutetsu no Kishi 2 - Sabaku no Rommel Gundan (Japan) 스샷_05_080-100_출처v0.8.1.png",
+              "path": "patch-library/games/sfc-c802b172/versions/v0.8.1A/files/(강철의 기사 2 KR v0.8.1A_09) Koutetsu no Kishi 2 - Sabaku no Rommel Gundan (Japan) 스샷_05_080-100_출처v0.8.1.png",
+              "size": 2041030,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/sfc-c802b172/versions/v0.8.1A/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/sfc-c802b172/versions/v0.8.1A/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/sfc-c802b172/versions/v0.8.1A/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 9,
+          "fingerprint": "bf9d8499cb05bdae297d629a135ccd5eb0fd0b33c006c673bffb057abdb625bf"
+        }
+      ],
+      "intro": "강철의 기사 2 사막의 롬멜 군단은 제2차 세계 대전의 북아프리카 전선에서 독일군 전차 부대를 이끄는 슈퍼 패미컴용 전략 게임입니다. 튀니스에서 카이로까지 도시를 차례로 차지하며 승무원을 키웁니다.",
+      "genre": "시뮬레이션"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T09:03:43.835Z"
+  "updatedAt": "2027-01-02T09:04:11.723Z"
 }
