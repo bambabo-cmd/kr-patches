@@ -1,7 +1,7 @@
 # 네오터프마스터
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** NG · **최신:** v1.0
 
@@ -46,12 +46,12 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [네오터프마스터\_KR\_v1.0\_11\_NG\_261117\_200-c1.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ng-9a77fc08/versions/v1.0/files/%EB%84%A4%EC%98%A4%ED%84%B0%ED%94%84%EB%A7%88%EC%8A%A4%ED%84%B0_KR_v1.0_11_NG_261117_200-c1.xdelta) | 23.7 KiB |
-| 패치 | [네오터프마스터\_KR\_v1.0\_11\_NG\_261117\_200-c2.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ng-9a77fc08/versions/v1.0/files/%EB%84%A4%EC%98%A4%ED%84%B0%ED%94%84%EB%A7%88%EC%8A%A4%ED%84%B0_KR_v1.0_11_NG_261117_200-c2.xdelta) | 18.5 KiB |
-| 패치 | [네오터프마스터\_KR\_v1.0\_11\_NG\_261117\_200-p1.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ng-9a77fc08/versions/v1.0/files/%EB%84%A4%EC%98%A4%ED%84%B0%ED%94%84%EB%A7%88%EC%8A%A4%ED%84%B0_KR_v1.0_11_NG_261117_200-p1.xdelta) | 3.2 KiB |
-| 패치 | [네오터프마스터\_KR\_v1.0\_11\_NG\_261117\_200-s1.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ng-9a77fc08/versions/v1.0/files/%EB%84%A4%EC%98%A4%ED%84%B0%ED%94%84%EB%A7%88%EC%8A%A4%ED%84%B0_KR_v1.0_11_NG_261117_200-s1.xdelta) | 8.3 KiB |
-| 배포문서 | [네오터프마스터\_KR\_v1.0\_11\_NG\_261117\_배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ng-9a77fc08/versions/v1.0/files/%EB%84%A4%EC%98%A4%ED%84%B0%ED%94%84%EB%A7%88%EC%8A%A4%ED%84%B0_KR_v1.0_11_NG_261117_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 513 B |
-| 스크린샷 | [네오터프마스터\_KR\_v1.0\_11\_NG\_261117\_스샷\_전체합본\_4x10.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ng-9a77fc08/versions/v1.0/files/%EB%84%A4%EC%98%A4%ED%84%B0%ED%94%84%EB%A7%88%EC%8A%A4%ED%84%B0_KR_v1.0_11_NG_261117_%EC%8A%A4%EC%83%B7_%EC%A0%84%EC%B2%B4%ED%95%A9%EB%B3%B8_4x10.png) | 5.5 MiB |
+| 패치 | [네오터프마스터\_KR\_v1.0\_11\_NG\_261117\_200-c1.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/ng-9a77fc08/versions/v1.0/files/%EB%84%A4%EC%98%A4%ED%84%B0%ED%94%84%EB%A7%88%EC%8A%A4%ED%84%B0_KR_v1.0_11_NG_261117_200-c1.xdelta) | 23.7 KiB |
+| 패치 | [네오터프마스터\_KR\_v1.0\_11\_NG\_261117\_200-c2.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/ng-9a77fc08/versions/v1.0/files/%EB%84%A4%EC%98%A4%ED%84%B0%ED%94%84%EB%A7%88%EC%8A%A4%ED%84%B0_KR_v1.0_11_NG_261117_200-c2.xdelta) | 18.5 KiB |
+| 패치 | [네오터프마스터\_KR\_v1.0\_11\_NG\_261117\_200-p1.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/ng-9a77fc08/versions/v1.0/files/%EB%84%A4%EC%98%A4%ED%84%B0%ED%94%84%EB%A7%88%EC%8A%A4%ED%84%B0_KR_v1.0_11_NG_261117_200-p1.xdelta) | 3.2 KiB |
+| 패치 | [네오터프마스터\_KR\_v1.0\_11\_NG\_261117\_200-s1.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/ng-9a77fc08/versions/v1.0/files/%EB%84%A4%EC%98%A4%ED%84%B0%ED%94%84%EB%A7%88%EC%8A%A4%ED%84%B0_KR_v1.0_11_NG_261117_200-s1.xdelta) | 8.3 KiB |
+| 배포문서 | [네오터프마스터\_KR\_v1.0\_11\_NG\_261117\_배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/ng-9a77fc08/versions/v1.0/files/%EB%84%A4%EC%98%A4%ED%84%B0%ED%94%84%EB%A7%88%EC%8A%A4%ED%84%B0_KR_v1.0_11_NG_261117_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 513 B |
+| 스크린샷 | [네오터프마스터\_KR\_v1.0\_11\_NG\_261117\_스샷\_전체합본\_4x10.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/ng-9a77fc08/versions/v1.0/files/%EB%84%A4%EC%98%A4%ED%84%B0%ED%94%84%EB%A7%88%EC%8A%A4%ED%84%B0_KR_v1.0_11_NG_261117_%EC%8A%A4%EC%83%B7_%EC%A0%84%EC%B2%B4%ED%95%A9%EB%B3%B8_4x10.png) | 5.5 MiB |
 
 ### 스크린샷
 

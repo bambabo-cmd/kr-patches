@@ -1,7 +1,7 @@
 # 히어로전기-프로젝트 올림푸스
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** SFC · **최신:** v0.8.3
 
@@ -90,10 +90,10 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [(히어로전기 KR v0.8.3\_15) Hero Senki - Project Olympus (Japan).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-8a0cec84/versions/v0.8.3/files/%28%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A0%84%EA%B8%B0%20KR%20v0.8.3_15%29%20Hero%20Senki%20-%20Project%20Olympus%20%28Japan%29.xdelta) | 372.2 KiB |
-| HTML 패처 | [(히어로전기 KR v0.8.3\_15) Hero Senki - Project Olympus (Japan) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-8a0cec84/versions/v0.8.3/files/%28%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A0%84%EA%B8%B0%20KR%20v0.8.3_15%29%20Hero%20Senki%20-%20Project%20Olympus%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 2.7 MiB |
-| 배포문서 | [(히어로전기 KR v0.8.3\_15) Hero Senki - Project Olympus (Japan) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-8a0cec84/versions/v0.8.3/files/%28%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A0%84%EA%B8%B0%20KR%20v0.8.3_15%29%20Hero%20Senki%20-%20Project%20Olympus%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 3.3 KiB |
-| 스크린샷 | [(히어로전기 KR v0.8.3\_15) Hero Senki - Project Olympus (Japan) 스샷\_전체합본.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-8a0cec84/versions/v0.8.3/files/%28%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A0%84%EA%B8%B0%20KR%20v0.8.3_15%29%20Hero%20Senki%20-%20Project%20Olympus%20%28Japan%29%20%EC%8A%A4%EC%83%B7_%EC%A0%84%EC%B2%B4%ED%95%A9%EB%B3%B8.png) | 2.5 MiB |
+| 패치 | [(히어로전기 KR v0.8.3\_15) Hero Senki - Project Olympus (Japan).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-8a0cec84/versions/v0.8.3/files/%28%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A0%84%EA%B8%B0%20KR%20v0.8.3_15%29%20Hero%20Senki%20-%20Project%20Olympus%20%28Japan%29.xdelta) | 372.2 KiB |
+| HTML 패처 | [(히어로전기 KR v0.8.3\_15) Hero Senki - Project Olympus (Japan) 패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-8a0cec84/versions/v0.8.3/files/%28%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A0%84%EA%B8%B0%20KR%20v0.8.3_15%29%20Hero%20Senki%20-%20Project%20Olympus%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 2.7 MiB |
+| 배포문서 | [(히어로전기 KR v0.8.3\_15) Hero Senki - Project Olympus (Japan) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-8a0cec84/versions/v0.8.3/files/%28%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A0%84%EA%B8%B0%20KR%20v0.8.3_15%29%20Hero%20Senki%20-%20Project%20Olympus%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 3.3 KiB |
+| 스크린샷 | [(히어로전기 KR v0.8.3\_15) Hero Senki - Project Olympus (Japan) 스샷\_전체합본.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-8a0cec84/versions/v0.8.3/files/%28%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A0%84%EA%B8%B0%20KR%20v0.8.3_15%29%20Hero%20Senki%20-%20Project%20Olympus%20%28Japan%29%20%EC%8A%A4%EC%83%B7_%EC%A0%84%EC%B2%B4%ED%95%A9%EB%B3%B8.png) | 2.5 MiB |
 
 ### 스크린샷
 

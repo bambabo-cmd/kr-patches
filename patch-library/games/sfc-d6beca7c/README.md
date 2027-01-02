@@ -1,7 +1,7 @@
 # 우주레이스 아스트로 고고\!
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** SFC · **최신:** v1.0.4B
 
@@ -82,10 +82,10 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [(우주레이스 아스트로 고고 KR v1.0.4B\_07) Uchuu Race - Astro Go\! Go\! (Japan) (En).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-d6beca7c/versions/v1.0.4B/files/%28%EC%9A%B0%EC%A3%BC%EB%A0%88%EC%9D%B4%EC%8A%A4%20%EC%95%84%EC%8A%A4%ED%8A%B8%EB%A1%9C%20%EA%B3%A0%EA%B3%A0%20KR%20v1.0.4B_07%29%20Uchuu%20Race%20-%20Astro%20Go%21%20Go%21%20%28Japan%29%20%28En%29.xdelta) | 61.2 KiB |
-| HTML 패처 | [(우주레이스 아스트로 고고 KR v1.0.4B\_07) Uchuu Race - Astro Go\! Go\! (Japan) (En) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-d6beca7c/versions/v1.0.4B/files/%28%EC%9A%B0%EC%A3%BC%EB%A0%88%EC%9D%B4%EC%8A%A4%20%EC%95%84%EC%8A%A4%ED%8A%B8%EB%A1%9C%20%EA%B3%A0%EA%B3%A0%20KR%20v1.0.4B_07%29%20Uchuu%20Race%20-%20Astro%20Go%21%20Go%21%20%28Japan%29%20%28En%29%20%ED%8C%A8%EC%B2%98.html) | 2.3 MiB |
-| 배포문서 | [(우주레이스 아스트로 고고 KR v1.0.4B\_07) Uchuu Race - Astro Go\! Go\! (Japan) (En) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-d6beca7c/versions/v1.0.4B/files/%28%EC%9A%B0%EC%A3%BC%EB%A0%88%EC%9D%B4%EC%8A%A4%20%EC%95%84%EC%8A%A4%ED%8A%B8%EB%A1%9C%20%EA%B3%A0%EA%B3%A0%20KR%20v1.0.4B_07%29%20Uchuu%20Race%20-%20Astro%20Go%21%20Go%21%20%28Japan%29%20%28En%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 3.5 KiB |
-| 스크린샷 | [(우주레이스 아스트로 고고 KR v1.0.4B\_07) Uchuu Race - Astro Go\! Go\! (Japan) (En) 스샷\_전체합본.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-d6beca7c/versions/v1.0.4B/files/%28%EC%9A%B0%EC%A3%BC%EB%A0%88%EC%9D%B4%EC%8A%A4%20%EC%95%84%EC%8A%A4%ED%8A%B8%EB%A1%9C%20%EA%B3%A0%EA%B3%A0%20KR%20v1.0.4B_07%29%20Uchuu%20Race%20-%20Astro%20Go%21%20Go%21%20%28Japan%29%20%28En%29%20%EC%8A%A4%EC%83%B7_%EC%A0%84%EC%B2%B4%ED%95%A9%EB%B3%B8.png) | 5.3 MiB |
+| 패치 | [(우주레이스 아스트로 고고 KR v1.0.4B\_07) Uchuu Race - Astro Go\! Go\! (Japan) (En).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-d6beca7c/versions/v1.0.4B/files/%28%EC%9A%B0%EC%A3%BC%EB%A0%88%EC%9D%B4%EC%8A%A4%20%EC%95%84%EC%8A%A4%ED%8A%B8%EB%A1%9C%20%EA%B3%A0%EA%B3%A0%20KR%20v1.0.4B_07%29%20Uchuu%20Race%20-%20Astro%20Go%21%20Go%21%20%28Japan%29%20%28En%29.xdelta) | 61.2 KiB |
+| HTML 패처 | [(우주레이스 아스트로 고고 KR v1.0.4B\_07) Uchuu Race - Astro Go\! Go\! (Japan) (En) 패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-d6beca7c/versions/v1.0.4B/files/%28%EC%9A%B0%EC%A3%BC%EB%A0%88%EC%9D%B4%EC%8A%A4%20%EC%95%84%EC%8A%A4%ED%8A%B8%EB%A1%9C%20%EA%B3%A0%EA%B3%A0%20KR%20v1.0.4B_07%29%20Uchuu%20Race%20-%20Astro%20Go%21%20Go%21%20%28Japan%29%20%28En%29%20%ED%8C%A8%EC%B2%98.html) | 2.3 MiB |
+| 배포문서 | [(우주레이스 아스트로 고고 KR v1.0.4B\_07) Uchuu Race - Astro Go\! Go\! (Japan) (En) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-d6beca7c/versions/v1.0.4B/files/%28%EC%9A%B0%EC%A3%BC%EB%A0%88%EC%9D%B4%EC%8A%A4%20%EC%95%84%EC%8A%A4%ED%8A%B8%EB%A1%9C%20%EA%B3%A0%EA%B3%A0%20KR%20v1.0.4B_07%29%20Uchuu%20Race%20-%20Astro%20Go%21%20Go%21%20%28Japan%29%20%28En%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 3.5 KiB |
+| 스크린샷 | [(우주레이스 아스트로 고고 KR v1.0.4B\_07) Uchuu Race - Astro Go\! Go\! (Japan) (En) 스샷\_전체합본.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-d6beca7c/versions/v1.0.4B/files/%28%EC%9A%B0%EC%A3%BC%EB%A0%88%EC%9D%B4%EC%8A%A4%20%EC%95%84%EC%8A%A4%ED%8A%B8%EB%A1%9C%20%EA%B3%A0%EA%B3%A0%20KR%20v1.0.4B_07%29%20Uchuu%20Race%20-%20Astro%20Go%21%20Go%21%20%28Japan%29%20%28En%29%20%EC%8A%A4%EC%83%B7_%EC%A0%84%EC%B2%B4%ED%95%A9%EB%B3%B8.png) | 5.3 MiB |
 
 ### 스크린샷
 

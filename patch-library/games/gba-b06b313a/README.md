@@ -1,7 +1,7 @@
 # 매지컬베케이션
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** GBA · **최신:** v0.8.2
 
@@ -93,14 +93,14 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [(매지컬베케이션 KR v0.8.2\_01) Magical Vacation (Japan).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/gba-b06b313a/versions/v0.8.2/files/%28%EB%A7%A4%EC%A7%80%EC%BB%AC%EB%B2%A0%EC%BC%80%EC%9D%B4%EC%85%98%20KR%20v0.8.2_01%29%20Magical%20Vacation%20%28Japan%29.xdelta) | 350.1 KiB |
-| HTML 패처 | [(매지컬베케이션 KR v0.8.2\_01) Magical Vacation (Japan) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/gba-b06b313a/versions/v0.8.2/files/%28%EB%A7%A4%EC%A7%80%EC%BB%AC%EB%B2%A0%EC%BC%80%EC%9D%B4%EC%85%98%20KR%20v0.8.2_01%29%20Magical%20Vacation%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 2.6 MiB |
-| 배포문서 | [(매지컬베케이션 KR v0.8.2\_01) Magical Vacation (Japan) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/gba-b06b313a/versions/v0.8.2/files/%28%EB%A7%A4%EC%A7%80%EC%BB%AC%EB%B2%A0%EC%BC%80%EC%9D%B4%EC%85%98%20KR%20v0.8.2_01%29%20Magical%20Vacation%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 4.1 KiB |
-| 스크린샷 | [(매지컬베케이션 KR v0.8.2\_01) Magical Vacation (Japan) 스샷\_01\_000-020.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/gba-b06b313a/versions/v0.8.2/files/%28%EB%A7%A4%EC%A7%80%EC%BB%AC%EB%B2%A0%EC%BC%80%EC%9D%B4%EC%85%98%20KR%20v0.8.2_01%29%20Magical%20Vacation%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01_000-020.png) | 453.1 KiB |
-| 스크린샷 | [(매지컬베케이션 KR v0.8.2\_01) Magical Vacation (Japan) 스샷\_02\_020-040.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/gba-b06b313a/versions/v0.8.2/files/%28%EB%A7%A4%EC%A7%80%EC%BB%AC%EB%B2%A0%EC%BC%80%EC%9D%B4%EC%85%98%20KR%20v0.8.2_01%29%20Magical%20Vacation%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02_020-040.png) | 796.8 KiB |
-| 스크린샷 | [(매지컬베케이션 KR v0.8.2\_01) Magical Vacation (Japan) 스샷\_03\_040-060.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/gba-b06b313a/versions/v0.8.2/files/%28%EB%A7%A4%EC%A7%80%EC%BB%AC%EB%B2%A0%EC%BC%80%EC%9D%B4%EC%85%98%20KR%20v0.8.2_01%29%20Magical%20Vacation%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03_040-060.png) | 1011.7 KiB |
-| 스크린샷 | [(매지컬베케이션 KR v0.8.2\_01) Magical Vacation (Japan) 스샷\_04\_060-080.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/gba-b06b313a/versions/v0.8.2/files/%28%EB%A7%A4%EC%A7%80%EC%BB%AC%EB%B2%A0%EC%BC%80%EC%9D%B4%EC%85%98%20KR%20v0.8.2_01%29%20Magical%20Vacation%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04_060-080.png) | 810.9 KiB |
-| 스크린샷 | [(매지컬베케이션 KR v0.8.2\_01) Magical Vacation (Japan) 스샷\_05\_080-100.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/gba-b06b313a/versions/v0.8.2/files/%28%EB%A7%A4%EC%A7%80%EC%BB%AC%EB%B2%A0%EC%BC%80%EC%9D%B4%EC%85%98%20KR%20v0.8.2_01%29%20Magical%20Vacation%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05_080-100.png) | 747.7 KiB |
+| 패치 | [(매지컬베케이션 KR v0.8.2\_01) Magical Vacation (Japan).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gba-b06b313a/versions/v0.8.2/files/%28%EB%A7%A4%EC%A7%80%EC%BB%AC%EB%B2%A0%EC%BC%80%EC%9D%B4%EC%85%98%20KR%20v0.8.2_01%29%20Magical%20Vacation%20%28Japan%29.xdelta) | 350.1 KiB |
+| HTML 패처 | [(매지컬베케이션 KR v0.8.2\_01) Magical Vacation (Japan) 패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gba-b06b313a/versions/v0.8.2/files/%28%EB%A7%A4%EC%A7%80%EC%BB%AC%EB%B2%A0%EC%BC%80%EC%9D%B4%EC%85%98%20KR%20v0.8.2_01%29%20Magical%20Vacation%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 2.6 MiB |
+| 배포문서 | [(매지컬베케이션 KR v0.8.2\_01) Magical Vacation (Japan) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gba-b06b313a/versions/v0.8.2/files/%28%EB%A7%A4%EC%A7%80%EC%BB%AC%EB%B2%A0%EC%BC%80%EC%9D%B4%EC%85%98%20KR%20v0.8.2_01%29%20Magical%20Vacation%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 4.1 KiB |
+| 스크린샷 | [(매지컬베케이션 KR v0.8.2\_01) Magical Vacation (Japan) 스샷\_01\_000-020.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gba-b06b313a/versions/v0.8.2/files/%28%EB%A7%A4%EC%A7%80%EC%BB%AC%EB%B2%A0%EC%BC%80%EC%9D%B4%EC%85%98%20KR%20v0.8.2_01%29%20Magical%20Vacation%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01_000-020.png) | 453.1 KiB |
+| 스크린샷 | [(매지컬베케이션 KR v0.8.2\_01) Magical Vacation (Japan) 스샷\_02\_020-040.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gba-b06b313a/versions/v0.8.2/files/%28%EB%A7%A4%EC%A7%80%EC%BB%AC%EB%B2%A0%EC%BC%80%EC%9D%B4%EC%85%98%20KR%20v0.8.2_01%29%20Magical%20Vacation%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02_020-040.png) | 796.8 KiB |
+| 스크린샷 | [(매지컬베케이션 KR v0.8.2\_01) Magical Vacation (Japan) 스샷\_03\_040-060.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gba-b06b313a/versions/v0.8.2/files/%28%EB%A7%A4%EC%A7%80%EC%BB%AC%EB%B2%A0%EC%BC%80%EC%9D%B4%EC%85%98%20KR%20v0.8.2_01%29%20Magical%20Vacation%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03_040-060.png) | 1011.7 KiB |
+| 스크린샷 | [(매지컬베케이션 KR v0.8.2\_01) Magical Vacation (Japan) 스샷\_04\_060-080.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gba-b06b313a/versions/v0.8.2/files/%28%EB%A7%A4%EC%A7%80%EC%BB%AC%EB%B2%A0%EC%BC%80%EC%9D%B4%EC%85%98%20KR%20v0.8.2_01%29%20Magical%20Vacation%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04_060-080.png) | 810.9 KiB |
+| 스크린샷 | [(매지컬베케이션 KR v0.8.2\_01) Magical Vacation (Japan) 스샷\_05\_080-100.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gba-b06b313a/versions/v0.8.2/files/%28%EB%A7%A4%EC%A7%80%EC%BB%AC%EB%B2%A0%EC%BC%80%EC%9D%B4%EC%85%98%20KR%20v0.8.2_01%29%20Magical%20Vacation%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05_080-100.png) | 747.7 KiB |
 
 ### 스크린샷
 

@@ -1,7 +1,7 @@
 # 데어 랑그릿사
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** SFC · **최신:** v1.0
 
@@ -152,16 +152,16 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 배포문서 | [(데어 랑그릿사 KR v1.0\_34) Langrisser, Der (Japan) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e392aefe/versions/v1.0/files/%28%EB%8D%B0%EC%96%B4%20%EB%9E%91%EA%B7%B8%EB%A6%BF%EC%82%AC%20KR%20v1.0_34%29%20Langrisser%2C%20Der%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 10.8 KiB |
-| 패치 | [(데어 랑그릿사 KR v1.0\_34) Langrisser, Der (Japan).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e392aefe/versions/v1.0/files/%28%EB%8D%B0%EC%96%B4%20%EB%9E%91%EA%B7%B8%EB%A6%BF%EC%82%AC%20KR%20v1.0_34%29%20Langrisser%2C%20Der%20%28Japan%29.xdelta) | 1.5 MiB |
-| HTML 패처 | [(데어 랑그릿사 KR v1.0\_34) Langrisser, Der (Japan) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e392aefe/versions/v1.0/files/%28%EB%8D%B0%EC%96%B4%20%EB%9E%91%EA%B7%B8%EB%A6%BF%EC%82%AC%20KR%20v1.0_34%29%20Langrisser%2C%20Der%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 4.3 MiB |
-| 패치 | [(데어 랑그릿사 KR v1.0\_34) Langrisser, Der (Japan)-2.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e392aefe/versions/v1.0/files/%28%EB%8D%B0%EC%96%B4%20%EB%9E%91%EA%B7%B8%EB%A6%BF%EC%82%AC%20KR%20v1.0_34%29%20Langrisser%2C%20Der%20%28Japan%29-2.xdelta) | 1.5 MiB |
-| HTML 패처 | [(데어 랑그릿사 KR v1.0\_34) Langrisser, Der (Japan) 패처-2.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e392aefe/versions/v1.0/files/%28%EB%8D%B0%EC%96%B4%20%EB%9E%91%EA%B7%B8%EB%A6%BF%EC%82%AC%20KR%20v1.0_34%29%20Langrisser%2C%20Der%20%28Japan%29%20%ED%8C%A8%EC%B2%98-2.html) | 4.3 MiB |
-| 스크린샷 | [(데어 랑그릿사 KR v1.0\_34) Langrisser, Der (Japan) 스샷\_05.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e392aefe/versions/v1.0/files/%28%EB%8D%B0%EC%96%B4%20%EB%9E%91%EA%B7%B8%EB%A6%BF%EC%82%AC%20KR%20v1.0_34%29%20Langrisser%2C%20Der%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05.png) | 6.0 MiB |
-| 스크린샷 | [(데어 랑그릿사 KR v1.0\_34) Langrisser, Der (Japan) 스샷\_04.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e392aefe/versions/v1.0/files/%28%EB%8D%B0%EC%96%B4%20%EB%9E%91%EA%B7%B8%EB%A6%BF%EC%82%AC%20KR%20v1.0_34%29%20Langrisser%2C%20Der%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04.png) | 5.6 MiB |
-| 스크린샷 | [(데어 랑그릿사 KR v1.0\_34) Langrisser, Der (Japan) 스샷\_03.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e392aefe/versions/v1.0/files/%28%EB%8D%B0%EC%96%B4%20%EB%9E%91%EA%B7%B8%EB%A6%BF%EC%82%AC%20KR%20v1.0_34%29%20Langrisser%2C%20Der%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03.png) | 1.2 MiB |
-| 스크린샷 | [(데어 랑그릿사 KR v1.0\_34) Langrisser, Der (Japan) 스샷\_02.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e392aefe/versions/v1.0/files/%28%EB%8D%B0%EC%96%B4%20%EB%9E%91%EA%B7%B8%EB%A6%BF%EC%82%AC%20KR%20v1.0_34%29%20Langrisser%2C%20Der%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02.png) | 5.1 MiB |
-| 스크린샷 | [(데어 랑그릿사 KR v1.0\_34) Langrisser, Der (Japan) 스샷\_01.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e392aefe/versions/v1.0/files/%28%EB%8D%B0%EC%96%B4%20%EB%9E%91%EA%B7%B8%EB%A6%BF%EC%82%AC%20KR%20v1.0_34%29%20Langrisser%2C%20Der%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01.png) | 5.9 MiB |
+| 배포문서 | [(데어 랑그릿사 KR v1.0\_34) Langrisser, Der (Japan) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e392aefe/versions/v1.0/files/%28%EB%8D%B0%EC%96%B4%20%EB%9E%91%EA%B7%B8%EB%A6%BF%EC%82%AC%20KR%20v1.0_34%29%20Langrisser%2C%20Der%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 10.8 KiB |
+| 패치 | [(데어 랑그릿사 KR v1.0\_34) Langrisser, Der (Japan).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e392aefe/versions/v1.0/files/%28%EB%8D%B0%EC%96%B4%20%EB%9E%91%EA%B7%B8%EB%A6%BF%EC%82%AC%20KR%20v1.0_34%29%20Langrisser%2C%20Der%20%28Japan%29.xdelta) | 1.5 MiB |
+| HTML 패처 | [(데어 랑그릿사 KR v1.0\_34) Langrisser, Der (Japan) 패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e392aefe/versions/v1.0/files/%28%EB%8D%B0%EC%96%B4%20%EB%9E%91%EA%B7%B8%EB%A6%BF%EC%82%AC%20KR%20v1.0_34%29%20Langrisser%2C%20Der%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 4.3 MiB |
+| 패치 | [(데어 랑그릿사 KR v1.0\_34) Langrisser, Der (Japan)-2.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e392aefe/versions/v1.0/files/%28%EB%8D%B0%EC%96%B4%20%EB%9E%91%EA%B7%B8%EB%A6%BF%EC%82%AC%20KR%20v1.0_34%29%20Langrisser%2C%20Der%20%28Japan%29-2.xdelta) | 1.5 MiB |
+| HTML 패처 | [(데어 랑그릿사 KR v1.0\_34) Langrisser, Der (Japan) 패처-2.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e392aefe/versions/v1.0/files/%28%EB%8D%B0%EC%96%B4%20%EB%9E%91%EA%B7%B8%EB%A6%BF%EC%82%AC%20KR%20v1.0_34%29%20Langrisser%2C%20Der%20%28Japan%29%20%ED%8C%A8%EC%B2%98-2.html) | 4.3 MiB |
+| 스크린샷 | [(데어 랑그릿사 KR v1.0\_34) Langrisser, Der (Japan) 스샷\_05.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e392aefe/versions/v1.0/files/%28%EB%8D%B0%EC%96%B4%20%EB%9E%91%EA%B7%B8%EB%A6%BF%EC%82%AC%20KR%20v1.0_34%29%20Langrisser%2C%20Der%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05.png) | 6.0 MiB |
+| 스크린샷 | [(데어 랑그릿사 KR v1.0\_34) Langrisser, Der (Japan) 스샷\_04.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e392aefe/versions/v1.0/files/%28%EB%8D%B0%EC%96%B4%20%EB%9E%91%EA%B7%B8%EB%A6%BF%EC%82%AC%20KR%20v1.0_34%29%20Langrisser%2C%20Der%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04.png) | 5.6 MiB |
+| 스크린샷 | [(데어 랑그릿사 KR v1.0\_34) Langrisser, Der (Japan) 스샷\_03.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e392aefe/versions/v1.0/files/%28%EB%8D%B0%EC%96%B4%20%EB%9E%91%EA%B7%B8%EB%A6%BF%EC%82%AC%20KR%20v1.0_34%29%20Langrisser%2C%20Der%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03.png) | 1.2 MiB |
+| 스크린샷 | [(데어 랑그릿사 KR v1.0\_34) Langrisser, Der (Japan) 스샷\_02.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e392aefe/versions/v1.0/files/%28%EB%8D%B0%EC%96%B4%20%EB%9E%91%EA%B7%B8%EB%A6%BF%EC%82%AC%20KR%20v1.0_34%29%20Langrisser%2C%20Der%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02.png) | 5.1 MiB |
+| 스크린샷 | [(데어 랑그릿사 KR v1.0\_34) Langrisser, Der (Japan) 스샷\_01.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e392aefe/versions/v1.0/files/%28%EB%8D%B0%EC%96%B4%20%EB%9E%91%EA%B7%B8%EB%A6%BF%EC%82%AC%20KR%20v1.0_34%29%20Langrisser%2C%20Der%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01.png) | 5.9 MiB |
 
 ### 스크린샷
 

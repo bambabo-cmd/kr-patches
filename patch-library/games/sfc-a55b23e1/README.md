@@ -1,7 +1,7 @@
 # Super SWIV
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** SFC · **최신:** v1.0
 
@@ -83,13 +83,13 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [(슈퍼 SWIV KR v1.0\_01) Super SWIV (Japan) (En).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a55b23e1/versions/v1.0/files/%28%EC%8A%88%ED%8D%BC%20SWIV%20KR%20v1.0_01%29%20Super%20SWIV%20%28Japan%29%20%28En%29.xdelta) | 63.9 KiB |
-| 배포문서 | [(슈퍼 SWIV KR v1.0\_01) Super SWIV (Japan) (En) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a55b23e1/versions/v1.0/files/%28%EC%8A%88%ED%8D%BC%20SWIV%20KR%20v1.0_01%29%20Super%20SWIV%20%28Japan%29%20%28En%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 1.3 KiB |
-| 스크린샷 | [(슈퍼 SWIV KR v1.0\_01) Super SWIV (Japan) (En) 스샷\_05.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a55b23e1/versions/v1.0/files/%28%EC%8A%88%ED%8D%BC%20SWIV%20KR%20v1.0_01%29%20Super%20SWIV%20%28Japan%29%20%28En%29%20%EC%8A%A4%EC%83%B7_05.png) | 1.4 MiB |
-| 스크린샷 | [(슈퍼 SWIV KR v1.0\_01) Super SWIV (Japan) (En) 스샷\_04.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a55b23e1/versions/v1.0/files/%28%EC%8A%88%ED%8D%BC%20SWIV%20KR%20v1.0_01%29%20Super%20SWIV%20%28Japan%29%20%28En%29%20%EC%8A%A4%EC%83%B7_04.png) | 1.6 MiB |
-| 스크린샷 | [(슈퍼 SWIV KR v1.0\_01) Super SWIV (Japan) (En) 스샷\_03.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a55b23e1/versions/v1.0/files/%28%EC%8A%88%ED%8D%BC%20SWIV%20KR%20v1.0_01%29%20Super%20SWIV%20%28Japan%29%20%28En%29%20%EC%8A%A4%EC%83%B7_03.png) | 1.5 MiB |
-| 스크린샷 | [(슈퍼 SWIV KR v1.0\_01) Super SWIV (Japan) (En) 스샷\_02.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a55b23e1/versions/v1.0/files/%28%EC%8A%88%ED%8D%BC%20SWIV%20KR%20v1.0_01%29%20Super%20SWIV%20%28Japan%29%20%28En%29%20%EC%8A%A4%EC%83%B7_02.png) | 1.6 MiB |
-| 스크린샷 | [(슈퍼 SWIV KR v1.0\_01) Super SWIV (Japan) (En) 스샷\_01.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a55b23e1/versions/v1.0/files/%28%EC%8A%88%ED%8D%BC%20SWIV%20KR%20v1.0_01%29%20Super%20SWIV%20%28Japan%29%20%28En%29%20%EC%8A%A4%EC%83%B7_01.png) | 5.2 MiB |
+| 패치 | [(슈퍼 SWIV KR v1.0\_01) Super SWIV (Japan) (En).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a55b23e1/versions/v1.0/files/%28%EC%8A%88%ED%8D%BC%20SWIV%20KR%20v1.0_01%29%20Super%20SWIV%20%28Japan%29%20%28En%29.xdelta) | 63.9 KiB |
+| 배포문서 | [(슈퍼 SWIV KR v1.0\_01) Super SWIV (Japan) (En) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a55b23e1/versions/v1.0/files/%28%EC%8A%88%ED%8D%BC%20SWIV%20KR%20v1.0_01%29%20Super%20SWIV%20%28Japan%29%20%28En%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 1.3 KiB |
+| 스크린샷 | [(슈퍼 SWIV KR v1.0\_01) Super SWIV (Japan) (En) 스샷\_05.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a55b23e1/versions/v1.0/files/%28%EC%8A%88%ED%8D%BC%20SWIV%20KR%20v1.0_01%29%20Super%20SWIV%20%28Japan%29%20%28En%29%20%EC%8A%A4%EC%83%B7_05.png) | 1.4 MiB |
+| 스크린샷 | [(슈퍼 SWIV KR v1.0\_01) Super SWIV (Japan) (En) 스샷\_04.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a55b23e1/versions/v1.0/files/%28%EC%8A%88%ED%8D%BC%20SWIV%20KR%20v1.0_01%29%20Super%20SWIV%20%28Japan%29%20%28En%29%20%EC%8A%A4%EC%83%B7_04.png) | 1.6 MiB |
+| 스크린샷 | [(슈퍼 SWIV KR v1.0\_01) Super SWIV (Japan) (En) 스샷\_03.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a55b23e1/versions/v1.0/files/%28%EC%8A%88%ED%8D%BC%20SWIV%20KR%20v1.0_01%29%20Super%20SWIV%20%28Japan%29%20%28En%29%20%EC%8A%A4%EC%83%B7_03.png) | 1.5 MiB |
+| 스크린샷 | [(슈퍼 SWIV KR v1.0\_01) Super SWIV (Japan) (En) 스샷\_02.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a55b23e1/versions/v1.0/files/%28%EC%8A%88%ED%8D%BC%20SWIV%20KR%20v1.0_01%29%20Super%20SWIV%20%28Japan%29%20%28En%29%20%EC%8A%A4%EC%83%B7_02.png) | 1.6 MiB |
+| 스크린샷 | [(슈퍼 SWIV KR v1.0\_01) Super SWIV (Japan) (En) 스샷\_01.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a55b23e1/versions/v1.0/files/%28%EC%8A%88%ED%8D%BC%20SWIV%20KR%20v1.0_01%29%20Super%20SWIV%20%28Japan%29%20%28En%29%20%EC%8A%A4%EC%83%B7_01.png) | 5.2 MiB |
 
 ### 스크린샷
 

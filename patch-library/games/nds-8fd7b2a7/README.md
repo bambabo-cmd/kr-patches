@@ -1,7 +1,7 @@
 # FrontMission 1st
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** NDS · **최신:** v0.9
 
@@ -80,13 +80,13 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [(프론트미션 1st KR v0.9\_WIP21) Front Mission 1st (Japan).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-8fd7b2a7/versions/v0.9/files/%28%ED%94%84%EB%A1%A0%ED%8A%B8%EB%AF%B8%EC%85%98%201st%20KR%20v0.9_WIP21%29%20Front%20Mission%201st%20%28Japan%29.xdelta) | 1.4 MiB |
-| 배포문서 | [(프론트미션 1st KR v0.9\_WIP21) Front Mission 1st (Japan) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-8fd7b2a7/versions/v0.9/files/%28%ED%94%84%EB%A1%A0%ED%8A%B8%EB%AF%B8%EC%85%98%201st%20KR%20v0.9_WIP21%29%20Front%20Mission%201st%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 1.4 KiB |
-| 스크린샷 | [(프론트미션 1st KR v0.9\_WIP21) Front Mission 1st (Japan) 스샷\_05.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-8fd7b2a7/versions/v0.9/files/%28%ED%94%84%EB%A1%A0%ED%8A%B8%EB%AF%B8%EC%85%98%201st%20KR%20v0.9_WIP21%29%20Front%20Mission%201st%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05.png) | 2.0 MiB |
-| 스크린샷 | [(프론트미션 1st KR v0.9\_WIP21) Front Mission 1st (Japan) 스샷\_04.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-8fd7b2a7/versions/v0.9/files/%28%ED%94%84%EB%A1%A0%ED%8A%B8%EB%AF%B8%EC%85%98%201st%20KR%20v0.9_WIP21%29%20Front%20Mission%201st%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04.png) | 2.9 MiB |
-| 스크린샷 | [(프론트미션 1st KR v0.9\_WIP21) Front Mission 1st (Japan) 스샷\_03.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-8fd7b2a7/versions/v0.9/files/%28%ED%94%84%EB%A1%A0%ED%8A%B8%EB%AF%B8%EC%85%98%201st%20KR%20v0.9_WIP21%29%20Front%20Mission%201st%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03.png) | 2.7 MiB |
-| 스크린샷 | [(프론트미션 1st KR v0.9\_WIP21) Front Mission 1st (Japan) 스샷\_02.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-8fd7b2a7/versions/v0.9/files/%28%ED%94%84%EB%A1%A0%ED%8A%B8%EB%AF%B8%EC%85%98%201st%20KR%20v0.9_WIP21%29%20Front%20Mission%201st%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02.png) | 1.6 MiB |
-| 스크린샷 | [(프론트미션 1st KR v0.9\_WIP21) Front Mission 1st (Japan) 스샷\_01.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-8fd7b2a7/versions/v0.9/files/%28%ED%94%84%EB%A1%A0%ED%8A%B8%EB%AF%B8%EC%85%98%201st%20KR%20v0.9_WIP21%29%20Front%20Mission%201st%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01.png) | 1.5 MiB |
+| 패치 | [(프론트미션 1st KR v0.9\_WIP21) Front Mission 1st (Japan).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-8fd7b2a7/versions/v0.9/files/%28%ED%94%84%EB%A1%A0%ED%8A%B8%EB%AF%B8%EC%85%98%201st%20KR%20v0.9_WIP21%29%20Front%20Mission%201st%20%28Japan%29.xdelta) | 1.4 MiB |
+| 배포문서 | [(프론트미션 1st KR v0.9\_WIP21) Front Mission 1st (Japan) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-8fd7b2a7/versions/v0.9/files/%28%ED%94%84%EB%A1%A0%ED%8A%B8%EB%AF%B8%EC%85%98%201st%20KR%20v0.9_WIP21%29%20Front%20Mission%201st%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 1.4 KiB |
+| 스크린샷 | [(프론트미션 1st KR v0.9\_WIP21) Front Mission 1st (Japan) 스샷\_05.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-8fd7b2a7/versions/v0.9/files/%28%ED%94%84%EB%A1%A0%ED%8A%B8%EB%AF%B8%EC%85%98%201st%20KR%20v0.9_WIP21%29%20Front%20Mission%201st%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05.png) | 2.0 MiB |
+| 스크린샷 | [(프론트미션 1st KR v0.9\_WIP21) Front Mission 1st (Japan) 스샷\_04.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-8fd7b2a7/versions/v0.9/files/%28%ED%94%84%EB%A1%A0%ED%8A%B8%EB%AF%B8%EC%85%98%201st%20KR%20v0.9_WIP21%29%20Front%20Mission%201st%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04.png) | 2.9 MiB |
+| 스크린샷 | [(프론트미션 1st KR v0.9\_WIP21) Front Mission 1st (Japan) 스샷\_03.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-8fd7b2a7/versions/v0.9/files/%28%ED%94%84%EB%A1%A0%ED%8A%B8%EB%AF%B8%EC%85%98%201st%20KR%20v0.9_WIP21%29%20Front%20Mission%201st%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03.png) | 2.7 MiB |
+| 스크린샷 | [(프론트미션 1st KR v0.9\_WIP21) Front Mission 1st (Japan) 스샷\_02.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-8fd7b2a7/versions/v0.9/files/%28%ED%94%84%EB%A1%A0%ED%8A%B8%EB%AF%B8%EC%85%98%201st%20KR%20v0.9_WIP21%29%20Front%20Mission%201st%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02.png) | 1.6 MiB |
+| 스크린샷 | [(프론트미션 1st KR v0.9\_WIP21) Front Mission 1st (Japan) 스샷\_01.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-8fd7b2a7/versions/v0.9/files/%28%ED%94%84%EB%A1%A0%ED%8A%B8%EB%AF%B8%EC%85%98%201st%20KR%20v0.9_WIP21%29%20Front%20Mission%201st%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01.png) | 1.5 MiB |
 
 ### 스크린샷
 

@@ -1,7 +1,7 @@
 # 듀얼오브2
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** SFC · **최신:** v0.8.4
 
@@ -103,14 +103,14 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [(듀얼오브 2 KR v0.8.4\_03) Dual Orb II (Japan).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-4aafb6f6/versions/v0.8.4/files/%28%EB%93%80%EC%96%BC%EC%98%A4%EB%B8%8C%202%20KR%20v0.8.4_03%29%20Dual%20Orb%20II%20%28Japan%29.xdelta) | 206.8 KiB |
-| HTML 패처 | [(듀얼오브 2 KR v0.8.4\_03) Dual Orb II (Japan) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-4aafb6f6/versions/v0.8.4/files/%28%EB%93%80%EC%96%BC%EC%98%A4%EB%B8%8C%202%20KR%20v0.8.4_03%29%20Dual%20Orb%20II%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 2.5 MiB |
-| 배포문서 | [(듀얼오브 2 KR v0.8.4\_03) Dual Orb II (Japan) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-4aafb6f6/versions/v0.8.4/files/%28%EB%93%80%EC%96%BC%EC%98%A4%EB%B8%8C%202%20KR%20v0.8.4_03%29%20Dual%20Orb%20II%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 3.2 KiB |
-| 스크린샷 | [(듀얼오브 2 KR v0.8.4\_03) Dual Orb II (Japan) 스샷\_01\_000-020.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-4aafb6f6/versions/v0.8.4/files/%28%EB%93%80%EC%96%BC%EC%98%A4%EB%B8%8C%202%20KR%20v0.8.4_03%29%20Dual%20Orb%20II%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01_000-020.png) | 2.6 MiB |
-| 스크린샷 | [(듀얼오브 2 KR v0.8.4\_03) Dual Orb II (Japan) 스샷\_02\_020-040.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-4aafb6f6/versions/v0.8.4/files/%28%EB%93%80%EC%96%BC%EC%98%A4%EB%B8%8C%202%20KR%20v0.8.4_03%29%20Dual%20Orb%20II%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02_020-040.png) | 3.2 MiB |
-| 스크린샷 | [(듀얼오브 2 KR v0.8.4\_03) Dual Orb II (Japan) 스샷\_03\_040-060.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-4aafb6f6/versions/v0.8.4/files/%28%EB%93%80%EC%96%BC%EC%98%A4%EB%B8%8C%202%20KR%20v0.8.4_03%29%20Dual%20Orb%20II%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03_040-060.png) | 3.4 MiB |
-| 스크린샷 | [(듀얼오브 2 KR v0.8.4\_03) Dual Orb II (Japan) 스샷\_04\_060-080.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-4aafb6f6/versions/v0.8.4/files/%28%EB%93%80%EC%96%BC%EC%98%A4%EB%B8%8C%202%20KR%20v0.8.4_03%29%20Dual%20Orb%20II%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04_060-080.png) | 3.2 MiB |
-| 스크린샷 | [(듀얼오브 2 KR v0.8.4\_03) Dual Orb II (Japan) 스샷\_05\_080-100.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-4aafb6f6/versions/v0.8.4/files/%28%EB%93%80%EC%96%BC%EC%98%A4%EB%B8%8C%202%20KR%20v0.8.4_03%29%20Dual%20Orb%20II%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05_080-100.png) | 2.6 MiB |
+| 패치 | [(듀얼오브 2 KR v0.8.4\_03) Dual Orb II (Japan).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-4aafb6f6/versions/v0.8.4/files/%28%EB%93%80%EC%96%BC%EC%98%A4%EB%B8%8C%202%20KR%20v0.8.4_03%29%20Dual%20Orb%20II%20%28Japan%29.xdelta) | 206.8 KiB |
+| HTML 패처 | [(듀얼오브 2 KR v0.8.4\_03) Dual Orb II (Japan) 패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-4aafb6f6/versions/v0.8.4/files/%28%EB%93%80%EC%96%BC%EC%98%A4%EB%B8%8C%202%20KR%20v0.8.4_03%29%20Dual%20Orb%20II%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 2.5 MiB |
+| 배포문서 | [(듀얼오브 2 KR v0.8.4\_03) Dual Orb II (Japan) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-4aafb6f6/versions/v0.8.4/files/%28%EB%93%80%EC%96%BC%EC%98%A4%EB%B8%8C%202%20KR%20v0.8.4_03%29%20Dual%20Orb%20II%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 3.2 KiB |
+| 스크린샷 | [(듀얼오브 2 KR v0.8.4\_03) Dual Orb II (Japan) 스샷\_01\_000-020.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-4aafb6f6/versions/v0.8.4/files/%28%EB%93%80%EC%96%BC%EC%98%A4%EB%B8%8C%202%20KR%20v0.8.4_03%29%20Dual%20Orb%20II%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01_000-020.png) | 2.6 MiB |
+| 스크린샷 | [(듀얼오브 2 KR v0.8.4\_03) Dual Orb II (Japan) 스샷\_02\_020-040.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-4aafb6f6/versions/v0.8.4/files/%28%EB%93%80%EC%96%BC%EC%98%A4%EB%B8%8C%202%20KR%20v0.8.4_03%29%20Dual%20Orb%20II%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02_020-040.png) | 3.2 MiB |
+| 스크린샷 | [(듀얼오브 2 KR v0.8.4\_03) Dual Orb II (Japan) 스샷\_03\_040-060.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-4aafb6f6/versions/v0.8.4/files/%28%EB%93%80%EC%96%BC%EC%98%A4%EB%B8%8C%202%20KR%20v0.8.4_03%29%20Dual%20Orb%20II%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03_040-060.png) | 3.4 MiB |
+| 스크린샷 | [(듀얼오브 2 KR v0.8.4\_03) Dual Orb II (Japan) 스샷\_04\_060-080.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-4aafb6f6/versions/v0.8.4/files/%28%EB%93%80%EC%96%BC%EC%98%A4%EB%B8%8C%202%20KR%20v0.8.4_03%29%20Dual%20Orb%20II%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04_060-080.png) | 3.2 MiB |
+| 스크린샷 | [(듀얼오브 2 KR v0.8.4\_03) Dual Orb II (Japan) 스샷\_05\_080-100.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-4aafb6f6/versions/v0.8.4/files/%28%EB%93%80%EC%96%BC%EC%98%A4%EB%B8%8C%202%20KR%20v0.8.4_03%29%20Dual%20Orb%20II%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05_080-100.png) | 2.6 MiB |
 
 ### 스크린샷
 

@@ -1,7 +1,7 @@
 # GODs
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** MD · **최신:** v1.0
 
@@ -86,15 +86,15 @@ GODS는 비트맵 브라더스가 만든 액션 게임의 메가드라이브 일
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [(갓즈 KR v1.0\_02) Gods (Europe).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-29a23615/versions/v1.0/files/%28%EA%B0%93%EC%A6%88%20KR%20v1.0_02%29%20Gods%20%28Europe%29.xdelta) | 194.4 KiB |
-| 패치 | [(갓즈 KR v1.0\_02) Gods (Europe)-2.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-29a23615/versions/v1.0/files/%28%EA%B0%93%EC%A6%88%20KR%20v1.0_02%29%20Gods%20%28Europe%29-2.xdelta) | 194.4 KiB |
-| 패치 | [(갓즈 KR v1.0\_02) Gods (Europe)-3.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-29a23615/versions/v1.0/files/%28%EA%B0%93%EC%A6%88%20KR%20v1.0_02%29%20Gods%20%28Europe%29-3.xdelta) | 194.4 KiB |
-| 배포문서 | [(갓즈 KR v1.0\_02) Gods (Europe) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-29a23615/versions/v1.0/files/%28%EA%B0%93%EC%A6%88%20KR%20v1.0_02%29%20Gods%20%28Europe%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 1.5 KiB |
-| 스크린샷 | [(갓즈 KR v1.0\_02) Gods (Europe) 스샷\_05.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-29a23615/versions/v1.0/files/%28%EA%B0%93%EC%A6%88%20KR%20v1.0_02%29%20Gods%20%28Europe%29%20%EC%8A%A4%EC%83%B7_05.png) | 1.5 MiB |
-| 스크린샷 | [(갓즈 KR v1.0\_02) Gods (Europe) 스샷\_04.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-29a23615/versions/v1.0/files/%28%EA%B0%93%EC%A6%88%20KR%20v1.0_02%29%20Gods%20%28Europe%29%20%EC%8A%A4%EC%83%B7_04.png) | 1.8 MiB |
-| 스크린샷 | [(갓즈 KR v1.0\_02) Gods (Europe) 스샷\_03.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-29a23615/versions/v1.0/files/%28%EA%B0%93%EC%A6%88%20KR%20v1.0_02%29%20Gods%20%28Europe%29%20%EC%8A%A4%EC%83%B7_03.png) | 1.7 MiB |
-| 스크린샷 | [(갓즈 KR v1.0\_02) Gods (Europe) 스샷\_02.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-29a23615/versions/v1.0/files/%28%EA%B0%93%EC%A6%88%20KR%20v1.0_02%29%20Gods%20%28Europe%29%20%EC%8A%A4%EC%83%B7_02.png) | 1.4 MiB |
-| 스크린샷 | [(갓즈 KR v1.0\_02) Gods (Europe) 스샷\_01.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-29a23615/versions/v1.0/files/%28%EA%B0%93%EC%A6%88%20KR%20v1.0_02%29%20Gods%20%28Europe%29%20%EC%8A%A4%EC%83%B7_01.png) | 5.1 MiB |
+| 패치 | [(갓즈 KR v1.0\_02) Gods (Europe).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-29a23615/versions/v1.0/files/%28%EA%B0%93%EC%A6%88%20KR%20v1.0_02%29%20Gods%20%28Europe%29.xdelta) | 194.4 KiB |
+| 패치 | [(갓즈 KR v1.0\_02) Gods (Europe)-2.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-29a23615/versions/v1.0/files/%28%EA%B0%93%EC%A6%88%20KR%20v1.0_02%29%20Gods%20%28Europe%29-2.xdelta) | 194.4 KiB |
+| 패치 | [(갓즈 KR v1.0\_02) Gods (Europe)-3.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-29a23615/versions/v1.0/files/%28%EA%B0%93%EC%A6%88%20KR%20v1.0_02%29%20Gods%20%28Europe%29-3.xdelta) | 194.4 KiB |
+| 배포문서 | [(갓즈 KR v1.0\_02) Gods (Europe) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-29a23615/versions/v1.0/files/%28%EA%B0%93%EC%A6%88%20KR%20v1.0_02%29%20Gods%20%28Europe%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 1.5 KiB |
+| 스크린샷 | [(갓즈 KR v1.0\_02) Gods (Europe) 스샷\_05.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-29a23615/versions/v1.0/files/%28%EA%B0%93%EC%A6%88%20KR%20v1.0_02%29%20Gods%20%28Europe%29%20%EC%8A%A4%EC%83%B7_05.png) | 1.5 MiB |
+| 스크린샷 | [(갓즈 KR v1.0\_02) Gods (Europe) 스샷\_04.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-29a23615/versions/v1.0/files/%28%EA%B0%93%EC%A6%88%20KR%20v1.0_02%29%20Gods%20%28Europe%29%20%EC%8A%A4%EC%83%B7_04.png) | 1.8 MiB |
+| 스크린샷 | [(갓즈 KR v1.0\_02) Gods (Europe) 스샷\_03.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-29a23615/versions/v1.0/files/%28%EA%B0%93%EC%A6%88%20KR%20v1.0_02%29%20Gods%20%28Europe%29%20%EC%8A%A4%EC%83%B7_03.png) | 1.7 MiB |
+| 스크린샷 | [(갓즈 KR v1.0\_02) Gods (Europe) 스샷\_02.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-29a23615/versions/v1.0/files/%28%EA%B0%93%EC%A6%88%20KR%20v1.0_02%29%20Gods%20%28Europe%29%20%EC%8A%A4%EC%83%B7_02.png) | 1.4 MiB |
+| 스크린샷 | [(갓즈 KR v1.0\_02) Gods (Europe) 스샷\_01.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-29a23615/versions/v1.0/files/%28%EA%B0%93%EC%A6%88%20KR%20v1.0_02%29%20Gods%20%28Europe%29%20%EC%8A%A4%EC%83%B7_01.png) | 5.1 MiB |
 
 ### 스크린샷
 

@@ -1,7 +1,7 @@
 # 강마영부전 이즈나2
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** NDS · **최신:** v0.8.3B
 
@@ -108,15 +108,15 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [강마영부전이즈나2\_KR\_v0.8.3B\_04\_NDS\_261226.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-d5ed4b91/versions/v0.8.3B/files/%EA%B0%95%EB%A7%88%EC%98%81%EB%B6%80%EC%A0%84%EC%9D%B4%EC%A6%88%EB%82%982_KR_v0.8.3B_04_NDS_261226.xdelta) | 263.2 KiB |
-| 패치 | [강마영부전이즈나2\_KR\_v0.8.3B\_04\_NDS\_261226\_v0.8.3A에서.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-d5ed4b91/versions/v0.8.3B/files/%EA%B0%95%EB%A7%88%EC%98%81%EB%B6%80%EC%A0%84%EC%9D%B4%EC%A6%88%EB%82%982_KR_v0.8.3B_04_NDS_261226_v0.8.3A%EC%97%90%EC%84%9C.xdelta) | 24.4 KiB |
-| 배포문서 | [강마영부전이즈나2\_KR\_v0.8.3B\_04\_NDS\_261226\_배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-d5ed4b91/versions/v0.8.3B/files/%EA%B0%95%EB%A7%88%EC%98%81%EB%B6%80%EC%A0%84%EC%9D%B4%EC%A6%88%EB%82%982_KR_v0.8.3B_04_NDS_261226_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 5.2 KiB |
-| HTML 패처 | [강마영부전이즈나2\_KR\_v0.8.3B\_04\_NDS\_261226\_패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-d5ed4b91/versions/v0.8.3B/files/%EA%B0%95%EB%A7%88%EC%98%81%EB%B6%80%EC%A0%84%EC%9D%B4%EC%A6%88%EB%82%982_KR_v0.8.3B_04_NDS_261226_%ED%8C%A8%EC%B2%98.html) | 2.5 MiB |
-| 스크린샷 | [강마영부전이즈나2\_KR\_v0.8.3B\_04\_NDS\_261226\_스샷\_01.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-d5ed4b91/versions/v0.8.3B/files/%EA%B0%95%EB%A7%88%EC%98%81%EB%B6%80%EC%A0%84%EC%9D%B4%EC%A6%88%EB%82%982_KR_v0.8.3B_04_NDS_261226_%EC%8A%A4%EC%83%B7_01.png) | 569.0 KiB |
-| 스크린샷 | [강마영부전이즈나2\_KR\_v0.8.3B\_04\_NDS\_261226\_스샷\_02.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-d5ed4b91/versions/v0.8.3B/files/%EA%B0%95%EB%A7%88%EC%98%81%EB%B6%80%EC%A0%84%EC%9D%B4%EC%A6%88%EB%82%982_KR_v0.8.3B_04_NDS_261226_%EC%8A%A4%EC%83%B7_02.png) | 561.4 KiB |
-| 스크린샷 | [강마영부전이즈나2\_KR\_v0.8.3B\_04\_NDS\_261226\_스샷\_03.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-d5ed4b91/versions/v0.8.3B/files/%EA%B0%95%EB%A7%88%EC%98%81%EB%B6%80%EC%A0%84%EC%9D%B4%EC%A6%88%EB%82%982_KR_v0.8.3B_04_NDS_261226_%EC%8A%A4%EC%83%B7_03.png) | 630.4 KiB |
-| 스크린샷 | [강마영부전이즈나2\_KR\_v0.8.3B\_04\_NDS\_261226\_스샷\_04.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-d5ed4b91/versions/v0.8.3B/files/%EA%B0%95%EB%A7%88%EC%98%81%EB%B6%80%EC%A0%84%EC%9D%B4%EC%A6%88%EB%82%982_KR_v0.8.3B_04_NDS_261226_%EC%8A%A4%EC%83%B7_04.png) | 595.9 KiB |
-| 스크린샷 | [강마영부전이즈나2\_KR\_v0.8.3B\_04\_NDS\_261226\_스샷\_05.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-d5ed4b91/versions/v0.8.3B/files/%EA%B0%95%EB%A7%88%EC%98%81%EB%B6%80%EC%A0%84%EC%9D%B4%EC%A6%88%EB%82%982_KR_v0.8.3B_04_NDS_261226_%EC%8A%A4%EC%83%B7_05.png) | 647.2 KiB |
+| 패치 | [강마영부전이즈나2\_KR\_v0.8.3B\_04\_NDS\_261226.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-d5ed4b91/versions/v0.8.3B/files/%EA%B0%95%EB%A7%88%EC%98%81%EB%B6%80%EC%A0%84%EC%9D%B4%EC%A6%88%EB%82%982_KR_v0.8.3B_04_NDS_261226.xdelta) | 263.2 KiB |
+| 패치 | [강마영부전이즈나2\_KR\_v0.8.3B\_04\_NDS\_261226\_v0.8.3A에서.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-d5ed4b91/versions/v0.8.3B/files/%EA%B0%95%EB%A7%88%EC%98%81%EB%B6%80%EC%A0%84%EC%9D%B4%EC%A6%88%EB%82%982_KR_v0.8.3B_04_NDS_261226_v0.8.3A%EC%97%90%EC%84%9C.xdelta) | 24.4 KiB |
+| 배포문서 | [강마영부전이즈나2\_KR\_v0.8.3B\_04\_NDS\_261226\_배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-d5ed4b91/versions/v0.8.3B/files/%EA%B0%95%EB%A7%88%EC%98%81%EB%B6%80%EC%A0%84%EC%9D%B4%EC%A6%88%EB%82%982_KR_v0.8.3B_04_NDS_261226_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 5.2 KiB |
+| HTML 패처 | [강마영부전이즈나2\_KR\_v0.8.3B\_04\_NDS\_261226\_패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-d5ed4b91/versions/v0.8.3B/files/%EA%B0%95%EB%A7%88%EC%98%81%EB%B6%80%EC%A0%84%EC%9D%B4%EC%A6%88%EB%82%982_KR_v0.8.3B_04_NDS_261226_%ED%8C%A8%EC%B2%98.html) | 2.5 MiB |
+| 스크린샷 | [강마영부전이즈나2\_KR\_v0.8.3B\_04\_NDS\_261226\_스샷\_01.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-d5ed4b91/versions/v0.8.3B/files/%EA%B0%95%EB%A7%88%EC%98%81%EB%B6%80%EC%A0%84%EC%9D%B4%EC%A6%88%EB%82%982_KR_v0.8.3B_04_NDS_261226_%EC%8A%A4%EC%83%B7_01.png) | 569.0 KiB |
+| 스크린샷 | [강마영부전이즈나2\_KR\_v0.8.3B\_04\_NDS\_261226\_스샷\_02.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-d5ed4b91/versions/v0.8.3B/files/%EA%B0%95%EB%A7%88%EC%98%81%EB%B6%80%EC%A0%84%EC%9D%B4%EC%A6%88%EB%82%982_KR_v0.8.3B_04_NDS_261226_%EC%8A%A4%EC%83%B7_02.png) | 561.4 KiB |
+| 스크린샷 | [강마영부전이즈나2\_KR\_v0.8.3B\_04\_NDS\_261226\_스샷\_03.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-d5ed4b91/versions/v0.8.3B/files/%EA%B0%95%EB%A7%88%EC%98%81%EB%B6%80%EC%A0%84%EC%9D%B4%EC%A6%88%EB%82%982_KR_v0.8.3B_04_NDS_261226_%EC%8A%A4%EC%83%B7_03.png) | 630.4 KiB |
+| 스크린샷 | [강마영부전이즈나2\_KR\_v0.8.3B\_04\_NDS\_261226\_스샷\_04.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-d5ed4b91/versions/v0.8.3B/files/%EA%B0%95%EB%A7%88%EC%98%81%EB%B6%80%EC%A0%84%EC%9D%B4%EC%A6%88%EB%82%982_KR_v0.8.3B_04_NDS_261226_%EC%8A%A4%EC%83%B7_04.png) | 595.9 KiB |
+| 스크린샷 | [강마영부전이즈나2\_KR\_v0.8.3B\_04\_NDS\_261226\_스샷\_05.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-d5ed4b91/versions/v0.8.3B/files/%EA%B0%95%EB%A7%88%EC%98%81%EB%B6%80%EC%A0%84%EC%9D%B4%EC%A6%88%EB%82%982_KR_v0.8.3B_04_NDS_261226_%EC%8A%A4%EC%83%B7_05.png) | 647.2 KiB |
 
 ### 스크린샷
 

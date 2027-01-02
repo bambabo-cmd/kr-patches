@@ -1,7 +1,7 @@
 # 초마법대륙 WOZZ
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** SFC · **최신:** v0.9.3
 
@@ -81,13 +81,13 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [(초마법대륙 WOZZ KR v0.9.3\_WIP135) Chou Mahou Tairiku WOZZ (Japan).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-b1a70597/versions/v0.9.3/files/%28%EC%B4%88%EB%A7%88%EB%B2%95%EB%8C%80%EB%A5%99%20WOZZ%20KR%20v0.9.3_WIP135%29%20Chou%20Mahou%20Tairiku%20WOZZ%20%28Japan%29.xdelta) | 210.2 KiB |
-| 배포문서 | [(초마법대륙 WOZZ KR v0.9.3\_WIP135) Chou Mahou Tairiku WOZZ (Japan) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-b1a70597/versions/v0.9.3/files/%28%EC%B4%88%EB%A7%88%EB%B2%95%EB%8C%80%EB%A5%99%20WOZZ%20KR%20v0.9.3_WIP135%29%20Chou%20Mahou%20Tairiku%20WOZZ%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 1.5 KiB |
-| 스크린샷 | [(초마법대륙 WOZZ KR v0.9.3\_WIP135) Chou Mahou Tairiku WOZZ (Japan) 스샷\_05.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-b1a70597/versions/v0.9.3/files/%28%EC%B4%88%EB%A7%88%EB%B2%95%EB%8C%80%EB%A5%99%20WOZZ%20KR%20v0.9.3_WIP135%29%20Chou%20Mahou%20Tairiku%20WOZZ%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05.png) | 2.3 MiB |
-| 스크린샷 | [(초마법대륙 WOZZ KR v0.9.3\_WIP135) Chou Mahou Tairiku WOZZ (Japan) 스샷\_04.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-b1a70597/versions/v0.9.3/files/%28%EC%B4%88%EB%A7%88%EB%B2%95%EB%8C%80%EB%A5%99%20WOZZ%20KR%20v0.9.3_WIP135%29%20Chou%20Mahou%20Tairiku%20WOZZ%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04.png) | 1.5 MiB |
-| 스크린샷 | [(초마법대륙 WOZZ KR v0.9.3\_WIP135) Chou Mahou Tairiku WOZZ (Japan) 스샷\_03.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-b1a70597/versions/v0.9.3/files/%28%EC%B4%88%EB%A7%88%EB%B2%95%EB%8C%80%EB%A5%99%20WOZZ%20KR%20v0.9.3_WIP135%29%20Chou%20Mahou%20Tairiku%20WOZZ%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03.png) | 1.1 MiB |
-| 스크린샷 | [(초마법대륙 WOZZ KR v0.9.3\_WIP135) Chou Mahou Tairiku WOZZ (Japan) 스샷\_02.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-b1a70597/versions/v0.9.3/files/%28%EC%B4%88%EB%A7%88%EB%B2%95%EB%8C%80%EB%A5%99%20WOZZ%20KR%20v0.9.3_WIP135%29%20Chou%20Mahou%20Tairiku%20WOZZ%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02.png) | 1.3 MiB |
-| 스크린샷 | [(초마법대륙 WOZZ KR v0.9.3\_WIP135) Chou Mahou Tairiku WOZZ (Japan) 스샷\_01.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-b1a70597/versions/v0.9.3/files/%28%EC%B4%88%EB%A7%88%EB%B2%95%EB%8C%80%EB%A5%99%20WOZZ%20KR%20v0.9.3_WIP135%29%20Chou%20Mahou%20Tairiku%20WOZZ%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01.png) | 6.1 MiB |
+| 패치 | [(초마법대륙 WOZZ KR v0.9.3\_WIP135) Chou Mahou Tairiku WOZZ (Japan).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-b1a70597/versions/v0.9.3/files/%28%EC%B4%88%EB%A7%88%EB%B2%95%EB%8C%80%EB%A5%99%20WOZZ%20KR%20v0.9.3_WIP135%29%20Chou%20Mahou%20Tairiku%20WOZZ%20%28Japan%29.xdelta) | 210.2 KiB |
+| 배포문서 | [(초마법대륙 WOZZ KR v0.9.3\_WIP135) Chou Mahou Tairiku WOZZ (Japan) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-b1a70597/versions/v0.9.3/files/%28%EC%B4%88%EB%A7%88%EB%B2%95%EB%8C%80%EB%A5%99%20WOZZ%20KR%20v0.9.3_WIP135%29%20Chou%20Mahou%20Tairiku%20WOZZ%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 1.5 KiB |
+| 스크린샷 | [(초마법대륙 WOZZ KR v0.9.3\_WIP135) Chou Mahou Tairiku WOZZ (Japan) 스샷\_05.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-b1a70597/versions/v0.9.3/files/%28%EC%B4%88%EB%A7%88%EB%B2%95%EB%8C%80%EB%A5%99%20WOZZ%20KR%20v0.9.3_WIP135%29%20Chou%20Mahou%20Tairiku%20WOZZ%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05.png) | 2.3 MiB |
+| 스크린샷 | [(초마법대륙 WOZZ KR v0.9.3\_WIP135) Chou Mahou Tairiku WOZZ (Japan) 스샷\_04.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-b1a70597/versions/v0.9.3/files/%28%EC%B4%88%EB%A7%88%EB%B2%95%EB%8C%80%EB%A5%99%20WOZZ%20KR%20v0.9.3_WIP135%29%20Chou%20Mahou%20Tairiku%20WOZZ%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04.png) | 1.5 MiB |
+| 스크린샷 | [(초마법대륙 WOZZ KR v0.9.3\_WIP135) Chou Mahou Tairiku WOZZ (Japan) 스샷\_03.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-b1a70597/versions/v0.9.3/files/%28%EC%B4%88%EB%A7%88%EB%B2%95%EB%8C%80%EB%A5%99%20WOZZ%20KR%20v0.9.3_WIP135%29%20Chou%20Mahou%20Tairiku%20WOZZ%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03.png) | 1.1 MiB |
+| 스크린샷 | [(초마법대륙 WOZZ KR v0.9.3\_WIP135) Chou Mahou Tairiku WOZZ (Japan) 스샷\_02.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-b1a70597/versions/v0.9.3/files/%28%EC%B4%88%EB%A7%88%EB%B2%95%EB%8C%80%EB%A5%99%20WOZZ%20KR%20v0.9.3_WIP135%29%20Chou%20Mahou%20Tairiku%20WOZZ%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02.png) | 1.3 MiB |
+| 스크린샷 | [(초마법대륙 WOZZ KR v0.9.3\_WIP135) Chou Mahou Tairiku WOZZ (Japan) 스샷\_01.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-b1a70597/versions/v0.9.3/files/%28%EC%B4%88%EB%A7%88%EB%B2%95%EB%8C%80%EB%A5%99%20WOZZ%20KR%20v0.9.3_WIP135%29%20Chou%20Mahou%20Tairiku%20WOZZ%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01.png) | 6.1 MiB |
 
 ### 스크린샷
 

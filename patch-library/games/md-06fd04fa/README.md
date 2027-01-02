@@ -1,7 +1,7 @@
 # 가고일
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** MD · **최신:** v1.0E
 
@@ -100,16 +100,16 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [(가고일 KR v1.0E\_05) Gargoyles (USA).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-06fd04fa/versions/v1.0E/files/%28%EA%B0%80%EA%B3%A0%EC%9D%BC%20KR%20v1.0E_05%29%20Gargoyles%20%28USA%29.xdelta) | 45.7 KiB |
-| 배포문서 | [(가고일 KR v1.0E\_05) Gargoyles (USA) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-06fd04fa/versions/v1.0E/files/%28%EA%B0%80%EA%B3%A0%EC%9D%BC%20KR%20v1.0E_05%29%20Gargoyles%20%28USA%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 4.6 KiB |
-| 스크린샷 | [(가고일 KR v1.0E\_05) Gargoyles (USA) 스샷\_01\_000-020.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-06fd04fa/versions/v1.0E/files/%28%EA%B0%80%EA%B3%A0%EC%9D%BC%20KR%20v1.0E_05%29%20Gargoyles%20%28USA%29%20%EC%8A%A4%EC%83%B7_01_000-020.png) | 1.3 MiB |
-| 스크린샷 | [(가고일 KR v1.0E\_05) Gargoyles (USA) 스샷\_02\_020-040.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-06fd04fa/versions/v1.0E/files/%28%EA%B0%80%EA%B3%A0%EC%9D%BC%20KR%20v1.0E_05%29%20Gargoyles%20%28USA%29%20%EC%8A%A4%EC%83%B7_02_020-040.png) | 1.6 MiB |
-| 스크린샷 | [(가고일 KR v1.0E\_05) Gargoyles (USA) 스샷\_03\_040-060.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-06fd04fa/versions/v1.0E/files/%28%EA%B0%80%EA%B3%A0%EC%9D%BC%20KR%20v1.0E_05%29%20Gargoyles%20%28USA%29%20%EC%8A%A4%EC%83%B7_03_040-060.png) | 1.1 MiB |
-| 스크린샷 | [(가고일 KR v1.0E\_05) Gargoyles (USA) 스샷\_04\_060-080.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-06fd04fa/versions/v1.0E/files/%28%EA%B0%80%EA%B3%A0%EC%9D%BC%20KR%20v1.0E_05%29%20Gargoyles%20%28USA%29%20%EC%8A%A4%EC%83%B7_04_060-080.png) | 1.1 MiB |
-| 스크린샷 | [(가고일 KR v1.0E\_05) Gargoyles (USA) 스샷\_05\_080-100.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-06fd04fa/versions/v1.0E/files/%28%EA%B0%80%EA%B3%A0%EC%9D%BC%20KR%20v1.0E_05%29%20Gargoyles%20%28USA%29%20%EC%8A%A4%EC%83%B7_05_080-100.png) | 1.3 MiB |
-| 패치 | [(가고일 KR v1.0E\_05) Gargoyles (USA)-2.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-06fd04fa/versions/v1.0E/files/%28%EA%B0%80%EA%B3%A0%EC%9D%BC%20KR%20v1.0E_05%29%20Gargoyles%20%28USA%29-2.xdelta) | 42.9 KiB |
-| HTML 패처 | [(가고일 KR v1.0E\_05) Gargoyles (USA) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-06fd04fa/versions/v1.0E/files/%28%EA%B0%80%EA%B3%A0%EC%9D%BC%20KR%20v1.0E_05%29%20Gargoyles%20%28USA%29%20%ED%8C%A8%EC%B2%98.html) | 2.2 MiB |
-| HTML 패처 | [(가고일 KR v1.0E\_05) Gargoyles (USA) 패처-2.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-06fd04fa/versions/v1.0E/files/%28%EA%B0%80%EA%B3%A0%EC%9D%BC%20KR%20v1.0E_05%29%20Gargoyles%20%28USA%29%20%ED%8C%A8%EC%B2%98-2.html) | 2.3 MiB |
+| 패치 | [(가고일 KR v1.0E\_05) Gargoyles (USA).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-06fd04fa/versions/v1.0E/files/%28%EA%B0%80%EA%B3%A0%EC%9D%BC%20KR%20v1.0E_05%29%20Gargoyles%20%28USA%29.xdelta) | 45.7 KiB |
+| 배포문서 | [(가고일 KR v1.0E\_05) Gargoyles (USA) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-06fd04fa/versions/v1.0E/files/%28%EA%B0%80%EA%B3%A0%EC%9D%BC%20KR%20v1.0E_05%29%20Gargoyles%20%28USA%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 4.6 KiB |
+| 스크린샷 | [(가고일 KR v1.0E\_05) Gargoyles (USA) 스샷\_01\_000-020.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-06fd04fa/versions/v1.0E/files/%28%EA%B0%80%EA%B3%A0%EC%9D%BC%20KR%20v1.0E_05%29%20Gargoyles%20%28USA%29%20%EC%8A%A4%EC%83%B7_01_000-020.png) | 1.3 MiB |
+| 스크린샷 | [(가고일 KR v1.0E\_05) Gargoyles (USA) 스샷\_02\_020-040.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-06fd04fa/versions/v1.0E/files/%28%EA%B0%80%EA%B3%A0%EC%9D%BC%20KR%20v1.0E_05%29%20Gargoyles%20%28USA%29%20%EC%8A%A4%EC%83%B7_02_020-040.png) | 1.6 MiB |
+| 스크린샷 | [(가고일 KR v1.0E\_05) Gargoyles (USA) 스샷\_03\_040-060.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-06fd04fa/versions/v1.0E/files/%28%EA%B0%80%EA%B3%A0%EC%9D%BC%20KR%20v1.0E_05%29%20Gargoyles%20%28USA%29%20%EC%8A%A4%EC%83%B7_03_040-060.png) | 1.1 MiB |
+| 스크린샷 | [(가고일 KR v1.0E\_05) Gargoyles (USA) 스샷\_04\_060-080.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-06fd04fa/versions/v1.0E/files/%28%EA%B0%80%EA%B3%A0%EC%9D%BC%20KR%20v1.0E_05%29%20Gargoyles%20%28USA%29%20%EC%8A%A4%EC%83%B7_04_060-080.png) | 1.1 MiB |
+| 스크린샷 | [(가고일 KR v1.0E\_05) Gargoyles (USA) 스샷\_05\_080-100.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-06fd04fa/versions/v1.0E/files/%28%EA%B0%80%EA%B3%A0%EC%9D%BC%20KR%20v1.0E_05%29%20Gargoyles%20%28USA%29%20%EC%8A%A4%EC%83%B7_05_080-100.png) | 1.3 MiB |
+| 패치 | [(가고일 KR v1.0E\_05) Gargoyles (USA)-2.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-06fd04fa/versions/v1.0E/files/%28%EA%B0%80%EA%B3%A0%EC%9D%BC%20KR%20v1.0E_05%29%20Gargoyles%20%28USA%29-2.xdelta) | 42.9 KiB |
+| HTML 패처 | [(가고일 KR v1.0E\_05) Gargoyles (USA) 패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-06fd04fa/versions/v1.0E/files/%28%EA%B0%80%EA%B3%A0%EC%9D%BC%20KR%20v1.0E_05%29%20Gargoyles%20%28USA%29%20%ED%8C%A8%EC%B2%98.html) | 2.2 MiB |
+| HTML 패처 | [(가고일 KR v1.0E\_05) Gargoyles (USA) 패처-2.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-06fd04fa/versions/v1.0E/files/%28%EA%B0%80%EA%B3%A0%EC%9D%BC%20KR%20v1.0E_05%29%20Gargoyles%20%28USA%29%20%ED%8C%A8%EC%B2%98-2.html) | 2.3 MiB |
 
 ### 스크린샷
 

@@ -1,7 +1,7 @@
 # 인디아나존스
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** SFC · **최신:** v1.0
 
@@ -116,14 +116,14 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 배포문서 | [(인디아나 존스 KR v1.0\_01) Indiana Jones' Greatest Adventures (USA) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a120a13a/versions/v1.0/files/%28%EC%9D%B8%EB%94%94%EC%95%84%EB%82%98%20%EC%A1%B4%EC%8A%A4%20KR%20v1.0_01%29%20Indiana%20Jones%27%20Greatest%20Adventures%20%28USA%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 4.7 KiB |
-| 스크린샷 | [(인디아나 존스 KR v1.0\_01) Indiana Jones' Greatest Adventures (USA) 스샷\_01.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a120a13a/versions/v1.0/files/%28%EC%9D%B8%EB%94%94%EC%95%84%EB%82%98%20%EC%A1%B4%EC%8A%A4%20KR%20v1.0_01%29%20Indiana%20Jones%27%20Greatest%20Adventures%20%28USA%29%20%EC%8A%A4%EC%83%B7_01.png) | 929.3 KiB |
-| 패치 | [(인디아나 존스 KR v1.0\_01) Indiana Jones' Greatest Adventures (USA).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a120a13a/versions/v1.0/files/%28%EC%9D%B8%EB%94%94%EC%95%84%EB%82%98%20%EC%A1%B4%EC%8A%A4%20KR%20v1.0_01%29%20Indiana%20Jones%27%20Greatest%20Adventures%20%28USA%29.xdelta) | 64.0 KiB |
-| HTML 패처 | [(인디아나 존스 KR v1.0\_01) Indiana Jones' Greatest Adventures (USA) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a120a13a/versions/v1.0/files/%28%EC%9D%B8%EB%94%94%EC%95%84%EB%82%98%20%EC%A1%B4%EC%8A%A4%20KR%20v1.0_01%29%20Indiana%20Jones%27%20Greatest%20Adventures%20%28USA%29%20%ED%8C%A8%EC%B2%98.html) | 23.5 KiB |
-| 스크린샷 | [(인디아나 존스 KR v1.0\_01) Indiana Jones' Greatest Adventures (USA) 스샷\_05.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a120a13a/versions/v1.0/files/%28%EC%9D%B8%EB%94%94%EC%95%84%EB%82%98%20%EC%A1%B4%EC%8A%A4%20KR%20v1.0_01%29%20Indiana%20Jones%27%20Greatest%20Adventures%20%28USA%29%20%EC%8A%A4%EC%83%B7_05.png) | 1.6 MiB |
-| 스크린샷 | [(인디아나 존스 KR v1.0\_01) Indiana Jones' Greatest Adventures (USA) 스샷\_04.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a120a13a/versions/v1.0/files/%28%EC%9D%B8%EB%94%94%EC%95%84%EB%82%98%20%EC%A1%B4%EC%8A%A4%20KR%20v1.0_01%29%20Indiana%20Jones%27%20Greatest%20Adventures%20%28USA%29%20%EC%8A%A4%EC%83%B7_04.png) | 1.3 MiB |
-| 스크린샷 | [(인디아나 존스 KR v1.0\_01) Indiana Jones' Greatest Adventures (USA) 스샷\_03.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a120a13a/versions/v1.0/files/%28%EC%9D%B8%EB%94%94%EC%95%84%EB%82%98%20%EC%A1%B4%EC%8A%A4%20KR%20v1.0_01%29%20Indiana%20Jones%27%20Greatest%20Adventures%20%28USA%29%20%EC%8A%A4%EC%83%B7_03.png) | 1.5 MiB |
-| 스크린샷 | [(인디아나 존스 KR v1.0\_01) Indiana Jones' Greatest Adventures (USA) 스샷\_02.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a120a13a/versions/v1.0/files/%28%EC%9D%B8%EB%94%94%EC%95%84%EB%82%98%20%EC%A1%B4%EC%8A%A4%20KR%20v1.0_01%29%20Indiana%20Jones%27%20Greatest%20Adventures%20%28USA%29%20%EC%8A%A4%EC%83%B7_02.png) | 1.8 MiB |
+| 배포문서 | [(인디아나 존스 KR v1.0\_01) Indiana Jones' Greatest Adventures (USA) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a120a13a/versions/v1.0/files/%28%EC%9D%B8%EB%94%94%EC%95%84%EB%82%98%20%EC%A1%B4%EC%8A%A4%20KR%20v1.0_01%29%20Indiana%20Jones%27%20Greatest%20Adventures%20%28USA%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 4.7 KiB |
+| 스크린샷 | [(인디아나 존스 KR v1.0\_01) Indiana Jones' Greatest Adventures (USA) 스샷\_01.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a120a13a/versions/v1.0/files/%28%EC%9D%B8%EB%94%94%EC%95%84%EB%82%98%20%EC%A1%B4%EC%8A%A4%20KR%20v1.0_01%29%20Indiana%20Jones%27%20Greatest%20Adventures%20%28USA%29%20%EC%8A%A4%EC%83%B7_01.png) | 929.3 KiB |
+| 패치 | [(인디아나 존스 KR v1.0\_01) Indiana Jones' Greatest Adventures (USA).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a120a13a/versions/v1.0/files/%28%EC%9D%B8%EB%94%94%EC%95%84%EB%82%98%20%EC%A1%B4%EC%8A%A4%20KR%20v1.0_01%29%20Indiana%20Jones%27%20Greatest%20Adventures%20%28USA%29.xdelta) | 64.0 KiB |
+| HTML 패처 | [(인디아나 존스 KR v1.0\_01) Indiana Jones' Greatest Adventures (USA) 패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a120a13a/versions/v1.0/files/%28%EC%9D%B8%EB%94%94%EC%95%84%EB%82%98%20%EC%A1%B4%EC%8A%A4%20KR%20v1.0_01%29%20Indiana%20Jones%27%20Greatest%20Adventures%20%28USA%29%20%ED%8C%A8%EC%B2%98.html) | 23.5 KiB |
+| 스크린샷 | [(인디아나 존스 KR v1.0\_01) Indiana Jones' Greatest Adventures (USA) 스샷\_05.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a120a13a/versions/v1.0/files/%28%EC%9D%B8%EB%94%94%EC%95%84%EB%82%98%20%EC%A1%B4%EC%8A%A4%20KR%20v1.0_01%29%20Indiana%20Jones%27%20Greatest%20Adventures%20%28USA%29%20%EC%8A%A4%EC%83%B7_05.png) | 1.6 MiB |
+| 스크린샷 | [(인디아나 존스 KR v1.0\_01) Indiana Jones' Greatest Adventures (USA) 스샷\_04.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a120a13a/versions/v1.0/files/%28%EC%9D%B8%EB%94%94%EC%95%84%EB%82%98%20%EC%A1%B4%EC%8A%A4%20KR%20v1.0_01%29%20Indiana%20Jones%27%20Greatest%20Adventures%20%28USA%29%20%EC%8A%A4%EC%83%B7_04.png) | 1.3 MiB |
+| 스크린샷 | [(인디아나 존스 KR v1.0\_01) Indiana Jones' Greatest Adventures (USA) 스샷\_03.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a120a13a/versions/v1.0/files/%28%EC%9D%B8%EB%94%94%EC%95%84%EB%82%98%20%EC%A1%B4%EC%8A%A4%20KR%20v1.0_01%29%20Indiana%20Jones%27%20Greatest%20Adventures%20%28USA%29%20%EC%8A%A4%EC%83%B7_03.png) | 1.5 MiB |
+| 스크린샷 | [(인디아나 존스 KR v1.0\_01) Indiana Jones' Greatest Adventures (USA) 스샷\_02.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a120a13a/versions/v1.0/files/%28%EC%9D%B8%EB%94%94%EC%95%84%EB%82%98%20%EC%A1%B4%EC%8A%A4%20KR%20v1.0_01%29%20Indiana%20Jones%27%20Greatest%20Adventures%20%28USA%29%20%EC%8A%A4%EC%83%B7_02.png) | 1.8 MiB |
 
 ### 스크린샷
 

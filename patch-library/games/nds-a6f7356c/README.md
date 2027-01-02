@@ -1,7 +1,7 @@
 # 무한항로
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** NDS · **최신:** v0.9.3E
 
@@ -100,14 +100,14 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [무한항로\_KR\_v0.9.3E\_01\_NDS\_261230.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-a6f7356c/versions/v0.9.3E/files/%EB%AC%B4%ED%95%9C%ED%95%AD%EB%A1%9C_KR_v0.9.3E_01_NDS_261230.xdelta) | 6.2 MiB |
-| 배포문서 | [무한항로\_KR\_v0.9.3E\_01\_NDS\_261230\_배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-a6f7356c/versions/v0.9.3E/files/%EB%AC%B4%ED%95%9C%ED%95%AD%EB%A1%9C_KR_v0.9.3E_01_NDS_261230_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 2.9 KiB |
-| 스크린샷 | [무한항로\_KR\_v0.9.3E\_01\_NDS\_261230\_스샷\_01\_000-020.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-a6f7356c/versions/v0.9.3E/files/%EB%AC%B4%ED%95%9C%ED%95%AD%EB%A1%9C_KR_v0.9.3E_01_NDS_261230_%EC%8A%A4%EC%83%B7_01_000-020.png) | 1.2 MiB |
-| 스크린샷 | [무한항로\_KR\_v0.9.3E\_01\_NDS\_261230\_스샷\_02\_020-040.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-a6f7356c/versions/v0.9.3E/files/%EB%AC%B4%ED%95%9C%ED%95%AD%EB%A1%9C_KR_v0.9.3E_01_NDS_261230_%EC%8A%A4%EC%83%B7_02_020-040.png) | 1.1 MiB |
-| 스크린샷 | [무한항로\_KR\_v0.9.3E\_01\_NDS\_261230\_스샷\_03\_040-060.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-a6f7356c/versions/v0.9.3E/files/%EB%AC%B4%ED%95%9C%ED%95%AD%EB%A1%9C_KR_v0.9.3E_01_NDS_261230_%EC%8A%A4%EC%83%B7_03_040-060.png) | 1.1 MiB |
-| 스크린샷 | [무한항로\_KR\_v0.9.3E\_01\_NDS\_261230\_스샷\_04\_060-080.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-a6f7356c/versions/v0.9.3E/files/%EB%AC%B4%ED%95%9C%ED%95%AD%EB%A1%9C_KR_v0.9.3E_01_NDS_261230_%EC%8A%A4%EC%83%B7_04_060-080.png) | 1.1 MiB |
-| 스크린샷 | [무한항로\_KR\_v0.9.3E\_01\_NDS\_261230\_스샷\_05\_080-100.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-a6f7356c/versions/v0.9.3E/files/%EB%AC%B4%ED%95%9C%ED%95%AD%EB%A1%9C_KR_v0.9.3E_01_NDS_261230_%EC%8A%A4%EC%83%B7_05_080-100.png) | 1.4 MiB |
-| HTML 패처 | [무한항로\_KR\_v0.9.3E\_01\_NDS\_261230\_패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-a6f7356c/versions/v0.9.3E/files/%EB%AC%B4%ED%95%9C%ED%95%AD%EB%A1%9C_KR_v0.9.3E_01_NDS_261230_%ED%8C%A8%EC%B2%98.html) | 8.4 MiB |
+| 패치 | [무한항로\_KR\_v0.9.3E\_01\_NDS\_261230.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-a6f7356c/versions/v0.9.3E/files/%EB%AC%B4%ED%95%9C%ED%95%AD%EB%A1%9C_KR_v0.9.3E_01_NDS_261230.xdelta) | 6.2 MiB |
+| 배포문서 | [무한항로\_KR\_v0.9.3E\_01\_NDS\_261230\_배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-a6f7356c/versions/v0.9.3E/files/%EB%AC%B4%ED%95%9C%ED%95%AD%EB%A1%9C_KR_v0.9.3E_01_NDS_261230_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 2.9 KiB |
+| 스크린샷 | [무한항로\_KR\_v0.9.3E\_01\_NDS\_261230\_스샷\_01\_000-020.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-a6f7356c/versions/v0.9.3E/files/%EB%AC%B4%ED%95%9C%ED%95%AD%EB%A1%9C_KR_v0.9.3E_01_NDS_261230_%EC%8A%A4%EC%83%B7_01_000-020.png) | 1.2 MiB |
+| 스크린샷 | [무한항로\_KR\_v0.9.3E\_01\_NDS\_261230\_스샷\_02\_020-040.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-a6f7356c/versions/v0.9.3E/files/%EB%AC%B4%ED%95%9C%ED%95%AD%EB%A1%9C_KR_v0.9.3E_01_NDS_261230_%EC%8A%A4%EC%83%B7_02_020-040.png) | 1.1 MiB |
+| 스크린샷 | [무한항로\_KR\_v0.9.3E\_01\_NDS\_261230\_스샷\_03\_040-060.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-a6f7356c/versions/v0.9.3E/files/%EB%AC%B4%ED%95%9C%ED%95%AD%EB%A1%9C_KR_v0.9.3E_01_NDS_261230_%EC%8A%A4%EC%83%B7_03_040-060.png) | 1.1 MiB |
+| 스크린샷 | [무한항로\_KR\_v0.9.3E\_01\_NDS\_261230\_스샷\_04\_060-080.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-a6f7356c/versions/v0.9.3E/files/%EB%AC%B4%ED%95%9C%ED%95%AD%EB%A1%9C_KR_v0.9.3E_01_NDS_261230_%EC%8A%A4%EC%83%B7_04_060-080.png) | 1.1 MiB |
+| 스크린샷 | [무한항로\_KR\_v0.9.3E\_01\_NDS\_261230\_스샷\_05\_080-100.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-a6f7356c/versions/v0.9.3E/files/%EB%AC%B4%ED%95%9C%ED%95%AD%EB%A1%9C_KR_v0.9.3E_01_NDS_261230_%EC%8A%A4%EC%83%B7_05_080-100.png) | 1.4 MiB |
+| HTML 패처 | [무한항로\_KR\_v0.9.3E\_01\_NDS\_261230\_패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-a6f7356c/versions/v0.9.3E/files/%EB%AC%B4%ED%95%9C%ED%95%AD%EB%A1%9C_KR_v0.9.3E_01_NDS_261230_%ED%8C%A8%EC%B2%98.html) | 8.4 MiB |
 
 ### 스크린샷
 

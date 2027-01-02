@@ -1,7 +1,7 @@
 # 루드라의 비보
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** SFC · **최신:** v0.8E
 
@@ -100,14 +100,14 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [(루드라의 비보 KR v0.8E\_06) Rudra no Hihou (Japan).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-5fe689ee/versions/v0.8E/files/%28%EB%A3%A8%EB%93%9C%EB%9D%BC%EC%9D%98%20%EB%B9%84%EB%B3%B4%20KR%20v0.8E_06%29%20Rudra%20no%20Hihou%20%28Japan%29.xdelta) | 408.3 KiB |
-| HTML 패처 | [(루드라의 비보 KR v0.8E\_06) Rudra no Hihou (Japan) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-5fe689ee/versions/v0.8E/files/%28%EB%A3%A8%EB%93%9C%EB%9D%BC%EC%9D%98%20%EB%B9%84%EB%B3%B4%20KR%20v0.8E_06%29%20Rudra%20no%20Hihou%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 2.7 MiB |
-| 배포문서 | [(루드라의 비보 KR v0.8E\_06) Rudra no Hihou (Japan) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-5fe689ee/versions/v0.8E/files/%28%EB%A3%A8%EB%93%9C%EB%9D%BC%EC%9D%98%20%EB%B9%84%EB%B3%B4%20KR%20v0.8E_06%29%20Rudra%20no%20Hihou%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 5.2 KiB |
-| 스크린샷 | [(루드라의 비보 KR v0.8E\_06) Rudra no Hihou (Japan) 스샷\_01\_000-020.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-5fe689ee/versions/v0.8E/files/%28%EB%A3%A8%EB%93%9C%EB%9D%BC%EC%9D%98%20%EB%B9%84%EB%B3%B4%20KR%20v0.8E_06%29%20Rudra%20no%20Hihou%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01_000-020.png) | 361.0 KiB |
-| 스크린샷 | [(루드라의 비보 KR v0.8E\_06) Rudra no Hihou (Japan) 스샷\_02\_020-040.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-5fe689ee/versions/v0.8E/files/%28%EB%A3%A8%EB%93%9C%EB%9D%BC%EC%9D%98%20%EB%B9%84%EB%B3%B4%20KR%20v0.8E_06%29%20Rudra%20no%20Hihou%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02_020-040.png) | 889.3 KiB |
-| 스크린샷 | [(루드라의 비보 KR v0.8E\_06) Rudra no Hihou (Japan) 스샷\_03\_040-060.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-5fe689ee/versions/v0.8E/files/%28%EB%A3%A8%EB%93%9C%EB%9D%BC%EC%9D%98%20%EB%B9%84%EB%B3%B4%20KR%20v0.8E_06%29%20Rudra%20no%20Hihou%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03_040-060.png) | 963.4 KiB |
-| 스크린샷 | [(루드라의 비보 KR v0.8E\_06) Rudra no Hihou (Japan) 스샷\_04\_060-080.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-5fe689ee/versions/v0.8E/files/%28%EB%A3%A8%EB%93%9C%EB%9D%BC%EC%9D%98%20%EB%B9%84%EB%B3%B4%20KR%20v0.8E_06%29%20Rudra%20no%20Hihou%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04_060-080.png) | 1.0 MiB |
-| 스크린샷 | [(루드라의 비보 KR v0.8E\_06) Rudra no Hihou (Japan) 스샷\_05\_080-100.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-5fe689ee/versions/v0.8E/files/%28%EB%A3%A8%EB%93%9C%EB%9D%BC%EC%9D%98%20%EB%B9%84%EB%B3%B4%20KR%20v0.8E_06%29%20Rudra%20no%20Hihou%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05_080-100.png) | 744.4 KiB |
+| 패치 | [(루드라의 비보 KR v0.8E\_06) Rudra no Hihou (Japan).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-5fe689ee/versions/v0.8E/files/%28%EB%A3%A8%EB%93%9C%EB%9D%BC%EC%9D%98%20%EB%B9%84%EB%B3%B4%20KR%20v0.8E_06%29%20Rudra%20no%20Hihou%20%28Japan%29.xdelta) | 408.3 KiB |
+| HTML 패처 | [(루드라의 비보 KR v0.8E\_06) Rudra no Hihou (Japan) 패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-5fe689ee/versions/v0.8E/files/%28%EB%A3%A8%EB%93%9C%EB%9D%BC%EC%9D%98%20%EB%B9%84%EB%B3%B4%20KR%20v0.8E_06%29%20Rudra%20no%20Hihou%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 2.7 MiB |
+| 배포문서 | [(루드라의 비보 KR v0.8E\_06) Rudra no Hihou (Japan) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-5fe689ee/versions/v0.8E/files/%28%EB%A3%A8%EB%93%9C%EB%9D%BC%EC%9D%98%20%EB%B9%84%EB%B3%B4%20KR%20v0.8E_06%29%20Rudra%20no%20Hihou%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 5.2 KiB |
+| 스크린샷 | [(루드라의 비보 KR v0.8E\_06) Rudra no Hihou (Japan) 스샷\_01\_000-020.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-5fe689ee/versions/v0.8E/files/%28%EB%A3%A8%EB%93%9C%EB%9D%BC%EC%9D%98%20%EB%B9%84%EB%B3%B4%20KR%20v0.8E_06%29%20Rudra%20no%20Hihou%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01_000-020.png) | 361.0 KiB |
+| 스크린샷 | [(루드라의 비보 KR v0.8E\_06) Rudra no Hihou (Japan) 스샷\_02\_020-040.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-5fe689ee/versions/v0.8E/files/%28%EB%A3%A8%EB%93%9C%EB%9D%BC%EC%9D%98%20%EB%B9%84%EB%B3%B4%20KR%20v0.8E_06%29%20Rudra%20no%20Hihou%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02_020-040.png) | 889.3 KiB |
+| 스크린샷 | [(루드라의 비보 KR v0.8E\_06) Rudra no Hihou (Japan) 스샷\_03\_040-060.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-5fe689ee/versions/v0.8E/files/%28%EB%A3%A8%EB%93%9C%EB%9D%BC%EC%9D%98%20%EB%B9%84%EB%B3%B4%20KR%20v0.8E_06%29%20Rudra%20no%20Hihou%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03_040-060.png) | 963.4 KiB |
+| 스크린샷 | [(루드라의 비보 KR v0.8E\_06) Rudra no Hihou (Japan) 스샷\_04\_060-080.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-5fe689ee/versions/v0.8E/files/%28%EB%A3%A8%EB%93%9C%EB%9D%BC%EC%9D%98%20%EB%B9%84%EB%B3%B4%20KR%20v0.8E_06%29%20Rudra%20no%20Hihou%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04_060-080.png) | 1.0 MiB |
+| 스크린샷 | [(루드라의 비보 KR v0.8E\_06) Rudra no Hihou (Japan) 스샷\_05\_080-100.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-5fe689ee/versions/v0.8E/files/%28%EB%A3%A8%EB%93%9C%EB%9D%BC%EC%9D%98%20%EB%B9%84%EB%B3%B4%20KR%20v0.8E_06%29%20Rudra%20no%20Hihou%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05_080-100.png) | 744.4 KiB |
 
 ### 스크린샷
 

@@ -1,7 +1,7 @@
 # 던전오브윈다리아
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** NDS · **최신:** v0.8.1
 
@@ -101,14 +101,14 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [던전오브윈다리아\_KR\_v0.8.1\_03\_NDS\_261230.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-6ab25839/versions/v0.8.1/files/%EB%8D%98%EC%A0%84%EC%98%A4%EB%B8%8C%EC%9C%88%EB%8B%A4%EB%A6%AC%EC%95%84_KR_v0.8.1_03_NDS_261230.xdelta) | 82.7 KiB |
-| HTML 패처 | [던전오브윈다리아\_KR\_v0.8.1\_03\_NDS\_261230\_패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-6ab25839/versions/v0.8.1/files/%EB%8D%98%EC%A0%84%EC%98%A4%EB%B8%8C%EC%9C%88%EB%8B%A4%EB%A6%AC%EC%95%84_KR_v0.8.1_03_NDS_261230_%ED%8C%A8%EC%B2%98.html) | 2.3 MiB |
-| 배포문서 | [던전오브윈다리아\_KR\_v0.8.1\_03\_NDS\_261230\_배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-6ab25839/versions/v0.8.1/files/%EB%8D%98%EC%A0%84%EC%98%A4%EB%B8%8C%EC%9C%88%EB%8B%A4%EB%A6%AC%EC%95%84_KR_v0.8.1_03_NDS_261230_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 2.8 KiB |
-| 스크린샷 | [던전오브윈다리아\_KR\_v0.8.1\_03\_NDS\_261230\_스샷\_01\_출처v0.8.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-6ab25839/versions/v0.8.1/files/%EB%8D%98%EC%A0%84%EC%98%A4%EB%B8%8C%EC%9C%88%EB%8B%A4%EB%A6%AC%EC%95%84_KR_v0.8.1_03_NDS_261230_%EC%8A%A4%EC%83%B7_01_%EC%B6%9C%EC%B2%98v0.8.png) | 6.4 MiB |
-| 스크린샷 | [던전오브윈다리아\_KR\_v0.8.1\_03\_NDS\_261230\_스샷\_02\_출처v0.8.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-6ab25839/versions/v0.8.1/files/%EB%8D%98%EC%A0%84%EC%98%A4%EB%B8%8C%EC%9C%88%EB%8B%A4%EB%A6%AC%EC%95%84_KR_v0.8.1_03_NDS_261230_%EC%8A%A4%EC%83%B7_02_%EC%B6%9C%EC%B2%98v0.8.png) | 6.8 MiB |
-| 스크린샷 | [던전오브윈다리아\_KR\_v0.8.1\_03\_NDS\_261230\_스샷\_03\_출처v0.8.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-6ab25839/versions/v0.8.1/files/%EB%8D%98%EC%A0%84%EC%98%A4%EB%B8%8C%EC%9C%88%EB%8B%A4%EB%A6%AC%EC%95%84_KR_v0.8.1_03_NDS_261230_%EC%8A%A4%EC%83%B7_03_%EC%B6%9C%EC%B2%98v0.8.png) | 7.6 MiB |
-| 스크린샷 | [던전오브윈다리아\_KR\_v0.8.1\_03\_NDS\_261230\_스샷\_04\_출처v0.8.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-6ab25839/versions/v0.8.1/files/%EB%8D%98%EC%A0%84%EC%98%A4%EB%B8%8C%EC%9C%88%EB%8B%A4%EB%A6%AC%EC%95%84_KR_v0.8.1_03_NDS_261230_%EC%8A%A4%EC%83%B7_04_%EC%B6%9C%EC%B2%98v0.8.png) | 7.4 MiB |
-| 스크린샷 | [던전오브윈다리아\_KR\_v0.8.1\_03\_NDS\_261230\_스샷\_05\_출처v0.8.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/nds-6ab25839/versions/v0.8.1/files/%EB%8D%98%EC%A0%84%EC%98%A4%EB%B8%8C%EC%9C%88%EB%8B%A4%EB%A6%AC%EC%95%84_KR_v0.8.1_03_NDS_261230_%EC%8A%A4%EC%83%B7_05_%EC%B6%9C%EC%B2%98v0.8.png) | 9.8 MiB |
+| 패치 | [던전오브윈다리아\_KR\_v0.8.1\_03\_NDS\_261230.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-6ab25839/versions/v0.8.1/files/%EB%8D%98%EC%A0%84%EC%98%A4%EB%B8%8C%EC%9C%88%EB%8B%A4%EB%A6%AC%EC%95%84_KR_v0.8.1_03_NDS_261230.xdelta) | 82.7 KiB |
+| HTML 패처 | [던전오브윈다리아\_KR\_v0.8.1\_03\_NDS\_261230\_패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-6ab25839/versions/v0.8.1/files/%EB%8D%98%EC%A0%84%EC%98%A4%EB%B8%8C%EC%9C%88%EB%8B%A4%EB%A6%AC%EC%95%84_KR_v0.8.1_03_NDS_261230_%ED%8C%A8%EC%B2%98.html) | 2.3 MiB |
+| 배포문서 | [던전오브윈다리아\_KR\_v0.8.1\_03\_NDS\_261230\_배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-6ab25839/versions/v0.8.1/files/%EB%8D%98%EC%A0%84%EC%98%A4%EB%B8%8C%EC%9C%88%EB%8B%A4%EB%A6%AC%EC%95%84_KR_v0.8.1_03_NDS_261230_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 2.8 KiB |
+| 스크린샷 | [던전오브윈다리아\_KR\_v0.8.1\_03\_NDS\_261230\_스샷\_01\_출처v0.8.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-6ab25839/versions/v0.8.1/files/%EB%8D%98%EC%A0%84%EC%98%A4%EB%B8%8C%EC%9C%88%EB%8B%A4%EB%A6%AC%EC%95%84_KR_v0.8.1_03_NDS_261230_%EC%8A%A4%EC%83%B7_01_%EC%B6%9C%EC%B2%98v0.8.png) | 6.4 MiB |
+| 스크린샷 | [던전오브윈다리아\_KR\_v0.8.1\_03\_NDS\_261230\_스샷\_02\_출처v0.8.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-6ab25839/versions/v0.8.1/files/%EB%8D%98%EC%A0%84%EC%98%A4%EB%B8%8C%EC%9C%88%EB%8B%A4%EB%A6%AC%EC%95%84_KR_v0.8.1_03_NDS_261230_%EC%8A%A4%EC%83%B7_02_%EC%B6%9C%EC%B2%98v0.8.png) | 6.8 MiB |
+| 스크린샷 | [던전오브윈다리아\_KR\_v0.8.1\_03\_NDS\_261230\_스샷\_03\_출처v0.8.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-6ab25839/versions/v0.8.1/files/%EB%8D%98%EC%A0%84%EC%98%A4%EB%B8%8C%EC%9C%88%EB%8B%A4%EB%A6%AC%EC%95%84_KR_v0.8.1_03_NDS_261230_%EC%8A%A4%EC%83%B7_03_%EC%B6%9C%EC%B2%98v0.8.png) | 7.6 MiB |
+| 스크린샷 | [던전오브윈다리아\_KR\_v0.8.1\_03\_NDS\_261230\_스샷\_04\_출처v0.8.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-6ab25839/versions/v0.8.1/files/%EB%8D%98%EC%A0%84%EC%98%A4%EB%B8%8C%EC%9C%88%EB%8B%A4%EB%A6%AC%EC%95%84_KR_v0.8.1_03_NDS_261230_%EC%8A%A4%EC%83%B7_04_%EC%B6%9C%EC%B2%98v0.8.png) | 7.4 MiB |
+| 스크린샷 | [던전오브윈다리아\_KR\_v0.8.1\_03\_NDS\_261230\_스샷\_05\_출처v0.8.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/nds-6ab25839/versions/v0.8.1/files/%EB%8D%98%EC%A0%84%EC%98%A4%EB%B8%8C%EC%9C%88%EB%8B%A4%EB%A6%AC%EC%95%84_KR_v0.8.1_03_NDS_261230_%EC%8A%A4%EC%83%B7_05_%EC%B6%9C%EC%B2%98v0.8.png) | 9.8 MiB |
 
 ### 스크린샷
 

@@ -1,7 +1,7 @@
 # 취직게임
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** SFC · **최신:** v0.8.6
 
@@ -87,14 +87,14 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [취직게임\_KR\_v0.8.6\_07\_SFC\_261229.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a07131aa/versions/v0.8.6/files/%EC%B7%A8%EC%A7%81%EA%B2%8C%EC%9E%84_KR_v0.8.6_07_SFC_261229.xdelta) | 259.9 KiB |
-| HTML 패처 | [취직게임\_KR\_v0.8.6\_07\_SFC\_261229\_패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a07131aa/versions/v0.8.6/files/%EC%B7%A8%EC%A7%81%EA%B2%8C%EC%9E%84_KR_v0.8.6_07_SFC_261229_%ED%8C%A8%EC%B2%98.html) | 2.6 MiB |
-| 배포문서 | [취직게임\_KR\_v0.8.6\_07\_SFC\_261229\_배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a07131aa/versions/v0.8.6/files/%EC%B7%A8%EC%A7%81%EA%B2%8C%EC%9E%84_KR_v0.8.6_07_SFC_261229_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 4.0 KiB |
-| 스크린샷 | [취직게임\_KR\_v0.8.6\_07\_SFC\_261229\_스샷\_01\_000-020.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a07131aa/versions/v0.8.6/files/%EC%B7%A8%EC%A7%81%EA%B2%8C%EC%9E%84_KR_v0.8.6_07_SFC_261229_%EC%8A%A4%EC%83%B7_01_000-020.png) | 1.4 MiB |
-| 스크린샷 | [취직게임\_KR\_v0.8.6\_07\_SFC\_261229\_스샷\_02\_020-040.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a07131aa/versions/v0.8.6/files/%EC%B7%A8%EC%A7%81%EA%B2%8C%EC%9E%84_KR_v0.8.6_07_SFC_261229_%EC%8A%A4%EC%83%B7_02_020-040.png) | 1.2 MiB |
-| 스크린샷 | [취직게임\_KR\_v0.8.6\_07\_SFC\_261229\_스샷\_03\_040-060.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a07131aa/versions/v0.8.6/files/%EC%B7%A8%EC%A7%81%EA%B2%8C%EC%9E%84_KR_v0.8.6_07_SFC_261229_%EC%8A%A4%EC%83%B7_03_040-060.png) | 1.2 MiB |
-| 스크린샷 | [취직게임\_KR\_v0.8.6\_07\_SFC\_261229\_스샷\_04\_060-080.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a07131aa/versions/v0.8.6/files/%EC%B7%A8%EC%A7%81%EA%B2%8C%EC%9E%84_KR_v0.8.6_07_SFC_261229_%EC%8A%A4%EC%83%B7_04_060-080.png) | 1.2 MiB |
-| 스크린샷 | [취직게임\_KR\_v0.8.6\_07\_SFC\_261229\_스샷\_05\_080-100.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a07131aa/versions/v0.8.6/files/%EC%B7%A8%EC%A7%81%EA%B2%8C%EC%9E%84_KR_v0.8.6_07_SFC_261229_%EC%8A%A4%EC%83%B7_05_080-100.png) | 981.5 KiB |
+| 패치 | [취직게임\_KR\_v0.8.6\_07\_SFC\_261229.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a07131aa/versions/v0.8.6/files/%EC%B7%A8%EC%A7%81%EA%B2%8C%EC%9E%84_KR_v0.8.6_07_SFC_261229.xdelta) | 259.9 KiB |
+| HTML 패처 | [취직게임\_KR\_v0.8.6\_07\_SFC\_261229\_패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a07131aa/versions/v0.8.6/files/%EC%B7%A8%EC%A7%81%EA%B2%8C%EC%9E%84_KR_v0.8.6_07_SFC_261229_%ED%8C%A8%EC%B2%98.html) | 2.6 MiB |
+| 배포문서 | [취직게임\_KR\_v0.8.6\_07\_SFC\_261229\_배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a07131aa/versions/v0.8.6/files/%EC%B7%A8%EC%A7%81%EA%B2%8C%EC%9E%84_KR_v0.8.6_07_SFC_261229_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 4.0 KiB |
+| 스크린샷 | [취직게임\_KR\_v0.8.6\_07\_SFC\_261229\_스샷\_01\_000-020.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a07131aa/versions/v0.8.6/files/%EC%B7%A8%EC%A7%81%EA%B2%8C%EC%9E%84_KR_v0.8.6_07_SFC_261229_%EC%8A%A4%EC%83%B7_01_000-020.png) | 1.4 MiB |
+| 스크린샷 | [취직게임\_KR\_v0.8.6\_07\_SFC\_261229\_스샷\_02\_020-040.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a07131aa/versions/v0.8.6/files/%EC%B7%A8%EC%A7%81%EA%B2%8C%EC%9E%84_KR_v0.8.6_07_SFC_261229_%EC%8A%A4%EC%83%B7_02_020-040.png) | 1.2 MiB |
+| 스크린샷 | [취직게임\_KR\_v0.8.6\_07\_SFC\_261229\_스샷\_03\_040-060.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a07131aa/versions/v0.8.6/files/%EC%B7%A8%EC%A7%81%EA%B2%8C%EC%9E%84_KR_v0.8.6_07_SFC_261229_%EC%8A%A4%EC%83%B7_03_040-060.png) | 1.2 MiB |
+| 스크린샷 | [취직게임\_KR\_v0.8.6\_07\_SFC\_261229\_스샷\_04\_060-080.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a07131aa/versions/v0.8.6/files/%EC%B7%A8%EC%A7%81%EA%B2%8C%EC%9E%84_KR_v0.8.6_07_SFC_261229_%EC%8A%A4%EC%83%B7_04_060-080.png) | 1.2 MiB |
+| 스크린샷 | [취직게임\_KR\_v0.8.6\_07\_SFC\_261229\_스샷\_05\_080-100.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-a07131aa/versions/v0.8.6/files/%EC%B7%A8%EC%A7%81%EA%B2%8C%EC%9E%84_KR_v0.8.6_07_SFC_261229_%EC%8A%A4%EC%83%B7_05_080-100.png) | 981.5 KiB |
 
 ### 스크린샷
 

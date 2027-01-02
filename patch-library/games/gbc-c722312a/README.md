@@ -1,7 +1,7 @@
 # 족 족 히어로즈
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** GBC · **최신:** v0.7.3
 
@@ -114,10 +114,10 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [(족족히어로즈 KR v0.7.3\_05) Zok Zok Heroes (Japan).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/gbc-c722312a/versions/v0.7.3/files/%28%EC%A1%B1%EC%A1%B1%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A6%88%20KR%20v0.7.3_05%29%20Zok%20Zok%20Heroes%20%28Japan%29.xdelta) | 191.1 KiB |
-| 배포문서 | [(족족히어로즈 KR v0.7.3\_05) Zok Zok Heroes (Japan) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/gbc-c722312a/versions/v0.7.3/files/%28%EC%A1%B1%EC%A1%B1%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A6%88%20KR%20v0.7.3_05%29%20Zok%20Zok%20Heroes%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 4.5 KiB |
-| HTML 패처 | [(족족히어로즈 KR v0.7.3\_05) Zok Zok Heroes (Japan) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/gbc-c722312a/versions/v0.7.3/files/%28%EC%A1%B1%EC%A1%B1%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A6%88%20KR%20v0.7.3_05%29%20Zok%20Zok%20Heroes%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 2.4 MiB |
-| 스크린샷 | [(족족히어로즈 KR v0.7.3\_05) Zok Zok Heroes (Japan) 스샷\_전체합본\_3x6.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/gbc-c722312a/versions/v0.7.3/files/%28%EC%A1%B1%EC%A1%B1%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A6%88%20KR%20v0.7.3_05%29%20Zok%20Zok%20Heroes%20%28Japan%29%20%EC%8A%A4%EC%83%B7_%EC%A0%84%EC%B2%B4%ED%95%A9%EB%B3%B8_3x6.png) | 132.2 KiB |
+| 패치 | [(족족히어로즈 KR v0.7.3\_05) Zok Zok Heroes (Japan).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gbc-c722312a/versions/v0.7.3/files/%28%EC%A1%B1%EC%A1%B1%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A6%88%20KR%20v0.7.3_05%29%20Zok%20Zok%20Heroes%20%28Japan%29.xdelta) | 191.1 KiB |
+| 배포문서 | [(족족히어로즈 KR v0.7.3\_05) Zok Zok Heroes (Japan) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gbc-c722312a/versions/v0.7.3/files/%28%EC%A1%B1%EC%A1%B1%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A6%88%20KR%20v0.7.3_05%29%20Zok%20Zok%20Heroes%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 4.5 KiB |
+| HTML 패처 | [(족족히어로즈 KR v0.7.3\_05) Zok Zok Heroes (Japan) 패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gbc-c722312a/versions/v0.7.3/files/%28%EC%A1%B1%EC%A1%B1%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A6%88%20KR%20v0.7.3_05%29%20Zok%20Zok%20Heroes%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 2.4 MiB |
+| 스크린샷 | [(족족히어로즈 KR v0.7.3\_05) Zok Zok Heroes (Japan) 스샷\_전체합본\_3x6.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gbc-c722312a/versions/v0.7.3/files/%28%EC%A1%B1%EC%A1%B1%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A6%88%20KR%20v0.7.3_05%29%20Zok%20Zok%20Heroes%20%28Japan%29%20%EC%8A%A4%EC%83%B7_%EC%A0%84%EC%B2%B4%ED%95%A9%EB%B3%B8_3x6.png) | 132.2 KiB |
 
 ### 스크린샷
 

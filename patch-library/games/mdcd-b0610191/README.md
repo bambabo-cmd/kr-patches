@@ -1,7 +1,7 @@
 # 쉐도우런 CD - ShadowRun-CD
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** MDCD · **최신:** v0.9.5
 
@@ -80,13 +80,13 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [(쉐도우런 CD KR v0.9.5\_01) Shadowrun (Japan).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-b0610191/versions/v0.9.5/files/%28%EC%89%90%EB%8F%84%EC%9A%B0%EB%9F%B0%20CD%20KR%20v0.9.5_01%29%20Shadowrun%20%28Japan%29.xdelta) | 2.6 MiB |
-| 배포문서 | [(쉐도우런 CD KR v0.9.5\_01) Shadowrun (Japan) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-b0610191/versions/v0.9.5/files/%28%EC%89%90%EB%8F%84%EC%9A%B0%EB%9F%B0%20CD%20KR%20v0.9.5_01%29%20Shadowrun%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 1.4 KiB |
-| 스크린샷 | [(쉐도우런 CD KR v0.9.5\_01) Shadowrun (Japan) 스샷\_05.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-b0610191/versions/v0.9.5/files/%28%EC%89%90%EB%8F%84%EC%9A%B0%EB%9F%B0%20CD%20KR%20v0.9.5_01%29%20Shadowrun%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05.png) | 1.3 MiB |
-| 스크린샷 | [(쉐도우런 CD KR v0.9.5\_01) Shadowrun (Japan) 스샷\_04.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-b0610191/versions/v0.9.5/files/%28%EC%89%90%EB%8F%84%EC%9A%B0%EB%9F%B0%20CD%20KR%20v0.9.5_01%29%20Shadowrun%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04.png) | 3.3 MiB |
-| 스크린샷 | [(쉐도우런 CD KR v0.9.5\_01) Shadowrun (Japan) 스샷\_03.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-b0610191/versions/v0.9.5/files/%28%EC%89%90%EB%8F%84%EC%9A%B0%EB%9F%B0%20CD%20KR%20v0.9.5_01%29%20Shadowrun%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03.png) | 3.8 MiB |
-| 스크린샷 | [(쉐도우런 CD KR v0.9.5\_01) Shadowrun (Japan) 스샷\_02.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-b0610191/versions/v0.9.5/files/%28%EC%89%90%EB%8F%84%EC%9A%B0%EB%9F%B0%20CD%20KR%20v0.9.5_01%29%20Shadowrun%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02.png) | 5.0 MiB |
-| 스크린샷 | [(쉐도우런 CD KR v0.9.5\_01) Shadowrun (Japan) 스샷\_01.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-b0610191/versions/v0.9.5/files/%28%EC%89%90%EB%8F%84%EC%9A%B0%EB%9F%B0%20CD%20KR%20v0.9.5_01%29%20Shadowrun%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01.png) | 5.2 MiB |
+| 패치 | [(쉐도우런 CD KR v0.9.5\_01) Shadowrun (Japan).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-b0610191/versions/v0.9.5/files/%28%EC%89%90%EB%8F%84%EC%9A%B0%EB%9F%B0%20CD%20KR%20v0.9.5_01%29%20Shadowrun%20%28Japan%29.xdelta) | 2.6 MiB |
+| 배포문서 | [(쉐도우런 CD KR v0.9.5\_01) Shadowrun (Japan) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-b0610191/versions/v0.9.5/files/%28%EC%89%90%EB%8F%84%EC%9A%B0%EB%9F%B0%20CD%20KR%20v0.9.5_01%29%20Shadowrun%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 1.4 KiB |
+| 스크린샷 | [(쉐도우런 CD KR v0.9.5\_01) Shadowrun (Japan) 스샷\_05.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-b0610191/versions/v0.9.5/files/%28%EC%89%90%EB%8F%84%EC%9A%B0%EB%9F%B0%20CD%20KR%20v0.9.5_01%29%20Shadowrun%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05.png) | 1.3 MiB |
+| 스크린샷 | [(쉐도우런 CD KR v0.9.5\_01) Shadowrun (Japan) 스샷\_04.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-b0610191/versions/v0.9.5/files/%28%EC%89%90%EB%8F%84%EC%9A%B0%EB%9F%B0%20CD%20KR%20v0.9.5_01%29%20Shadowrun%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04.png) | 3.3 MiB |
+| 스크린샷 | [(쉐도우런 CD KR v0.9.5\_01) Shadowrun (Japan) 스샷\_03.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-b0610191/versions/v0.9.5/files/%28%EC%89%90%EB%8F%84%EC%9A%B0%EB%9F%B0%20CD%20KR%20v0.9.5_01%29%20Shadowrun%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03.png) | 3.8 MiB |
+| 스크린샷 | [(쉐도우런 CD KR v0.9.5\_01) Shadowrun (Japan) 스샷\_02.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-b0610191/versions/v0.9.5/files/%28%EC%89%90%EB%8F%84%EC%9A%B0%EB%9F%B0%20CD%20KR%20v0.9.5_01%29%20Shadowrun%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02.png) | 5.0 MiB |
+| 스크린샷 | [(쉐도우런 CD KR v0.9.5\_01) Shadowrun (Japan) 스샷\_01.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-b0610191/versions/v0.9.5/files/%28%EC%89%90%EB%8F%84%EC%9A%B0%EB%9F%B0%20CD%20KR%20v0.9.5_01%29%20Shadowrun%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01.png) | 5.2 MiB |
 
 ### 스크린샷
 

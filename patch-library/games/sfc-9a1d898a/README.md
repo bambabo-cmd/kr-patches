@@ -1,7 +1,7 @@
 # 미란드라
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** SFC · **최신:** v0.8.1
 
@@ -102,14 +102,14 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [미란드라\_KR\_v0.8.1\_01\_SFC\_261230.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-9a1d898a/versions/v0.8.1/files/%EB%AF%B8%EB%9E%80%EB%93%9C%EB%9D%BC_KR_v0.8.1_01_SFC_261230.xdelta) | 92.0 KiB |
-| HTML 패처 | [미란드라\_KR\_v0.8.1\_01\_SFC\_261230\_패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-9a1d898a/versions/v0.8.1/files/%EB%AF%B8%EB%9E%80%EB%93%9C%EB%9D%BC_KR_v0.8.1_01_SFC_261230_%ED%8C%A8%EC%B2%98.html) | 2.4 MiB |
-| 배포문서 | [미란드라\_KR\_v0.8.1\_01\_SFC\_261230\_배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-9a1d898a/versions/v0.8.1/files/%EB%AF%B8%EB%9E%80%EB%93%9C%EB%9D%BC_KR_v0.8.1_01_SFC_261230_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 2.9 KiB |
-| 스크린샷 | [미란드라\_KR\_v0.8.1\_01\_SFC\_261230\_스샷\_01\_000-020.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-9a1d898a/versions/v0.8.1/files/%EB%AF%B8%EB%9E%80%EB%93%9C%EB%9D%BC_KR_v0.8.1_01_SFC_261230_%EC%8A%A4%EC%83%B7_01_000-020.png) | 4.2 MiB |
-| 스크린샷 | [미란드라\_KR\_v0.8.1\_01\_SFC\_261230\_스샷\_02\_020-040.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-9a1d898a/versions/v0.8.1/files/%EB%AF%B8%EB%9E%80%EB%93%9C%EB%9D%BC_KR_v0.8.1_01_SFC_261230_%EC%8A%A4%EC%83%B7_02_020-040.png) | 3.6 MiB |
-| 스크린샷 | [미란드라\_KR\_v0.8.1\_01\_SFC\_261230\_스샷\_03\_040-060.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-9a1d898a/versions/v0.8.1/files/%EB%AF%B8%EB%9E%80%EB%93%9C%EB%9D%BC_KR_v0.8.1_01_SFC_261230_%EC%8A%A4%EC%83%B7_03_040-060.png) | 4.1 MiB |
-| 스크린샷 | [미란드라\_KR\_v0.8.1\_01\_SFC\_261230\_스샷\_04\_060-080.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-9a1d898a/versions/v0.8.1/files/%EB%AF%B8%EB%9E%80%EB%93%9C%EB%9D%BC_KR_v0.8.1_01_SFC_261230_%EC%8A%A4%EC%83%B7_04_060-080.png) | 5.1 MiB |
-| 스크린샷 | [미란드라\_KR\_v0.8.1\_01\_SFC\_261230\_스샷\_05\_080-100.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-9a1d898a/versions/v0.8.1/files/%EB%AF%B8%EB%9E%80%EB%93%9C%EB%9D%BC_KR_v0.8.1_01_SFC_261230_%EC%8A%A4%EC%83%B7_05_080-100.png) | 4.4 MiB |
+| 패치 | [미란드라\_KR\_v0.8.1\_01\_SFC\_261230.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-9a1d898a/versions/v0.8.1/files/%EB%AF%B8%EB%9E%80%EB%93%9C%EB%9D%BC_KR_v0.8.1_01_SFC_261230.xdelta) | 92.0 KiB |
+| HTML 패처 | [미란드라\_KR\_v0.8.1\_01\_SFC\_261230\_패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-9a1d898a/versions/v0.8.1/files/%EB%AF%B8%EB%9E%80%EB%93%9C%EB%9D%BC_KR_v0.8.1_01_SFC_261230_%ED%8C%A8%EC%B2%98.html) | 2.4 MiB |
+| 배포문서 | [미란드라\_KR\_v0.8.1\_01\_SFC\_261230\_배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-9a1d898a/versions/v0.8.1/files/%EB%AF%B8%EB%9E%80%EB%93%9C%EB%9D%BC_KR_v0.8.1_01_SFC_261230_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 2.9 KiB |
+| 스크린샷 | [미란드라\_KR\_v0.8.1\_01\_SFC\_261230\_스샷\_01\_000-020.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-9a1d898a/versions/v0.8.1/files/%EB%AF%B8%EB%9E%80%EB%93%9C%EB%9D%BC_KR_v0.8.1_01_SFC_261230_%EC%8A%A4%EC%83%B7_01_000-020.png) | 4.2 MiB |
+| 스크린샷 | [미란드라\_KR\_v0.8.1\_01\_SFC\_261230\_스샷\_02\_020-040.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-9a1d898a/versions/v0.8.1/files/%EB%AF%B8%EB%9E%80%EB%93%9C%EB%9D%BC_KR_v0.8.1_01_SFC_261230_%EC%8A%A4%EC%83%B7_02_020-040.png) | 3.6 MiB |
+| 스크린샷 | [미란드라\_KR\_v0.8.1\_01\_SFC\_261230\_스샷\_03\_040-060.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-9a1d898a/versions/v0.8.1/files/%EB%AF%B8%EB%9E%80%EB%93%9C%EB%9D%BC_KR_v0.8.1_01_SFC_261230_%EC%8A%A4%EC%83%B7_03_040-060.png) | 4.1 MiB |
+| 스크린샷 | [미란드라\_KR\_v0.8.1\_01\_SFC\_261230\_스샷\_04\_060-080.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-9a1d898a/versions/v0.8.1/files/%EB%AF%B8%EB%9E%80%EB%93%9C%EB%9D%BC_KR_v0.8.1_01_SFC_261230_%EC%8A%A4%EC%83%B7_04_060-080.png) | 5.1 MiB |
+| 스크린샷 | [미란드라\_KR\_v0.8.1\_01\_SFC\_261230\_스샷\_05\_080-100.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-9a1d898a/versions/v0.8.1/files/%EB%AF%B8%EB%9E%80%EB%93%9C%EB%9D%BC_KR_v0.8.1_01_SFC_261230_%EC%8A%A4%EC%83%B7_05_080-100.png) | 4.4 MiB |
 
 ### 스크린샷
 

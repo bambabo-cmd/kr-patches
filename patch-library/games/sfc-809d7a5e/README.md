@@ -1,7 +1,7 @@
 # 마신전생2
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** SFC · **최신:** v0.9.2L
 
@@ -113,14 +113,14 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29.xdelta) | 618.8 KiB |
-| 배포문서 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 3.3 KiB |
-| 스크린샷 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan) 스샷\_01.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01.png) | 583.7 KiB |
-| 스크린샷 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan) 스샷\_02.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02.png) | 646.3 KiB |
-| 스크린샷 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan) 스샷\_03.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03.png) | 701.4 KiB |
-| 스크린샷 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan) 스샷\_04.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04.png) | 696.5 KiB |
-| 스크린샷 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan) 스샷\_05.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05.png) | 734.8 KiB |
-| HTML 패처 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 3.0 MiB |
+| 패치 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29.xdelta) | 618.8 KiB |
+| 배포문서 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 3.3 KiB |
+| 스크린샷 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan) 스샷\_01.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01.png) | 583.7 KiB |
+| 스크린샷 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan) 스샷\_02.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02.png) | 646.3 KiB |
+| 스크린샷 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan) 스샷\_03.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03.png) | 701.4 KiB |
+| 스크린샷 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan) 스샷\_04.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04.png) | 696.5 KiB |
+| 스크린샷 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan) 스샷\_05.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05.png) | 734.8 KiB |
+| HTML 패처 | [(마신전생2 KR v0.9.2L\_13) Majin Tensei II - Spiral Nemesis (Japan) 패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2L/files/%28%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2%20KR%20v0.9.2L_13%29%20Majin%20Tensei%20II%20-%20Spiral%20Nemesis%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 3.0 MiB |
 
 ### 스크린샷
 
@@ -233,14 +233,14 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [마신전생2\_KR\_v0.9.2K\_12\_SFC\_261228.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2K/files/%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2_KR_v0.9.2K_12_SFC_261228.xdelta) | 618.8 KiB |
-| HTML 패처 | [마신전생2\_KR\_v0.9.2K\_12\_SFC\_261228\_패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2K/files/%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2_KR_v0.9.2K_12_SFC_261228_%ED%8C%A8%EC%B2%98.html) | 3.0 MiB |
-| 배포문서 | [마신전생2\_KR\_v0.9.2K\_12\_SFC\_261228\_배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2K/files/%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2_KR_v0.9.2K_12_SFC_261228_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 4.6 KiB |
-| 스크린샷 | [마신전생2\_KR\_v0.9.2K\_12\_SFC\_261228\_스샷\_01.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2K/files/%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2_KR_v0.9.2K_12_SFC_261228_%EC%8A%A4%EC%83%B7_01.png) | 583.7 KiB |
-| 스크린샷 | [마신전생2\_KR\_v0.9.2K\_12\_SFC\_261228\_스샷\_02.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2K/files/%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2_KR_v0.9.2K_12_SFC_261228_%EC%8A%A4%EC%83%B7_02.png) | 646.3 KiB |
-| 스크린샷 | [마신전생2\_KR\_v0.9.2K\_12\_SFC\_261228\_스샷\_03.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2K/files/%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2_KR_v0.9.2K_12_SFC_261228_%EC%8A%A4%EC%83%B7_03.png) | 701.4 KiB |
-| 스크린샷 | [마신전생2\_KR\_v0.9.2K\_12\_SFC\_261228\_스샷\_04.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2K/files/%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2_KR_v0.9.2K_12_SFC_261228_%EC%8A%A4%EC%83%B7_04.png) | 696.5 KiB |
-| 스크린샷 | [마신전생2\_KR\_v0.9.2K\_12\_SFC\_261228\_스샷\_05.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2K/files/%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2_KR_v0.9.2K_12_SFC_261228_%EC%8A%A4%EC%83%B7_05.png) | 734.8 KiB |
+| 패치 | [마신전생2\_KR\_v0.9.2K\_12\_SFC\_261228.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2K/files/%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2_KR_v0.9.2K_12_SFC_261228.xdelta) | 618.8 KiB |
+| HTML 패처 | [마신전생2\_KR\_v0.9.2K\_12\_SFC\_261228\_패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2K/files/%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2_KR_v0.9.2K_12_SFC_261228_%ED%8C%A8%EC%B2%98.html) | 3.0 MiB |
+| 배포문서 | [마신전생2\_KR\_v0.9.2K\_12\_SFC\_261228\_배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2K/files/%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2_KR_v0.9.2K_12_SFC_261228_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 4.6 KiB |
+| 스크린샷 | [마신전생2\_KR\_v0.9.2K\_12\_SFC\_261228\_스샷\_01.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2K/files/%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2_KR_v0.9.2K_12_SFC_261228_%EC%8A%A4%EC%83%B7_01.png) | 583.7 KiB |
+| 스크린샷 | [마신전생2\_KR\_v0.9.2K\_12\_SFC\_261228\_스샷\_02.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2K/files/%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2_KR_v0.9.2K_12_SFC_261228_%EC%8A%A4%EC%83%B7_02.png) | 646.3 KiB |
+| 스크린샷 | [마신전생2\_KR\_v0.9.2K\_12\_SFC\_261228\_스샷\_03.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2K/files/%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2_KR_v0.9.2K_12_SFC_261228_%EC%8A%A4%EC%83%B7_03.png) | 701.4 KiB |
+| 스크린샷 | [마신전생2\_KR\_v0.9.2K\_12\_SFC\_261228\_스샷\_04.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2K/files/%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2_KR_v0.9.2K_12_SFC_261228_%EC%8A%A4%EC%83%B7_04.png) | 696.5 KiB |
+| 스크린샷 | [마신전생2\_KR\_v0.9.2K\_12\_SFC\_261228\_스샷\_05.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-809d7a5e/versions/v0.9.2K/files/%EB%A7%88%EC%8B%A0%EC%A0%84%EC%83%9D2_KR_v0.9.2K_12_SFC_261228_%EC%8A%A4%EC%83%B7_05.png) | 734.8 KiB |
 
 ### 스크린샷
 

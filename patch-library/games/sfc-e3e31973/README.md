@@ -1,7 +1,7 @@
 # 마다라2
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** SFC · **최신:** v0.9.3A
 
@@ -98,14 +98,14 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [(망량전기 마다라 2 KR v0.9.3A\_02) Mouryou Senki Madara 2 (Japan).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e3e31973/versions/v0.9.3A/files/%28%EB%A7%9D%EB%9F%89%EC%A0%84%EA%B8%B0%20%EB%A7%88%EB%8B%A4%EB%9D%BC%202%20KR%20v0.9.3A_02%29%20Mouryou%20Senki%20Madara%202%20%28Japan%29.xdelta) | 555.9 KiB |
-| HTML 패처 | [(망량전기 마다라 2 KR v0.9.3A\_02) Mouryou Senki Madara 2 (Japan) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e3e31973/versions/v0.9.3A/files/%28%EB%A7%9D%EB%9F%89%EC%A0%84%EA%B8%B0%20%EB%A7%88%EB%8B%A4%EB%9D%BC%202%20KR%20v0.9.3A_02%29%20Mouryou%20Senki%20Madara%202%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 1.6 MiB |
-| 배포문서 | [(망량전기 마다라 2 KR v0.9.3A\_02) Mouryou Senki Madara 2 (Japan) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e3e31973/versions/v0.9.3A/files/%28%EB%A7%9D%EB%9F%89%EC%A0%84%EA%B8%B0%20%EB%A7%88%EB%8B%A4%EB%9D%BC%202%20KR%20v0.9.3A_02%29%20Mouryou%20Senki%20Madara%202%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 2.6 KiB |
-| 스크린샷 | [(망량전기 마다라 2 KR v0.9.3A\_02) Mouryou Senki Madara 2 (Japan) 스샷\_05.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e3e31973/versions/v0.9.3A/files/%28%EB%A7%9D%EB%9F%89%EC%A0%84%EA%B8%B0%20%EB%A7%88%EB%8B%A4%EB%9D%BC%202%20KR%20v0.9.3A_02%29%20Mouryou%20Senki%20Madara%202%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05.png) | 5.5 MiB |
-| 스크린샷 | [(망량전기 마다라 2 KR v0.9.3A\_02) Mouryou Senki Madara 2 (Japan) 스샷\_04.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e3e31973/versions/v0.9.3A/files/%28%EB%A7%9D%EB%9F%89%EC%A0%84%EA%B8%B0%20%EB%A7%88%EB%8B%A4%EB%9D%BC%202%20KR%20v0.9.3A_02%29%20Mouryou%20Senki%20Madara%202%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04.png) | 5.6 MiB |
-| 스크린샷 | [(망량전기 마다라 2 KR v0.9.3A\_02) Mouryou Senki Madara 2 (Japan) 스샷\_03.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e3e31973/versions/v0.9.3A/files/%28%EB%A7%9D%EB%9F%89%EC%A0%84%EA%B8%B0%20%EB%A7%88%EB%8B%A4%EB%9D%BC%202%20KR%20v0.9.3A_02%29%20Mouryou%20Senki%20Madara%202%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03.png) | 6.1 MiB |
-| 스크린샷 | [(망량전기 마다라 2 KR v0.9.3A\_02) Mouryou Senki Madara 2 (Japan) 스샷\_02.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e3e31973/versions/v0.9.3A/files/%28%EB%A7%9D%EB%9F%89%EC%A0%84%EA%B8%B0%20%EB%A7%88%EB%8B%A4%EB%9D%BC%202%20KR%20v0.9.3A_02%29%20Mouryou%20Senki%20Madara%202%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02.png) | 5.0 MiB |
-| 스크린샷 | [(망량전기 마다라 2 KR v0.9.3A\_02) Mouryou Senki Madara 2 (Japan) 스샷\_01.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e3e31973/versions/v0.9.3A/files/%28%EB%A7%9D%EB%9F%89%EC%A0%84%EA%B8%B0%20%EB%A7%88%EB%8B%A4%EB%9D%BC%202%20KR%20v0.9.3A_02%29%20Mouryou%20Senki%20Madara%202%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01.png) | 4.4 MiB |
+| 패치 | [(망량전기 마다라 2 KR v0.9.3A\_02) Mouryou Senki Madara 2 (Japan).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e3e31973/versions/v0.9.3A/files/%28%EB%A7%9D%EB%9F%89%EC%A0%84%EA%B8%B0%20%EB%A7%88%EB%8B%A4%EB%9D%BC%202%20KR%20v0.9.3A_02%29%20Mouryou%20Senki%20Madara%202%20%28Japan%29.xdelta) | 555.9 KiB |
+| HTML 패처 | [(망량전기 마다라 2 KR v0.9.3A\_02) Mouryou Senki Madara 2 (Japan) 패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e3e31973/versions/v0.9.3A/files/%28%EB%A7%9D%EB%9F%89%EC%A0%84%EA%B8%B0%20%EB%A7%88%EB%8B%A4%EB%9D%BC%202%20KR%20v0.9.3A_02%29%20Mouryou%20Senki%20Madara%202%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 1.6 MiB |
+| 배포문서 | [(망량전기 마다라 2 KR v0.9.3A\_02) Mouryou Senki Madara 2 (Japan) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e3e31973/versions/v0.9.3A/files/%28%EB%A7%9D%EB%9F%89%EC%A0%84%EA%B8%B0%20%EB%A7%88%EB%8B%A4%EB%9D%BC%202%20KR%20v0.9.3A_02%29%20Mouryou%20Senki%20Madara%202%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 2.6 KiB |
+| 스크린샷 | [(망량전기 마다라 2 KR v0.9.3A\_02) Mouryou Senki Madara 2 (Japan) 스샷\_05.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e3e31973/versions/v0.9.3A/files/%28%EB%A7%9D%EB%9F%89%EC%A0%84%EA%B8%B0%20%EB%A7%88%EB%8B%A4%EB%9D%BC%202%20KR%20v0.9.3A_02%29%20Mouryou%20Senki%20Madara%202%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05.png) | 5.5 MiB |
+| 스크린샷 | [(망량전기 마다라 2 KR v0.9.3A\_02) Mouryou Senki Madara 2 (Japan) 스샷\_04.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e3e31973/versions/v0.9.3A/files/%28%EB%A7%9D%EB%9F%89%EC%A0%84%EA%B8%B0%20%EB%A7%88%EB%8B%A4%EB%9D%BC%202%20KR%20v0.9.3A_02%29%20Mouryou%20Senki%20Madara%202%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04.png) | 5.6 MiB |
+| 스크린샷 | [(망량전기 마다라 2 KR v0.9.3A\_02) Mouryou Senki Madara 2 (Japan) 스샷\_03.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e3e31973/versions/v0.9.3A/files/%28%EB%A7%9D%EB%9F%89%EC%A0%84%EA%B8%B0%20%EB%A7%88%EB%8B%A4%EB%9D%BC%202%20KR%20v0.9.3A_02%29%20Mouryou%20Senki%20Madara%202%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03.png) | 6.1 MiB |
+| 스크린샷 | [(망량전기 마다라 2 KR v0.9.3A\_02) Mouryou Senki Madara 2 (Japan) 스샷\_02.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e3e31973/versions/v0.9.3A/files/%28%EB%A7%9D%EB%9F%89%EC%A0%84%EA%B8%B0%20%EB%A7%88%EB%8B%A4%EB%9D%BC%202%20KR%20v0.9.3A_02%29%20Mouryou%20Senki%20Madara%202%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02.png) | 5.0 MiB |
+| 스크린샷 | [(망량전기 마다라 2 KR v0.9.3A\_02) Mouryou Senki Madara 2 (Japan) 스샷\_01.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-e3e31973/versions/v0.9.3A/files/%28%EB%A7%9D%EB%9F%89%EC%A0%84%EA%B8%B0%20%EB%A7%88%EB%8B%A4%EB%9D%BC%202%20KR%20v0.9.3A_02%29%20Mouryou%20Senki%20Madara%202%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01.png) | 4.4 MiB |
 
 ### 스크린샷
 

@@ -1,7 +1,7 @@
 # 피어솔라
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** MD · **최신:** v0.8.6A
 
@@ -100,14 +100,14 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [피어솔라\_KR\_v0.8.6A\_27\_MD\_261230.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-7c1913eb/versions/v0.8.6A/files/%ED%94%BC%EC%96%B4%EC%86%94%EB%9D%BC_KR_v0.8.6A_27_MD_261230.xdelta) | 323.8 KiB |
-| HTML 패처 | [피어솔라\_KR\_v0.8.6A\_27\_MD\_261230\_패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-7c1913eb/versions/v0.8.6A/files/%ED%94%BC%EC%96%B4%EC%86%94%EB%9D%BC_KR_v0.8.6A_27_MD_261230_%ED%8C%A8%EC%B2%98.html) | 2.6 MiB |
-| 배포문서 | [피어솔라\_KR\_v0.8.6A\_27\_MD\_261230\_배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-7c1913eb/versions/v0.8.6A/files/%ED%94%BC%EC%96%B4%EC%86%94%EB%9D%BC_KR_v0.8.6A_27_MD_261230_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 2.7 KiB |
-| 스크린샷 | [피어솔라\_KR\_v0.8.6A\_27\_MD\_261230\_스샷\_01\_4x10.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-7c1913eb/versions/v0.8.6A/files/%ED%94%BC%EC%96%B4%EC%86%94%EB%9D%BC_KR_v0.8.6A_27_MD_261230_%EC%8A%A4%EC%83%B7_01_4x10.png) | 814.8 KiB |
-| 스크린샷 | [피어솔라\_KR\_v0.8.6A\_27\_MD\_261230\_스샷\_02\_020-040\_출처v0.8.6.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-7c1913eb/versions/v0.8.6A/files/%ED%94%BC%EC%96%B4%EC%86%94%EB%9D%BC_KR_v0.8.6A_27_MD_261230_%EC%8A%A4%EC%83%B7_02_020-040_%EC%B6%9C%EC%B2%98v0.8.6.png) | 1.6 MiB |
-| 스크린샷 | [피어솔라\_KR\_v0.8.6A\_27\_MD\_261230\_스샷\_03\_040-060\_출처v0.8.6.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-7c1913eb/versions/v0.8.6A/files/%ED%94%BC%EC%96%B4%EC%86%94%EB%9D%BC_KR_v0.8.6A_27_MD_261230_%EC%8A%A4%EC%83%B7_03_040-060_%EC%B6%9C%EC%B2%98v0.8.6.png) | 1.5 MiB |
-| 스크린샷 | [피어솔라\_KR\_v0.8.6A\_27\_MD\_261230\_스샷\_04\_060-080\_출처v0.8.6.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-7c1913eb/versions/v0.8.6A/files/%ED%94%BC%EC%96%B4%EC%86%94%EB%9D%BC_KR_v0.8.6A_27_MD_261230_%EC%8A%A4%EC%83%B7_04_060-080_%EC%B6%9C%EC%B2%98v0.8.6.png) | 1.4 MiB |
-| 스크린샷 | [피어솔라\_KR\_v0.8.6A\_27\_MD\_261230\_스샷\_05\_080-100\_출처v0.8.6.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/md-7c1913eb/versions/v0.8.6A/files/%ED%94%BC%EC%96%B4%EC%86%94%EB%9D%BC_KR_v0.8.6A_27_MD_261230_%EC%8A%A4%EC%83%B7_05_080-100_%EC%B6%9C%EC%B2%98v0.8.6.png) | 895.8 KiB |
+| 패치 | [피어솔라\_KR\_v0.8.6A\_27\_MD\_261230.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-7c1913eb/versions/v0.8.6A/files/%ED%94%BC%EC%96%B4%EC%86%94%EB%9D%BC_KR_v0.8.6A_27_MD_261230.xdelta) | 323.8 KiB |
+| HTML 패처 | [피어솔라\_KR\_v0.8.6A\_27\_MD\_261230\_패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-7c1913eb/versions/v0.8.6A/files/%ED%94%BC%EC%96%B4%EC%86%94%EB%9D%BC_KR_v0.8.6A_27_MD_261230_%ED%8C%A8%EC%B2%98.html) | 2.6 MiB |
+| 배포문서 | [피어솔라\_KR\_v0.8.6A\_27\_MD\_261230\_배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-7c1913eb/versions/v0.8.6A/files/%ED%94%BC%EC%96%B4%EC%86%94%EB%9D%BC_KR_v0.8.6A_27_MD_261230_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 2.7 KiB |
+| 스크린샷 | [피어솔라\_KR\_v0.8.6A\_27\_MD\_261230\_스샷\_01\_4x10.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-7c1913eb/versions/v0.8.6A/files/%ED%94%BC%EC%96%B4%EC%86%94%EB%9D%BC_KR_v0.8.6A_27_MD_261230_%EC%8A%A4%EC%83%B7_01_4x10.png) | 814.8 KiB |
+| 스크린샷 | [피어솔라\_KR\_v0.8.6A\_27\_MD\_261230\_스샷\_02\_020-040\_출처v0.8.6.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-7c1913eb/versions/v0.8.6A/files/%ED%94%BC%EC%96%B4%EC%86%94%EB%9D%BC_KR_v0.8.6A_27_MD_261230_%EC%8A%A4%EC%83%B7_02_020-040_%EC%B6%9C%EC%B2%98v0.8.6.png) | 1.6 MiB |
+| 스크린샷 | [피어솔라\_KR\_v0.8.6A\_27\_MD\_261230\_스샷\_03\_040-060\_출처v0.8.6.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-7c1913eb/versions/v0.8.6A/files/%ED%94%BC%EC%96%B4%EC%86%94%EB%9D%BC_KR_v0.8.6A_27_MD_261230_%EC%8A%A4%EC%83%B7_03_040-060_%EC%B6%9C%EC%B2%98v0.8.6.png) | 1.5 MiB |
+| 스크린샷 | [피어솔라\_KR\_v0.8.6A\_27\_MD\_261230\_스샷\_04\_060-080\_출처v0.8.6.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-7c1913eb/versions/v0.8.6A/files/%ED%94%BC%EC%96%B4%EC%86%94%EB%9D%BC_KR_v0.8.6A_27_MD_261230_%EC%8A%A4%EC%83%B7_04_060-080_%EC%B6%9C%EC%B2%98v0.8.6.png) | 1.4 MiB |
+| 스크린샷 | [피어솔라\_KR\_v0.8.6A\_27\_MD\_261230\_스샷\_05\_080-100\_출처v0.8.6.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/md-7c1913eb/versions/v0.8.6A/files/%ED%94%BC%EC%96%B4%EC%86%94%EB%9D%BC_KR_v0.8.6A_27_MD_261230_%EC%8A%A4%EC%83%B7_05_080-100_%EC%B6%9C%EC%B2%98v0.8.6.png) | 895.8 KiB |
 
 ### 스크린샷
 

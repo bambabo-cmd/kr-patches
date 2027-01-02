@@ -1,7 +1,7 @@
 # 환수여단
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** SFC · **최신:** v0.8.9B
 
@@ -116,14 +116,14 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [(환수여단 KR v0.8.9B\_03) Genjuu Ryodan (Japan) (NP).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9B/files/%28%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8%20KR%20v0.8.9B_03%29%20Genjuu%20Ryodan%20%28Japan%29%20%28NP%29.xdelta) | 93.8 KiB |
-| 배포문서 | [(환수여단 KR v0.8.9B\_03) Genjuu Ryodan (Japan) (NP) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9B/files/%28%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8%20KR%20v0.8.9B_03%29%20Genjuu%20Ryodan%20%28Japan%29%20%28NP%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 4.9 KiB |
-| 스크린샷 | [(환수여단 KR v0.8.9B\_03) Genjuu Ryodan (Japan) (NP) 스샷\_01\_000-020.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9B/files/%28%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8%20KR%20v0.8.9B_03%29%20Genjuu%20Ryodan%20%28Japan%29%20%28NP%29%20%EC%8A%A4%EC%83%B7_01_000-020.png) | 506.9 KiB |
-| 스크린샷 | [(환수여단 KR v0.8.9B\_03) Genjuu Ryodan (Japan) (NP) 스샷\_02\_020-040.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9B/files/%28%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8%20KR%20v0.8.9B_03%29%20Genjuu%20Ryodan%20%28Japan%29%20%28NP%29%20%EC%8A%A4%EC%83%B7_02_020-040.png) | 886.7 KiB |
-| 스크린샷 | [(환수여단 KR v0.8.9B\_03) Genjuu Ryodan (Japan) (NP) 스샷\_03\_040-060.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9B/files/%28%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8%20KR%20v0.8.9B_03%29%20Genjuu%20Ryodan%20%28Japan%29%20%28NP%29%20%EC%8A%A4%EC%83%B7_03_040-060.png) | 858.9 KiB |
-| 스크린샷 | [(환수여단 KR v0.8.9B\_03) Genjuu Ryodan (Japan) (NP) 스샷\_04\_060-080.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9B/files/%28%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8%20KR%20v0.8.9B_03%29%20Genjuu%20Ryodan%20%28Japan%29%20%28NP%29%20%EC%8A%A4%EC%83%B7_04_060-080.png) | 937.9 KiB |
-| 스크린샷 | [(환수여단 KR v0.8.9B\_03) Genjuu Ryodan (Japan) (NP) 스샷\_05\_080-100.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9B/files/%28%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8%20KR%20v0.8.9B_03%29%20Genjuu%20Ryodan%20%28Japan%29%20%28NP%29%20%EC%8A%A4%EC%83%B7_05_080-100.png) | 747.0 KiB |
-| HTML 패처 | [(환수여단 KR v0.8.9B\_03) Genjuu Ryodan (Japan) (NP) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9B/files/%28%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8%20KR%20v0.8.9B_03%29%20Genjuu%20Ryodan%20%28Japan%29%20%28NP%29%20%ED%8C%A8%EC%B2%98.html) | 2.3 MiB |
+| 패치 | [(환수여단 KR v0.8.9B\_03) Genjuu Ryodan (Japan) (NP).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9B/files/%28%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8%20KR%20v0.8.9B_03%29%20Genjuu%20Ryodan%20%28Japan%29%20%28NP%29.xdelta) | 93.8 KiB |
+| 배포문서 | [(환수여단 KR v0.8.9B\_03) Genjuu Ryodan (Japan) (NP) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9B/files/%28%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8%20KR%20v0.8.9B_03%29%20Genjuu%20Ryodan%20%28Japan%29%20%28NP%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 4.9 KiB |
+| 스크린샷 | [(환수여단 KR v0.8.9B\_03) Genjuu Ryodan (Japan) (NP) 스샷\_01\_000-020.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9B/files/%28%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8%20KR%20v0.8.9B_03%29%20Genjuu%20Ryodan%20%28Japan%29%20%28NP%29%20%EC%8A%A4%EC%83%B7_01_000-020.png) | 506.9 KiB |
+| 스크린샷 | [(환수여단 KR v0.8.9B\_03) Genjuu Ryodan (Japan) (NP) 스샷\_02\_020-040.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9B/files/%28%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8%20KR%20v0.8.9B_03%29%20Genjuu%20Ryodan%20%28Japan%29%20%28NP%29%20%EC%8A%A4%EC%83%B7_02_020-040.png) | 886.7 KiB |
+| 스크린샷 | [(환수여단 KR v0.8.9B\_03) Genjuu Ryodan (Japan) (NP) 스샷\_03\_040-060.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9B/files/%28%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8%20KR%20v0.8.9B_03%29%20Genjuu%20Ryodan%20%28Japan%29%20%28NP%29%20%EC%8A%A4%EC%83%B7_03_040-060.png) | 858.9 KiB |
+| 스크린샷 | [(환수여단 KR v0.8.9B\_03) Genjuu Ryodan (Japan) (NP) 스샷\_04\_060-080.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9B/files/%28%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8%20KR%20v0.8.9B_03%29%20Genjuu%20Ryodan%20%28Japan%29%20%28NP%29%20%EC%8A%A4%EC%83%B7_04_060-080.png) | 937.9 KiB |
+| 스크린샷 | [(환수여단 KR v0.8.9B\_03) Genjuu Ryodan (Japan) (NP) 스샷\_05\_080-100.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9B/files/%28%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8%20KR%20v0.8.9B_03%29%20Genjuu%20Ryodan%20%28Japan%29%20%28NP%29%20%EC%8A%A4%EC%83%B7_05_080-100.png) | 747.0 KiB |
+| HTML 패처 | [(환수여단 KR v0.8.9B\_03) Genjuu Ryodan (Japan) (NP) 패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9B/files/%28%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8%20KR%20v0.8.9B_03%29%20Genjuu%20Ryodan%20%28Japan%29%20%28NP%29%20%ED%8C%A8%EC%B2%98.html) | 2.3 MiB |
 
 ### 스크린샷
 
@@ -228,14 +228,14 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [환수여단\_KR\_v0.8.9A\_02\_SFC\_270101.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9A/files/%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8_KR_v0.8.9A_02_SFC_270101.xdelta) | 93.4 KiB |
-| 배포문서 | [환수여단\_KR\_v0.8.9A\_02\_SFC\_270101\_배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9A/files/%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8_KR_v0.8.9A_02_SFC_270101_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 3.3 KiB |
-| 스크린샷 | [환수여단\_KR\_v0.8.9A\_02\_SFC\_270101\_스샷\_01\_000-020.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9A/files/%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8_KR_v0.8.9A_02_SFC_270101_%EC%8A%A4%EC%83%B7_01_000-020.png) | 506.9 KiB |
-| 스크린샷 | [환수여단\_KR\_v0.8.9A\_02\_SFC\_270101\_스샷\_02\_020-040.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9A/files/%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8_KR_v0.8.9A_02_SFC_270101_%EC%8A%A4%EC%83%B7_02_020-040.png) | 886.7 KiB |
-| 스크린샷 | [환수여단\_KR\_v0.8.9A\_02\_SFC\_270101\_스샷\_03\_040-060.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9A/files/%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8_KR_v0.8.9A_02_SFC_270101_%EC%8A%A4%EC%83%B7_03_040-060.png) | 858.9 KiB |
-| 스크린샷 | [환수여단\_KR\_v0.8.9A\_02\_SFC\_270101\_스샷\_04\_060-080.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9A/files/%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8_KR_v0.8.9A_02_SFC_270101_%EC%8A%A4%EC%83%B7_04_060-080.png) | 937.9 KiB |
-| 스크린샷 | [환수여단\_KR\_v0.8.9A\_02\_SFC\_270101\_스샷\_05\_080-100.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9A/files/%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8_KR_v0.8.9A_02_SFC_270101_%EC%8A%A4%EC%83%B7_05_080-100.png) | 747.0 KiB |
-| HTML 패처 | [환수여단\_KR\_v0.8.9A\_02\_SFC\_270101\_패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9A/files/%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8_KR_v0.8.9A_02_SFC_270101_%ED%8C%A8%EC%B2%98.html) | 2.3 MiB |
+| 패치 | [환수여단\_KR\_v0.8.9A\_02\_SFC\_270101.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9A/files/%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8_KR_v0.8.9A_02_SFC_270101.xdelta) | 93.4 KiB |
+| 배포문서 | [환수여단\_KR\_v0.8.9A\_02\_SFC\_270101\_배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9A/files/%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8_KR_v0.8.9A_02_SFC_270101_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 3.3 KiB |
+| 스크린샷 | [환수여단\_KR\_v0.8.9A\_02\_SFC\_270101\_스샷\_01\_000-020.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9A/files/%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8_KR_v0.8.9A_02_SFC_270101_%EC%8A%A4%EC%83%B7_01_000-020.png) | 506.9 KiB |
+| 스크린샷 | [환수여단\_KR\_v0.8.9A\_02\_SFC\_270101\_스샷\_02\_020-040.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9A/files/%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8_KR_v0.8.9A_02_SFC_270101_%EC%8A%A4%EC%83%B7_02_020-040.png) | 886.7 KiB |
+| 스크린샷 | [환수여단\_KR\_v0.8.9A\_02\_SFC\_270101\_스샷\_03\_040-060.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9A/files/%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8_KR_v0.8.9A_02_SFC_270101_%EC%8A%A4%EC%83%B7_03_040-060.png) | 858.9 KiB |
+| 스크린샷 | [환수여단\_KR\_v0.8.9A\_02\_SFC\_270101\_스샷\_04\_060-080.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9A/files/%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8_KR_v0.8.9A_02_SFC_270101_%EC%8A%A4%EC%83%B7_04_060-080.png) | 937.9 KiB |
+| 스크린샷 | [환수여단\_KR\_v0.8.9A\_02\_SFC\_270101\_스샷\_05\_080-100.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9A/files/%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8_KR_v0.8.9A_02_SFC_270101_%EC%8A%A4%EC%83%B7_05_080-100.png) | 747.0 KiB |
+| HTML 패처 | [환수여단\_KR\_v0.8.9A\_02\_SFC\_270101\_패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-f1982ed8/versions/v0.8.9A/files/%ED%99%98%EC%88%98%EC%97%AC%EB%8B%A8_KR_v0.8.9A_02_SFC_270101_%ED%8C%A8%EC%B2%98.html) | 2.3 MiB |
 
 ### 스크린샷
 

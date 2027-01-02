@@ -1,7 +1,7 @@
 # 아르고스의 전사
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** ARC · **최신:** v1.1
 
@@ -121,18 +121,18 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 배포문서 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117\_배포문서.md](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.md) | 9.9 KiB |
-| 패치 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117.xdelta) | 232.4 KiB |
-| 패치 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117-2.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117-2.xdelta) | 4.3 KiB |
-| 패치 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117-3.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117-3.xdelta) | 231 B |
-| 패치 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117-4.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117-4.xdelta) | 2.0 KiB |
-| 패치 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117-5.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117-5.xdelta) | 9.0 KiB |
-| 패치 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117-6.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117-6.xdelta) | 2.5 KiB |
-| 스크린샷 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117\_스샷\_05.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117_%EC%8A%A4%EC%83%B7_05.png) | 3.8 MiB |
-| 스크린샷 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117\_스샷\_04.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117_%EC%8A%A4%EC%83%B7_04.png) | 3.9 MiB |
-| 스크린샷 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117\_스샷\_03.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117_%EC%8A%A4%EC%83%B7_03.png) | 3.6 MiB |
-| 스크린샷 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117\_스샷\_02.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117_%EC%8A%A4%EC%83%B7_02.png) | 3.0 MiB |
-| 스크린샷 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117\_스샷\_01.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117_%EC%8A%A4%EC%83%B7_01.png) | 3.2 MiB |
+| 배포문서 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117\_배포문서.md](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.md) | 9.9 KiB |
+| 패치 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117.xdelta) | 232.4 KiB |
+| 패치 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117-2.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117-2.xdelta) | 4.3 KiB |
+| 패치 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117-3.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117-3.xdelta) | 231 B |
+| 패치 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117-4.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117-4.xdelta) | 2.0 KiB |
+| 패치 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117-5.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117-5.xdelta) | 9.0 KiB |
+| 패치 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117-6.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117-6.xdelta) | 2.5 KiB |
+| 스크린샷 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117\_스샷\_05.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117_%EC%8A%A4%EC%83%B7_05.png) | 3.8 MiB |
+| 스크린샷 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117\_스샷\_04.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117_%EC%8A%A4%EC%83%B7_04.png) | 3.9 MiB |
+| 스크린샷 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117\_스샷\_03.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117_%EC%8A%A4%EC%83%B7_03.png) | 3.6 MiB |
+| 스크린샷 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117\_스샷\_02.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117_%EC%8A%A4%EC%83%B7_02.png) | 3.0 MiB |
+| 스크린샷 | [아르고스의전사\_KR\_v1.1\_02\_ARC\_261117\_스샷\_01.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/arc-82fed928/versions/v1.1/files/%EC%95%84%EB%A5%B4%EA%B3%A0%EC%8A%A4%EC%9D%98%EC%A0%84%EC%82%AC_KR_v1.1_02_ARC_261117_%EC%8A%A4%EC%83%B7_01.png) | 3.2 MiB |
 
 ### 스크린샷
 

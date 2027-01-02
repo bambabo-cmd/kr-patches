@@ -1,7 +1,7 @@
 # 바리암
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** MDCD · **최신:** v1.0G
 
@@ -101,10 +101,10 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [(바리암 KR v1.0G\_08) Bari-Arm (Japan).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-bc1cc520/versions/v1.0G/files/%28%EB%B0%94%EB%A6%AC%EC%95%94%20KR%20v1.0G_08%29%20Bari-Arm%20%28Japan%29.xdelta) | 375.8 KiB |
-| HTML 패처 | [(바리암 KR v1.0G\_08) Bari-Arm (Japan) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-bc1cc520/versions/v1.0G/files/%28%EB%B0%94%EB%A6%AC%EC%95%94%20KR%20v1.0G_08%29%20Bari-Arm%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 3.6 MiB |
-| 배포문서 | [(바리암 KR v1.0G\_08) Bari-Arm (Japan) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-bc1cc520/versions/v1.0G/files/%28%EB%B0%94%EB%A6%AC%EC%95%94%20KR%20v1.0G_08%29%20Bari-Arm%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 1.8 KiB |
-| 스크린샷 | [(바리암 KR v1.0G\_08) Bari-Arm (Japan) 스샷\_전체합본\_4x10\_출처v1.0A.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-bc1cc520/versions/v1.0G/files/%28%EB%B0%94%EB%A6%AC%EC%95%94%20KR%20v1.0G_08%29%20Bari-Arm%20%28Japan%29%20%EC%8A%A4%EC%83%B7_%EC%A0%84%EC%B2%B4%ED%95%A9%EB%B3%B8_4x10_%EC%B6%9C%EC%B2%98v1.0A.png) | 628.6 KiB |
+| 패치 | [(바리암 KR v1.0G\_08) Bari-Arm (Japan).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-bc1cc520/versions/v1.0G/files/%28%EB%B0%94%EB%A6%AC%EC%95%94%20KR%20v1.0G_08%29%20Bari-Arm%20%28Japan%29.xdelta) | 375.8 KiB |
+| HTML 패처 | [(바리암 KR v1.0G\_08) Bari-Arm (Japan) 패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-bc1cc520/versions/v1.0G/files/%28%EB%B0%94%EB%A6%AC%EC%95%94%20KR%20v1.0G_08%29%20Bari-Arm%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 3.6 MiB |
+| 배포문서 | [(바리암 KR v1.0G\_08) Bari-Arm (Japan) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-bc1cc520/versions/v1.0G/files/%28%EB%B0%94%EB%A6%AC%EC%95%94%20KR%20v1.0G_08%29%20Bari-Arm%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 1.8 KiB |
+| 스크린샷 | [(바리암 KR v1.0G\_08) Bari-Arm (Japan) 스샷\_전체합본\_4x10\_출처v1.0A.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-bc1cc520/versions/v1.0G/files/%28%EB%B0%94%EB%A6%AC%EC%95%94%20KR%20v1.0G_08%29%20Bari-Arm%20%28Japan%29%20%EC%8A%A4%EC%83%B7_%EC%A0%84%EC%B2%B4%ED%95%A9%EB%B3%B8_4x10_%EC%B6%9C%EC%B2%98v1.0A.png) | 628.6 KiB |
 
 ### 스크린샷
 
@@ -173,13 +173,13 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [(바리암 KR v1.0.3\_06) Bari-Arm (Japan).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-bc1cc520/versions/v1.0.3/files/%28%EB%B0%94%EB%A6%AC%EC%95%94%20KR%20v1.0.3_06%29%20Bari-Arm%20%28Japan%29.xdelta) | 379.5 KiB |
-| 배포문서 | [(바리암 KR v1.0.3\_06) Bari-Arm (Japan) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-bc1cc520/versions/v1.0.3/files/%28%EB%B0%94%EB%A6%AC%EC%95%94%20KR%20v1.0.3_06%29%20Bari-Arm%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 1.6 KiB |
-| 스크린샷 | [(바리암 KR v1.0.3\_06) Bari-Arm (Japan) 스샷\_05.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-bc1cc520/versions/v1.0.3/files/%28%EB%B0%94%EB%A6%AC%EC%95%94%20KR%20v1.0.3_06%29%20Bari-Arm%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05.png) | 5.3 MiB |
-| 스크린샷 | [(바리암 KR v1.0.3\_06) Bari-Arm (Japan) 스샷\_04.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-bc1cc520/versions/v1.0.3/files/%28%EB%B0%94%EB%A6%AC%EC%95%94%20KR%20v1.0.3_06%29%20Bari-Arm%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04.png) | 4.3 MiB |
-| 스크린샷 | [(바리암 KR v1.0.3\_06) Bari-Arm (Japan) 스샷\_03.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-bc1cc520/versions/v1.0.3/files/%28%EB%B0%94%EB%A6%AC%EC%95%94%20KR%20v1.0.3_06%29%20Bari-Arm%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03.png) | 5.2 MiB |
-| 스크린샷 | [(바리암 KR v1.0.3\_06) Bari-Arm (Japan) 스샷\_02.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-bc1cc520/versions/v1.0.3/files/%28%EB%B0%94%EB%A6%AC%EC%95%94%20KR%20v1.0.3_06%29%20Bari-Arm%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02.png) | 1.3 MiB |
-| 스크린샷 | [(바리암 KR v1.0.3\_06) Bari-Arm (Japan) 스샷\_01.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-bc1cc520/versions/v1.0.3/files/%28%EB%B0%94%EB%A6%AC%EC%95%94%20KR%20v1.0.3_06%29%20Bari-Arm%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01.png) | 1.5 MiB |
+| 패치 | [(바리암 KR v1.0.3\_06) Bari-Arm (Japan).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-bc1cc520/versions/v1.0.3/files/%28%EB%B0%94%EB%A6%AC%EC%95%94%20KR%20v1.0.3_06%29%20Bari-Arm%20%28Japan%29.xdelta) | 379.5 KiB |
+| 배포문서 | [(바리암 KR v1.0.3\_06) Bari-Arm (Japan) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-bc1cc520/versions/v1.0.3/files/%28%EB%B0%94%EB%A6%AC%EC%95%94%20KR%20v1.0.3_06%29%20Bari-Arm%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 1.6 KiB |
+| 스크린샷 | [(바리암 KR v1.0.3\_06) Bari-Arm (Japan) 스샷\_05.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-bc1cc520/versions/v1.0.3/files/%28%EB%B0%94%EB%A6%AC%EC%95%94%20KR%20v1.0.3_06%29%20Bari-Arm%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05.png) | 5.3 MiB |
+| 스크린샷 | [(바리암 KR v1.0.3\_06) Bari-Arm (Japan) 스샷\_04.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-bc1cc520/versions/v1.0.3/files/%28%EB%B0%94%EB%A6%AC%EC%95%94%20KR%20v1.0.3_06%29%20Bari-Arm%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04.png) | 4.3 MiB |
+| 스크린샷 | [(바리암 KR v1.0.3\_06) Bari-Arm (Japan) 스샷\_03.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-bc1cc520/versions/v1.0.3/files/%28%EB%B0%94%EB%A6%AC%EC%95%94%20KR%20v1.0.3_06%29%20Bari-Arm%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03.png) | 5.2 MiB |
+| 스크린샷 | [(바리암 KR v1.0.3\_06) Bari-Arm (Japan) 스샷\_02.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-bc1cc520/versions/v1.0.3/files/%28%EB%B0%94%EB%A6%AC%EC%95%94%20KR%20v1.0.3_06%29%20Bari-Arm%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02.png) | 1.3 MiB |
+| 스크린샷 | [(바리암 KR v1.0.3\_06) Bari-Arm (Japan) 스샷\_01.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/mdcd-bc1cc520/versions/v1.0.3/files/%28%EB%B0%94%EB%A6%AC%EC%95%94%20KR%20v1.0.3_06%29%20Bari-Arm%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01.png) | 1.5 MiB |
 
 ### 스크린샷
 

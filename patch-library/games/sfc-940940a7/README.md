@@ -1,7 +1,7 @@
 # 아라비안나이트-사막의정령왕
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** SFC · **최신:** v0.9.5
 
@@ -230,13 +230,13 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 배포문서 | [(아라비안나이트 KR v0.9.5\_01) Arabian Nights - Sabaku no Seirei Ou (Japan) 배포문서.md](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-940940a7/versions/v0.9.5/files/%28%EC%95%84%EB%9D%BC%EB%B9%84%EC%95%88%EB%82%98%EC%9D%B4%ED%8A%B8%20KR%20v0.9.5_01%29%20Arabian%20Nights%20-%20Sabaku%20no%20Seirei%20Ou%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.md) | 26.6 KiB |
-| 스크린샷 | [(아라비안나이트 KR v0.9.5\_01) Arabian Nights - Sabaku no Seirei Ou (Japan) 스샷\_01.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-940940a7/versions/v0.9.5/files/%28%EC%95%84%EB%9D%BC%EB%B9%84%EC%95%88%EB%82%98%EC%9D%B4%ED%8A%B8%20KR%20v0.9.5_01%29%20Arabian%20Nights%20-%20Sabaku%20no%20Seirei%20Ou%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01.png) | 36.4 KiB |
-| 스크린샷 | [(아라비안나이트 KR v0.9.5\_01) Arabian Nights - Sabaku no Seirei Ou (Japan) 스샷\_02.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-940940a7/versions/v0.9.5/files/%28%EC%95%84%EB%9D%BC%EB%B9%84%EC%95%88%EB%82%98%EC%9D%B4%ED%8A%B8%20KR%20v0.9.5_01%29%20Arabian%20Nights%20-%20Sabaku%20no%20Seirei%20Ou%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02.png) | 41.7 KiB |
-| 스크린샷 | [(아라비안나이트 KR v0.9.5\_01) Arabian Nights - Sabaku no Seirei Ou (Japan) 스샷\_03.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-940940a7/versions/v0.9.5/files/%28%EC%95%84%EB%9D%BC%EB%B9%84%EC%95%88%EB%82%98%EC%9D%B4%ED%8A%B8%20KR%20v0.9.5_01%29%20Arabian%20Nights%20-%20Sabaku%20no%20Seirei%20Ou%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03.png) | 36.4 KiB |
-| 스크린샷 | [(아라비안나이트 KR v0.9.5\_01) Arabian Nights - Sabaku no Seirei Ou (Japan) 스샷\_04.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-940940a7/versions/v0.9.5/files/%28%EC%95%84%EB%9D%BC%EB%B9%84%EC%95%88%EB%82%98%EC%9D%B4%ED%8A%B8%20KR%20v0.9.5_01%29%20Arabian%20Nights%20-%20Sabaku%20no%20Seirei%20Ou%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04.png) | 40.2 KiB |
-| 스크린샷 | [(아라비안나이트 KR v0.9.5\_01) Arabian Nights - Sabaku no Seirei Ou (Japan) 스샷\_05.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-940940a7/versions/v0.9.5/files/%28%EC%95%84%EB%9D%BC%EB%B9%84%EC%95%88%EB%82%98%EC%9D%B4%ED%8A%B8%20KR%20v0.9.5_01%29%20Arabian%20Nights%20-%20Sabaku%20no%20Seirei%20Ou%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05.png) | 36.4 KiB |
-| 패치 | [(아라비안나이트 KR v0.9.5\_01) Arabian Nights - Sabaku no Seirei Ou (Japan).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-940940a7/versions/v0.9.5/files/%28%EC%95%84%EB%9D%BC%EB%B9%84%EC%95%88%EB%82%98%EC%9D%B4%ED%8A%B8%20KR%20v0.9.5_01%29%20Arabian%20Nights%20-%20Sabaku%20no%20Seirei%20Ou%20%28Japan%29.xdelta) | 422.8 KiB |
+| 배포문서 | [(아라비안나이트 KR v0.9.5\_01) Arabian Nights - Sabaku no Seirei Ou (Japan) 배포문서.md](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-940940a7/versions/v0.9.5/files/%28%EC%95%84%EB%9D%BC%EB%B9%84%EC%95%88%EB%82%98%EC%9D%B4%ED%8A%B8%20KR%20v0.9.5_01%29%20Arabian%20Nights%20-%20Sabaku%20no%20Seirei%20Ou%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.md) | 26.6 KiB |
+| 스크린샷 | [(아라비안나이트 KR v0.9.5\_01) Arabian Nights - Sabaku no Seirei Ou (Japan) 스샷\_01.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-940940a7/versions/v0.9.5/files/%28%EC%95%84%EB%9D%BC%EB%B9%84%EC%95%88%EB%82%98%EC%9D%B4%ED%8A%B8%20KR%20v0.9.5_01%29%20Arabian%20Nights%20-%20Sabaku%20no%20Seirei%20Ou%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01.png) | 36.4 KiB |
+| 스크린샷 | [(아라비안나이트 KR v0.9.5\_01) Arabian Nights - Sabaku no Seirei Ou (Japan) 스샷\_02.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-940940a7/versions/v0.9.5/files/%28%EC%95%84%EB%9D%BC%EB%B9%84%EC%95%88%EB%82%98%EC%9D%B4%ED%8A%B8%20KR%20v0.9.5_01%29%20Arabian%20Nights%20-%20Sabaku%20no%20Seirei%20Ou%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02.png) | 41.7 KiB |
+| 스크린샷 | [(아라비안나이트 KR v0.9.5\_01) Arabian Nights - Sabaku no Seirei Ou (Japan) 스샷\_03.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-940940a7/versions/v0.9.5/files/%28%EC%95%84%EB%9D%BC%EB%B9%84%EC%95%88%EB%82%98%EC%9D%B4%ED%8A%B8%20KR%20v0.9.5_01%29%20Arabian%20Nights%20-%20Sabaku%20no%20Seirei%20Ou%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03.png) | 36.4 KiB |
+| 스크린샷 | [(아라비안나이트 KR v0.9.5\_01) Arabian Nights - Sabaku no Seirei Ou (Japan) 스샷\_04.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-940940a7/versions/v0.9.5/files/%28%EC%95%84%EB%9D%BC%EB%B9%84%EC%95%88%EB%82%98%EC%9D%B4%ED%8A%B8%20KR%20v0.9.5_01%29%20Arabian%20Nights%20-%20Sabaku%20no%20Seirei%20Ou%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04.png) | 40.2 KiB |
+| 스크린샷 | [(아라비안나이트 KR v0.9.5\_01) Arabian Nights - Sabaku no Seirei Ou (Japan) 스샷\_05.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-940940a7/versions/v0.9.5/files/%28%EC%95%84%EB%9D%BC%EB%B9%84%EC%95%88%EB%82%98%EC%9D%B4%ED%8A%B8%20KR%20v0.9.5_01%29%20Arabian%20Nights%20-%20Sabaku%20no%20Seirei%20Ou%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05.png) | 36.4 KiB |
+| 패치 | [(아라비안나이트 KR v0.9.5\_01) Arabian Nights - Sabaku no Seirei Ou (Japan).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-940940a7/versions/v0.9.5/files/%28%EC%95%84%EB%9D%BC%EB%B9%84%EC%95%88%EB%82%98%EC%9D%B4%ED%8A%B8%20KR%20v0.9.5_01%29%20Arabian%20Nights%20-%20Sabaku%20no%20Seirei%20Ou%20%28Japan%29.xdelta) | 422.8 KiB |
 
 ### 스크린샷
 

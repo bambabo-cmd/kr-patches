@@ -1,7 +1,7 @@
 # RPG쯔쿠루 2
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** SFC · **최신:** v0.9.1
 
@@ -85,14 +85,14 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [(RPG쯔쿠루 2 KR v0.9.1\_10) RPG Tsukuru 2 (Japan).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-76c0cf72/versions/v0.9.1/files/%28RPG%EC%AF%94%EC%BF%A0%EB%A3%A8%202%20KR%20v0.9.1_10%29%20RPG%20Tsukuru%202%20%28Japan%29.xdelta) | 364.4 KiB |
-| HTML 패처 | [(RPG쯔쿠루 2 KR v0.9.1\_10) RPG Tsukuru 2 (Japan) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-76c0cf72/versions/v0.9.1/files/%28RPG%EC%AF%94%EC%BF%A0%EB%A3%A8%202%20KR%20v0.9.1_10%29%20RPG%20Tsukuru%202%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 2.7 MiB |
-| 배포문서 | [(RPG쯔쿠루 2 KR v0.9.1\_10) RPG Tsukuru 2 (Japan) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-76c0cf72/versions/v0.9.1/files/%28RPG%EC%AF%94%EC%BF%A0%EB%A3%A8%202%20KR%20v0.9.1_10%29%20RPG%20Tsukuru%202%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 5.0 KiB |
-| 스크린샷 | [(RPG쯔쿠루 2 KR v0.9.1\_10) RPG Tsukuru 2 (Japan) 스샷\_01\_000-020.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-76c0cf72/versions/v0.9.1/files/%28RPG%EC%AF%94%EC%BF%A0%EB%A3%A8%202%20KR%20v0.9.1_10%29%20RPG%20Tsukuru%202%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01_000-020.png) | 1.8 MiB |
-| 스크린샷 | [(RPG쯔쿠루 2 KR v0.9.1\_10) RPG Tsukuru 2 (Japan) 스샷\_02\_020-040.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-76c0cf72/versions/v0.9.1/files/%28RPG%EC%AF%94%EC%BF%A0%EB%A3%A8%202%20KR%20v0.9.1_10%29%20RPG%20Tsukuru%202%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02_020-040.png) | 1.2 MiB |
-| 스크린샷 | [(RPG쯔쿠루 2 KR v0.9.1\_10) RPG Tsukuru 2 (Japan) 스샷\_03\_040-060.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-76c0cf72/versions/v0.9.1/files/%28RPG%EC%AF%94%EC%BF%A0%EB%A3%A8%202%20KR%20v0.9.1_10%29%20RPG%20Tsukuru%202%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03_040-060.png) | 1.4 MiB |
-| 스크린샷 | [(RPG쯔쿠루 2 KR v0.9.1\_10) RPG Tsukuru 2 (Japan) 스샷\_04\_060-080.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-76c0cf72/versions/v0.9.1/files/%28RPG%EC%AF%94%EC%BF%A0%EB%A3%A8%202%20KR%20v0.9.1_10%29%20RPG%20Tsukuru%202%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04_060-080.png) | 1.5 MiB |
-| 스크린샷 | [(RPG쯔쿠루 2 KR v0.9.1\_10) RPG Tsukuru 2 (Japan) 스샷\_05\_080-100.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-76c0cf72/versions/v0.9.1/files/%28RPG%EC%AF%94%EC%BF%A0%EB%A3%A8%202%20KR%20v0.9.1_10%29%20RPG%20Tsukuru%202%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05_080-100.png) | 1.9 MiB |
+| 패치 | [(RPG쯔쿠루 2 KR v0.9.1\_10) RPG Tsukuru 2 (Japan).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-76c0cf72/versions/v0.9.1/files/%28RPG%EC%AF%94%EC%BF%A0%EB%A3%A8%202%20KR%20v0.9.1_10%29%20RPG%20Tsukuru%202%20%28Japan%29.xdelta) | 364.4 KiB |
+| HTML 패처 | [(RPG쯔쿠루 2 KR v0.9.1\_10) RPG Tsukuru 2 (Japan) 패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-76c0cf72/versions/v0.9.1/files/%28RPG%EC%AF%94%EC%BF%A0%EB%A3%A8%202%20KR%20v0.9.1_10%29%20RPG%20Tsukuru%202%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 2.7 MiB |
+| 배포문서 | [(RPG쯔쿠루 2 KR v0.9.1\_10) RPG Tsukuru 2 (Japan) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-76c0cf72/versions/v0.9.1/files/%28RPG%EC%AF%94%EC%BF%A0%EB%A3%A8%202%20KR%20v0.9.1_10%29%20RPG%20Tsukuru%202%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 5.0 KiB |
+| 스크린샷 | [(RPG쯔쿠루 2 KR v0.9.1\_10) RPG Tsukuru 2 (Japan) 스샷\_01\_000-020.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-76c0cf72/versions/v0.9.1/files/%28RPG%EC%AF%94%EC%BF%A0%EB%A3%A8%202%20KR%20v0.9.1_10%29%20RPG%20Tsukuru%202%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01_000-020.png) | 1.8 MiB |
+| 스크린샷 | [(RPG쯔쿠루 2 KR v0.9.1\_10) RPG Tsukuru 2 (Japan) 스샷\_02\_020-040.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-76c0cf72/versions/v0.9.1/files/%28RPG%EC%AF%94%EC%BF%A0%EB%A3%A8%202%20KR%20v0.9.1_10%29%20RPG%20Tsukuru%202%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02_020-040.png) | 1.2 MiB |
+| 스크린샷 | [(RPG쯔쿠루 2 KR v0.9.1\_10) RPG Tsukuru 2 (Japan) 스샷\_03\_040-060.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-76c0cf72/versions/v0.9.1/files/%28RPG%EC%AF%94%EC%BF%A0%EB%A3%A8%202%20KR%20v0.9.1_10%29%20RPG%20Tsukuru%202%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03_040-060.png) | 1.4 MiB |
+| 스크린샷 | [(RPG쯔쿠루 2 KR v0.9.1\_10) RPG Tsukuru 2 (Japan) 스샷\_04\_060-080.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-76c0cf72/versions/v0.9.1/files/%28RPG%EC%AF%94%EC%BF%A0%EB%A3%A8%202%20KR%20v0.9.1_10%29%20RPG%20Tsukuru%202%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04_060-080.png) | 1.5 MiB |
+| 스크린샷 | [(RPG쯔쿠루 2 KR v0.9.1\_10) RPG Tsukuru 2 (Japan) 스샷\_05\_080-100.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-76c0cf72/versions/v0.9.1/files/%28RPG%EC%AF%94%EC%BF%A0%EB%A3%A8%202%20KR%20v0.9.1_10%29%20RPG%20Tsukuru%202%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05_080-100.png) | 1.9 MiB |
 
 ### 스크린샷
 

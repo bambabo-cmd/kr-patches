@@ -1,7 +1,7 @@
 # 메디에빌
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** PS1 · **최신:** v0.9C
 
@@ -102,14 +102,14 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [(메디에빌 KR v0.9C\_13) MediEvil (USA).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9C/files/%28%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C%20KR%20v0.9C_13%29%20MediEvil%20%28USA%29.xdelta) | 4.4 MiB |
-| HTML 패처 | [(메디에빌 KR v0.9C\_13) MediEvil (USA) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9C/files/%28%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C%20KR%20v0.9C_13%29%20MediEvil%20%28USA%29%20%ED%8C%A8%EC%B2%98.html) | 6.8 MiB |
-| 배포문서 | [(메디에빌 KR v0.9C\_13) MediEvil (USA) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9C/files/%28%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C%20KR%20v0.9C_13%29%20MediEvil%20%28USA%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 2.8 KiB |
-| 스크린샷 | [(메디에빌 KR v0.9C\_13) MediEvil (USA) 스샷\_01\_000-020.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9C/files/%28%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C%20KR%20v0.9C_13%29%20MediEvil%20%28USA%29%20%EC%8A%A4%EC%83%B7_01_000-020.png) | 1.8 MiB |
-| 스크린샷 | [(메디에빌 KR v0.9C\_13) MediEvil (USA) 스샷\_02\_020-040.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9C/files/%28%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C%20KR%20v0.9C_13%29%20MediEvil%20%28USA%29%20%EC%8A%A4%EC%83%B7_02_020-040.png) | 3.3 MiB |
-| 스크린샷 | [(메디에빌 KR v0.9C\_13) MediEvil (USA) 스샷\_03\_040-060.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9C/files/%28%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C%20KR%20v0.9C_13%29%20MediEvil%20%28USA%29%20%EC%8A%A4%EC%83%B7_03_040-060.png) | 3.4 MiB |
-| 스크린샷 | [(메디에빌 KR v0.9C\_13) MediEvil (USA) 스샷\_04\_060-080.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9C/files/%28%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C%20KR%20v0.9C_13%29%20MediEvil%20%28USA%29%20%EC%8A%A4%EC%83%B7_04_060-080.png) | 3.0 MiB |
-| 스크린샷 | [(메디에빌 KR v0.9C\_13) MediEvil (USA) 스샷\_05\_080-100.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9C/files/%28%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C%20KR%20v0.9C_13%29%20MediEvil%20%28USA%29%20%EC%8A%A4%EC%83%B7_05_080-100.png) | 2.7 MiB |
+| 패치 | [(메디에빌 KR v0.9C\_13) MediEvil (USA).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9C/files/%28%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C%20KR%20v0.9C_13%29%20MediEvil%20%28USA%29.xdelta) | 4.4 MiB |
+| HTML 패처 | [(메디에빌 KR v0.9C\_13) MediEvil (USA) 패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9C/files/%28%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C%20KR%20v0.9C_13%29%20MediEvil%20%28USA%29%20%ED%8C%A8%EC%B2%98.html) | 6.8 MiB |
+| 배포문서 | [(메디에빌 KR v0.9C\_13) MediEvil (USA) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9C/files/%28%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C%20KR%20v0.9C_13%29%20MediEvil%20%28USA%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 2.8 KiB |
+| 스크린샷 | [(메디에빌 KR v0.9C\_13) MediEvil (USA) 스샷\_01\_000-020.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9C/files/%28%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C%20KR%20v0.9C_13%29%20MediEvil%20%28USA%29%20%EC%8A%A4%EC%83%B7_01_000-020.png) | 1.8 MiB |
+| 스크린샷 | [(메디에빌 KR v0.9C\_13) MediEvil (USA) 스샷\_02\_020-040.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9C/files/%28%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C%20KR%20v0.9C_13%29%20MediEvil%20%28USA%29%20%EC%8A%A4%EC%83%B7_02_020-040.png) | 3.3 MiB |
+| 스크린샷 | [(메디에빌 KR v0.9C\_13) MediEvil (USA) 스샷\_03\_040-060.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9C/files/%28%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C%20KR%20v0.9C_13%29%20MediEvil%20%28USA%29%20%EC%8A%A4%EC%83%B7_03_040-060.png) | 3.4 MiB |
+| 스크린샷 | [(메디에빌 KR v0.9C\_13) MediEvil (USA) 스샷\_04\_060-080.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9C/files/%28%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C%20KR%20v0.9C_13%29%20MediEvil%20%28USA%29%20%EC%8A%A4%EC%83%B7_04_060-080.png) | 3.0 MiB |
+| 스크린샷 | [(메디에빌 KR v0.9C\_13) MediEvil (USA) 스샷\_05\_080-100.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9C/files/%28%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C%20KR%20v0.9C_13%29%20MediEvil%20%28USA%29%20%EC%8A%A4%EC%83%B7_05_080-100.png) | 2.7 MiB |
 
 ### 스크린샷
 
@@ -212,15 +212,15 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [메디에빌\_KR\_v0.9B\_12\_PS1\_261230.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9B/files/%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C_KR_v0.9B_12_PS1_261230.xdelta) | 4.4 MiB |
-| HTML 패처 | [메디에빌\_KR\_v0.9B\_12\_PS1\_261230\_패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9B/files/%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C_KR_v0.9B_12_PS1_261230_%ED%8C%A8%EC%B2%98.html) | 6.0 MiB |
-| 배포문서 | [메디에빌\_KR\_v0.9B\_12\_PS1\_261230\_배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9B/files/%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C_KR_v0.9B_12_PS1_261230_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 2.7 KiB |
-| 스크린샷 | [메디에빌\_KR\_v0.9B\_12\_PS1\_261230\_스샷\_01\_000-020.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9B/files/%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C_KR_v0.9B_12_PS1_261230_%EC%8A%A4%EC%83%B7_01_000-020.png) | 1.8 MiB |
-| 스크린샷 | [메디에빌\_KR\_v0.9B\_12\_PS1\_261230\_스샷\_02\_020-040.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9B/files/%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C_KR_v0.9B_12_PS1_261230_%EC%8A%A4%EC%83%B7_02_020-040.png) | 3.3 MiB |
-| 스크린샷 | [메디에빌\_KR\_v0.9B\_12\_PS1\_261230\_스샷\_03\_040-060.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9B/files/%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C_KR_v0.9B_12_PS1_261230_%EC%8A%A4%EC%83%B7_03_040-060.png) | 3.4 MiB |
-| 스크린샷 | [메디에빌\_KR\_v0.9B\_12\_PS1\_261230\_스샷\_04\_060-080.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9B/files/%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C_KR_v0.9B_12_PS1_261230_%EC%8A%A4%EC%83%B7_04_060-080.png) | 3.0 MiB |
-| 스크린샷 | [메디에빌\_KR\_v0.9B\_12\_PS1\_261230\_스샷\_05\_080-100.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9B/files/%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C_KR_v0.9B_12_PS1_261230_%EC%8A%A4%EC%83%B7_05_080-100.png) | 2.7 MiB |
-| HTML 패처 | [메디에빌\_KR\_v0.9B\_12\_PS1\_261230\_패처-2.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9B/files/%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C_KR_v0.9B_12_PS1_261230_%ED%8C%A8%EC%B2%98-2.html) | 6.8 MiB |
+| 패치 | [메디에빌\_KR\_v0.9B\_12\_PS1\_261230.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9B/files/%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C_KR_v0.9B_12_PS1_261230.xdelta) | 4.4 MiB |
+| HTML 패처 | [메디에빌\_KR\_v0.9B\_12\_PS1\_261230\_패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9B/files/%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C_KR_v0.9B_12_PS1_261230_%ED%8C%A8%EC%B2%98.html) | 6.0 MiB |
+| 배포문서 | [메디에빌\_KR\_v0.9B\_12\_PS1\_261230\_배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9B/files/%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C_KR_v0.9B_12_PS1_261230_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 2.7 KiB |
+| 스크린샷 | [메디에빌\_KR\_v0.9B\_12\_PS1\_261230\_스샷\_01\_000-020.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9B/files/%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C_KR_v0.9B_12_PS1_261230_%EC%8A%A4%EC%83%B7_01_000-020.png) | 1.8 MiB |
+| 스크린샷 | [메디에빌\_KR\_v0.9B\_12\_PS1\_261230\_스샷\_02\_020-040.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9B/files/%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C_KR_v0.9B_12_PS1_261230_%EC%8A%A4%EC%83%B7_02_020-040.png) | 3.3 MiB |
+| 스크린샷 | [메디에빌\_KR\_v0.9B\_12\_PS1\_261230\_스샷\_03\_040-060.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9B/files/%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C_KR_v0.9B_12_PS1_261230_%EC%8A%A4%EC%83%B7_03_040-060.png) | 3.4 MiB |
+| 스크린샷 | [메디에빌\_KR\_v0.9B\_12\_PS1\_261230\_스샷\_04\_060-080.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9B/files/%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C_KR_v0.9B_12_PS1_261230_%EC%8A%A4%EC%83%B7_04_060-080.png) | 3.0 MiB |
+| 스크린샷 | [메디에빌\_KR\_v0.9B\_12\_PS1\_261230\_스샷\_05\_080-100.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9B/files/%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C_KR_v0.9B_12_PS1_261230_%EC%8A%A4%EC%83%B7_05_080-100.png) | 2.7 MiB |
+| HTML 패처 | [메디에빌\_KR\_v0.9B\_12\_PS1\_261230\_패처-2.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/ps1-1d572c63/versions/v0.9B/files/%EB%A9%94%EB%94%94%EC%97%90%EB%B9%8C_KR_v0.9B_12_PS1_261230_%ED%8C%A8%EC%B2%98-2.html) | 6.8 MiB |
 
 ### 스크린샷
 

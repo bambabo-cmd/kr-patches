@@ -1,7 +1,7 @@
 # 무사 청룡전
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** SFC · **최신:** v0.8.1
 
@@ -91,14 +91,14 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [무사청룡전\_KR\_v0.8.1\_01\_SFC\_261229.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-becc977e/versions/v0.8.1/files/%EB%AC%B4%EC%82%AC%EC%B2%AD%EB%A3%A1%EC%A0%84_KR_v0.8.1_01_SFC_261229.xdelta) | 270.6 KiB |
-| 배포문서 | [무사청룡전\_KR\_v0.8.1\_01\_SFC\_261229\_배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-becc977e/versions/v0.8.1/files/%EB%AC%B4%EC%82%AC%EC%B2%AD%EB%A3%A1%EC%A0%84_KR_v0.8.1_01_SFC_261229_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 3.8 KiB |
-| 스크린샷 | [무사청룡전\_KR\_v0.8.1\_01\_SFC\_261229\_스샷\_01\_000-020.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-becc977e/versions/v0.8.1/files/%EB%AC%B4%EC%82%AC%EC%B2%AD%EB%A3%A1%EC%A0%84_KR_v0.8.1_01_SFC_261229_%EC%8A%A4%EC%83%B7_01_000-020.png) | 1.1 MiB |
-| 스크린샷 | [무사청룡전\_KR\_v0.8.1\_01\_SFC\_261229\_스샷\_02\_020-040.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-becc977e/versions/v0.8.1/files/%EB%AC%B4%EC%82%AC%EC%B2%AD%EB%A3%A1%EC%A0%84_KR_v0.8.1_01_SFC_261229_%EC%8A%A4%EC%83%B7_02_020-040.png) | 1.8 MiB |
-| 스크린샷 | [무사청룡전\_KR\_v0.8.1\_01\_SFC\_261229\_스샷\_03\_040-060.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-becc977e/versions/v0.8.1/files/%EB%AC%B4%EC%82%AC%EC%B2%AD%EB%A3%A1%EC%A0%84_KR_v0.8.1_01_SFC_261229_%EC%8A%A4%EC%83%B7_03_040-060.png) | 1.5 MiB |
-| 스크린샷 | [무사청룡전\_KR\_v0.8.1\_01\_SFC\_261229\_스샷\_04\_060-080.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-becc977e/versions/v0.8.1/files/%EB%AC%B4%EC%82%AC%EC%B2%AD%EB%A3%A1%EC%A0%84_KR_v0.8.1_01_SFC_261229_%EC%8A%A4%EC%83%B7_04_060-080.png) | 1.6 MiB |
-| 스크린샷 | [무사청룡전\_KR\_v0.8.1\_01\_SFC\_261229\_스샷\_05\_080-100.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-becc977e/versions/v0.8.1/files/%EB%AC%B4%EC%82%AC%EC%B2%AD%EB%A3%A1%EC%A0%84_KR_v0.8.1_01_SFC_261229_%EC%8A%A4%EC%83%B7_05_080-100.png) | 998.7 KiB |
-| HTML 패처 | [무사청룡전\_KR\_v0.8.1\_01\_SFC\_261229\_패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-becc977e/versions/v0.8.1/files/%EB%AC%B4%EC%82%AC%EC%B2%AD%EB%A3%A1%EC%A0%84_KR_v0.8.1_01_SFC_261229_%ED%8C%A8%EC%B2%98.html) | 2.5 MiB |
+| 패치 | [무사청룡전\_KR\_v0.8.1\_01\_SFC\_261229.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-becc977e/versions/v0.8.1/files/%EB%AC%B4%EC%82%AC%EC%B2%AD%EB%A3%A1%EC%A0%84_KR_v0.8.1_01_SFC_261229.xdelta) | 270.6 KiB |
+| 배포문서 | [무사청룡전\_KR\_v0.8.1\_01\_SFC\_261229\_배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-becc977e/versions/v0.8.1/files/%EB%AC%B4%EC%82%AC%EC%B2%AD%EB%A3%A1%EC%A0%84_KR_v0.8.1_01_SFC_261229_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 3.8 KiB |
+| 스크린샷 | [무사청룡전\_KR\_v0.8.1\_01\_SFC\_261229\_스샷\_01\_000-020.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-becc977e/versions/v0.8.1/files/%EB%AC%B4%EC%82%AC%EC%B2%AD%EB%A3%A1%EC%A0%84_KR_v0.8.1_01_SFC_261229_%EC%8A%A4%EC%83%B7_01_000-020.png) | 1.1 MiB |
+| 스크린샷 | [무사청룡전\_KR\_v0.8.1\_01\_SFC\_261229\_스샷\_02\_020-040.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-becc977e/versions/v0.8.1/files/%EB%AC%B4%EC%82%AC%EC%B2%AD%EB%A3%A1%EC%A0%84_KR_v0.8.1_01_SFC_261229_%EC%8A%A4%EC%83%B7_02_020-040.png) | 1.8 MiB |
+| 스크린샷 | [무사청룡전\_KR\_v0.8.1\_01\_SFC\_261229\_스샷\_03\_040-060.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-becc977e/versions/v0.8.1/files/%EB%AC%B4%EC%82%AC%EC%B2%AD%EB%A3%A1%EC%A0%84_KR_v0.8.1_01_SFC_261229_%EC%8A%A4%EC%83%B7_03_040-060.png) | 1.5 MiB |
+| 스크린샷 | [무사청룡전\_KR\_v0.8.1\_01\_SFC\_261229\_스샷\_04\_060-080.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-becc977e/versions/v0.8.1/files/%EB%AC%B4%EC%82%AC%EC%B2%AD%EB%A3%A1%EC%A0%84_KR_v0.8.1_01_SFC_261229_%EC%8A%A4%EC%83%B7_04_060-080.png) | 1.6 MiB |
+| 스크린샷 | [무사청룡전\_KR\_v0.8.1\_01\_SFC\_261229\_스샷\_05\_080-100.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-becc977e/versions/v0.8.1/files/%EB%AC%B4%EC%82%AC%EC%B2%AD%EB%A3%A1%EC%A0%84_KR_v0.8.1_01_SFC_261229_%EC%8A%A4%EC%83%B7_05_080-100.png) | 998.7 KiB |
+| HTML 패처 | [무사청룡전\_KR\_v0.8.1\_01\_SFC\_261229\_패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-becc977e/versions/v0.8.1/files/%EB%AC%B4%EC%82%AC%EC%B2%AD%EB%A3%A1%EC%A0%84_KR_v0.8.1_01_SFC_261229_%ED%8C%A8%EC%B2%98.html) | 2.5 MiB |
 
 ### 스크린샷
 

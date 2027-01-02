@@ -1,7 +1,7 @@
 # 솔모나주
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** PCECD · **최신:** v0.8.1A
 
@@ -109,15 +109,15 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| HTML 패처 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 4.2 MiB |
-| 패치 | [(솔모나주 KR v0.8.1A\_13 R45에서) Sol Moonarge (Japan).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%20R45%EC%97%90%EC%84%9C%29%20Sol%20Moonarge%20%28Japan%29.xdelta) | 114.8 KiB |
-| 패치 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29.xdelta) | 1.8 MiB |
-| 스크린샷 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan) 스샷\_01\_000-020.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01_000-020.png) | 2.4 MiB |
-| 스크린샷 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan) 스샷\_02\_020-040.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02_020-040.png) | 3.0 MiB |
-| 스크린샷 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan) 스샷\_03\_040-060.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03_040-060.png) | 2.9 MiB |
-| 스크린샷 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan) 스샷\_04\_060-080.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04_060-080.png) | 3.8 MiB |
-| 스크린샷 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan) 스샷\_05\_080-100.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05_080-100.png) | 2.6 MiB |
-| 배포문서 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 3.2 KiB |
+| HTML 패처 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan) 패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 4.2 MiB |
+| 패치 | [(솔모나주 KR v0.8.1A\_13 R45에서) Sol Moonarge (Japan).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%20R45%EC%97%90%EC%84%9C%29%20Sol%20Moonarge%20%28Japan%29.xdelta) | 114.8 KiB |
+| 패치 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29.xdelta) | 1.8 MiB |
+| 스크린샷 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan) 스샷\_01\_000-020.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01_000-020.png) | 2.4 MiB |
+| 스크린샷 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan) 스샷\_02\_020-040.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02_020-040.png) | 3.0 MiB |
+| 스크린샷 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan) 스샷\_03\_040-060.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03_040-060.png) | 2.9 MiB |
+| 스크린샷 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan) 스샷\_04\_060-080.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04_060-080.png) | 3.8 MiB |
+| 스크린샷 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan) 스샷\_05\_080-100.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05_080-100.png) | 2.6 MiB |
+| 배포문서 | [(솔모나주 KR v0.8.1A\_13) Sol Moonarge (Japan) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1A/files/%28%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC%20KR%20v0.8.1A_13%29%20Sol%20Moonarge%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 3.2 KiB |
 
 ### 스크린샷
 
@@ -235,16 +235,16 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| HTML 패처 | [솔모나주\_KR\_v0.8.1\_12\_PCECD\_261229\_패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1/files/%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC_KR_v0.8.1_12_PCECD_261229_%ED%8C%A8%EC%B2%98.html) | 5.7 MiB |
-| 패치 | [솔모나주\_KR\_v0.8.1\_12\_PCECD\_261229\_R45에서.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1/files/%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC_KR_v0.8.1_12_PCECD_261229_R45%EC%97%90%EC%84%9C.xdelta) | 114.8 KiB |
-| 패치 | [솔모나주\_KR\_v0.8.1\_12\_PCECD\_261229.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1/files/%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC_KR_v0.8.1_12_PCECD_261229.xdelta) | 1.8 MiB |
-| 배포문서 | [솔모나주\_KR\_v0.8.1\_12\_PCECD\_261229\_배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1/files/%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC_KR_v0.8.1_12_PCECD_261229_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 5.2 KiB |
-| 스크린샷 | [솔모나주\_KR\_v0.8.1\_12\_PCECD\_261229\_스샷\_01\_000-020.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1/files/%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC_KR_v0.8.1_12_PCECD_261229_%EC%8A%A4%EC%83%B7_01_000-020.png) | 2.4 MiB |
-| 스크린샷 | [솔모나주\_KR\_v0.8.1\_12\_PCECD\_261229\_스샷\_02\_020-040.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1/files/%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC_KR_v0.8.1_12_PCECD_261229_%EC%8A%A4%EC%83%B7_02_020-040.png) | 3.0 MiB |
-| 스크린샷 | [솔모나주\_KR\_v0.8.1\_12\_PCECD\_261229\_스샷\_03\_040-060.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1/files/%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC_KR_v0.8.1_12_PCECD_261229_%EC%8A%A4%EC%83%B7_03_040-060.png) | 2.9 MiB |
-| 스크린샷 | [솔모나주\_KR\_v0.8.1\_12\_PCECD\_261229\_스샷\_04\_060-080.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1/files/%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC_KR_v0.8.1_12_PCECD_261229_%EC%8A%A4%EC%83%B7_04_060-080.png) | 3.8 MiB |
-| 스크린샷 | [솔모나주\_KR\_v0.8.1\_12\_PCECD\_261229\_스샷\_05\_080-100.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1/files/%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC_KR_v0.8.1_12_PCECD_261229_%EC%8A%A4%EC%83%B7_05_080-100.png) | 2.6 MiB |
-| HTML 패처 | [솔모나주\_KR\_v0.8.1\_12\_PCECD\_261229\_패처-2.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1/files/%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC_KR_v0.8.1_12_PCECD_261229_%ED%8C%A8%EC%B2%98-2.html) | 4.2 MiB |
+| HTML 패처 | [솔모나주\_KR\_v0.8.1\_12\_PCECD\_261229\_패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1/files/%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC_KR_v0.8.1_12_PCECD_261229_%ED%8C%A8%EC%B2%98.html) | 5.7 MiB |
+| 패치 | [솔모나주\_KR\_v0.8.1\_12\_PCECD\_261229\_R45에서.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1/files/%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC_KR_v0.8.1_12_PCECD_261229_R45%EC%97%90%EC%84%9C.xdelta) | 114.8 KiB |
+| 패치 | [솔모나주\_KR\_v0.8.1\_12\_PCECD\_261229.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1/files/%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC_KR_v0.8.1_12_PCECD_261229.xdelta) | 1.8 MiB |
+| 배포문서 | [솔모나주\_KR\_v0.8.1\_12\_PCECD\_261229\_배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1/files/%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC_KR_v0.8.1_12_PCECD_261229_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 5.2 KiB |
+| 스크린샷 | [솔모나주\_KR\_v0.8.1\_12\_PCECD\_261229\_스샷\_01\_000-020.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1/files/%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC_KR_v0.8.1_12_PCECD_261229_%EC%8A%A4%EC%83%B7_01_000-020.png) | 2.4 MiB |
+| 스크린샷 | [솔모나주\_KR\_v0.8.1\_12\_PCECD\_261229\_스샷\_02\_020-040.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1/files/%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC_KR_v0.8.1_12_PCECD_261229_%EC%8A%A4%EC%83%B7_02_020-040.png) | 3.0 MiB |
+| 스크린샷 | [솔모나주\_KR\_v0.8.1\_12\_PCECD\_261229\_스샷\_03\_040-060.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1/files/%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC_KR_v0.8.1_12_PCECD_261229_%EC%8A%A4%EC%83%B7_03_040-060.png) | 2.9 MiB |
+| 스크린샷 | [솔모나주\_KR\_v0.8.1\_12\_PCECD\_261229\_스샷\_04\_060-080.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1/files/%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC_KR_v0.8.1_12_PCECD_261229_%EC%8A%A4%EC%83%B7_04_060-080.png) | 3.8 MiB |
+| 스크린샷 | [솔모나주\_KR\_v0.8.1\_12\_PCECD\_261229\_스샷\_05\_080-100.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1/files/%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC_KR_v0.8.1_12_PCECD_261229_%EC%8A%A4%EC%83%B7_05_080-100.png) | 2.6 MiB |
+| HTML 패처 | [솔모나주\_KR\_v0.8.1\_12\_PCECD\_261229\_패처-2.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/pcecd-0dd30f3d/versions/v0.8.1/files/%EC%86%94%EB%AA%A8%EB%82%98%EC%A3%BC_KR_v0.8.1_12_PCECD_261229_%ED%8C%A8%EC%B2%98-2.html) | 4.2 MiB |
 
 ### 스크린샷
 

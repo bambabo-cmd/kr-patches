@@ -1,7 +1,7 @@
 # 컴뱃 초로 Q
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** GBA · **최신:** v0.8.2
 
@@ -116,14 +116,14 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| HTML 패처 | [컴뱃초로Q어드밴스대작전\_KR\_v0.8.2\_03\_GBA\_261230\_패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/gba-f8f80a06/versions/v0.8.2/files/%EC%BB%B4%EB%B1%83%EC%B4%88%EB%A1%9CQ%EC%96%B4%EB%93%9C%EB%B0%B4%EC%8A%A4%EB%8C%80%EC%9E%91%EC%A0%84_KR_v0.8.2_03_GBA_261230_%ED%8C%A8%EC%B2%98.html) | 2.6 MiB |
-| 배포문서 | [컴뱃초로Q어드밴스대작전\_KR\_v0.8.2\_03\_GBA\_261230\_배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/gba-f8f80a06/versions/v0.8.2/files/%EC%BB%B4%EB%B1%83%EC%B4%88%EB%A1%9CQ%EC%96%B4%EB%93%9C%EB%B0%B4%EC%8A%A4%EB%8C%80%EC%9E%91%EC%A0%84_KR_v0.8.2_03_GBA_261230_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 4.5 KiB |
-| 패치 | [컴뱃초로Q어드밴스대작전\_KR\_v0.8.2\_03\_GBA\_261230.xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/gba-f8f80a06/versions/v0.8.2/files/%EC%BB%B4%EB%B1%83%EC%B4%88%EB%A1%9CQ%EC%96%B4%EB%93%9C%EB%B0%B4%EC%8A%A4%EB%8C%80%EC%9E%91%EC%A0%84_KR_v0.8.2_03_GBA_261230.xdelta) | 340.9 KiB |
-| 스크린샷 | [컴뱃초로Q어드밴스대작전\_KR\_v0.8.2\_03\_GBA\_261230\_스샷\_01.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/gba-f8f80a06/versions/v0.8.2/files/%EC%BB%B4%EB%B1%83%EC%B4%88%EB%A1%9CQ%EC%96%B4%EB%93%9C%EB%B0%B4%EC%8A%A4%EB%8C%80%EC%9E%91%EC%A0%84_KR_v0.8.2_03_GBA_261230_%EC%8A%A4%EC%83%B7_01.png) | 636.1 KiB |
-| 스크린샷 | [컴뱃초로Q어드밴스대작전\_KR\_v0.8.2\_03\_GBA\_261230\_스샷\_02.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/gba-f8f80a06/versions/v0.8.2/files/%EC%BB%B4%EB%B1%83%EC%B4%88%EB%A1%9CQ%EC%96%B4%EB%93%9C%EB%B0%B4%EC%8A%A4%EB%8C%80%EC%9E%91%EC%A0%84_KR_v0.8.2_03_GBA_261230_%EC%8A%A4%EC%83%B7_02.png) | 737.4 KiB |
-| 스크린샷 | [컴뱃초로Q어드밴스대작전\_KR\_v0.8.2\_03\_GBA\_261230\_스샷\_03.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/gba-f8f80a06/versions/v0.8.2/files/%EC%BB%B4%EB%B1%83%EC%B4%88%EB%A1%9CQ%EC%96%B4%EB%93%9C%EB%B0%B4%EC%8A%A4%EB%8C%80%EC%9E%91%EC%A0%84_KR_v0.8.2_03_GBA_261230_%EC%8A%A4%EC%83%B7_03.png) | 763.8 KiB |
-| 스크린샷 | [컴뱃초로Q어드밴스대작전\_KR\_v0.8.2\_03\_GBA\_261230\_스샷\_04.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/gba-f8f80a06/versions/v0.8.2/files/%EC%BB%B4%EB%B1%83%EC%B4%88%EB%A1%9CQ%EC%96%B4%EB%93%9C%EB%B0%B4%EC%8A%A4%EB%8C%80%EC%9E%91%EC%A0%84_KR_v0.8.2_03_GBA_261230_%EC%8A%A4%EC%83%B7_04.png) | 837.3 KiB |
-| 스크린샷 | [컴뱃초로Q어드밴스대작전\_KR\_v0.8.2\_03\_GBA\_261230\_스샷\_05.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/gba-f8f80a06/versions/v0.8.2/files/%EC%BB%B4%EB%B1%83%EC%B4%88%EB%A1%9CQ%EC%96%B4%EB%93%9C%EB%B0%B4%EC%8A%A4%EB%8C%80%EC%9E%91%EC%A0%84_KR_v0.8.2_03_GBA_261230_%EC%8A%A4%EC%83%B7_05.png) | 725.6 KiB |
+| HTML 패처 | [컴뱃초로Q어드밴스대작전\_KR\_v0.8.2\_03\_GBA\_261230\_패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gba-f8f80a06/versions/v0.8.2/files/%EC%BB%B4%EB%B1%83%EC%B4%88%EB%A1%9CQ%EC%96%B4%EB%93%9C%EB%B0%B4%EC%8A%A4%EB%8C%80%EC%9E%91%EC%A0%84_KR_v0.8.2_03_GBA_261230_%ED%8C%A8%EC%B2%98.html) | 2.6 MiB |
+| 배포문서 | [컴뱃초로Q어드밴스대작전\_KR\_v0.8.2\_03\_GBA\_261230\_배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gba-f8f80a06/versions/v0.8.2/files/%EC%BB%B4%EB%B1%83%EC%B4%88%EB%A1%9CQ%EC%96%B4%EB%93%9C%EB%B0%B4%EC%8A%A4%EB%8C%80%EC%9E%91%EC%A0%84_KR_v0.8.2_03_GBA_261230_%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 4.5 KiB |
+| 패치 | [컴뱃초로Q어드밴스대작전\_KR\_v0.8.2\_03\_GBA\_261230.xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gba-f8f80a06/versions/v0.8.2/files/%EC%BB%B4%EB%B1%83%EC%B4%88%EB%A1%9CQ%EC%96%B4%EB%93%9C%EB%B0%B4%EC%8A%A4%EB%8C%80%EC%9E%91%EC%A0%84_KR_v0.8.2_03_GBA_261230.xdelta) | 340.9 KiB |
+| 스크린샷 | [컴뱃초로Q어드밴스대작전\_KR\_v0.8.2\_03\_GBA\_261230\_스샷\_01.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gba-f8f80a06/versions/v0.8.2/files/%EC%BB%B4%EB%B1%83%EC%B4%88%EB%A1%9CQ%EC%96%B4%EB%93%9C%EB%B0%B4%EC%8A%A4%EB%8C%80%EC%9E%91%EC%A0%84_KR_v0.8.2_03_GBA_261230_%EC%8A%A4%EC%83%B7_01.png) | 636.1 KiB |
+| 스크린샷 | [컴뱃초로Q어드밴스대작전\_KR\_v0.8.2\_03\_GBA\_261230\_스샷\_02.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gba-f8f80a06/versions/v0.8.2/files/%EC%BB%B4%EB%B1%83%EC%B4%88%EB%A1%9CQ%EC%96%B4%EB%93%9C%EB%B0%B4%EC%8A%A4%EB%8C%80%EC%9E%91%EC%A0%84_KR_v0.8.2_03_GBA_261230_%EC%8A%A4%EC%83%B7_02.png) | 737.4 KiB |
+| 스크린샷 | [컴뱃초로Q어드밴스대작전\_KR\_v0.8.2\_03\_GBA\_261230\_스샷\_03.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gba-f8f80a06/versions/v0.8.2/files/%EC%BB%B4%EB%B1%83%EC%B4%88%EB%A1%9CQ%EC%96%B4%EB%93%9C%EB%B0%B4%EC%8A%A4%EB%8C%80%EC%9E%91%EC%A0%84_KR_v0.8.2_03_GBA_261230_%EC%8A%A4%EC%83%B7_03.png) | 763.8 KiB |
+| 스크린샷 | [컴뱃초로Q어드밴스대작전\_KR\_v0.8.2\_03\_GBA\_261230\_스샷\_04.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gba-f8f80a06/versions/v0.8.2/files/%EC%BB%B4%EB%B1%83%EC%B4%88%EB%A1%9CQ%EC%96%B4%EB%93%9C%EB%B0%B4%EC%8A%A4%EB%8C%80%EC%9E%91%EC%A0%84_KR_v0.8.2_03_GBA_261230_%EC%8A%A4%EC%83%B7_04.png) | 837.3 KiB |
+| 스크린샷 | [컴뱃초로Q어드밴스대작전\_KR\_v0.8.2\_03\_GBA\_261230\_스샷\_05.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/gba-f8f80a06/versions/v0.8.2/files/%EC%BB%B4%EB%B1%83%EC%B4%88%EB%A1%9CQ%EC%96%B4%EB%93%9C%EB%B0%B4%EC%8A%A4%EB%8C%80%EC%9E%91%EC%A0%84_KR_v0.8.2_03_GBA_261230_%EC%8A%A4%EC%83%B7_05.png) | 725.6 KiB |
 
 ### 스크린샷
 

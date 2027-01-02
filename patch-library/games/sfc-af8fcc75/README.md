@@ -1,7 +1,7 @@
 # 라플라스의 마
 
 > **검수 제보 안내**  
-> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://grenholic.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
 
 **기종:** SFC · **최신:** v0.9A
 
@@ -97,14 +97,14 @@
 
 | 종류 | 파일 | 크기 |
 | --- | --- | --- |
-| 패치 | [(라플라스의 마 KR v0.9A\_01) Laplace no Ma (Japan).xdelta](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-af8fcc75/versions/v0.9A/files/%28%EB%9D%BC%ED%94%8C%EB%9D%BC%EC%8A%A4%EC%9D%98%20%EB%A7%88%20KR%20v0.9A_01%29%20Laplace%20no%20Ma%20%28Japan%29.xdelta) | 311.7 KiB |
-| HTML 패처 | [(라플라스의 마 KR v0.9A\_01) Laplace no Ma (Japan) 패처.html](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-af8fcc75/versions/v0.9A/files/%28%EB%9D%BC%ED%94%8C%EB%9D%BC%EC%8A%A4%EC%9D%98%20%EB%A7%88%20KR%20v0.9A_01%29%20Laplace%20no%20Ma%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 2.6 MiB |
-| 배포문서 | [(라플라스의 마 KR v0.9A\_01) Laplace no Ma (Japan) 배포문서.txt](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-af8fcc75/versions/v0.9A/files/%28%EB%9D%BC%ED%94%8C%EB%9D%BC%EC%8A%A4%EC%9D%98%20%EB%A7%88%20KR%20v0.9A_01%29%20Laplace%20no%20Ma%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 1.5 KiB |
-| 스크린샷 | [(라플라스의 마 KR v0.9A\_01) Laplace no Ma (Japan) 스샷\_01\_출처v0.9.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-af8fcc75/versions/v0.9A/files/%28%EB%9D%BC%ED%94%8C%EB%9D%BC%EC%8A%A4%EC%9D%98%20%EB%A7%88%20KR%20v0.9A_01%29%20Laplace%20no%20Ma%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01_%EC%B6%9C%EC%B2%98v0.9.png) | 3.7 MiB |
-| 스크린샷 | [(라플라스의 마 KR v0.9A\_01) Laplace no Ma (Japan) 스샷\_02\_출처v0.9.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-af8fcc75/versions/v0.9A/files/%28%EB%9D%BC%ED%94%8C%EB%9D%BC%EC%8A%A4%EC%9D%98%20%EB%A7%88%20KR%20v0.9A_01%29%20Laplace%20no%20Ma%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02_%EC%B6%9C%EC%B2%98v0.9.png) | 4.6 MiB |
-| 스크린샷 | [(라플라스의 마 KR v0.9A\_01) Laplace no Ma (Japan) 스샷\_03\_출처v0.9.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-af8fcc75/versions/v0.9A/files/%28%EB%9D%BC%ED%94%8C%EB%9D%BC%EC%8A%A4%EC%9D%98%20%EB%A7%88%20KR%20v0.9A_01%29%20Laplace%20no%20Ma%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03_%EC%B6%9C%EC%B2%98v0.9.png) | 4.5 MiB |
-| 스크린샷 | [(라플라스의 마 KR v0.9A\_01) Laplace no Ma (Japan) 스샷\_04\_출처v0.9.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-af8fcc75/versions/v0.9A/files/%28%EB%9D%BC%ED%94%8C%EB%9D%BC%EC%8A%A4%EC%9D%98%20%EB%A7%88%20KR%20v0.9A_01%29%20Laplace%20no%20Ma%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04_%EC%B6%9C%EC%B2%98v0.9.png) | 4.4 MiB |
-| 스크린샷 | [(라플라스의 마 KR v0.9A\_01) Laplace no Ma (Japan) 스샷\_05\_출처v0.9.png](https://github.com/bambabo-cmd/kr-patches/raw/refs/heads/main/patch-library/games/sfc-af8fcc75/versions/v0.9A/files/%28%EB%9D%BC%ED%94%8C%EB%9D%BC%EC%8A%A4%EC%9D%98%20%EB%A7%88%20KR%20v0.9A_01%29%20Laplace%20no%20Ma%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05_%EC%B6%9C%EC%B2%98v0.9.png) | 3.7 MiB |
+| 패치 | [(라플라스의 마 KR v0.9A\_01) Laplace no Ma (Japan).xdelta](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-af8fcc75/versions/v0.9A/files/%28%EB%9D%BC%ED%94%8C%EB%9D%BC%EC%8A%A4%EC%9D%98%20%EB%A7%88%20KR%20v0.9A_01%29%20Laplace%20no%20Ma%20%28Japan%29.xdelta) | 311.7 KiB |
+| HTML 패처 | [(라플라스의 마 KR v0.9A\_01) Laplace no Ma (Japan) 패처.html](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-af8fcc75/versions/v0.9A/files/%28%EB%9D%BC%ED%94%8C%EB%9D%BC%EC%8A%A4%EC%9D%98%20%EB%A7%88%20KR%20v0.9A_01%29%20Laplace%20no%20Ma%20%28Japan%29%20%ED%8C%A8%EC%B2%98.html) | 2.6 MiB |
+| 배포문서 | [(라플라스의 마 KR v0.9A\_01) Laplace no Ma (Japan) 배포문서.txt](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-af8fcc75/versions/v0.9A/files/%28%EB%9D%BC%ED%94%8C%EB%9D%BC%EC%8A%A4%EC%9D%98%20%EB%A7%88%20KR%20v0.9A_01%29%20Laplace%20no%20Ma%20%28Japan%29%20%EB%B0%B0%ED%8F%AC%EB%AC%B8%EC%84%9C.txt) | 1.5 KiB |
+| 스크린샷 | [(라플라스의 마 KR v0.9A\_01) Laplace no Ma (Japan) 스샷\_01\_출처v0.9.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-af8fcc75/versions/v0.9A/files/%28%EB%9D%BC%ED%94%8C%EB%9D%BC%EC%8A%A4%EC%9D%98%20%EB%A7%88%20KR%20v0.9A_01%29%20Laplace%20no%20Ma%20%28Japan%29%20%EC%8A%A4%EC%83%B7_01_%EC%B6%9C%EC%B2%98v0.9.png) | 3.7 MiB |
+| 스크린샷 | [(라플라스의 마 KR v0.9A\_01) Laplace no Ma (Japan) 스샷\_02\_출처v0.9.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-af8fcc75/versions/v0.9A/files/%28%EB%9D%BC%ED%94%8C%EB%9D%BC%EC%8A%A4%EC%9D%98%20%EB%A7%88%20KR%20v0.9A_01%29%20Laplace%20no%20Ma%20%28Japan%29%20%EC%8A%A4%EC%83%B7_02_%EC%B6%9C%EC%B2%98v0.9.png) | 4.6 MiB |
+| 스크린샷 | [(라플라스의 마 KR v0.9A\_01) Laplace no Ma (Japan) 스샷\_03\_출처v0.9.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-af8fcc75/versions/v0.9A/files/%28%EB%9D%BC%ED%94%8C%EB%9D%BC%EC%8A%A4%EC%9D%98%20%EB%A7%88%20KR%20v0.9A_01%29%20Laplace%20no%20Ma%20%28Japan%29%20%EC%8A%A4%EC%83%B7_03_%EC%B6%9C%EC%B2%98v0.9.png) | 4.5 MiB |
+| 스크린샷 | [(라플라스의 마 KR v0.9A\_01) Laplace no Ma (Japan) 스샷\_04\_출처v0.9.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-af8fcc75/versions/v0.9A/files/%28%EB%9D%BC%ED%94%8C%EB%9D%BC%EC%8A%A4%EC%9D%98%20%EB%A7%88%20KR%20v0.9A_01%29%20Laplace%20no%20Ma%20%28Japan%29%20%EC%8A%A4%EC%83%B7_04_%EC%B6%9C%EC%B2%98v0.9.png) | 4.4 MiB |
+| 스크린샷 | [(라플라스의 마 KR v0.9A\_01) Laplace no Ma (Japan) 스샷\_05\_출처v0.9.png](https://github.com/grenholic/kr-patches/raw/refs/heads/main/patch-library/games/sfc-af8fcc75/versions/v0.9A/files/%28%EB%9D%BC%ED%94%8C%EB%9D%BC%EC%8A%A4%EC%9D%98%20%EB%A7%88%20KR%20v0.9A_01%29%20Laplace%20no%20Ma%20%28Japan%29%20%EC%8A%A4%EC%83%B7_05_%EC%B6%9C%EC%B2%98v0.9.png) | 3.7 MiB |
 
 ### 스크린샷
 
