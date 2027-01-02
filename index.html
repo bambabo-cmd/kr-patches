@@ -91,9 +91,10 @@ function names(x,v){let ko='',en='';
   const region=/\(.*(Japan)/.test(en)?'일본판':/\((USA)/.test(en)?'미국판':/\((Europe)/.test(en)?'유럽판':/\((World)/.test(en)?'전 세계 공통판':'';
   const enShow=en.replace(/\s*\([^)]*\)/g,'').replace(/^(.+?), (The|Der|A)\b(.*)$/,'$2 $1$3').trim();
   return{title,en,enShow,region}}
-function prep(x){const vs=list(x.versions),v=vs.find(v=>v.version===x.latestVersion)||vs[0]||{files:[]},up=Date.parse(v.createdAt||x.updatedAt)||0;
+function prep(x){const vs=list(x.versions),v=vs.filter(v=>v.version===x.latestVersion).sort((a,b)=>(b.revision||1)-(a.revision||1))[0]||vs[0]||{files:[]},up=Date.parse(v.createdAt||x.updatedAt)||0;
   const day=v=>/^\d{4}-\d\d-\d\d/.test(v?.date)?v.date.slice(0,10).replaceAll('-','.'):/^\d{4}-\d\d-\d\d/.test(v?.createdAt)?v.createdAt.slice(0,10).replaceAll('-','.'):'',all=list(x.versions),days=all.map(day),ds=days.filter(Boolean).sort(),h=HIST[x.id];
-  const made=h?[h[0],ds[0]||h[0]].sort()[0]:ds[0]||'',sure=h?!!h[1]:all.some(v=>/^(0\.8|1\.0)$/.test(v.version)),n=h?h[2]+days.filter(d=>d>HDAY).length:all.length;
+  const made=h?[h[0],ds[0]||h[0]].sort()[0]:ds[0]||'',sure=h?!!h[1]:all.some(v=>/^(0\.8|1\.0)$/.test(v.version)),fst={};all.forEach((v,i)=>{const k=String(v.version),d=days[i];if(!(k in fst)||d&&d<fst[k])fst[k]=d});
+  const n=h?h[2]+Object.values(fst).filter(d=>d>HDAY).length:Object.keys(fst).length; // 같은 판을 다시 올린 것(revision 2, 3)은 한 번으로 센다
   return{...x,v,...names(x,v),made,sure,n,upAt:up,up:up?new Date(up+324e5).toISOString().slice(0,10).replaceAll('-','.'):''}}
 
 // 표지: 직접 넣은 것 → 만들어 둔 것 → 이름으로 찾기 → 스크린샷 → 글자
