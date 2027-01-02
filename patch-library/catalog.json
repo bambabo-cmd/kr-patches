@@ -5782,6 +5782,11 @@
       "updatedAt": "2027-01-02T08:57:47.585Z"
     },
     {
+      "intro": "에스트폴리스 전기 II는 네버랜드 컴퍼니가 만들고 타이토가 1995년에 낸 슈퍼패미컴용 RPG입니다. 몬스터 사냥꾼 막심이 여러 동료와 만나 사광신에 맞서는 이야기입니다.",
+      "year": "1995",
+      "maker": "Neverland",
+      "genre": "RPG",
+      "infoSource": "https://ko.wikipedia.org/wiki/%EC%97%90%EC%8A%A4%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%8A%A4_%EC%A0%84%EA%B8%B0_II",
       "id": "sfc-e49bc856",
       "title": "에스트폴리스 전기2",
       "platform": "SFC",
@@ -5790,18 +5795,9 @@
         "Lufia II: Rise of the Sinistrals",
         "エストポリス伝記II"
       ],
-      "latestVersion": "0.9.9A",
-      "updatedAt": "2027-01-02T08:58:25.489Z",
       "versions": [
         {
           "version": "0.9.9A",
-          "revisionId": "v0.9.9A",
-          "revision": 1,
-          "date": "2027-01-02",
-          "path": "patch-library/games/sfc-e49bc856/versions/v0.9.9A",
-          "description": "",
-          "notes": "이전 버전 스크린샷 · 1번 v0.9.9, 2번 v0.9.9, 3번 v0.9.9, 4번 v0.9.9, 5번 v0.9.9\n\n[패치별 적용 대상]\nfiles/(에스트폴리스 전기 2 KR v0.9.9A_240) Estpolis Denki II (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(에스트폴리스 전기 2 KR v0.9.9A_240) Estpolis Denki II (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  에스트폴리스 전기 II\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  v0.9.9A\n\n원본롬 정보(일본어)\n용량   : 2,621,440 바이트 (2.50 MB)\nMD5    : 18567D21DF6A95A7B52029D250BAC721\nCRC32  : D9665BBC\n\n내용 :\n에스트폴리스 전기 II는 네버랜드 컴퍼니가 만들고 타이토가 1995년에 낸 슈퍼패미컴용 RPG입니다. 몬스터 사냥꾼 막심이 여러 동료와 만나 사광신에 맞서는 이야기입니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 치트 설정에서 인카운터, 경험치와 돈 배수, 전투 회복, 한방 격파, 방어력 30배를 정하고, 저장하기와 던전 즉시 탈출을 쓸 수 있습니다.\n\n편의기능 메뉴 화면에서 SELECT+START\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.9.9A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.9A_270102\n- 메뉴에서 편의기능을 닫으면 메뉴 글자가 아래로 밀려 나오던 것과, 메뉴를 열고 넘길 때 화면 맨 위가 순간 검게 번쩍이던 것을 고쳤습니다.\n\nv0.9.9_270102\n- 방어력 30배를 켜도 독에 걸리고 독 피해를 받던 오류 수정 (이제 피해와 상태이상을 받지 않음)\n- START+Y 회복이 전투 중과 월드맵에서도 되고 상태이상도 함께 풀리도록 수정\n- 이어하기 확인창에 질문이 비어 나오던 오류 수정\n- 전투 아이템 목록의 개수와 쪽 번호가 깨지던 오류 수정\n- 상점에서 물건을 산 뒤 개수 옆 글자가 바뀌던 오류 수정\n- 마법 가게의 \"누가 착용하오?\"를 \"누가 배우지?\"로 수정\n- 엔딩 기록 화면 2장의 줄 맞춤 수정\n\nvWIP238_261015\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
-          "createdAt": "2027-01-02T08:58:25.489Z",
           "files": [
             {
               "name": "(에스트폴리스 전기 2 KR v0.9.9A_240) Estpolis Denki II (Japan).xdelta",
@@ -5893,17 +5889,142 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.9.9A",
+          "date": "2027-01-02",
+          "path": "patch-library/games/sfc-e49bc856/versions/v0.9.9A",
+          "description": "",
+          "createdAt": "2027-01-02T08:58:25.489Z",
+          "revision": 1,
           "serial": 240,
+          "notes": "이전 버전 스크린샷 · 1번 v0.9.9, 2번 v0.9.9, 3번 v0.9.9, 4번 v0.9.9, 5번 v0.9.9\n\n[패치별 적용 대상]\nfiles/(에스트폴리스 전기 2 KR v0.9.9A_240) Estpolis Denki II (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(에스트폴리스 전기 2 KR v0.9.9A_240) Estpolis Denki II (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  에스트폴리스 전기 II\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  v0.9.9A\n\n원본롬 정보(일본어)\n용량   : 2,621,440 바이트 (2.50 MB)\nMD5    : 18567D21DF6A95A7B52029D250BAC721\nCRC32  : D9665BBC\n\n내용 :\n에스트폴리스 전기 II는 네버랜드 컴퍼니가 만들고 타이토가 1995년에 낸 슈퍼패미컴용 RPG입니다. 몬스터 사냥꾼 막심이 여러 동료와 만나 사광신에 맞서는 이야기입니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 치트 설정에서 인카운터, 경험치와 돈 배수, 전투 회복, 한방 격파, 방어력 30배를 정하고, 저장하기와 던전 즉시 탈출을 쓸 수 있습니다.\n\n편의기능 메뉴 화면에서 SELECT+START\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.9.9A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.9A_270102\n- 메뉴에서 편의기능을 닫으면 메뉴 글자가 아래로 밀려 나오던 것과, 메뉴를 열고 넘길 때 화면 맨 위가 순간 검게 번쩍이던 것을 고쳤습니다.\n\nv0.9.9_270102\n- 방어력 30배를 켜도 독에 걸리고 독 피해를 받던 오류 수정 (이제 피해와 상태이상을 받지 않음)\n- START+Y 회복이 전투 중과 월드맵에서도 되고 상태이상도 함께 풀리도록 수정\n- 이어하기 확인창에 질문이 비어 나오던 오류 수정\n- 전투 아이템 목록의 개수와 쪽 번호가 깨지던 오류 수정\n- 상점에서 물건을 산 뒤 개수 옆 글자가 바뀌던 오류 수정\n- 마법 가게의 \"누가 착용하오?\"를 \"누가 배우지?\"로 수정\n- 엔딩 기록 화면 2장의 줄 맞춤 수정\n\nvWIP238_261015\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
           "fingerprint": "29719b9cf8393065f938de086018a630c68b49e590afbe210569d183292bcf50"
         }
       ],
-      "intro": "에스트폴리스 전기 II는 네버랜드 컴퍼니가 만들고 타이토가 1995년에 낸 슈퍼패미컴용 RPG입니다. 몬스터 사냥꾼 막심이 여러 동료와 만나 사광신에 맞서는 이야기입니다.",
-      "year": "1995",
-      "maker": "Neverland",
+      "latestVersion": "0.9.9A",
+      "updatedAt": "2027-01-02T08:58:25.489Z"
+    },
+    {
+      "id": "sfc-af8fcc75",
+      "title": "라플라스의 마",
+      "platform": "SFC",
+      "aliases": [
+        "Laplace no Ma",
+        "ラプラスの魔 (コンピュータゲーム)"
+      ],
+      "latestVersion": "0.9A",
+      "updatedAt": "2027-01-02T08:58:58.217Z",
+      "versions": [
+        {
+          "version": "0.9A",
+          "revisionId": "v0.9A",
+          "revision": 1,
+          "date": "2027-01-02",
+          "path": "patch-library/games/sfc-af8fcc75/versions/v0.9A",
+          "description": "",
+          "notes": "이전 버전 스크린샷 · 1번 v0.9, 2번 v0.9, 3번 v0.9, 4번 v0.9, 5번 v0.9\n\n[패치별 적용 대상]\nfiles/(라플라스의 마 KR v0.9A_01) Laplace no Ma (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(라플라스의 마 KR v0.9A_01) Laplace no Ma (Japan) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  라플라스의 마\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  0.9A\n\n원본롬 정보(일본어)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : 3593DF92FBA7BEDBB68F22F61F081D55\nCRC32  : 49C4CC15\n\n내용 :\n라플라스의 마는 빅 토카이가 1995년에 낸 슈퍼패미컴용 공포 RPG입니다. 1920년대 미국의 유령 저택을 탐정, 영매, 기자 들이 조사합니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- START+X를 누르면 적의 포인트가 1이 됩니다.\n- L+R로 큰 지도를 엽니다.\n\n편의기능 SELECT+START\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.9A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9A_270102\n- 걷다가 멈추면 지도 창이 뜨면서 화면 위쪽 절반이 순간 검게 번쩍이던 것을 고쳤습니다.\n\nv0.9_261009\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
+          "createdAt": "2027-01-02T08:58:58.217Z",
+          "files": [
+            {
+              "name": "(라플라스의 마 KR v0.9A_01) Laplace no Ma (Japan).xdelta",
+              "path": "patch-library/games/sfc-af8fcc75/versions/v0.9A/files/(라플라스의 마 KR v0.9A_01) Laplace no Ma (Japan).xdelta",
+              "size": 319207,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(라플라스의 마 KR v0.9A_01) Laplace no Ma (Japan) 패처.html",
+              "path": "patch-library/games/sfc-af8fcc75/versions/v0.9A/files/(라플라스의 마 KR v0.9A_01) Laplace no Ma (Japan) 패처.html",
+              "size": 2725754,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(라플라스의 마 KR v0.9A_01) Laplace no Ma (Japan)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(라플라스의 마 KR v0.9A_01) Laplace no Ma (Japan) 배포문서.txt",
+              "path": "patch-library/games/sfc-af8fcc75/versions/v0.9A/files/(라플라스의 마 KR v0.9A_01) Laplace no Ma (Japan) 배포문서.txt",
+              "size": 1544,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  라플라스의 마\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  RPG\n패치버전 :  0.9A\n\n원본롬 정보(일본어)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : 3593DF92FBA7BEDBB68F22F61F081D55\nCRC32  : 49C4CC15\n\n내용 :\n라플라스의 마는 빅 토카이가 1995년에 낸 슈퍼패미컴용 공포 RPG입니다. 1920년대 미국의 유령 저택을 탐정, 영매, 기자 들이 조사합니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- START+X를 누르면 적의 포인트가 1이 됩니다.\n- L+R로 큰 지도를 엽니다.\n\n편의기능 SELECT+START\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.9A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9A_270102\n- 걷다가 멈추면 지도 창이 뜨면서 화면 위쪽 절반이 순간 검게 번쩍이던 것을 고쳤습니다.\n\nv0.9_261009\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.\n"
+            },
+            {
+              "name": "(라플라스의 마 KR v0.9A_01) Laplace no Ma (Japan) 전후비교.png",
+              "path": "patch-library/games/sfc-af8fcc75/versions/v0.9A/files/(라플라스의 마 KR v0.9A_01) Laplace no Ma (Japan) 전후비교.png",
+              "size": 41923,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(라플라스의 마 KR v0.9A_01) Laplace no Ma (Japan) 전후비교.gif",
+              "path": "patch-library/games/sfc-af8fcc75/versions/v0.9A/files/(라플라스의 마 KR v0.9A_01) Laplace no Ma (Japan) 전후비교.gif",
+              "size": 398997,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(라플라스의 마 KR v0.9A_01) Laplace no Ma (Japan) 스샷_01_출처v0.9.png",
+              "path": "patch-library/games/sfc-af8fcc75/versions/v0.9A/files/(라플라스의 마 KR v0.9A_01) Laplace no Ma (Japan) 스샷_01_출처v0.9.png",
+              "size": 3883747,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "(라플라스의 마 KR v0.9A_01) Laplace no Ma (Japan) 스샷_02_출처v0.9.png",
+              "path": "patch-library/games/sfc-af8fcc75/versions/v0.9A/files/(라플라스의 마 KR v0.9A_01) Laplace no Ma (Japan) 스샷_02_출처v0.9.png",
+              "size": 4773389,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(라플라스의 마 KR v0.9A_01) Laplace no Ma (Japan) 스샷_03_출처v0.9.png",
+              "path": "patch-library/games/sfc-af8fcc75/versions/v0.9A/files/(라플라스의 마 KR v0.9A_01) Laplace no Ma (Japan) 스샷_03_출처v0.9.png",
+              "size": 4680918,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(라플라스의 마 KR v0.9A_01) Laplace no Ma (Japan) 스샷_04_출처v0.9.png",
+              "path": "patch-library/games/sfc-af8fcc75/versions/v0.9A/files/(라플라스의 마 KR v0.9A_01) Laplace no Ma (Japan) 스샷_04_출처v0.9.png",
+              "size": 4569633,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(라플라스의 마 KR v0.9A_01) Laplace no Ma (Japan) 스샷_05_출처v0.9.png",
+              "path": "patch-library/games/sfc-af8fcc75/versions/v0.9A/files/(라플라스의 마 KR v0.9A_01) Laplace no Ma (Japan) 스샷_05_출처v0.9.png",
+              "size": 3869593,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/sfc-af8fcc75/versions/v0.9A/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/sfc-af8fcc75/versions/v0.9A/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/sfc-af8fcc75/versions/v0.9A/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 1,
+          "fingerprint": "9062a81b97a36b743816967d0709b874473b25fe853ed62d5ac29a124324f8d6"
+        }
+      ],
+      "intro": "라플라스의 마는 빅 토카이가 1995년에 낸 슈퍼패미컴용 공포 RPG입니다. 1920년대 미국의 유령 저택을 탐정, 영매, 기자 들이 조사합니다.",
+      "year": "1993",
+      "maker": "Group SNE",
       "genre": "RPG",
-      "infoSource": "https://ko.wikipedia.org/wiki/%EC%97%90%EC%8A%A4%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%8A%A4_%EC%A0%84%EA%B8%B0_II"
+      "infoSource": "https://www.wikidata.org/wiki/Q6488257"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T08:58:25.489Z"
+  "updatedAt": "2027-01-02T08:58:58.217Z"
 }
