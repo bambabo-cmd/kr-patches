@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 153개 · 배포 170개**
+**작품 154개 · 배포 171개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -137,6 +137,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | SFC | [은하전국군웅전 래이](games/sfc-d2dbd933/README.md) | v0.8.3A | 2026-12-29 |
 | SFC | [인디아나존스](games/sfc-a120a13a/README.md) | v1.0 | 2026-11-28 |
 | SFC | [전일본 프로레슬링](games/sfc-eabb7943/README.md) | v1.0 | 2026-11-01 |
+| SFC | [정글워즈2](games/sfc-e9b17b5d/README.md) | v0.8.1 | 2026-12-29 |
 | SFC | [쥬라기공원](games/sfc-976d6835/README.md) | v1.0 | 2026-11-28 |
 | SFC | [지금 용사모집중 한그릇 더](games/sfc-8718cc68/README.md) | v0.8.1B | 2027-01-02 |
 | SFC | [천외마경 제로](games/sfc-3b4dcc7f/README.md) | v0.8.8 | 2026-12-29 |
