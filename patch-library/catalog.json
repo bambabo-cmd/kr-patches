@@ -12926,13 +12926,6 @@
       "versions": [
         {
           "version": "0.9.14A",
-          "revisionId": "v0.9.14A",
-          "revision": 1,
-          "date": "2027-01-02",
-          "path": "patch-library/games/nds-46624772/versions/v0.9.14A",
-          "description": "",
-          "notes": "이전 버전 스크린샷 · 1번 v0.9.14, 2번 v0.9.14, 3번 v0.9.14, 4번 v0.9.14, 5번 v0.9.14\n\n[패치별 적용 대상]\nfiles/(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es).xdelta   →   일반판(파일명 기준)\nfiles/(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  스커지 하이브\n제작자 :  동글이아빠\n플랫폼 :  NDS\n장르 :  액션\n패치버전 :  0.9.14A\n\n원본롬 정보(북미판)\n용량   : 16,777,216 바이트 (16.00 MB)\nMD5    : 1715A66B342D03315E0904B22756BCA3\nCRC32  : F677306F\n\n내용 :\n스커지 하이브는 오비털 미디어가 2006년에 낸 액션 게임입니다. 현상금 사냥꾼 젠오사 아르마가 외계 생명체에 점령된 연구소를 탐험합니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 치트 메뉴에서 데미지 감소, 공격력 강화, 경험치 배수, 회복 횟수 제한 없음, 다중 사격을 정합니다.\n\n편의기능 SELECT+START\n\n\n__________________________________________________________\n\nv0.9.14A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.14A_270102\n- 치트 메뉴를 열 때 아래 화면에 깨진 그림이, 닫을 때 하얀 화면이 잠깐 비치던 것을 고쳤습니다.\n- 일시정지가 열리는 도중 START를 다시 누르면 게임이 멈추던 것을 고쳤습니다.\n\nv0.9.14_261011\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
-          "createdAt": "2027-01-02T12:53:23.605Z",
           "files": [
             {
               "name": "(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es).xdelta",
@@ -13031,7 +13024,14 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.9.14A",
+          "date": "2027-01-02",
+          "path": "patch-library/games/nds-46624772/versions/v0.9.14A",
+          "description": "",
+          "createdAt": "2027-01-02T12:53:23.605Z",
+          "revision": 1,
           "serial": 26,
+          "notes": "이전 버전 스크린샷 · 1번 v0.9.14, 2번 v0.9.14, 3번 v0.9.14, 4번 v0.9.14, 5번 v0.9.14\n\n[패치별 적용 대상]\nfiles/(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es).xdelta   →   일반판(파일명 기준)\nfiles/(스커지 하이브 KR v0.9.14A_26) Scurge - Hive (USA) (En,Fr,Es) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  스커지 하이브\n제작자 :  동글이아빠\n플랫폼 :  NDS\n장르 :  액션\n패치버전 :  0.9.14A\n\n원본롬 정보(북미판)\n용량   : 16,777,216 바이트 (16.00 MB)\nMD5    : 1715A66B342D03315E0904B22756BCA3\nCRC32  : F677306F\n\n내용 :\n스커지 하이브는 오비털 미디어가 2006년에 낸 액션 게임입니다. 현상금 사냥꾼 젠오사 아르마가 외계 생명체에 점령된 연구소를 탐험합니다.\n\n달라진 점\n- 대사, 메뉴, 이름을 한글로 바꿨습니다.\n- 치트 메뉴에서 데미지 감소, 공격력 강화, 경험치 배수, 회복 횟수 제한 없음, 다중 사격을 정합니다.\n\n편의기능 SELECT+START\n\n\n__________________________________________________________\n\nv0.9.14A_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.14A_270102\n- 치트 메뉴를 열 때 아래 화면에 깨진 그림이, 닫을 때 하얀 화면이 잠깐 비치던 것을 고쳤습니다.\n- 일시정지가 열리는 도중 START를 다시 누르면 게임이 멈추던 것을 고쳤습니다.\n\nv0.9.14_261011\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
           "fingerprint": "ac5568005929ad3d7e1171f91ad0280ee73d7716471cac5f1098f5c6fecbd53f"
         },
         {
@@ -14112,6 +14112,162 @@
       "aliases": [],
       "versions": [
         {
+          "version": "0.9.5",
+          "revisionId": "v0.9.5",
+          "revision": 1,
+          "date": "2027-01-02",
+          "path": "patch-library/games/gbc-03bf937c/versions/v0.9.5",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan).xdelta   →   일반판(파일명 기준)\nfiles/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 패처.html   →   일반판(파일명 기준)\nfiles/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan)-2.xdelta   →   일반판(파일명 기준)\nfiles/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 패처-2.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  천지를 먹다 DX\n제작자 :  동글이아빠\n플랫폼 :  GBC\n장르 :  RPG\n패치버전 :  0.9.5\n\n원본롬 정보(일본어)\n용량   : 262,144 바이트 (0.25 MB)\nMD5    : 8C69230B2E8BBE15CEE83E89A7CB19DC\nCRC32  : A9018354\n\n내용 :\n게임보이 컬러용 DX판입니다. 천지를 먹다는 캡콤이 1994년에 낸 게임보이용 RPG입니다. 모토미야 히로시의 만화를 바탕으로 유비 일행이 되어 삼국지의 세계를 여행합니다.\n\n달라진 점\n- 대사, 메뉴, 지도와 타이틀 로고를 한글로 바꿨습니다.\n- 편의기능에서 경험치 배수, 공격력 배수, 전투 후 회복, 적 출현을 정합니다.\n- 흑백이던 화면에 게임보이 컬러용 색을 입혔습니다.\n\n편의기능 SELECT+START\n즉시 회복 START+A\n\n\n__________________________________________________________\n\nv0.9.5_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.5_270102\n- 병사전투 화면 위쪽에 \"군삭 / 무갑\"이라는 깨진 글자가 나오던 문제를 고쳤습니다.\n- 무장 메뉴, 무장 정보 2쪽, 전투 방어 대사에서 일본어가 잠깐 비치던 문제를 고쳤습니다.\n- SELECT를 먼저 누르고 곧바로 START를 눌러도 편의 설정이 열립니다.\n- 장수 이름 9개(이감, 마완, 송헌, 조진, 공지, 장위, 종요, 종진, 전종)를 바로잡았습니다.\n- 전투 메뉴의 \"대기\"를 실제 기능에 맞게 \"상태 보기\"로 바꾸고, 도주 문구와 대사 2곳을 고쳤습니다.\n\nv0.9.4_261109\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
+          "createdAt": "2027-01-02T12:54:36.520Z",
+          "files": [
+            {
+              "name": "(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan).xdelta",
+              "path": "patch-library/games/gbc-03bf937c/versions/v0.9.5/files/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan).xdelta",
+              "size": 212894,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 패처.html",
+              "path": "patch-library/games/gbc-03bf937c/versions/v0.9.5/files/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 패처.html",
+              "size": 2583990,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 배포문서.txt",
+              "path": "patch-library/games/gbc-03bf937c/versions/v0.9.5/files/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 배포문서.txt",
+              "size": 2152,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  천지를 먹다 DX\n제작자 :  동글이아빠\n플랫폼 :  GBC\n장르 :  RPG\n패치버전 :  0.9.5\n\n원본롬 정보(일본어)\n용량   : 262,144 바이트 (0.25 MB)\nMD5    : 8C69230B2E8BBE15CEE83E89A7CB19DC\nCRC32  : A9018354\n\n내용 :\n게임보이 컬러용 DX판입니다. 천지를 먹다는 캡콤이 1994년에 낸 게임보이용 RPG입니다. 모토미야 히로시의 만화를 바탕으로 유비 일행이 되어 삼국지의 세계를 여행합니다.\n\n달라진 점\n- 대사, 메뉴, 지도와 타이틀 로고를 한글로 바꿨습니다.\n- 편의기능에서 경험치 배수, 공격력 배수, 전투 후 회복, 적 출현을 정합니다.\n- 흑백이던 화면에 게임보이 컬러용 색을 입혔습니다.\n\n편의기능 SELECT+START\n즉시 회복 START+A\n\n\n__________________________________________________________\n\nv0.9.5_270102\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.5_270102\n- 병사전투 화면 위쪽에 \"군삭 / 무갑\"이라는 깨진 글자가 나오던 문제를 고쳤습니다.\n- 무장 메뉴, 무장 정보 2쪽, 전투 방어 대사에서 일본어가 잠깐 비치던 문제를 고쳤습니다.\n- SELECT를 먼저 누르고 곧바로 START를 눌러도 편의 설정이 열립니다.\n- 장수 이름 9개(이감, 마완, 송헌, 조진, 공지, 장위, 종요, 종진, 전종)를 바로잡았습니다.\n- 전투 메뉴의 \"대기\"를 실제 기능에 맞게 \"상태 보기\"로 바꾸고, 도주 문구와 대사 2곳을 고쳤습니다.\n\nv0.9.4_261109\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.\n"
+            },
+            {
+              "name": "(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 전후비교.png",
+              "path": "patch-library/games/gbc-03bf937c/versions/v0.9.5/files/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 전후비교.png",
+              "size": 50142,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 전후비교.gif",
+              "path": "patch-library/games/gbc-03bf937c/versions/v0.9.5/files/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 전후비교.gif",
+              "size": 201799,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 스샷_바뀐화면.png",
+              "path": "patch-library/games/gbc-03bf937c/versions/v0.9.5/files/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 스샷_바뀐화면.png",
+              "size": 22533,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan)-2.xdelta",
+              "path": "patch-library/games/gbc-03bf937c/versions/v0.9.5/files/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan)-2.xdelta",
+              "size": 55656,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 패처-2.html",
+              "path": "patch-library/games/gbc-03bf937c/versions/v0.9.5/files/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 패처-2.html",
+              "size": 2374327,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 전후비교-2.gif",
+              "path": "patch-library/games/gbc-03bf937c/versions/v0.9.5/files/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 전후비교-2.gif",
+              "size": 209164,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 전후비교-2.png",
+              "path": "patch-library/games/gbc-03bf937c/versions/v0.9.5/files/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 전후비교-2.png",
+              "size": 51367,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 스샷_바뀐화면-2.png",
+              "path": "patch-library/games/gbc-03bf937c/versions/v0.9.5/files/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 스샷_바뀐화면-2.png",
+              "size": 26226,
+              "category": "comparison",
+              "screenshotGroup": null
+            },
+            {
+              "name": "(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 스샷_01.png",
+              "path": "patch-library/games/gbc-03bf937c/versions/v0.9.5/files/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 스샷_01.png",
+              "size": 1967319,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            },
+            {
+              "name": "(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 스샷_02.png",
+              "path": "patch-library/games/gbc-03bf937c/versions/v0.9.5/files/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 스샷_02.png",
+              "size": 2211384,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 스샷_03.png",
+              "path": "patch-library/games/gbc-03bf937c/versions/v0.9.5/files/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 스샷_03.png",
+              "size": 2184640,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 스샷_04.png",
+              "path": "patch-library/games/gbc-03bf937c/versions/v0.9.5/files/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 스샷_04.png",
+              "size": 2103224,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 스샷_05.png",
+              "path": "patch-library/games/gbc-03bf937c/versions/v0.9.5/files/(천지를 먹다 KR v0.9.5_01) Tenchi o Kurau (Japan) 스샷_05.png",
+              "size": 1947343,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/gbc-03bf937c/versions/v0.9.5/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/gbc-03bf937c/versions/v0.9.5/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/gbc-03bf937c/versions/v0.9.5/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 1,
+          "fingerprint": "f857d4f98a7b87301dac97ff9c613600dd630730715d14fe5aadc2053ebd84bb"
+        },
+        {
           "version": "0.9.4",
           "files": [
             {
@@ -14188,8 +14344,8 @@
           "fingerprint": "4a6fbf6cadb379c08402725cc00ea3bddaceb07ea0ffb8f03931de7297d1afc7"
         }
       ],
-      "latestVersion": "0.9.4",
-      "updatedAt": "2027-01-02T09:58:00.034Z"
+      "latestVersion": "0.9.5",
+      "updatedAt": "2027-01-02T12:54:36.520Z"
     },
     {
       "intro": "『スターオーシャン ブルースフィア』（STAR OCEAN: BLUE SPHERE）は、エニックス（現スクウェア・エニックス）が2001年6月28日に発売したゲームボーイ / ゲームボーイカラー用ゲームソフト。 そのゲームシステムやダンジョン構成から、やり込み勢向けのゲームとしてはゲームボーイの限界に迫った作品とされ、評価は高い。",
@@ -23886,5 +24042,5 @@
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T12:53:23.605Z"
+  "updatedAt": "2027-01-02T12:54:36.520Z"
 }
