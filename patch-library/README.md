@@ -2,12 +2,13 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 193개 · 배포 210개**
+**작품 195개 · 배포 212개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
 | 기종 | 작품 | 최신 버전 | 배포일 |
 | --- | --- | --- | --- |
+| 3DS | [진여신전생 스트레인지 저니](games/3ds-e7b2a092/README.md) | v0.8.9A | 2026-12-29 |
 | ARC | [아르고스의 전사](games/arc-82fed928/README.md) | v1.1 | 2026-11-17 |
 | GB | [천지를먹다](games/gb-865d313d/README.md) | v0.9.4 | 2026-09-27 |
 | GB | [MonsterMaker1](games/gb-b224f50f/README.md) | v0.9.2 | 2026-10-17 |
@@ -98,6 +99,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | PCECD | [솔모나주](games/pcecd-0dd30f3d/README.md) | v0.8.1A | 2027-01-01 |
 | PS1 | [메디에빌](games/ps1-1d572c63/README.md) | v0.9C | 2027-01-01 |
 | PS1 | [헤라클레스의 모험](games/ps1-a4c2cc92/README.md) | v0.8.6C | 2027-01-02 |
+| PS1 | [화성 이야기](games/ps1-42f44c26/README.md) | v0.8A | 2027-01-01 |
 | SFC | [갑룡전설 빌거스트](games/sfc-f683cacf/README.md) | v0.8B | 2026-12-29 |
 | SFC | [강철 기사2](games/sfc-c802b172/README.md) | v0.8.1A | 2027-01-02 |
 | SFC | [고대마법 바즈](games/sfc-1a917be8/README.md) | v0.8.1 | 2026-12-29 |
