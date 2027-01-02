@@ -1,0 +1,346 @@
+<!doctype html>
+<!--
+MIT License
+
+Copyright (c) 2026 Korean game localization project
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script data-rom-name>(function renamer(B,G,W){
+const E=/\.(sfc|smc|fig|gbc?|gba|nds|3ds|cci|md|gen|smd|32x|sms|gg|nes|wsc?|ngc|ngp|pce|chd|xdelta)$/i,S={},D=Object.getOwnPropertyDescriptor(HTMLAnchorElement.prototype,'download'),X=Element.prototype.setAttribute;
+const N=v=>{const n=String(v),m=E.exec(n);if(!m)return v;if(n.indexOf(B[0])===0||S['>'+n])return v;
+const w=(n.normalize('NFC').match(new RegExp(W,'gi'))||[]).join(' '),x=m[1].toLowerCase(),r=B[0]+(w?' '+w:'')+B[1]+'.'+(G&&x==='gbc'?'gb':x);
+if(S[r]&&S[r]!==n)return v;S[r]=n;S['>'+r]=1;return r};
+Object.defineProperty(HTMLAnchorElement.prototype,'download',{configurable:true,enumerable:true,get(){return D.get.call(this)},set(v){D.set.call(this,N(v))}});
+Element.prototype.setAttribute=function(k,v){return X.call(this,k,String(k).toLowerCase()==='download'&&this instanceof HTMLAnchorElement?N(v):v)};
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[download]');if(a)a.download=a.getAttribute('download')},true);
+const P=window.showSaveFilePicker;if(P)window.showSaveFilePicker=o=>P.call(window,o&&o.suggestedName?Object.assign({},o,{suggestedName:N(o.suggestedName)}):o)
+})(["(\uc96c\ub77c\uae30\uacf5\uc6d0 KR v1.0_01",") Jurassic Park (USA)"],0,"\ube60\ub978\ud310|\uc6d0\ub798\uc18d\ub3c4\ud310|\uae30\ubcf8\uc18d\ub3c4\ud310|\uace0\uc18d\ud310|\uc77c\ubc18\uc18d\ub3c4\ud310|\uad7f\ub370\uc774|\ud55c\uae00\ud0c0\uc774\ud2c0|\uc601\ubb38\ud0c0\uc774\ud2c0|\uc77c\ubcf8\ud310\ud0c0\uc774\ud2c0|title[ _-]?(?:kr|en|jp)|disc ?\\d|cd\\d")</script>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>쥬라기 공원 한글 패치</title>
+<style>
+:root{color-scheme:light;--ink:#173347;--muted:#536774;--line:#d5e1e8;--accent:#126585;--accent-dark:#084b67;--paper:#fff;--bg:#edf4f7}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Malgun Gothic",sans-serif}
+main{width:min(760px,calc(100% - 32px));margin:48px auto 64px}header{margin-bottom:26px}.eyebrow{font-size:13px;font-weight:700;letter-spacing:.12em;color:var(--accent);margin:0 0 8px}h1{font-size:34px;line-height:1.25;letter-spacing:-.04em;margin:0 0 12px}header p{margin:0;color:var(--muted)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:30px;box-shadow:0 10px 32px #17334708}.step{display:block;font-size:14px;font-weight:700;color:var(--accent);margin:0 0 4px}label{display:block;font-size:19px;font-weight:700;margin:0 0 8px}.hint{font-size:14px;color:var(--muted);margin:8px 0 0}.field+.field{margin-top:25px}input[type=file]{display:block;width:100%;border:1px solid var(--line);border-radius:8px;padding:9px;color:var(--ink);background:#f8fbfc;font:inherit;font-size:14px}input::file-selector-button{padding:7px 12px;border:0;border-radius:5px;margin-right:12px;background:#e1edf3;color:var(--ink);font:inherit;cursor:pointer}
+button,.download{display:inline-block;border:0;border-radius:8px;padding:13px 20px;font:inherit;font-weight:700;text-align:center;cursor:pointer;background:var(--accent);color:white;text-decoration:none}button:hover:not(:disabled),.download:hover{background:var(--accent-dark)}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,summary:focus-visible,.download:focus-visible{outline:3px solid #f4ba4d;outline-offset:3px}.actions{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}.download{background:#21694c}.download[hidden]{display:none}
+.status{margin:22px 0 0;padding:14px 16px;background:#f1f6f9;border-radius:8px;min-height:54px;overflow-wrap:anywhere}.status[data-state=success]{background:#eaf5ef;color:#235d43}.status[data-state=error]{background:#fff0ed;color:#923c2d}.note{font-size:14px;color:var(--muted);margin:18px 0 0}.checks{padding:20px 0 0;font-size:13px;color:var(--muted)}summary{cursor:pointer;font-weight:600}dl{margin:14px 0 0}dt{font-weight:700;margin-top:12px}dd{margin:3px 0 0;overflow-wrap:anywhere}code{font-family:ui-monospace,"Cascadia Code",monospace;font-size:12px}footer{font-size:13px;color:var(--muted);margin-top:22px}.small{font-size:12px}.noscript{padding:20px;background:#fff0ed;color:#923c2d;border-radius:8px}
+@media(max-width:520px){main{margin-top:26px}.card{padding:22px}h1{font-size:29px}.actions>*{width:100%}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">JURASSIC PARK · SUPER NINTENDO</p>
+    <h1>쥬라기 공원 한글 패치</h1>
+    <p>원본 ROM과 함께 받은 패치 파일을 선택하면 한글판을 만들 수 있습니다.</p>
+  </header>
+  <noscript><p class="noscript">이 도구를 사용하려면 브라우저에서 JavaScript를 허용해 주세요.</p></noscript>
+  <section class="card" aria-label="패치 적용">
+    <div class="field">
+      <span class="step">01 · 원본 선택</span>
+      <label for="source">미국판 원본 ROM</label>
+      <input id="source" type="file" accept=".sfc,.smc,.bin" aria-describedby="source-hint">
+      <p id="source-hint" class="hint">헤더가 없는 2,097,152바이트 원본이 필요합니다. ZIP 파일은 먼저 풀어 주세요.</p>
+    </div>
+    <div class="field">
+      <span class="step">02 · 패치 선택</span>
+      <label for="patch">함께 받은 xdelta 파일</label>
+      <input id="patch" type="file" accept=".xdelta,.vcdiff" aria-describedby="patch-hint">
+      <p id="patch-hint" class="hint">이 적용 도구와 같은 묶음에 들어 있는 패치를 선택해 주세요.</p>
+    </div>
+    <div class="actions">
+      <button id="apply" type="button" disabled>한글판 만들기</button>
+      <a id="download" class="download" hidden>한글판 ROM 저장</a>
+    </div>
+    <p id="status" class="status" role="status" aria-live="polite">두 파일을 선택해 주세요.</p>
+    <p class="note">파일은 이 브라우저 안에서만 처리됩니다. 인터넷 연결이나 업로드가 필요하지 않습니다. 원본 파일은 그대로 유지됩니다.</p>
+    <details class="checks">
+      <summary>파일 검사 정보</summary>
+      <dl>
+        <dt>원본 ROM · SHA-256</dt><dd><code id="source-hash"></code></dd>
+        <dt>패치 파일 · SHA-256</dt><dd><code id="patch-hash"></code></dd>
+        <dt>패치 결과 ROM · SHA-256</dt><dd><code id="output-hash"></code></dd>
+        <dt>출력 파일</dt><dd id="output-info"></dd>
+      </dl>
+      <p class="small">세 검사값이 모두 맞아야 저장할 수 있습니다. 압축 방식이 다른 패치나 수정된 원본은 적용하지 않습니다.</p>
+    </details>
+  </section>
+  <footer>이 HTML 파일을 저장한 뒤 PC용 Chrome에서 열어 사용하세요. 패치 적용 도구의 소스와 형식 설명은 함께 제공된 도구 폴더에 있습니다.</footer>
+</main>
+<script>
+/* SPDX-License-Identifier: MIT
+ * Original implementation for the Waterworld Korean patch tools (2026).
+ * Format: RFC 3284 sections 2–6, default instruction table only.
+ * Extensions: xdelta3 VCD_APPHEADER and per-window VCD_ADLER32.
+ * Sources and exact supported profile are documented in README.md.
+ */
+(function (root) {
+  'use strict';
+
+  class PatchError extends Error {
+    constructor(code, message) { super(message); this.name = 'PatchError'; this.code = code; }
+  }
+  const reject = (code, message) => { throw new PatchError(code, message); };
+  const ensure = (condition, code, message) => { if (!condition) reject(code, message); };
+  const asBytes = (value) => {
+    if (value instanceof Uint8Array) return value;
+    if (value instanceof ArrayBuffer) return new Uint8Array(value);
+    reject('INPUT_TYPE', '파일 데이터를 읽을 수 없습니다.');
+  };
+
+  class Reader {
+    constructor(bytes, start = 0, end = bytes.length, label = '패치') {
+      this.bytes = bytes; this.at = start; this.end = end; this.label = label;
+      ensure(Number.isSafeInteger(start) && Number.isSafeInteger(end) && start >= 0 && end >= start && end <= bytes.length,
+        'SECTION_BOUNDS', '패치의 데이터 구간이 파일 범위를 벗어납니다.');
+    }
+    byte() {
+      ensure(this.at < this.end, 'TRUNCATED', `${this.label} 데이터가 중간에 끊겼습니다.`);
+      return this.bytes[this.at++];
+    }
+    integer() {
+      let value = 0, count = 0;
+      while (true) {
+        const byte = this.byte(); count++;
+        ensure(count <= 8 && (count !== 1 || byte !== 0x80), 'INTEGER_ENCODING', '패치의 정수 형식이 올바르지 않습니다.');
+        value = value * 128 + (byte & 127);
+        ensure(Number.isSafeInteger(value), 'INTEGER_OVERFLOW', '패치의 정수 값이 너무 큽니다.');
+        if (!(byte & 128)) return value;
+      }
+    }
+    take(count) {
+      ensure(Number.isSafeInteger(count) && count >= 0 && count <= this.end - this.at,
+        'TRUNCATED', `${this.label} 데이터가 중간에 끊겼습니다.`);
+      const start = this.at; this.at += count;
+      return this.bytes.subarray(start, this.at);
+    }
+    section(count, label) {
+      const start = this.at; this.take(count);
+      return new Reader(this.bytes, start, this.at, label);
+    }
+    done() { return this.at === this.end; }
+  }
+
+  // Each entry contains one or two [operation, size, address mode] triples.
+  // This construction follows the RFC table's ordering, not an encoder heuristic.
+  const table = [];
+  const add = (type, size, mode = 0) => [type, size, mode];
+  table.push([add('RUN', 0)]);
+  for (let size = 0; size <= 17; size++) table.push([add('ADD', size)]);
+  for (let mode = 0; mode <= 8; mode++) {
+    table.push([add('COPY', 0, mode)]);
+    for (let size = 4; size <= 18; size++) table.push([add('COPY', size, mode)]);
+  }
+  for (let mode = 0; mode <= 5; mode++)
+    for (let size = 1; size <= 4; size++)
+      for (let copySize = 4; copySize <= 6; copySize++)
+        table.push([add('ADD', size), add('COPY', copySize, mode)]);
+  for (let mode = 6; mode <= 8; mode++)
+    for (let size = 1; size <= 4; size++)
+      table.push([add('ADD', size), add('COPY', 4, mode)]);
+  for (let mode = 0; mode <= 8; mode++) table.push([add('COPY', 4, mode), add('ADD', 1)]);
+  ensure(table.length === 256, 'INTERNAL_TABLE', '패치 도구의 명령표가 올바르지 않습니다.');
+
+  function adler32(bytes) {
+    let low = 1, high = 0;
+    for (let start = 0; start < bytes.length; start += 5552) {
+      const end = Math.min(bytes.length, start + 5552);
+      for (let index = start; index < end; index++) { low += bytes[index]; high += low; }
+      low %= 65521; high %= 65521;
+    }
+    return ((high << 16) | low) >>> 0;
+  }
+
+  function decode(sourceInput, patchInput, expectedSize) {
+    const source = asBytes(sourceInput), patch = asBytes(patchInput);
+    ensure(Number.isSafeInteger(expectedSize) && expectedSize > 0 && expectedSize <= 64 * 1024 * 1024,
+      'OUTPUT_LIMIT', '출력 크기가 이 도구의 허용 범위를 벗어납니다.');
+    const reader = new Reader(patch);
+    ensure(reader.byte() === 0xD6 && reader.byte() === 0xC3 && reader.byte() === 0xC4,
+      'MAGIC', 'VCDIFF/xdelta 패치 파일이 아닙니다.');
+    ensure(reader.byte() === 0, 'VERSION', '지원하지 않는 VCDIFF 버전입니다.');
+    const headerFlags = reader.byte();
+    ensure(!(headerFlags & ~7), 'HEADER_FLAGS', '지원하지 않는 패치 헤더 형식입니다.');
+    ensure(!(headerFlags & 1), 'SECONDARY_COMPRESSION', '보조 압축 패치는 지원하지 않습니다. 함께 제공된 xdelta 파일을 선택해 주세요.');
+    ensure(!(headerFlags & 2), 'CUSTOM_CODE_TABLE', '사용자 지정 명령표가 들어간 패치는 지원하지 않습니다.');
+    if (headerFlags & 4) reader.take(reader.integer()); // Opaque xdelta app metadata; not executed or trusted.
+
+    const output = new Uint8Array(expectedSize);
+    let outputAt = 0, windows = 0;
+    while (!reader.done()) {
+      const windowFlags = reader.byte();
+      ensure(!(windowFlags & ~7) && (windowFlags & 3) !== 3, 'WINDOW_FLAGS', '패치의 창 형식이 올바르지 않습니다.');
+      let sourceLength = 0, sourcePosition = 0, dictionary = source;
+      if (windowFlags & 3) {
+        sourceLength = reader.integer(); sourcePosition = reader.integer();
+        const available = windowFlags & 2 ? outputAt : source.length;
+        ensure(sourcePosition <= available && sourceLength <= available - sourcePosition,
+          'SOURCE_BOUNDS', '패치가 참조하는 원본 구간이 파일 범위를 벗어납니다.');
+        if (windowFlags & 2) dictionary = output;
+      }
+      const deltaLength = reader.integer();
+      const delta = reader.section(deltaLength, '창');
+      const windowSize = delta.integer();
+      ensure(windowSize <= expectedSize - outputAt, 'TARGET_BOUNDS', '패치 결과가 지정된 출력 크기를 초과합니다.');
+      ensure(delta.byte() === 0, 'SECTION_COMPRESSION', '압축된 VCDIFF 데이터 구간은 지원하지 않습니다.');
+      const dataLength = delta.integer(), instructionLength = delta.integer(), addressLength = delta.integer();
+      let expectedAdler = null;
+      if (windowFlags & 4) {
+        expectedAdler = (delta.byte() * 0x1000000 + delta.byte() * 0x10000 + delta.byte() * 0x100 + delta.byte()) >>> 0;
+      }
+      const data = delta.section(dataLength, '문자열');
+      const instructions = delta.section(instructionLength, '명령');
+      const addresses = delta.section(addressLength, '주소');
+      ensure(delta.done(), 'DELTA_LENGTH', '패치 창의 길이 정보가 실제 데이터와 다릅니다.');
+      const near = new Array(4).fill(0), same = new Array(768).fill(0);
+      let nextNear = 0, written = 0;
+
+      while (!instructions.done()) {
+        const entry = table[instructions.byte()];
+        for (const [type, fixedSize, mode] of entry) {
+          const count = fixedSize || instructions.integer();
+          ensure(count > 0 && count <= windowSize - written, 'INSTRUCTION_SIZE', '패치 명령의 출력 길이가 올바르지 않습니다.');
+          const destination = outputAt + written;
+          if (type === 'ADD') output.set(data.take(count), destination);
+          else if (type === 'RUN') output.fill(data.byte(), destination, destination + count);
+          else {
+            const here = sourceLength + written;
+            let address;
+            if (mode === 0) address = addresses.integer();
+            else if (mode === 1) address = here - addresses.integer();
+            else if (mode <= 5) address = near[mode - 2] + addresses.integer();
+            else address = same[(mode - 6) * 256 + addresses.byte()];
+            ensure(Number.isSafeInteger(address) && address >= 0 && address < here,
+              'COPY_ADDRESS', '패치가 아직 생성되지 않은 데이터 또는 잘못된 주소를 참조합니다.');
+            near[nextNear] = address; nextNear = (nextNear + 1) % 4;
+            same[address % 768] = address;
+            if (address < sourceLength) {
+              ensure(count <= sourceLength - address, 'COPY_SOURCE_CROSSING', '복사 명령이 원본 구간의 끝을 넘어갑니다.');
+              output.set(dictionary.subarray(sourcePosition + address, sourcePosition + address + count), destination);
+            } else {
+              const from = outputAt + address - sourceLength;
+              // Forward copying intentionally permits LZ-style overlapping target copies.
+              for (let index = 0; index < count; index++) output[destination + index] = output[from + index];
+            }
+          }
+          written += count;
+        }
+      }
+      ensure(written === windowSize && data.done() && addresses.done(), 'SECTION_REMAINDER', '패치 창에 누락되거나 사용되지 않은 데이터가 있습니다.');
+      if (expectedAdler !== null)
+        ensure(adler32(output.subarray(outputAt, outputAt + windowSize)) === expectedAdler,
+          'WINDOW_CHECKSUM', '패치 창의 검사값이 일치하지 않습니다. 파일이 손상되었을 수 있습니다.');
+      outputAt += windowSize; windows++;
+    }
+    ensure(windows > 0 && outputAt === expectedSize, 'OUTPUT_SIZE', '패치 결과의 파일 크기가 예상과 다릅니다.');
+    return output;
+  }
+
+  async function sha256(bytes) {
+    ensure(root.crypto && root.crypto.subtle, 'CRYPTO_UNAVAILABLE', '이 브라우저에서 SHA-256 검사를 사용할 수 없습니다. 최신 Chrome으로 파일을 열어 주세요.');
+    const digest = new Uint8Array(await root.crypto.subtle.digest('SHA-256', asBytes(bytes)));
+    return Array.from(digest, byte => byte.toString(16).padStart(2, '0')).join('');
+  }
+
+  async function applyChecked(sourceInput, patchInput, manifest, onProgress = () => {}) {
+    const source = asBytes(sourceInput), patch = asBytes(patchInput);
+    for (const field of ['source', 'patch', 'output'])
+      ensure(manifest[field] && Number.isSafeInteger(manifest[field].size) && /^[0-9a-f]{64}$/.test(manifest[field].sha256),
+        'MANIFEST', '패치 도구의 파일 검사 정보가 올바르지 않습니다.');
+    ensure(source.length === manifest.source.size, 'SOURCE_SIZE', `원본 ROM 크기가 다릅니다. ${manifest.source.size.toLocaleString()}바이트 원본을 선택해 주세요.`);
+    ensure(patch.length === manifest.patch.size, 'PATCH_SIZE', '이 도구와 함께 배포된 xdelta 패치 파일을 선택해 주세요.');
+    onProgress('원본 ROM을 확인하고 있습니다.');
+    const sourceHash = await sha256(source);
+    ensure(sourceHash === manifest.source.sha256, 'SOURCE_HASH', '원본 ROM의 SHA-256이 일치하지 않습니다. 다른 버전이나 이미 수정된 파일에는 적용할 수 없습니다.');
+    onProgress('패치 파일을 확인하고 있습니다.');
+    const patchHash = await sha256(patch);
+    ensure(patchHash === manifest.patch.sha256, 'PATCH_HASH', '패치 파일의 SHA-256이 일치하지 않습니다. 이 도구와 함께 받은 파일을 다시 선택해 주세요.');
+    onProgress('한글판 ROM을 만들고 있습니다.');
+    const output = decode(source, patch, manifest.output.size);
+    onProgress('완성된 ROM을 확인하고 있습니다.');
+    const outputHash = await sha256(output);
+    ensure(outputHash === manifest.output.sha256, 'OUTPUT_HASH', '완성된 ROM의 SHA-256이 예상과 다릅니다. 저장을 중단했습니다.');
+    return {bytes: output, sourceHash, patchHash, outputHash};
+  }
+  const api = Object.freeze({decode, sha256, adler32, applyChecked, PatchError});
+  root.WaterworldPatch = api;
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+})(globalThis);
+
+</script>
+<script>
+'use strict';
+const manifest = {"source": {"name": "Jurassic_Park_USA.sfc", "size": 2097152, "sha256": "fe91d45201753ae9655d5ce38838e352f478b26b2d933c1bcb5bd8330121f9ff"}, "patch": {"name": "261127_JurassicPark_KO_02.xdelta", "size": 201899, "sha256": "07aac50d2616167bed41c764a5cb06de383314f1fbe6239d804ee9507690d00b"}, "output": {"name": "261127_JurassicPark_KO_02.sfc", "size": 4194304, "sha256": "59119f4c824bb57236d27246fa4e6f31299b336ed0b706a3d417d9ddee97dc5d"}, "candidate": "261127_JurassicPark_ALL_03", "components": ["text", "cheats", "images"], "sram_bytes": 8192, "classification": "Korean text/image/cheat candidate; actual release scope is stated in final native QA.", "full_game_runtime_complete": false, "image_method": "user-authorized-native-pixel-edit"};
+const sourceInput = document.getElementById('source');
+const patchInput = document.getElementById('patch');
+const applyButton = document.getElementById('apply');
+const downloadLink = document.getElementById('download');
+const statusBox = document.getElementById('status');
+let objectURL = null, busy = false;
+for (const kind of ['source', 'patch', 'output']) document.getElementById(kind + '-hash').textContent = manifest[kind].sha256;
+document.getElementById('output-info').textContent = manifest.output.name + ' · ' + manifest.output.size.toLocaleString('ko-KR') + '바이트';
+function clearDownload() {
+  if (objectURL) URL.revokeObjectURL(objectURL);
+  objectURL = null; downloadLink.hidden = true; downloadLink.removeAttribute('href');
+}
+function selectionChanged() {
+  if (busy) return;
+  clearDownload();
+  const ready = sourceInput.files.length === 1 && patchInput.files.length === 1;
+  applyButton.disabled = !ready;
+  statusBox.dataset.state = '';
+  statusBox.textContent = ready ? '준비되었습니다. 한글판 만들기를 눌러 주세요.' : '두 파일을 선택해 주세요.';
+}
+sourceInput.addEventListener('change', selectionChanged);
+patchInput.addEventListener('change', selectionChanged);
+applyButton.addEventListener('click', async () => {
+  if (busy || sourceInput.files.length !== 1 || patchInput.files.length !== 1) return;
+  busy = true; applyButton.disabled = true; sourceInput.disabled = true; patchInput.disabled = true;
+  clearDownload(); statusBox.dataset.state = '';
+  try {
+    const sourceFile = sourceInput.files[0], patchFile = patchInput.files[0];
+    if (sourceFile.size !== manifest.source.size) throw new WaterworldPatch.PatchError('SOURCE_SIZE', '원본 ROM 크기가 다릅니다. 헤더가 없는 2,097,152바이트 미국판 원본을 선택해 주세요.');
+    if (patchFile.size !== manifest.patch.size) throw new WaterworldPatch.PatchError('PATCH_SIZE', '이 도구와 함께 받은 xdelta 파일을 선택해 주세요.');
+    statusBox.textContent = '선택한 파일을 읽고 있습니다.';
+    const [source, patch] = await Promise.all([sourceFile.arrayBuffer(), patchFile.arrayBuffer()]);
+    const result = await WaterworldPatch.applyChecked(source, patch, manifest, message => { statusBox.textContent = message; });
+    objectURL = URL.createObjectURL(new Blob([result.bytes], {type: 'application/octet-stream'}));
+    downloadLink.href = objectURL; downloadLink.download = manifest.output.name; downloadLink.hidden = false;
+    statusBox.dataset.state = 'success';
+    statusBox.textContent = '검사가 끝났습니다. 한글판 ROM 저장을 눌러 파일을 저장해 주세요.';
+    downloadLink.focus();
+  } catch (error) {
+    clearDownload(); statusBox.dataset.state = 'error';
+    statusBox.textContent = (error && error.message ? error.message : '파일을 처리하지 못했습니다.') + (error && error.code ? ' [' + error.code + ']' : '');
+  } finally {
+    busy = false; sourceInput.disabled = false; patchInput.disabled = false;
+    applyButton.disabled = !(sourceInput.files.length === 1 && patchInput.files.length === 1);
+  }
+});
+window.addEventListener('beforeunload', clearDownload);
+</script>
+</body>
+</html>

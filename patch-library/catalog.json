@@ -11236,22 +11236,15 @@
       "updatedAt": "2027-01-02T09:46:57.953Z"
     },
     {
+      "intro": "메탈 워리어즈는 루카스아츠가 만들고 코나미가 1995년에 낸 슈퍼패미컴용 로봇 액션 게임입니다. 여러 기체를 갈아타며 우주와 지상에서 싸웁니다.",
+      "genre": "액션",
       "id": "sfc-c0552512",
       "title": "메탈워리어즈(U)",
       "platform": "SFC",
       "aliases": [],
-      "latestVersion": "0.9.3",
-      "updatedAt": "2027-01-02T09:47:30.594Z",
       "versions": [
         {
           "version": "0.9.3",
-          "revisionId": "v0.9.3",
-          "revision": 1,
-          "date": "2026-10-14",
-          "path": "patch-library/games/sfc-c0552512/versions/v0.9.3",
-          "description": "",
-          "notes": "[패치별 적용 대상]\nfiles/(메탈워리어즈 KR v0.9.3_01) Metal Warriors (USA).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  메탈 워리어즈\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  액션\n패치버전 :  0.9.3\n\n원본롬 정보(북미판)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : 1B1282421D39A473F634958C28DCA0D4\nCRC32  : F2AB92D4\n\n내용 :\n메탈 워리어즈는 루카스아츠가 만들고 코나미가 1995년에 낸 슈퍼패미컴용 로봇 액션 게임입니다. 여러 기체를 갈아타며 우주와 지상에서 싸웁니다.\n\n달라진 점\n- 대화, 메뉴, 임무 설명을 한글로 바꿨습니다.\n- 미니맵과 기체·장비 선택 기능을 더했습니다.\n- 편의 기능에서 공격력, 방어력, 미니맵과 그 위치, 기체 변경, 아이템팩을 정합니다.\n\n편의기능 SELECT+START\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.9.3_261014\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.3_261014\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
-          "createdAt": "2027-01-02T09:47:30.594Z",
           "files": [
             {
               "name": "(메탈워리어즈 KR v0.9.3_01) Metal Warriors (USA).xdelta",
@@ -11316,14 +11309,128 @@
             "width": 480,
             "height": 360
           },
+          "revisionId": "v0.9.3",
+          "date": "2026-10-14",
+          "path": "patch-library/games/sfc-c0552512/versions/v0.9.3",
+          "description": "",
+          "createdAt": "2027-01-02T09:47:30.594Z",
+          "revision": 1,
           "serial": 1,
+          "notes": "[패치별 적용 대상]\nfiles/(메탈워리어즈 KR v0.9.3_01) Metal Warriors (USA).xdelta   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  메탈 워리어즈\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  액션\n패치버전 :  0.9.3\n\n원본롬 정보(북미판)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : 1B1282421D39A473F634958C28DCA0D4\nCRC32  : F2AB92D4\n\n내용 :\n메탈 워리어즈는 루카스아츠가 만들고 코나미가 1995년에 낸 슈퍼패미컴용 로봇 액션 게임입니다. 여러 기체를 갈아타며 우주와 지상에서 싸웁니다.\n\n달라진 점\n- 대화, 메뉴, 임무 설명을 한글로 바꿨습니다.\n- 미니맵과 기체·장비 선택 기능을 더했습니다.\n- 편의 기능에서 공격력, 방어력, 미니맵과 그 위치, 기체 변경, 아이템팩을 정합니다.\n\n편의기능 SELECT+START\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv0.9.3_261014\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv0.9.3_261014\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
           "fingerprint": "f402630fd66ba1794e4ab8f57eeab03427838dcc04268e15d4003cce907f1d84"
         }
       ],
-      "intro": "메탈 워리어즈는 루카스아츠가 만들고 코나미가 1995년에 낸 슈퍼패미컴용 로봇 액션 게임입니다. 여러 기체를 갈아타며 우주와 지상에서 싸웁니다.",
-      "genre": "액션"
+      "latestVersion": "0.9.3",
+      "updatedAt": "2027-01-02T09:47:30.594Z"
+    },
+    {
+      "id": "sfc-976d6835",
+      "title": "쥬라기공원",
+      "platform": "SFC",
+      "aliases": [
+        "Jurassic Park",
+        "ジュラシック・パーク"
+      ],
+      "latestVersion": "1.0",
+      "updatedAt": "2027-01-02T09:47:59.245Z",
+      "versions": [
+        {
+          "version": "1.0",
+          "revisionId": "v1.0",
+          "revision": 1,
+          "date": "2026-11-28",
+          "path": "patch-library/games/sfc-976d6835/versions/v1.0",
+          "description": "",
+          "notes": "[패치별 적용 대상]\nfiles/(쥬라기공원 KR v1.0_01) Jurassic Park (USA).xdelta   →   일반판(파일명 기준)\nfiles/(쥬라기공원 KR v1.0_01) Jurassic Park (USA) 패처.html   →   일반판(파일명 기준)\n[/적용 대상]\n\n*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  쥬라기 공원\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  액션\n패치버전 :  1.0\n\n원본롬 정보(북미판)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : BB9C2F667CED16A2E605B385C041C744\nCRC32  : 77540CB9\n\n내용 :\n쥬라기 공원은 오션이 1993년에 낸 슈퍼패미컴용 액션 게임입니다. 그랜트 박사가 되어 섬을 돌아다니고, 건물 안에서는 1인칭 시점으로 탐색합니다.\n\n달라진 점\n- 대화, 안내, 공룡 상식, 컴퓨터 화면의 문구를 한글로 바꿨습니다.\n- 편의기능에서 탄약과 충격봉을 무한으로 쓸 수 있습니다.\n- 편의기능은 L/R로 쪽을 넘깁니다. 바꾼 뒤에는 설정 저장을 고르세요.\n\n편의기능 SELECT+START 약 0.5초\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv1.0_261128\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0_261128\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.",
+          "createdAt": "2027-01-02T09:47:59.245Z",
+          "files": [
+            {
+              "name": "(쥬라기공원 KR v1.0_01) Jurassic Park (USA).xdelta",
+              "path": "patch-library/games/sfc-976d6835/versions/v1.0/files/(쥬라기공원 KR v1.0_01) Jurassic Park (USA).xdelta",
+              "size": 201899,
+              "category": "patch",
+              "screenshotGroup": null,
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(쥬라기공원 KR v1.0_01) Jurassic Park (USA) 패처.html",
+              "path": "patch-library/games/sfc-976d6835/versions/v1.0/files/(쥬라기공원 KR v1.0_01) Jurassic Park (USA) 패처.html",
+              "size": 24001,
+              "category": "patcher",
+              "screenshotGroup": null,
+              "romName": "(쥬라기공원 KR v1.0_01) Jurassic Park (USA)",
+              "applicationTarget": {
+                "kind": "general",
+                "source": "",
+                "contributor": false
+              }
+            },
+            {
+              "name": "(쥬라기공원 KR v1.0_01) Jurassic Park (USA) 배포문서.txt",
+              "path": "patch-library/games/sfc-976d6835/versions/v1.0/files/(쥬라기공원 KR v1.0_01) Jurassic Park (USA) 배포문서.txt",
+              "size": 1550,
+              "category": "document",
+              "screenshotGroup": null,
+              "plainText": "*출처 또는 저작자의 동의 없이 해당 파일을 공유하거나, 링크 추출 등의 개인적인 공유 행위를 금합니다. \n*패치 방법 등의 패치 관련 문의는 해당 출처를 통해 문의 바랍니다. \n\n아래 작업 양식을 확인하고 올바른 게시판을 선택해주세요. \n\n1. 작업에 AI를 사용하고, 각종 수정 및 검수를 직접 진행하셨나요? → [회원 한글화 소식] \n2. 작업에 AI를 온전히 사용하셨나요? → [회원 AI 한글화 소식]\n\n게임명 :  쥬라기 공원\n제작자 :  동글이아빠\n플랫폼 :  SFC\n장르 :  액션\n패치버전 :  1.0\n\n원본롬 정보(북미판)\n용량   : 2,097,152 바이트 (2.00 MB)\nMD5    : BB9C2F667CED16A2E605B385C041C744\nCRC32  : 77540CB9\n\n내용 :\n쥬라기 공원은 오션이 1993년에 낸 슈퍼패미컴용 액션 게임입니다. 그랜트 박사가 되어 섬을 돌아다니고, 건물 안에서는 1인칭 시점으로 탐색합니다.\n\n달라진 점\n- 대화, 안내, 공룡 상식, 컴퓨터 화면의 문구를 한글로 바꿨습니다.\n- 편의기능에서 탄약과 충격봉을 무한으로 쓸 수 있습니다.\n- 편의기능은 L/R로 쪽을 넘깁니다. 바꾼 뒤에는 설정 저장을 고르세요.\n\n편의기능 SELECT+START 약 0.5초\n즉시 회복 START+Y\n\n\n__________________________________________________________\n\nv1.0_261128\n\n__________________________________________________________\n\n아래는 버전 이력\n\nv1.0_261128\n- 지금까지의 번역과 편의기능을 모은 배포본입니다.\n"
+            },
+            {
+              "name": "(쥬라기공원 KR v1.0_01) Jurassic Park (USA) 스샷_05.png",
+              "path": "patch-library/games/sfc-976d6835/versions/v1.0/files/(쥬라기공원 KR v1.0_01) Jurassic Park (USA) 스샷_05.png",
+              "size": 1455599,
+              "category": "screenshot",
+              "screenshotGroup": 5
+            },
+            {
+              "name": "(쥬라기공원 KR v1.0_01) Jurassic Park (USA) 스샷_04.png",
+              "path": "patch-library/games/sfc-976d6835/versions/v1.0/files/(쥬라기공원 KR v1.0_01) Jurassic Park (USA) 스샷_04.png",
+              "size": 1317019,
+              "category": "screenshot",
+              "screenshotGroup": 4
+            },
+            {
+              "name": "(쥬라기공원 KR v1.0_01) Jurassic Park (USA) 스샷_03.png",
+              "path": "patch-library/games/sfc-976d6835/versions/v1.0/files/(쥬라기공원 KR v1.0_01) Jurassic Park (USA) 스샷_03.png",
+              "size": 1437163,
+              "category": "screenshot",
+              "screenshotGroup": 3
+            },
+            {
+              "name": "(쥬라기공원 KR v1.0_01) Jurassic Park (USA) 스샷_02.png",
+              "path": "patch-library/games/sfc-976d6835/versions/v1.0/files/(쥬라기공원 KR v1.0_01) Jurassic Park (USA) 스샷_02.png",
+              "size": 1509617,
+              "category": "screenshot",
+              "screenshotGroup": 2
+            },
+            {
+              "name": "(쥬라기공원 KR v1.0_01) Jurassic Park (USA) 스샷_01.png",
+              "path": "patch-library/games/sfc-976d6835/versions/v1.0/files/(쥬라기공원 KR v1.0_01) Jurassic Park (USA) 스샷_01.png",
+              "size": 1386301,
+              "category": "screenshot",
+              "screenshotGroup": 1
+            }
+          ],
+          "preview": {
+            "animationPath": "patch-library/games/sfc-976d6835/versions/v1.0/preview/scroll-preview.gif",
+            "posterPath": "patch-library/games/sfc-976d6835/versions/v1.0/preview/preview-poster.png",
+            "contactSheetPath": "patch-library/games/sfc-976d6835/versions/v1.0/preview/contact-sheet-4x10.png",
+            "width": 480,
+            "height": 360
+          },
+          "serial": 1,
+          "fingerprint": "fd8ae41a9ec57509450d5c5ecff4106c25f2634d477a1b85b2cd93682d39e647"
+        }
+      ],
+      "intro": "쥬라기 공원은 오션이 1993년에 낸 슈퍼패미컴용 액션 게임입니다. 그랜트 박사가 되어 섬을 돌아다니고, 건물 안에서는 1인칭 시점으로 탐색합니다.",
+      "year": "1993",
+      "maker": "오션 소프트웨어",
+      "genre": "액션",
+      "infoSource": "https://en.wikipedia.org/wiki/Jurassic_Park_(SNES_video_game)"
     }
   ],
   "createdAt": "2027-01-01T01:53:27.692Z",
-  "updatedAt": "2027-01-02T09:47:30.594Z"
+  "updatedAt": "2027-01-02T09:47:59.245Z"
 }
