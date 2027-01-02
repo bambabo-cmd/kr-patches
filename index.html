@@ -120,7 +120,7 @@ function doc(t){t=cleanDoc(t);const one=k=>(t.match(new RegExp('^'+k+'\\s*:\\s*(
 const qaUrl=x=>QA+(x?`?game=${encodeURIComponent(x.id)}&v=${encodeURIComponent(x.latestVersion)}`:'');
 const bar=(h,x)=>`<div class="top"><div class="w">${h?'':'<a class="home px" href="#/">한글패치 보관소</a>'}<nav aria-label="사이트 이동"><a href="#/"${h?' aria-current="page"':''}>한글패치목록</a><a href="${SITE}tools/">패치도움 도구</a><a href="${SITE}emulators/">한글에뮬레이터</a><a href="${esc(qaUrl(x))}">오류 제보</a></nav></div></div>`;
 const foot=`<footer class="w">비영리 팬 번역입니다. 원본 게임 파일은 제공하지 않습니다. 게임과 표지 그림의 권리는 원 권리자에게 있습니다. 표지 출처는 libretro-thumbnails입니다.</footer>`;
-const qa=x=>`<div class="qa"><div class="w"><p>글자가 깨지거나 게임이 멈추면 스크린샷을 올려 주세요. 작성도구에서 패치한 롬을 고르면 게임 이름과 버전이 채워집니다.</p><a class="btn" href="${esc(qaUrl(x))}">한글패치 검수자료 작성도구</a></div></div>`;
+const qa=x=>`<div class="qa"><div class="w"><p>글자가 깨지거나 게임이 멈추면 스크린샷을 올려 주세요. ${x?'작성도구를 열면 이 게임의 이름과 버전이 채워집니다.':'작성도구에서 패치한 롬을 고르면 게임 이름과 버전이 채워집니다.'}</p><a class="btn" href="${esc(qaUrl(x))}">한글패치 검수자료 작성도구</a></div></div>`;
 
 // 제작일은 최신 판의 패치를 만든 날, 모르면 올린 날로 줄을 세운다. 올린 날은 한국 시각
 const late=(a,b)=>(b.made||b.up).localeCompare(a.made||a.up)||b.upAt-a.upAt,upped=(a,b)=>b.upAt-a.upAt||late(a,b);
