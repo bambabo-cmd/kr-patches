@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 164개 · 배포 181개**
+**작품 165개 · 배포 182개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -96,6 +96,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | SFC | [로맨싱사가1](games/sfc-fccadb28/README.md) | v0.9.2A | 2027-01-02 |
 | SFC | [로맨싱사가2](games/sfc-ffcadfe1/README.md) | v0.9.1C | 2027-01-02 |
 | SFC | [로맨싱사가3](games/sfc-fecade4e/README.md) | v0.8.8B | 2027-01-02 |
+| SFC | [루드라의 비보](games/sfc-5fe689ee/README.md) | v0.8E | 2026-12-29 |
 | SFC | [루인암](games/sfc-a943d8c3/README.md) | v0.8.1A | 2027-01-02 |
 | SFC | [리조이스-아레사](games/sfc-56bd7dd8/README.md) | v0.8.6 | 2026-12-29 |
 | SFC | [마그나 브라반](games/sfc-287010cb/README.md) | v0.8.1 | 2026-12-29 |
