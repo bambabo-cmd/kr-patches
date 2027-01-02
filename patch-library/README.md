@@ -2,7 +2,7 @@
 
 작품별 배포문서, 스크린샷, 패치와 HTML 패처를 모았습니다.
 
-**작품 129개 · 배포 146개**
+**작품 130개 · 배포 147개**
 
 GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리를 볼 수 있습니다.
 
@@ -115,6 +115,7 @@ GitHub Pages를 사용 중이면 사이트의 `/patch-library/`에서 갤러리�
 | SFC | [영원의 피레나](games/sfc-3e0448cb/README.md) | v0.9.1 | 2026-12-27 |
 | SFC | [오니1-Kishin Kourinden Oni](games/sfc-be191c55/README.md) | v0.8.6 | 2026-12-29 |
 | SFC | [오니2-Bakumatsu Kourinden Oni](games/sfc-bc953f4f/README.md) | v0.8.1A | 2026-12-30 |
+| SFC | [우주레이스 아스트로 고고\!](games/sfc-d6beca7c/README.md) | v1.0.4B | 2026-12-28 |
 | SFC | [워터월드](games/sfc-b90d0678/README.md) | v1.0B | 2026-11-28 |
 | SFC | [원더러스 매직](games/sfc-4e5ee59e/README.md) | v0.7.1 | 2026-12-29 |
 | SFC | [은하영웅전설](games/sfc-a8dcfa71/README.md) | v0.8E | 2026-12-04 |
