@@ -1,5 +1,8 @@
 # 강마영부전 이즈나2
 
+> **검수 제보 안내**  
+> 오류나 어색한 문장을 찾으셨다면 [한글패치 검수자료 작성도구](https://bambabo-cmd.github.io/kr-patches/qa/)로 작성해서 보내 주세요.
+
 **기종:** NDS · **최신:** v0.8.3B
 
 ![플레이 화면 미리보기](versions/v0.8.3B/files/%EA%B0%95%EB%A7%88%EC%98%81%EB%B6%80%EC%A0%84%EC%9D%B4%EC%A6%88%EB%82%982_KR_v0.8.3B_04_NDS_261226_%EC%8A%A4%EC%83%B7_01.png)
